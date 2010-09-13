@@ -17,21 +17,23 @@ Prepare test.php with the text, for example, "echo Hello, World! > test.php". No
 
   @hphp/hphp test.php --keep-tempdir=1 --log=3@<br>
   @sudo /tmp/hphp_p6vSsP/program -m server@<br>
-  @(from another window) curl localhost/test.php@
+  @(from another window) curl localhost/test.php@<br>
 
   Or running on port 8080 without the need of "sudo",
 
   @hphp/hphp test.php --keep-tempdir=1 --log=3@<br>
   @/tmp/hphp_p6vSsP/program -m server -p 8080@<br>
-  @GET http://localhost:8080/test.php@
+  @GET http://localhost:8080/test.php@<br>
 
   Run this command to administrate your server,
 
-  @GET http://localhost:8088@
+  @GET http://localhost:8088@<br>
+
 
   You may also run the server as a daemon,
 
   @sudo /tmp/hphp_p6vSsP/program -m daemon@
+
 
 (4) Interpret it directly,
 
@@ -53,11 +55,13 @@ h2. Compiling a large codebase
 
 (3) Parse-on-demand mode: Files that are not specified from the command line may still be included into the compilation, IF the compiler is able to figure out where to find them. This means, either include statements themselves are formed by simple literals (then the compiler will be able to compute during compilation time, or they are in simple forms of "include_once $MY_ROOT.'/path/file.php';" AND in a build configuration file, you can tell the compiler where to look for $MY_ROOT like this,
 
-  IncludeRoots {
-  \* {
+@
+IncludeRoots {
+  * {
     root = $MY_ROOT
     path = lib/my_code
-  }
+}
+@
 
 Use --config to include this configuration file and compiler will be able to resolve the above include statement as "lib/my_code/path/file.php".
 
