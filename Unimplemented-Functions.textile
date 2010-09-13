@@ -1,0 +1,7 @@
+This is a list of functions that haven't been implemented yet in HipHop, if you feel able to contribute it feel free to send a pull request with the new extension done.
+
+h2. Standard Extension
+* ..
+
+h2. SPL
+* spl_autoload_register
