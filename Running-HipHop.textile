@@ -167,20 +167,21 @@ tar zxvf wordpress-2.9.1.tar.gz
 cd wordpress
 [patch to fix some PHP coding problems that will cause compilation errors]
 
-2. We will use the safest and the cleanest way to specify input files,
+2. Create a config.php, perhaps by copying config.sample.php and set up database information. This file needs to be prepared BEFORE the compilation, so it's compiled into the final binary. Any changes of this file need a re-compilation of the whole package.
+
+3. This prepares a list of all PHP files we want to compile:
 
 bc. find . -name "*.php" > files.list
 
-This prepares a list of all PHP files we want to compile.
 
-3. Now we're ready to compile the project.
+4. Now we're ready to compile the project.
 
 bc. $HPHP_HOME/src/hphp/hphp --input-list=files.list -k 1 --log=3 \
   --force=1 --cluster-count=50
 
 This is simpler than PHPUnit, because WordPress doesn't have as much dynamic coding as PHPUnit does.
 
-4. Now you should have a compiled binary. To run it,
+5. Now you should have a compiled binary. To run it,
 
 bc. sudo /tmp/hphp_xpl7hT/program -m server -v "Server.SourceRoot=`pwd`" \
   -v "Server.DefaultDocument=index.php" -c $HPHP_HOME/bin/mime.hdf
