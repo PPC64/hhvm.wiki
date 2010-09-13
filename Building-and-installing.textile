@@ -7,7 +7,7 @@ The prequisites for HipHop are extensive due to the need to build everything sta
 h3. Required Packages
 
 * cmake __2.6 is the minimum version__
-* g++
+* g++ (for CentOS, g++ 4.4.0 is needed)
 * gcc
 * Boost __1.37 newer versions cause issues__
 * flex
