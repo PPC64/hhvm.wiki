@@ -28,7 +28,7 @@ h4. libevent
 @wget http://www.monkey.org/~provos/libevent-1.4.13-stable.tar.gz@
 @tar -xzvf libevent-1.4.13-stable.tar.gz@
 @cd libevent-1.4.13-stable@
-@cp ../hiphop/hiphop-php/src/third_party/libevent.fb-changes.diff .@
+@cp ../hiphop-php/src/third_party/libevent.fb-changes.diff .@
 @patch < libevent.fb-changes.diff@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
@@ -52,7 +52,7 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 @wget http://curl.haxx.se/download/curl-7.20.0.tar.gz@
 @tar -xvzf curl-7.20.0.tar.gz@
 @cd curl-7.20.0@
-@cp ../hiphop/hiphop-php/src/third_party/libcurl.fb-changes.diff .@
+@cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .@
 @patch -p0 < libcurl.fb-changes.diff@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
