@@ -17,7 +17,7 @@ hphp/hphp test.php
 (2) Compile it in a temporary directory and run the compiled program from command line,
 
 hphp/hphp test.php --keep-tempdir=1 --log=3
-/tmp/hphp_p6vSsP/program@    <-- read your temporary directory name from the above command's output
+/tmp/hphp_p6vSsP/program@    (read your temporary directory name from the above command's output)
 
 (3) Compile it in a temporary directory and run the compiled program as a web server,
 
@@ -42,7 +42,7 @@ sudo /tmp/hphp_p6vSsP/program -m daemon
 
 (4) Interpret it directly,
 
-hphpi/hphpi -f test.php   <-- note the "-f" flag
+hphpi/hphpi -f test.php   (note the "-f" flag)
 
 (5) Start a web server and interpret it on the fly,
 
