@@ -23,3 +23,5 @@ You can learn more on [[Building and installing]] or [[Building and installing o
 h2. Discussion and support
 
 You can discuss HipHop for PHP and report bugs on the "HipHop developer mailing list":http://groups.google.com/group/hiphop-php-dev/ (or feel free to submit a Pull Request).
+
+The wiki content is licensed under "Creative Commons Attribution-ShareAlike License":http://creativecommons.org/licenses/by-sa/3.0/
