@@ -135,13 +135,11 @@ bc. php phpunit.php (in PHP)
 
 bc. php phpunit.php PHPUnit/Tests/Framework/AssertTest.php
 /tmp/hphp_po33pK/program -v "Server.SourceRoot=`pwd`" \
-   -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
+   -f phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
 
 Note that the compiled binary "program" has to run from the same directory you normally run phpunit.php, only because PHPUnit has file_exists() testing that goes to local disk to look for some .php files. There is a way to remove this disk location dependency by building a static file cache, but we will leave that to some more advanced instructions.
 
 Also note that @-v "Server.SourceRoot=`pwd`"@ normally is not needed. But PHPUnit has quite a few file location based operations that will try to compare source file name with what's on local disk with realpath() calls. So we had to add this one to run through the tests.
-
-<font color=red>Haiping: The 2nd command actually has some failed tests. I'm debugging to see what's going on. This example greatly demonstrates to you how compilation is done though.</font>
 
 5. Some useful tips:
 
@@ -156,7 +154,6 @@ bc. rm -fR /tmp/hphp_*
 h2. Example: Running PHPUnit under HPHPi
 
 bc. $HPHP_HOME/src/hphpi/hphpi -f phpunit.php
-$HPHP_HOME/src/hphpi/hphpi  -v "Log.Level=Error" \
-  -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
+$HPHP_HOME/src/hphpi/hphpi -f phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
 
-Without @-v "Log.Level=Error"@, HPHPi will print at warnings level, giving more verbose output than PHP does.
+<font color=red>Haiping: We can pass all in SuiteTest.php, but we do have several other tests under PHPUnit/Tests/Framework that we're not able to pass yet. Still debugging.</font>
