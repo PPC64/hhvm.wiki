@@ -156,4 +156,4 @@ h2. Example: Running PHPUnit under HPHPi
 bc. $HPHP_HOME/src/hphpi/hphpi -f phpunit.php
 $HPHP_HOME/src/hphpi/hphpi -f phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
 
-<font color=red>Haiping: We can pass all in SuiteTest.php, but we do have several other tests under PHPUnit/Tests/Framework that we're not able to pass yet. Still debugging.</font>
+<font color=red>Haiping: We can pass all in SuiteTest.php, but we do have several other tests under PHPUnit/Tests/Framework that we're not able to fully pass yet, due to some local disk assumption in PHPUnit and perhaps some minor bugs. Still debugging to see if we can fix all these issues.</font>
