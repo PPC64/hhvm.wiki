@@ -156,4 +156,6 @@ bc. rm -fR /tmp/hphp_*
 h2. Example: Running PHPUnit under HPHPi
 
 bc. $HPHP_HOME/src/hphpi/hphpi -f phpunit.php
-$HPHP_HOME/src/hphpi/hphpi -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
+$HPHP_HOME/src/hphpi/hphpi  -v "Log.Level=Error" -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
+
+Without @-v "Log.Level=Error"@, HPHPi will print at warnings level, giving more verbose output than PHP does.
