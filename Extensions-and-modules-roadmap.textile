@@ -106,3 +106,5 @@ Git-repo: http://github.com/huichen/hiphop-php/tree/zip
 
 Implementation:
 * %{color:green}[OK] (all done)%
+
+Notes: Everything works except that fopen('zip:// is not going to be supported. The module has assed all tests under phpt/tests/php-5.2.5/ext/zip/tests/ folder.
