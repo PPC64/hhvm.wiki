@@ -479,9 +479,10 @@ h3. Proxy Server
 
 Please note that these two settings are mutually exclusive, and you may turn on just one. When ProxyURLs is on, you may choose to use ProxyURLs, ProxyPatterns or Percentage or any combination of them to specify how it should be proxied.
 
-= Static Content
+h3. Static Content
 
-  StaticFile {
+<pre>
+<code>  StaticFile {
     Extensions {
       bmp = image/bmp
     }
@@ -489,6 +490,8 @@ Please note that these two settings are mutually exclusive, and you may turn on 
       * = static_resource.php
     }
   }
+</pre>
+</code>
 
 - Generators
 
