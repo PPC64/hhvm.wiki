@@ -19,7 +19,7 @@ h3. Required Packages
 h3. Building
 
 To build nginx, use the following:
-@./configure --with-http_ssl_module --conf-path=/etc/nginx.conf --error-log-path=/var/log/nginx_error.log --http-log-path=/var/log/nginx_access.log@
+@./configure --with-http_ssl_module --conf-path=/etc/nginx/nginx.conf --error-log-path=/var/log/nginx_error.log --http-log-path=/var/log/nginx_access.log@
 
 If you want to use geolocalisation, add to the command line: --with-http_geoip_module
 If you want to get statistics from the server, add to the command line: --with-http_stub_status_module
@@ -30,11 +30,11 @@ Once this is done:
 
 h2. Configuration
 
-Open ??/etc/nginx.conf??
+Open ??/etc/nginx/nginx.conf??
 
 In most cases, it is preferable to set worker_processes to the number of cores of your server.
 
-h3. /etc/nginx.conf
+h3. /etc/nginx/nginx.conf
 
 <pre>
 <code>
@@ -127,7 +127,7 @@ server {
 
 # SSL part, you can remove everything below if you don't want HTTPS support
 server {
-	listen 443 ssl;
+	listen 443 default ssl;
         server_name *.facebook.com facebook.com;
 
 	ssl_certificate      _PATH_TO_YOUR_SSL_CRT_FILE_;
