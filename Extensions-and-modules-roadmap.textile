@@ -23,12 +23,13 @@ h2. Memcache client
 Extension name: mod_memcache
 Progress: 20%
 Maintainer: Arnaud Granal <serphen /at/ gmail.com>
-Release date: ETA first usable basic release 2010-03-15
+Release date: ETA first usable basic release 2010-03-30
 Next commit: Very soon :)
 Status: Basic stuff works
 Git-repo: http://github.com/serphen/hiphop-php
 
-Notes: Maintainer is looking for new persons to contribute !
+Notes:
+Sorry I'm a bit late (quite busy working on my FB application :))
 
 Implementation:
 * %{color:orange}[!] Memcache_add%
@@ -57,7 +58,7 @@ Extension name: mod_geoip
 Progress: 5%
 Maintainer: Arnaud Granal <serphen /at/ gmail.com>
 Release date: 2010-04-01
-Next commit: 2010-03-20
+Next commit: 2010-03-30
 -> Code structure and functions prototypes
 Status: Pending code.
 Git-repo: http://github.com/serphen/hiphop-php
