@@ -1,7 +1,45 @@
-This is a list of functions that haven't been implemented yet in HipHop, if you feel able to contribute it feel free to send a pull request with the new extension done.
+General PHP features not supported:
+* eval (works in the interpreter, but not the compiler)
+* Ordered use of function_exists or class_exists or get_declared_functions or get_declared_classes, in order to determine whether to include another file or not or see the affect of including another file -- UNLESS the HDF AllVolatile option is enabled
+* Dynamic function calls, such as calling a function by name stored in a variable -- UNLESS the HDF AllDynamic option is enabled
+* create_function
+* the preg_replace "/e" option
 
-h2. Standard Extension
-* ..
+Some extensions that people commonly use are not supported, particular:
+* Zip (replacement: http://www.esurfers.com/m-zip/)
+* FTP (replacement: http://freelancer.mirrors.phpclasses.org/package/3174-PHP-Client-to-access-FTP-servers-in-pure-PHP-code.html)
+* PostgreSQL (and other non-MySQL database APIs)
 
-h2. SPL
-* spl_autoload_register
+Functions not implemented:
+* set_include_path
+* highlight_string, highlight_file, show_source
+* getlastmod
+* stream_context_set_option
+* output_add_rewrite_var, output_reset_rewrite_vars, ob_get_status, ob_gzhandler,zlib_get_coding_type
+* unserialize_callback_func
+* get_browser
+* register_shutdown_function
+* zend_logo_guid
+* zend_version
+* parse_str
+* get_cfg_var
+* Some SPL functions:
+ * spl_autoload_register
+ * some others
+
+PHP config settings not implemented:
+* track_errors
+* include_path
+* display_errors
+* many others (it may be that just memory_limit, max_execution_time, and arg_separator.output work)
+Developers should look at the options available through Nginx, and the HDF file, for configuring the server instance. Most of PHP's options are not very important, especially for a high performance production server, but those mentioned above are likely to be the biggest issues for people.
+
+Generally you should avoid sloppy coding practices, such as:
+* Coercing variables into arrays or objects by using inappropriate operators on them
+* Generally it's best to try and be type-strict in order to get maximum performance
+
+Other features not supported:
+* Case insensitive constants (set via a special parameter to the 'define' function)
+* Socket access to stdin/stdout
+* Automatic rolling over of integers to floats if bounds are exceeded (HPHP only runs on 64bit servers so it's a much smaller issue, plus a performance issue)
+* Compiled executables initialise global variables to NULL, so you won't get an error if you reference an undefined variable
