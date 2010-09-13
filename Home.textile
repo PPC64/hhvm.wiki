@@ -20,4 +20,4 @@ You can learn more on [[Building and installing]].
 
 h2. Discussion and support
 
-You can discuss HipHop for PHP and report bugs on the "HipHop developer mailing list":http://foo.com/.
+You can discuss HipHop for PHP and report bugs on the "HipHop developer mailing list":http://foo.com/ (or feel free to submit a Pull Request).
