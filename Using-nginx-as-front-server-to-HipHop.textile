@@ -6,6 +6,7 @@ This configuration has been tested with millions of requests per day.
 
 
 In this example, we suppose HipHop is running locally on port 4247.
+_Make sure all requests to port 4247 are blocked from outside, otherwise this can allow some persons to fake their source IP address._
 
 h3. Required Packages
 
@@ -155,9 +156,8 @@ We do not use X-FORWARDED-FOR header because this could lead to confusion in cha
 h3. (Optional) Setting REMOTE_ADDR to the client IP value.
 
 This hack is not recommended, but may save you if you have a large PHP codebase that you are not allowed to change (because of a lot of updates, etc...).
-_Make sure all requests to port 4247 are blocked from outside, otherwise this can allow some persons to fake their source IP address._
 
-In HipHop source-code, open @src/cppbase/server/http_protocol.cpp@
+In HipHop source-code, open @src/cpp/base/server/http_protocol.cpp@
 
 Search for the line
 
