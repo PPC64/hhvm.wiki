@@ -42,11 +42,11 @@ If you don't want to use sudo, you can run HipHop on port 8080.
 
 bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 /tmp/hphp_p6vSsP/program -m server -p 8080
-GET http://localhost:8080/test.php
+curl http://localhost:8080/test.php
 
 Run this command to administer your server:
 
-bc. GET http://localhost:8088
+bc. curl http://localhost:8088
 
 You can also run the server as a daemon:
 
