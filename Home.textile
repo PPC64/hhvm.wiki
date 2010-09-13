@@ -1,1 +1,23 @@
-Welcome to the HipHop-for-PHP wiki!
+"HipHop for PHP":http://facebook.github.com/hiphop-php/ transforms PHP source code into highly optimized C++.  It was developed by Facebook and released as open source in early 2010.
+
+Unlike previous similar projects, HipHop transforms your PHP source code and then uses an existing C++ compiler (g++) to build binary files.  HipHop executes the source code in a semantically equivalent manner and sacrifices some rarely used features – such as eval() – in exchange for performance.
+
+Facebook sees about a 50% reduction in CPU usage when serving equal amounts of web traffic when compared to Apache and PHP.  Facebook's API tier is able to serve twice the traffic using 30% less CPU.
+
+h2. Why HipHop
+
+One of the explicit design goals leading into HipHop was the ability to continue writing complex logic directly within PHP.  Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++.  Doing so ends up reducing the number of people who are able to work on the company's entire codebase.  By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
+
+HipHop is not the right solution for everyone deploying PHP.  We think it will be useful to companies running very large PHP infrastructures who do not wish to rewrite complex logic within C or C++.
+
+h2. Using HipHop
+
+_checkout and build instructions_
+
+HipHop currently supports PHP version 5.2 and will be updated to support 5.3.  The software is open source and we hope that it's useful to many companies around the World.
+
+You can learn more on [[Building and installing HipHop]].
+
+h2. Discussion and support
+
+You can discuss HipHop for PHP and report bugs on the "HipHop developer mailing list":http://foo.com/.
