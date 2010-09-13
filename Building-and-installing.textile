@@ -1,4 +1,7 @@
-*Currently only available for Linux*
+HipHop has been developed on CentOS and Fedora, building on other operating systems may not currently be functional. Support will be added as soon as its ready.
+
+h2. Prequisites
+
 The prequisites for HipHop are extensive due to the need to build everything statically, most packages can be installed directly from your distributions package management system.
 
 h3. Required Packages
@@ -22,8 +25,8 @@ h3. Required Packages
 h3. Custom Packages
 
 The following packages have had slight modifications added to them, patches are provided and should be made against the current source copies.
-* "libcurl":http://curl.haxx.se/download.html __(libcurl.fb-changes.diff)__
-* "libevent 1.4":http://www.monkey.org/~provos/libevent/ __libevent.fb-changes.diff__
+* "libcurl":http://curl.haxx.se/download.html __external-libs/libcurl.fb-changes.diff__
+* "libevent 1.4":http://www.monkey.org/~provos/libevent/ __external-libs/libevent.fb-changes.diff__
 
 h3. Bundled Packages
 
@@ -31,3 +34,16 @@ h3. Bundled Packages
 ** libafdt
 ** libch
 ** libmbfl
+
+h2. Building
+
+CMake is the current build tool of choice.
+
+@cd /home/user/hiphop@
+@git clone git://github.com/facebook/hiphop-php.git@
+@ccmake .@
+
+You may need to point CMake to the location of your custom libcurl, libevent, libafdt, libch and libmbfl
+Once this is done you can generate the build file and this will return you to the shell, finally to build run make.
+
+@make@
