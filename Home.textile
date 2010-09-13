@@ -14,15 +14,18 @@ h2. Using HipHop
 
 _checkout and build instructions_
 
+@git clone git://github.com/facebook/hiphop-php.git@
+
 HipHop currently supports PHP version 5.2 and will be updated to support 5.3.  The software is open source and we hope that it's useful to many companies around the World.
 
 You can learn more on [[Building and installing]].
 
 h2. Developing with HipHop
 
-As a developer, HipHop also ships with an experimental interpretor (HPHPi) so that you do not need to compile your PHP source code during development and testing.
+As a developer, HipHop also ships with an experimental interpretor (HPHPi) so that you do not need to compile your PHP source code during development and testing.  Running the following commands will cause a web server to be started on port 8080 which serves the PHP content within the current directory.
 
-_hphpi instructions_
+@hphpi -m server -p 8080@
+@curl http://localhost:8080/@
 
 HipHop removes certain rarely used language features from PHP in exchange for performance.  These include:
 # "eval()":http://us.php.net/manual/en/function.eval.php
