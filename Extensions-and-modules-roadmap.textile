@@ -1,6 +1,6 @@
 This page has been created to coordinate the efforts of all contributors on HipHop development.
 
-/ = %{color:gray}uninmplemented%
+/ = %{color:gray}unimplemented%
 -> = %{color:black}planned for implementation%
 ! = %{color:orange}partial implementation%
 OK = %{color:green}implemented%
