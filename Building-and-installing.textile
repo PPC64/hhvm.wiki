@@ -1,4 +1,5 @@
 HipHop has been developed on CentOS and Fedora, building on other operating systems may not currently be functional. Support will be added as soon as its ready.
+At the moment, HipHop can only run on 64 bits systems.
 
 h2. Prequisites
 
