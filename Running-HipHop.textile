@@ -167,7 +167,7 @@ tar zxvf wordpress-2.9.1.tar.gz
 cd wordpress
 [patch to fix some PHP coding problems that will cause compilation errors]
 
-2. Create a config.php, perhaps by copying config.sample.php and set up database information. This file needs to be prepared BEFORE the compilation, so it's compiled into the final binary. Any changes of this file need a re-compilation of the whole package.
+2. Create a config.php, perhaps by copying config.sample.php and set up database information. This file needs to be prepared BEFORE the compilation, so it's compiled into the final binary. Any changes of this file need a re-compilation of the whole package. NOTE: use the loopback interface (typically '127.0.0.1') instead of 'localhost'; see <a href="http://groups.google.com/group/hiphop-php-dev/msg/4ca5cef95367be03?">this thread</a> on the mailing list for an explanation.
 
 3. This prepares a list of all PHP files we want to compile:
 
