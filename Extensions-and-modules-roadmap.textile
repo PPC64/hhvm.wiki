@@ -43,10 +43,29 @@ Extension name: mod_session
 Progress: 20%
 Maintainer: Arnaud Granal <serphen /at/ gmail.com>
 Release date: ETA first usable basic release 2010-03-15
-Next commit: Unknown
+Next commit: Very soon :)
 Status: Basic stuff works
 Git-repo: http://github.com/serphen/hiphop-php
 
-Notes: Maintainer is looking for new persons to help !
+Notes: Maintainer is looking for new persons to contribute !
 
 Implementation:
+* %{color:blue}[!] Memcache_add%
+* %{color:gray}[/] Memcache_addServer%
+* %{color:green}[OK] Memcache_close%
+* %{color:green}[OK] Memcache_connect%
+* %{color:gray}[/] Memcache_debug%
+* %{color:gray}[/] Memcache_decrement%
+* %{color:green}[OK] Memcache_delete%
+* %{color:gray}[/] Memcache_flush%
+* %{color:green}[OK] Memcache_get%
+* %{color:gray}[/] Memcache_getExtendedStats%
+* %{color:gray}[/] Memcache_getServerStatus%
+* %{color:gray}[/] Memcache_getStats%
+* %{color:gray}[/] Memcache_getVersion%
+* %{color:gray}[/] Memcache_increment%
+* %{color:blac}[->] Memcache_pconnect%
+* %{color:gray}[/] Memcache_replace%
+* %{color:blac}[->] Memcache_set%
+* %{color:gray}[/] Memcache_setCompressThreshold%
+* %{color:gray}[/] Memcache_setServerParams%
