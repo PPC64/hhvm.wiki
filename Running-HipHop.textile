@@ -157,3 +157,48 @@ bc. $HPHP_HOME/src/hphpi/hphpi -f phpunit.php
 $HPHP_HOME/src/hphpi/hphpi -f phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
 
 <font color=red>Haiping: We can pass all in SuiteTest.php, but we do have several other tests under PHPUnit/Tests/Framework that we're not able to fully pass yet, due to some local disk assumption in PHPUnit and perhaps some minor bugs. Still debugging to see if we can fix all these issues.</font>
+
+h2. Example: Compiling WordPress
+
+1. Get a copy of WordPress. Please note, we identified 2 or 3 problems with WordPress that need to be fixed before HipHop can compile it. We're in the process of patching that upstream with WordPress.
+
+bc. wget http://wordpress.org/latest.tar.gz
+tar zxvf wordpress-2.9.1.tar.gz
+cd wordpress
+[patch to fix some PHP coding problems that will cause compilation errors]
+
+2. We will use the safest and the cleanest way to specify input files,
+
+bc. find . -name "*.php" > files.list
+
+This prepares a list of all PHP files we want to compile.
+
+3. Now we're ready to compile the project.
+
+bc. $HPHP_HOME/src/hphp/hphp --input-list=files.list -k 1 --log=3 \
+  --force=1 --cluster-count=50
+
+This is simpler than PHPUnit, because WordPress doesn't have some dynamic coding as PHPUnit does.
+
+4. Now you should have a compiled binary. To run it,
+
+bc. sudo /tmp/hphp_xpl7hT/program -m server -v "Server.SourceRoot=`pwd`" \
+  -v "Server.DefaultDocument=index.php" -c $HPHP_HOME/bin/mime.hdf
+
+@sudo@ because we need to listen to port 80, the only port WordPress works on.
+
+@-m server@ runs the program in server mode. @-m daemon@ is okay as well.
+
+@-v "Server.SourceRoot=`pwd`"@ We still need this to locate image and css files.
+
+@-v "Server.DefaultDocument=index.php"@, so http://server/ would work.
+
+@-c $HPHP_HOME/bin/mime.hdf@ has a list of static content file extensions that need to be loaded by the server to be able to serve those files with different MIME headers.
+
+If you want to see verbose logging, add these flags,
+
+@-v "Log.Level=Verbose"@ This will output a lot more errors, warnings and information.
+@-v "Log.NoSilencer=on"@ This prints out errors from statements that have "@" operators, which WordPress code uses a lot.
+@-v "Log.Header=on"@ This will print a header for each line of logging. The most interesting in the header is a long string with hex-encoding. That's hex-encoded stacktrace. To translate it into something readable, run this command,
+
+bc. /tmp/hphp_xpl7hT/program -m translate the-long-hex-string-without-brackets
