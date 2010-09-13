@@ -93,3 +93,16 @@ Git-repo: http://github.com/huichen/hiphop-php/tree/bzip2
 
 Implementation:
 * %{color:green}[OK] (all done)%
+
+h2. Zip
+
+Extension name: mod_zip
+Progress: 100%
+Maintainer: Hui Chen <usa.chen /at/ gmail.com>
+Release date: 2010-07-25
+Next commit: Unknown
+Status: Waiting for Git merge
+Git-repo: http://github.com/huichen/hiphop-php/tree/zip
+
+Implementation:
+* %{color:green}[OK] (all done)%
