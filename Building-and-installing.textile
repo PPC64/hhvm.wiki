@@ -30,6 +30,20 @@ The following packages have had slight modifications added to them, patches are 
 * "libcurl":http://curl.haxx.se/download.html __src/third_party/libcurl.fb-changes.diff__
 * "libevent 1.4":http://www.monkey.org/~provos/libevent/ __src/third_party/libevent.fb-changes.diff__
 
+To apply the patches, supposed your build environement is:
+@curl-7.20.0  hiphop-php  libevent-1.4.13-stable@
+
+Enter the following commands:
+@cd libevent-1.4.13-stable@
+@cp ../hiphop-php/src/third_party/libevent.fb-changes.diff .@
+@patch < libevent.fb-changes.diff@
+@cd ..@
+@cd curl-7.20.0@
+@cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .@
+@patch -p0 < libcurl.fb-changes.diff@
+
+If you do not enter -p0 you will get an error during patching process.
+
 h3. Bundled Packages
 
 * src/third_party
