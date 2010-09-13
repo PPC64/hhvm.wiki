@@ -91,5 +91,5 @@ Next commit: Unknown
 Status: Waiting for Git merge
 Git-repo: http://github.com/huichen/hiphop-php/tree/bzip2
 
-Implementation (unclear, waiting for release):
+Implementation:
 * %{color:green}[OK] (all done)%
