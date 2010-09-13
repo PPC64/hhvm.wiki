@@ -1,1 +1,26 @@
-Full checkout, build, and run instructions.
+*Currently only available for Linux*
+The prequisites for HipHop are extensive due to the need to build everything statically, most packages can be installed directly from your distributions package management system.
+
+h3. Required Packages
+
+* g++
+* gcc
+* Boost __1.3.7 newer versions cause issues__
+* flex
+* bison
+* libmysql
+* libxml2
+* libmcrypt
+* libicu __4.2 is the minimum version__
+* libcap
+* gd
+* zlib
+* tbb __Intel's Thread Building Blocks__
+
+h3. Custom Packages
+
+The following packages have had slight modifications added to them, patches are provided and should be made against the current source copies.
+* "libcurl":http://curl.haxx.se/download.html __(libcurl.fb-changes.diff)__
+* "libevent 1.4":http://www.monkey.org/~provos/libevent/ __libevent.fb-changes.diff__
+
+h3. Bundled Packages
