@@ -1,4 +1,4 @@
-*Note:* All commands on this page are run from the src/ directory. These code examples assume the HipHop compiler is fully built.
+*Note:* These code examples assume the HipHop compiler is fully built.
 
 h2. Setting Up Your Environment
 
@@ -10,7 +10,7 @@ export HPHP_LIB=`pwd`/bin
 
 h2. Choosing which Mode to Run HipHop 
 
-You can run HipHop in 5 different modes. These Hello World examples demonstrate each one.
+You can run HipHop in 5 different modes. These Hello World examples demonstrate each one. All commands are run from the src/ directory in these examples.
 
 First, create a file called test.php. Populate it with some text, like, "echo Hello, World! > test.php". Then choose from the following modes:
 
@@ -109,7 +109,7 @@ This prepares a list of all PHP files we want to compile. No more, no less.
 
 3. Now we're ready to compile the project.
 
-bc. ./hphp —input-list=files.list -k 1 —log=3 —include-path="." —force=1 —cluster-count=50
+bc. $HPHP_HOME/src/hphp/hphp —input-list=files.list -k 1 —log=3 —include-path="." —force=1 —cluster-count=50
 
 @-k 1@ or @--keep-tempdir=1@ so it creates a new temporary directory every time. This is convenient when you're experimenting the compilation.
 
