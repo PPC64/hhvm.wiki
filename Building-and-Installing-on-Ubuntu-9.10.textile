@@ -62,3 +62,6 @@ h3. Building HipHop
 @cd hiphop-php@
 @cmake .@
 @make@
+
+Credit where credit is due: these instructions were obviously derived from the page I authored at https://wiki.fourkitchens.com/display/PF/Building+Pressflow+with+HipHop+PHP+on+Ubuntu+9.10
+-- David Strauss
