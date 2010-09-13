@@ -28,8 +28,8 @@ h4. libevent
 @wget http://www.monkey.org/~provos/libevent-1.4.13-stable.tar.gz@
 @tar -xzvf libevent-1.4.13-stable.tar.gz@
 @cd libevent-1.4.13-stable@
-@cp ../hiphop-php/src/third_party/libevent.fb-changes.diff .@
-@patch < libevent.fb-changes.diff@
+@cp ../hiphop-php/src/third_party/libevent-1.4.13.fb-changes.diff .@
+@patch < libevent-1.4.13.fb-changes.diff@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
 @make install@
