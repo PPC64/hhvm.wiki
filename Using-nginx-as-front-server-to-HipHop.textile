@@ -149,7 +149,11 @@ server {
 
 This configuration will pass all requests ending with php to HipHop server and serve directly other content.
 
+<code>
+<pre>
 Because HipHop is now called by nginx and not by the final user you shall use $_SERVER['HTTP_X_REAL_IP'] in your PHP scripts instead of $_SERVER['REMOTE_ADDR'].
+</pre>
+</code>
 
 We do not use X-FORWARDED-FOR header because this could lead to confusion in chained load-balancers environment.
 
