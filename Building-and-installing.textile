@@ -55,6 +55,17 @@ h3. Bundled Packages
 
 h2. Building
 
+h3. Using Intel TBB from source
+
+If you build TBB from source or install the binaries manually you'll need to export a few variables to hint to the version and location.
+
+@export TBB_INSTALL_DIR="/home/user/tbb22_012oss"@
+@export TBB_ARCH_PLATFORM="intel64/cc4.1.2_libc2.5_kernel2.6.20"@
+
+The aim is that @ls $TBB_INSTALL_DIR/$TBB_ARCH_PLATFORM@ shows the files to link against.
+
+h3. Building
+
 CMake is the current build tool of choice.
 
 You may need to point CMake to the location of your custom libcurl and libevent or any other libraries which needed to be installed. The __CMAKE_PREFIX_PATH__ variable is used to hint to the location.
