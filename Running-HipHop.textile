@@ -78,6 +78,11 @@ bc. IncludeRoots {
   * {
     root = $MY_ROOT
     path = lib/my_code
+  }
+  * {
+    root = $ANOTHER_ROOT
+    path = anotherlib
+  }
 }
 
 Use @--config@ to include this configuration file. The compiler resolves the above include statement as "lib/my_code/path/file.php".
@@ -106,4 +111,10 @@ This prepares a list of all PHP files we want to compile. No more, no less.
 
 bc. ./hphp —input-list=files.list -k 1 —log=3 —include-path="." —force=1 —cluster-count=50
 
-"-k 1" or "--keep-tempdir=1" so it creates a new temporary directory every time. This is convenient when you experimenting the compilation.
+"-k 1" or "--keep-tempdir=1" so it creates a new temporary directory every time. This is convenient when you're experimenting the compilation.
+
+The include-path is needed, because PHPUnit has file includes relative to root directory of phpunit. Without specifying this option, all includes in a format of "include 'somepath/file.php';" will be treated as relative path to the containing file.
+
+"--force=1" is needed to ignore warnings and errors HipHop found in the code. Without this option, the compiler will halt and dump out the errors on the screen, if any. With "--force=1", those errors will mostly turn into run-time ones, and you may still find them in CodeError.js generated under the output directory.
+
+"--cluster-count=50" helps compilation. Without this flag, each PHP file generates 1 .cpp file. When the number of PHP files is large, we may end up with too many .cpp files to compile. With clustering, no matter how many PHP files we have, HipHop will generate roughly the specified number of .cpp files, so it's easier to feed them into distcc with fewer rounds. What we found is, cluster count should be slightly smaller than number of distcc workers. For example, if you have 20 machines each with 8 distcc workers, cluster count of 100 may be suitable. But one should change the numbers up and down to compare compilation time.
