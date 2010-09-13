@@ -171,7 +171,7 @@ string realIP(transport->getHeader("X-Real-IP"));
 if (realIP.empty()) {
   server.set("REMOTE_ADDR", String(transport->getRemoteHost(), CopyString));
 } else {
-  server.set("REMOTE_ADDR", realIP, CopyString));
+  server.set("REMOTE_ADDR", String(realIP));
 }
 </code>
 </pre>
