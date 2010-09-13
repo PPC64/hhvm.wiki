@@ -154,7 +154,8 @@ We do not use X-FORWARDED-FOR header because this could lead to confusion in cha
 
 h3. (Optional) Setting REMOTE_ADDR to the client IP value.
 
-This hack is not recommended, but may save you if you have a large PHP codebase that you are not allowed to change (because of a lot of updates, etc...)
+This hack is not recommended, but may save you if you have a large PHP codebase that you are not allowed to change (because of a lot of updates, etc...).
+_Make sure all requests to port 4247 are blocked from outside, otherwise this can allow some persons to fake their source IP address._
 
 In HipHop source-code, open @src/cppbase/server/http_protocol.cpp@
 
