@@ -7,6 +7,8 @@ To get started, you need to configure two environment variables.
 bc. cd .. # into the root of the hphp checkout
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
+# if you followed the Ubuntu 9.10 instructions, you also need
+export CMAKE_PREFIX_PATH=`/bin/pwd`/../
 
 h2. Choosing which Mode to Run HipHop 
 
