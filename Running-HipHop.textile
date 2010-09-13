@@ -128,6 +128,8 @@ bc. php phpunit.php (in PHP)
 bc. php phpunit.php PHPUnit/Tests/Framework/AssertTest.php
 /tmp/hphp_po33pK/program -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
 
+Note that the compiled binary "program" has to run from the same directory you normally run phpunit.php, because PHPUnit has file_exists() testing that goes to local disk to look for some .php files. There is a way to remove this disk location dependency by building a static file cache, but we will leave that to some more advanced instructions.
+
 5 Some useful tips:
 
 (1) If you just created a binary with @--keep-tempdir=1@, but forgot to copy the name, a simple command can normally find it,
