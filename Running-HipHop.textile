@@ -134,9 +134,11 @@ bc. php phpunit.php (in PHP)
 /tmp/hphp_po33pK/program -f phpunit.php (in HipHop, note the -f flag)
 
 bc. php phpunit.php PHPUnit/Tests/Framework/AssertTest.php
-/tmp/hphp_po33pK/program -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
+/tmp/hphp_po33pK/program -v "Server.SourceRoot=`pwd`" -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
 
-Note that the compiled binary "program" has to run from the same directory you normally run phpunit.php, because PHPUnit has file_exists() testing that goes to local disk to look for some .php files. There is a way to remove this disk location dependency by building a static file cache, but we will leave that to some more advanced instructions.
+Note that the compiled binary "program" has to run from the same directory you normally run phpunit.php, only because PHPUnit has file_exists() testing that goes to local disk to look for some .php files. There is a way to remove this disk location dependency by building a static file cache, but we will leave that to some more advanced instructions.
+
+Also note that @-v "Server.SourceRoot=`pwd`"@ normally is not needed. But PHPUnit has quite a few file location based operations that will try to compare source file name with what's on local disk with realpath() calls. So we had to add this one to run through the tests.
 
 <font color=red>Haiping: The 2nd command actually has some failed tests. I'm debugging to see what's going on. This example greatly demonstrates to you how compilation is done though.</font>
 
