@@ -1,73 +1,85 @@
-(all illustrative commands on this page are run from src/ directory, and we are assuming HipHop compiler is fully built at this moment)
+*Note:* All commands on this page are run from the src/ directory. These code examples assume the HipHop compiler is fully built.
 
-h2. Initial setup of two environment variables
+h2. Setting Up Your Environment
 
-cd .. # into the root of the hphp checkout
+To get started, you need to configure two environment variables.
+
+bc. cd .. # into the root of the hphp checkout
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
 
-h2. "Hello, World!" Examples
+h2. Choosing which Mode to Run HipHop 
 
-Prepare test.php with the text, for example, "echo Hello, World! > test.php". Now we can run it in 5 different modes,
+You can run HipHop in 5 different modes. These Hello World examples demonstrate each one.
 
-(1) Compile it and run it directly,
+First, create a file called test.php. Populate it with some text, like, "echo Hello, World! > test.php". Then choose from the following modes:
 
-hphp/hphp test.php
+*Mode 1:* Compiling HipHop and running it directly.
 
-(2) Compile it in a temporary directory and run the compiled program from command line,
+bc. hphp/hphp test.php
 
-hphp/hphp test.php --keep-tempdir=1 --log=3
-/tmp/hphp_p6vSsP/program@    (read your temporary directory name from the above command's output)
+*Mode 2:* Compiling HipHop in a temporary directory and running the compiled program from the command line.
 
-(3) Compile it in a temporary directory and run the compiled program as a web server,
+bc. hphp/hphp test.php --keep-tempdir=1 --log=3
+/tmp/hphp_p6vSsP/program@    (this reads your temporary directory name from the above command's output)
 
-hphp/hphp test.php --keep-tempdir=1 --log=3
+*Mode 3:* Compiling HipHop in a temporary directory and running the compiled program as a Web server.
+
+bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 sudo /tmp/hphp_p6vSsP/program -m server
-(from another window) curl localhost/test.php
 
-Or running on port 8080 without the need of "sudo",
+Then, from from another window, run:  
 
-hphp/hphp test.php --keep-tempdir=1 --log=3
+bc. curl localhost/test.php
+
+If you don't want to use sudo, you can run HipHop on port 8080.
+
+bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 /tmp/hphp_p6vSsP/program -m server -p 8080
 GET http://localhost:8080/test.php
 
-Run this command to administrate your server,
+Run this command to administer your server:
 
-GET http://localhost:8088
+bc. GET http://localhost:8088
 
-You may also run the server as a daemon,
+You can also run the server as a daemon:
 
-sudo /tmp/hphp_p6vSsP/program -m daemon
+bc. sudo /tmp/hphp_p6vSsP/program -m daemon
 
+*Mode 4:* Interpreting HipHop directly.
 
-(4) Interpret it directly,
+@hphpi/hphpi -f test.php@  (note the "-f" flag)
 
-hphpi/hphpi -f test.php   (note the "-f" flag)
+*Mode 5:* Starting a Web server or daemon and interpreting HipHop on the fly.
 
-(5) Start a web server and interpret it on the fly,
-
-sudo hphpi/hphpi -m server (or daemon)
+bc. sudo hphpi/hphpi -m server (or daemon)
 curl localhost/test.php
 curl localhost:8088
 
-h2. Compiling a large codebase
+h2. Compiling a Large Codebase
 
-(1) First of all, please get yourself familiar with varies of switches of the compiler.
+First, familiarize yourself with the various of switches of the compiler:
 
-hphp/hphp --help
+bc. hphp/hphp --help
 
-(2) The most important flags to learn are the ones for how to include or exclude files and directories. They were not designed cleanly and we may have to improve the way how they work. When in doubt, simply use the new --input-list to take a list of file names prepared in a separate file.
+The most important flags to learn are the ones for including or excluding files and directories. They were not designed cleanly and we may have to improve the way how they work. When in doubt, simply use the @--input-list@ switch to take a list of file names prepared in a separate file.
 
-(3) Parse-on-demand mode: Files that are not specified from the command line may still be included into the compilation, IF the compiler is able to figure out where to find them. This means, either include statements themselves are formed by simple literals (then the compiler will be able to compute during compilation time, or they are in simple forms of "include_once $MY_ROOT.'/path/file.php';" AND in a build configuration file, you can tell the compiler where to look for $MY_ROOT like this,
+h3. Using Parse-on-demand Mode 
 
-IncludeRoots {
+You can include files that are not specified from the command line into the compilation *only* if the compiler can determine where to find them. This means your include statements themselves are either:
+* Formed by simple literals; so the compiler can compute them during compilation time. 
+* Written in simple form like @"include_once $MY_ROOT.'/path/file.php';"@<br />*Note:* You can tell the compiler where to look for $MY_ROOT in a build configuration file like this:
+
+bc. IncludeRoots {
   * {
     root = $MY_ROOT
     path = lib/my_code
 }
 
-Use --config to include this configuration file and compiler will be able to resolve the above include statement as "lib/my_code/path/file.php".
+Use @--config@ to include this configuration file. The compiler resolves the above include statement as "lib/my_code/path/file.php".
 
-Once again, if parse-on-demand mode is hard to configure, simply use --input-list to include all PHP files you want to compile.
+*Note:* If you find parse-on-demand mode difficult to configure, try using @--input-list@ to include every PHP file you want to compile.
 
-(4) We recommend setting up distcc for large compilations.
+h3. Using distcc
+
+For large compilations, we recommend setting up "distcc":http://distcc.samba.org/.
