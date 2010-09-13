@@ -7,15 +7,17 @@ The prequisites for HipHop are extensive due to the need to build everything sta
 h3. Required Packages
 
 * cmake __2.6 is the minimum version__
-* g++ (for CentOS, g++ 4.4.0 is needed)
-* gcc
-* Boost __1.37 newer versions cause issues__
+* g++/gcc __4.1 is the minimum version__
+* Boost __1.37 is the minimum version__
 * flex
 * bison
+* re2c
 * libmysql
 * libxml2
 * libmcrypt
 * libicu __4.2 is the minimum version__
+* openssl
+* binutils
 * libcap
 * gd
 * zlib
@@ -25,25 +27,34 @@ h3. Required Packages
 h3. Custom Packages
 
 The following packages have had slight modifications added to them, patches are provided and should be made against the current source copies.
-* "libcurl":http://curl.haxx.se/download.html __external-libs/libcurl.fb-changes.diff__
-* "libevent 1.4":http://www.monkey.org/~provos/libevent/ __external-libs/libevent.fb-changes.diff__
+* "libcurl":http://curl.haxx.se/download.html __src/third_party/libcurl.fb-changes.diff__
+* "libevent 1.4":http://www.monkey.org/~provos/libevent/ __src/third_party/libevent.fb-changes.diff__
 
 h3. Bundled Packages
 
-* external-libs/
+* src/third_party
 ** libafdt
-** libch
 ** libmbfl
+** sqlite3
+** timelib
 
 h2. Building
 
 CMake is the current build tool of choice.
 
+You may need to point CMake to the location of your custom libcurl and libevent or any other libraries which needed to be installed. The __CMAKE_PREFIX_PATH__ variable is used to hint to the location.
+
+@export CMAKE_PREFIX_PATH=/home/user@
+
+To build HipHop use the following
+
 @cd /home/user/hiphop@
 @git clone git://github.com/facebook/hiphop-php.git@
-@ccmake .@
+@cd hiphop-php@
+@export HPHP_HOME=`pwd`@
+@export HPHP_LIB=`pwd`/bin@
+@cmake .@
 
-You may need to point CMake to the location of your custom libcurl, libevent, libafdt, libch and libmbfl
-Once this is done you can generate the build file and this will return you to the shell, finally to build run make.
+Once this is done you can generate the build file and this will return you to the shell, finally to build run make, if any errors occur it may be required to remove the CMakeCache.txt directory in the checkout.
 
 @make@
