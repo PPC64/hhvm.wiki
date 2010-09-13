@@ -15,15 +15,19 @@ You can run HipHop in 5 different modes. These Hello World examples demonstrate 
 First, create a file called test.php. Populate it with some text, like, "echo Hello, World! > test.php". Then choose from the following modes:
 
 *Mode 1:* Compiling HipHop and running it directly.
-
+ 
 bc. hphp/hphp test.php
 
 *Mode 2:* Compiling HipHop in a temporary directory and running the compiled program from the command line.
 
 bc. hphp/hphp test.php --keep-tempdir=1 --log=3
-/tmp/hphp_p6vSsP/program@    (this reads your temporary directory name from the above command's output)
+/tmp/hphp_p6vSsP/program@    (use your own temporary directory name from output)
 
-*Mode 3:* Compiling HipHop in a temporary directory and running the compiled program as a Web server.
+"--keep-tempdir=1" can also be specified with "-k 1". Note it's single dash and there is a space, not "=" between "k" and "1". This is something to watch out when working with boost command line options.
+
+"--log=3" outputs some verbose information, so you can find out which temporary directory it created. You may always specify your own output directory with "--output-dir=...." or "-o ...".
+
+*Mode 3:* Compiling HipHop in a temporary directory and running the compiled program as a web server.
 
 bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 sudo /tmp/hphp_p6vSsP/program -m server
@@ -58,13 +62,13 @@ curl localhost:8088
 
 h2. Compiling a Large Codebase
 
-First, familiarize yourself with the various of switches of the compiler:
+First, familiarize yourself with the various of switches of the compiler:C
 
 bc. hphp/hphp --help
 
 The most important flags to learn are the ones for including or excluding files and directories. They were not designed cleanly and we may have to improve the way how they work. When in doubt, simply use the @--input-list@ switch to take a list of file names prepared in a separate file.
 
-h3. Using Parse-on-demand Mode 
+h3. Using Parse-on-demand Mode (optional)
 
 You can include files that are not specified from the command line into the compilation *only* if the compiler can determine where to find them. This means your include statements themselves are either:
 * Formed by simple literals; so the compiler can compute them during compilation time. 
@@ -83,3 +87,23 @@ Use @--config@ to include this configuration file. The compiler resolves the abo
 h3. Using distcc
 
 For large compilations, we recommend setting up "distcc":http://distcc.samba.org.
+
+h2. Example: Compiling PHPUnit
+
+1. Check out PHPUnit's PHP files:
+
+bc. git clone git://github.com/sebastianbergmann/phpunit.git
+cd phpunit
+git checkout -b 3.4 origin/3.4
+
+2. While working with PHPUnit, we realized HipHop incorrectly treated ".phpt" files as ".php" files, because Facebook internally uses ".phpt" for "PHP web page templates". This is a bug HipHop needs to fix. Since PHPUnit has ".phpt" files that are not PHP files, we cannot let HipHop automatically searches for PHP files. So we use the safest and perhaps the cleanest way to specify input files ourselves,
+
+bc. find . -name "*.php" > files.list
+
+This prepares a list of all PHP files we want to compile. No more, no less.
+
+3. Now we're ready to compile the project.
+
+bc. ./hphp —input-list=files.list -k 1 —log=3 —include-path="." —force=1 —cluster-count=50
+
+"-k 1" or "--keep-tempdir=1" so it creates a new temporary directory every time. This is convenient when you experimenting the compilation.
