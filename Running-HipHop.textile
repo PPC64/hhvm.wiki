@@ -152,3 +152,8 @@ bc. ls -altrd /tmp/hphp_* | tail -1
 (2) You may run out of disk space with too many temporary directories. Just rm all HipHop temps like this,
 
 bc. rm -fR /tmp/hphp_*
+
+h2. Example: Running PHPUnit under HPHPi
+
+bc. $HPHP_HOME/src/hphpi/hphpi -f phpunit.php
+$HPHP_HOME/src/hphpi/hphpi -f phpunit.php PHPUnit/Tests/Framework/AssertTest.php
