@@ -25,6 +25,7 @@ h3. Required Packages
 * libmbfl: git clone git://github.com/scottmac/libmbfl.git
 * "Oniguruma":http://www.geocities.jp/kosako3/oniguruma/
 * libpcre3
+* libexpat
 
 h3. Custom Packages
 
