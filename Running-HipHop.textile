@@ -143,7 +143,7 @@ Also note that @-v "Server.SourceRoot=`pwd`"@ normally is not needed. But PHPUni
 
 <font color=red>Haiping: The 2nd command actually has some failed tests. I'm debugging to see what's going on. This example greatly demonstrates to you how compilation is done though.</font>
 
-5 Some useful tips:
+5. Some useful tips:
 
 (1) If you just created a binary with @--keep-tempdir=1@, but forgot to copy the name, a simple command can normally find it,
 
