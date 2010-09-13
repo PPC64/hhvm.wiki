@@ -9,7 +9,7 @@ h2. Session handling
 
 Extension name: mod_session
 Progress: 100%
-Maintainer: Haping Zhao <hzhao /at/ facebook.com>
+Maintainer: Haiping Zhao <hzhao /at/ facebook.com>
 Release date: Unknown
 Next commit: Unknown
 Status: Waiting for Git commit
