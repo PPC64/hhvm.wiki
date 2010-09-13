@@ -66,6 +66,8 @@ First, familiarize yourself with the various of switches of the compiler:
 
 bc. hphp/hphp --help
 
+There are 3 ways to specify some flags. (1) by a configuration file in HDF format. Please read doc/hdf for more details with the format. Then use @--config@ to specify the config file. (2) For almost every option in HDF file, you can list it directly in its dot notation format. For example, @-v "node.subnode=value"@. (3) We created some shortcuts for most frequently used ones. They will look like @--force@.
+
 The most important flags to learn are the ones for including or excluding files and directories. They were not designed cleanly and we may have to improve the way how they work. When in doubt, simply use the @--input-list@ switch to take a list of file names prepared in a separate file.
 
 h3. Using Parse-on-demand Mode (optional)
