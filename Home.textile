@@ -22,4 +22,4 @@ You can learn more on [[Building and installing]]. See [[Running HipHop]] to lea
 
 h2. Discussion and support
 
-You can discuss HipHop for PHP and report bugs on the "HipHop developer mailing list":http://foo.com/ (or feel free to submit a Pull Request).
+You can discuss HipHop for PHP and report bugs on the "HipHop developer mailing list":http://groups.google.com/group/hiphop-php-dev/ (or feel free to submit a Pull Request).
