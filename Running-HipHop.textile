@@ -21,7 +21,7 @@ bc. hphp/hphp test.php
 *Mode 2:* Compiling HipHop in a temporary directory and running the compiled program from the command line.
 
 bc. hphp/hphp test.php --keep-tempdir=1 --log=3
-/tmp/hphp_p6vSsP/program@    (use your own temporary directory name from output)
+/tmp/hphp_p6vSsP/program    (use your own temporary directory name from output)
 
 "--keep-tempdir=1" can also be specified with "-k 1". Note it's single dash and there is a space, not "=" between "k" and "1". This is something to watch out when working with boost command line options.
 
@@ -52,7 +52,7 @@ bc. sudo /tmp/hphp_p6vSsP/program -m daemon
 
 *Mode 4:* Interpreting HipHop directly.
 
-@hphpi/hphpi -f test.php@  (note the "-f" flag)
+bc. hphpi/hphpi -f test.php  (note the "-f" flag)
 
 *Mode 5:* Starting a Web server or daemon and interpreting HipHop on the fly.
 
@@ -101,7 +101,7 @@ bc. git clone git://github.com/sebastianbergmann/phpunit.git
 cd phpunit
 git checkout -b 3.4 origin/3.4
 
-2. While working with PHPUnit, we realized HipHop incorrectly treated ".phpt" files as ".php" files, because Facebook internally uses ".phpt" for "PHP web page templates". This is a bug HipHop needs to fix. Since PHPUnit has ".phpt" files that are not PHP files, we cannot let HipHop automatically searches for PHP files. So we use the safest and perhaps the cleanest way to specify input files ourselves,
+2. While working with PHPUnit, we realized HipHop incorrectly treated ".phpt" files as ".php" files, because Facebook internally uses ".phpt" for "PHP web page templates". This is a bug HipHop needs to fix. Since PHPUnit has ".phpt" files that are not PHP files, we cannot let HipHop automatically searches for PHP files. So we will use the safest and perhaps the cleanest way to specify input files ourselves,
 
 bc. find . -name "*.php" > files.list
 
@@ -111,10 +111,10 @@ This prepares a list of all PHP files we want to compile. No more, no less.
 
 bc. ./hphp —input-list=files.list -k 1 —log=3 —include-path="." —force=1 —cluster-count=50
 
-"-k 1" or "--keep-tempdir=1" so it creates a new temporary directory every time. This is convenient when you're experimenting the compilation.
+@-k 1@ or @--keep-tempdir=1@ so it creates a new temporary directory every time. This is convenient when you're experimenting the compilation.
 
-The include-path is needed, because PHPUnit has file includes relative to root directory of phpunit. Without specifying this option, all includes in a format of "include 'somepath/file.php';" will be treated as relative path to the containing file.
+The @--include-path@ is needed, because PHPUnit has file includes relative to root directory of phpunit. Without specifying this option, all includes in a format of "include 'somepath/file.php';" will be treated as relative path to the containing file.
 
-"--force=1" is needed to ignore warnings and errors HipHop found in the code. Without this option, the compiler will halt and dump out the errors on the screen, if any. With "--force=1", those errors will mostly turn into run-time ones, and you may still find them in CodeError.js generated under the output directory.
+@--force=1@ is needed to ignore warnings and errors HipHop found in the code. Without this option, the compiler will halt and dump out the errors on the screen, if any. With @--force=1@, those errors will mostly turn into run-time ones, and you may still find them in CodeError.js generated under the output directory.
 
-"--cluster-count=50" helps compilation. Without this flag, each PHP file generates 1 .cpp file. When the number of PHP files is large, we may end up with too many .cpp files to compile. With clustering, no matter how many PHP files we have, HipHop will generate roughly the specified number of .cpp files, so it's easier to feed them into distcc with fewer rounds. What we found is, cluster count should be slightly smaller than number of distcc workers. For example, if you have 20 machines each with 8 distcc workers, cluster count of 100 may be suitable. But one should change the numbers up and down to compare compilation time.
+@--cluster-count=50@ helps compilation, with or without distcc. Without this flag, each PHP file generates one .cpp file. When the number of PHP files is large, we may end up with too many .cpp files to compile. With clustering, no matter how many PHP files we have, HipHop will generate roughly the specified number of .cpp files, so it's easier to feed them into distcc with fewer rounds. What we found is, cluster count should be slightly smaller than number of distcc workers. For example, if you have 20 machines each with 8 distcc workers, cluster count of 100 may be suitable. But one should change the numbers up and down to compare compilation time to find out the optimal value.
