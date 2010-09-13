@@ -1,0 +1,63 @@
+HipHop has been developed on CentOS and Fedora, building on Ubuntu 9.10 is experimental.
+
+h3. Packages installation
+
+Using sudo or as root user:
+
+@sudo apt-get install cmake g++ distcc libboost-dev flex bison re2c libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev git-core autoconf libtool libcurl4-openssl-dev@
+
+h3. Getting HipHop source-code
+
+@mkdir hiphop@
+@cd hiphop@
+@git clone git://github.com/facebook/hiphop-php@
+@cd hiphop-php@
+@export CMAKE_PREFIX_PATH=`pwd`/../@
+@export HPHP_HOME=`pwd`@
+@export HPHP_LIB=`pwd`/bin@
+@git submodule init@
+@git submodule update@
+@cd ..@
+
+h3. Building third-party libraries
+
+
+h4. libevent
+
+@wget http://www.monkey.org/~provos/libevent-1.4.13-stable.tar.gz@
+@tar xzf libevent-1.4.13-stable.tar.gz@
+@cd libevent-1.4.13-stable@
+@cp ../hiphop-php/src/third_party/libevent.fb-changes.diff .@
+@patch < libevent.fb-changes.diff@
+@./configure --prefix=$CMAKE_PREFIX_PATH@
+@make@
+@make install@
+@cd ..@
+
+h4. ICU4
+
+@wget http://download.icu-project.org/files/icu4c/4.2.1/icu4c-4_2_1-src.tgz@
+@tar -xvzf icu4c-4_2_1-src.tgz@
+@cd icu/source@
+@./configure --prefix=$CMAKE_PREFIX_PATH@
+@make@
+@make install@
+@cd ../../@
+
+h4. libCurl
+
+@wget http://curl.haxx.se/download/curl-7.20.0.tar.gz@
+@tar -xvzf curl-7.20.0.tar.gz@
+@cd curl-7.20.0@
+@cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .@
+@patch -p0 < libcurl.fb-changes.diff@
+@./configure --prefix=$CMAKE_PREFIX_PATH@
+@make@
+@make install@
+@cd ..@
+
+h3. Building HipHop
+
+@cd hiphop-php@
+@cmake .@
+@make@
