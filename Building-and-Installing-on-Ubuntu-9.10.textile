@@ -13,9 +13,9 @@ h3. Getting HipHop source-code
 @cd hiphop@
 @git clone git://github.com/facebook/hiphop-php@
 @cd hiphop-php@
-@export CMAKE_PREFIX_PATH=`pwd`/../@
-@export HPHP_HOME=`pwd`@
-@export HPHP_LIB=`pwd`/bin@
+@export CMAKE_PREFIX_PATH=`/bin/pwd`/../@
+@export HPHP_HOME=`/bin/pwd`@
+@export HPHP_LIB=`/bin/pwd`/bin@
 @git submodule init@
 @git submodule update@
 @cd ..@
