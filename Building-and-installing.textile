@@ -22,7 +22,7 @@ h3. Required Packages
 * libcap
 * gd
 * zlib
-* tbb __Intel's Thread Building Blocks__
+* tbb __Intel's Thread Building Blocks__ __2.2 is the minimum version__
 * libmbfl: git clone git://github.com/scottmac/libmbfl.git
 * "Oniguruma":http://www.geocities.jp/kosako3/oniguruma/
 * libpcre3
