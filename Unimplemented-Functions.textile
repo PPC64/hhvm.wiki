@@ -9,6 +9,7 @@ Some extensions that people commonly use are not supported, particular:
 * Zip ("replacement":http://www.esurfers.com/m-zip/)
 * FTP ("replacement":http://freelancer.mirrors.phpclasses.org/package/3174-PHP-Client-to-access-FTP-servers-in-pure-PHP-code.html)
 * PostgreSQL (and other non-MySQL database APIs)
+* The SimpleXML extension is implemented but is currently very buggy
 
 Functions not implemented:
 * set_include_path
