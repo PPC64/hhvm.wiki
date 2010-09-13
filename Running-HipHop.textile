@@ -34,7 +34,7 @@ bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 sudo /tmp/hphp_p6vSsP/program -m server
 
-Then, from from another window, run:  
+Then, from another window, run:  
 
 bc. curl localhost/test.php
 
