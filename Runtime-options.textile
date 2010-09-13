@@ -2,6 +2,8 @@ h2. Configurable Options for Compiled Program
 
 Note that, in this documentation, we used "*" for names that the system doesn't care. In reality, one may always use a string or a name to better describe a node's purpose. Listed values are defaults, unless examples.
 
+You can see program starting options using ./program --help, these include starting as different user after binding to port 80.
+
 h3. Logging
 
 <pre>
