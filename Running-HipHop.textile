@@ -160,7 +160,7 @@ $HPHP_HOME/src/hphpi/hphpi -f phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
 
 h2. Example: Compiling WordPress
 
-1. Get a copy of WordPress. Please note, we identified 2 or 3 problems with WordPress that need to be fixed before HipHop can compile it. We're in the process of patching that upstream with WordPress.
+1. Get a copy of WordPress. Please note, we identified 2 or 3 problems with WordPress that need to be fixed before HipHop can compile it.  These have been fixed in trunk of the Wordpress SVN but not backported.
 
 bc. wget http://wordpress.org/latest.tar.gz
 tar zxvf wordpress-2.9.1.tar.gz
