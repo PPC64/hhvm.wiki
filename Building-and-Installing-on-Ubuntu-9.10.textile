@@ -65,7 +65,7 @@ h4. libmemcached
 
 @wget http://launchpad.net/libmemcached/1.0/0.43/+download/libmemcached-0.43.tar.gz@
 @tar -zxvf libmemcached-0.43.tar.gz@
-@cd libmemcached-0.43.tar.gz@
+@cd libmemcached-0.43@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
 @make install@
