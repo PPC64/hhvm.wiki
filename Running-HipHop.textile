@@ -70,6 +70,8 @@ There are 3 ways to specify some flags. (1) by a configuration file in HDF forma
 
 The most important flags to learn are the ones for including or excluding files and directories. They were not designed cleanly and we may have to improve the way how they work. When in doubt, simply use the @--input-list@ switch to take a list of file names prepared in a separate file.
 
+You can get all the possible flags here: [[Runtime options]]
+
 h3. Using Parse-on-demand Mode (optional)
 
 You can include files that are not specified from the command line into the compilation *only* if the compiler can determine where to find them. This means your include statements themselves are either:
