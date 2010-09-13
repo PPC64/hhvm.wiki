@@ -10,19 +10,19 @@ Prepare test.php with the text, for example, "echo Hello, World! > test.php". No
 
 (2) Compile it in a temporary directory and run the compiled program from command line,
 
-  @hphp/hphp test.php --keep-tempdir=1 --log=3@
+  @hphp/hphp test.php --keep-tempdir=1 --log=3@<br>
   @/tmp/hphp_p6vSsP/program@    <-- read your temporary directory name from the above command's output
 
 (3) Compile it in a temporary directory and run the compiled program as a web server,
 
-  @hphp/hphp test.php --keep-tempdir=1 --log=3@
-  @sudo /tmp/hphp_p6vSsP/program -m server@
+  @hphp/hphp test.php --keep-tempdir=1 --log=3@<br>
+  @sudo /tmp/hphp_p6vSsP/program -m server@<br>
   @(from another window) curl localhost/test.php@
 
   Or running on port 8080 without the need of "sudo",
 
-  @hphp/hphp test.php --keep-tempdir=1 --log=3@
-  @/tmp/hphp_p6vSsP/program -m server -p 8080@
+  @hphp/hphp test.php --keep-tempdir=1 --log=3@<br>
+  @/tmp/hphp_p6vSsP/program -m server -p 8080@<br>
   @GET http://localhost:8080/test.php@
 
   Run this command to administrate your server,
@@ -39,6 +39,28 @@ Prepare test.php with the text, for example, "echo Hello, World! > test.php". No
 
 (5) Start a web server and interpret it on the fly,
 
-  @sudo hphpi/hphpi -m server (or daemon)@
-  @curl localhost/test.php@
+  @sudo hphpi/hphpi -m server (or daemon)@<br>
+  @curl localhost/test.php@<br>
   @curl localhost:8088@
+
+h2. Compiling a large codebase
+
+(1) First of all, please get yourself familiar with varies of switches of the compiler.
+
+  @hphp/hphp --help@
+
+(2) The most important flags to learn are the ones for how to include or exclude files and directories. They were not designed cleanly and we may have to improve the way how they work. When in doubt, simply use the new --input-list to take a list of file names prepared in a separate file.
+
+(3) Parse-on-demand mode: Files that are not specified from the command line may still be included into the compilation, IF the compiler is able to figure out where to find them. This means, either include statements themselves are formed by simple literals (then the compiler will be able to compute during compilation time, or they are in simple forms of "include_once $MY_ROOT.'/path/file.php';" AND in a build configuration file, you can tell the compiler where to look for $MY_ROOT like this,
+
+  @IncludeRoots {
+  * {
+    root = $MY_ROOT
+    path = lib/my_code
+  }@
+
+Use --config to include this configuration file and compiler will be able to resolve the above include statement as "lib/my_code/path/file.php".
+
+Once again, if parse-on-demand mode is hard to configure, simply use --input-list to include all PHP files you want to compile.
+
+(4) We recommend setting up distcc for large compilations.
