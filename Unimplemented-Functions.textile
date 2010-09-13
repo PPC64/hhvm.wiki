@@ -39,6 +39,7 @@ Developers should look at the options available through Nginx, and the HDF file,
 Generally you should avoid sloppy coding practices, such as:
 * Coercing variables into arrays or objects by using inappropriate operators on them
 * Generally it's best to try and be type-strict in order to get maximum performance
+* Relying on Zend PHP's weird automatic casting to integers (which HPHP will not do), such as '0.0'=='0'
 
 "An insightful presentation on the design of HipHop PHP is available":http://www.scribd.com/doc/26375470/HipHop-for-PHP-Tech-Tasting
 
