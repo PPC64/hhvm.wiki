@@ -29,7 +29,7 @@ h4. libevent
 @tar -xzvf libevent-1.4.13-stable.tar.gz@
 @cd libevent-1.4.13-stable@
 @cp ../hiphop-php/src/third_party/libevent-1.4.13.fb-changes.diff .@
-@patch < libevent-1.4.13.fb-changes.diff@
+@patch -p1 < libevent-1.4.13.fb-changes.diff@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
 @make install@
@@ -53,7 +53,7 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 @tar -xvzf curl-7.20.0.tar.gz@
 @cd curl-7.20.0@
 @cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .@
-@patch -p0 < libcurl.fb-changes.diff@
+@patch -p1 < libcurl.fb-changes.diff@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
 @make install@
