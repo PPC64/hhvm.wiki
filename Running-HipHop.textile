@@ -1,5 +1,11 @@
 (all illustrative commands on this page are run from src/ directory, and we are assuming HipHop compiler is fully built at this moment)
 
+h2. Initial setup of two environment variables
+
+@cd .. # into the root of the hphp checkout@<br>
+@export HPHP_HOME=`pwd`@<br>
+@export HPHP_LIB=`pwd`/bin@<br>
+
 h2. "Hello, World!" Examples
 
 Prepare test.php with the text, for example, "echo Hello, World! > test.php". Now we can run it in 5 different modes,
