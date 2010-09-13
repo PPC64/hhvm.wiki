@@ -110,7 +110,8 @@ This prepares a list of all PHP files we want to compile.
 3. Now we're ready to compile the project.
 
 bc. $HPHP_HOME/src/hphp/hphp --input-list=files.list -k 1 --log=3 \
-  --include-path="." --force=1 --cluster-count=50
+  --include-path="." --force=1 --cluster-count=50 \
+  -v "AllDynamic=true" -v "AllVolatile=true" 
 
 @-k 1@ or @--keep-tempdir=1@ so it creates a new temporary directory every time. This is convenient when you're experimenting the compilation.
 
@@ -119,6 +120,11 @@ The @--include-path@ is needed, because PHPUnit has file includes relative to ro
 @--force=1@ is needed to ignore warnings and errors HipHop found in the code. Without this option, the compiler will halt and dump out the errors on the screen, if any. With @--force=1@, those errors will mostly turn into run-time ones, and you may still find them in CodeError.js generated under the output directory.
 
 @--cluster-count=50@ helps compilation, with or without distcc. Without this flag, each PHP file generates one .cpp file. When the number of PHP files is large, we may end up with too many .cpp files to compile. With clustering, no matter how many PHP files we have, HipHop will generate roughly the specified number of .cpp files, so it's easier to feed them into distcc with fewer rounds. What we found is, cluster count should be slightly smaller than number of distcc workers. For example, if you have 20 machines each with 8 distcc workers, cluster count of 100 may be suitable. But one should change the numbers up and down to compare compilation time to find out the optimal value.
+
+@-v "AllDynamic=true"@ With this option, we can support dynamic function calls and dynamic method calls without any problems. Recommended to turn on, if coding has them. It will sacrifice performance a little bit, but it's safe to have it.
+
+@-v "AllVolatile=true"@ With this option, we can support dynamic declarations of functions and classes without any problems. This is not recommended to turn on, unless your coding has crazy testing of function_exists() or class_exits() before or after declarations and the order is meaningful. PHPUnit happens to call get_declared_classes() before and after loading some class files and compare their returns to find new classes. Therefore, we need to add this switch to PHPUnit. Most likely, you don't have to. It sacrifices performance in varies degrees.
+
 
 4. Now you should have a compiled PHPUnit binary. Report any problems to us, if you cannot reach this far. To run the binary,
 
