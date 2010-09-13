@@ -62,7 +62,7 @@ curl localhost:8088
 
 h2. Compiling a Large Codebase
 
-First, familiarize yourself with the various of switches of the compiler:C
+First, familiarize yourself with the various of switches of the compiler:
 
 bc. hphp/hphp --help
 
