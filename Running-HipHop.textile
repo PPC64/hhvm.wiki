@@ -23,9 +23,9 @@ bc. hphp/hphp test.php
 bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 /tmp/hphp_p6vSsP/program    (use your own temporary directory name from output)
 
-"--keep-tempdir=1" can also be specified with "-k 1". Note it's single dash and there is a space, not "=" between "k" and "1". This is something to watch out when working with boost command line options.
+@--keep-tempdir=1@ can also be specified with @-k 1@. Note it's single dash and there is a space, not "=" between "k" and "1". This is something to watch out when working with boost command line options.
 
-"--log=3" outputs some verbose information, so you can find out which temporary directory it created. You may always specify your own output directory with "--output-dir=...." or "-o ...".
+@--log=3@ outputs some verbose information, so you can find out which temporary directory it created. You may always specify your own output directory with @--output-dir=mypath@ or @-o mypath@.
 
 *Mode 3:* Compiling HipHop in a temporary directory and running the compiled program as a web server.
 
