@@ -178,7 +178,7 @@ This prepares a list of all PHP files we want to compile.
 bc. $HPHP_HOME/src/hphp/hphp --input-list=files.list -k 1 --log=3 \
   --force=1 --cluster-count=50
 
-This is simpler than PHPUnit, because WordPress doesn't have some dynamic coding as PHPUnit does.
+This is simpler than PHPUnit, because WordPress doesn't have as much dynamic coding as PHPUnit does.
 
 4. Now you should have a compiled binary. To run it,
 
