@@ -37,9 +37,12 @@ Developers should look at the options available through Nginx, and the HDF file,
 Generally you should avoid sloppy coding practices, such as:
 * Coercing variables into arrays or objects by using inappropriate operators on them
 * Generally it's best to try and be type-strict in order to get maximum performance
+An insightful presentation on the design of HipHop PHP is available here: http://www.scribd.com/doc/26375470/HipHop-for-PHP-Tech-Tasting
 
 Other features not supported:
 * Case insensitive constants (set via a special parameter to the 'define' function)
 * Socket access to stdin/stdout
 * Automatic rolling over of integers to floats if bounds are exceeded (HPHP only runs on 64bit servers so it's a much smaller issue, plus a performance issue)
 * Compiled executables initialise global variables to NULL, so you won't get an error if you reference an undefined variable
+
+Other compatibility problems may have been reported as issues: http://github.com/facebook/hiphop-php/issues
