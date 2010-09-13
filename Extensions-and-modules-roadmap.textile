@@ -64,8 +64,36 @@ Implementation:
 * %{color:gray}[/] Memcache_getStats%
 * %{color:gray}[/] Memcache_getVersion%
 * %{color:gray}[/] Memcache_increment%
-* %{color:blac}[->] Memcache_pconnect%
+* %{color:black}[->] Memcache_pconnect%
 * %{color:gray}[/] Memcache_replace%
-* %{color:blac}[->] Memcache_set%
+* %{color:black}[->] Memcache_set%
 * %{color:gray}[/] Memcache_setCompressThreshold%
 * %{color:gray}[/] Memcache_setServerParams%
+
+h2. MaxMind GeoIP extension
+
+Extension name: mod_geoip
+Progress: 5%
+Maintainer: Arnaud Granal <serphen /at/ gmail.com>
+Release date: 2010-04-01
+Next commit: 2010-03-20
+Status: Pending code.
+Git-repo: http://github.com/serphen/hiphop-php
+
+Notes: About two days to code it. For best performance, implementation will be done using GEOIP_MEMORY_CACHE (Geolocation database stored in memory during runtime).
+
+* %{color:black}[->] geoip_continent_code_by_name%
+* %{color:black}[->] geoip_country_code_by_name%
+* %{color:black}[->] geoip_country_code3_by_name%
+* %{color:black}[->] geoip_country_name_by_name%
+* %{color:gray}[/] geoip_database_info%
+* %{color:gray}[/] geoip_db_avail%
+* %{color:black}[->] geoip_db_filename%
+* %{color:gray}[/] geoip_db_get_all_info%
+* %{color:black}[->] geoip_id_by_name%
+* %{color:black}[->] geoip_isp_by_name%
+* %{color:black}[->] geoip_org_by_name%
+* %{color:black}[->] geoip_record_by_name%
+* %{color:black}[->] geoip_region_by_name%
+* %{color:black}[->] geoip_region_name_by_code%
+* %{color:black}[->] geoip_time_zone_by_country_and_region%
