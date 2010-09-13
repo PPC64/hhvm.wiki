@@ -133,7 +133,7 @@ The @--include-path@ is needed, because PHPUnit has file includes relative to ro
 bc. php phpunit.php (in PHP)
 /tmp/hphp_po33pK/program -f phpunit.php (in HipHop, note the -f flag)
 
-bc. php phpunit.php PHPUnit/Tests/Framework/AssertTest.php
+bc. php phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
 /tmp/hphp_po33pK/program -v "Server.SourceRoot=`pwd`" \
    -f phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
 
