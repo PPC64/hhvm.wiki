@@ -23,7 +23,7 @@ h3. Required Packages
 * gd
 * zlib
 * tbb __Intel's Thread Building Blocks__ __2.2 is the minimum version__
-* libmbfl: git clone git://github.com/scottmac/libmbfl.git
+* libmbfl
 * "Oniguruma":http://www.geocities.jp/kosako3/oniguruma/
 * libpcre3
 * libexpat
@@ -40,14 +40,12 @@ To apply the patches, supposed your build environement is:
 
 Enter the following commands:
 @cd libevent-1.4.13-stable@
-@cp ../hiphop-php/src/third_party/libevent.fb-changes.diff .@
-@patch < libevent.fb-changes.diff@
+@cp ../hiphop-php/src/third_party/libevent-1.4.13.fb-changes.diff .@
+@patch -p1 < libevent.fb-changes.diff@
 @cd ..@
 @cd curl-7.20.0@
 @cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .@
-@patch -p0 < libcurl.fb-changes.diff@
-
-If you do not enter -p0 you will get an error during patching process.
+@patch -p1 < libcurl.fb-changes.diff@
 
 h3. Bundled Packages
 
