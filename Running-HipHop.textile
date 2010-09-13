@@ -68,7 +68,7 @@ h3. Using Parse-on-demand Mode
 
 You can include files that are not specified from the command line into the compilation *only* if the compiler can determine where to find them. This means your include statements themselves are either:
 * Formed by simple literals; so the compiler can compute them during compilation time. 
-* Written in simple form like @"include_once $MY_ROOT.'/path/file.php';"@<br />*Note:* You can tell the compiler where to look for $MY_ROOT in a build configuration file like this:
+* Written in simple form like @"include_once $MY_ROOT.'/path/file.php';"@<br />*Note:* You can tell the compiler where to look for $MY_ROOT by creating a configuration file with content like this:
 
 bc. IncludeRoots {
   * {
@@ -82,4 +82,4 @@ Use @--config@ to include this configuration file. The compiler resolves the abo
 
 h3. Using distcc
 
-For large compilations, we recommend setting up "distcc":http://distcc.samba.org/.
+For large compilations, we recommend setting up "distcc":http://distcc.samba.org.
