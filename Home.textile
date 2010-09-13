@@ -18,6 +18,23 @@ HipHop currently supports PHP version 5.2 and will be updated to support 5.3.  T
 
 You can learn more on [[Building and installing]].
 
+h2. Developing with HipHop
+
+As a developer, HipHop also ships with an experimental interpretor (HPHPi) so that you do not need to compile your PHP source code during development and testing.
+
+_hphpi instructions_
+
+HipHop removes certain rarely used language features from PHP in exchange for performance.  These include:
+# "eval()":http://us.php.net/manual/en/function.eval.php
+# "create_function()":http://us.php.net/manual/en/function.create-function.php
+# preg_replace() when using the "/e modifier":http://us.php.net/manual/en/reference.pcre.pattern.modifiers.php
+# Order-dependent symbol lookups, e.g.
+@if (function_exists(‘foo’)) {
+print ‘foo missing’;
+}
+function foo() {
+}@
+
 h2. Discussion and support
 
 You can discuss HipHop for PHP and report bugs on the "HipHop developer mailing list":http://foo.com/ (or feel free to submit a Pull Request).
