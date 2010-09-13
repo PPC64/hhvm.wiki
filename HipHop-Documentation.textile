@@ -1,6 +1,6 @@
-The /doc directory contains a list of files that can be read either as plaintext or as formatted HTML. We're still developing more complete documentation, so please bear with its current state.
+The /doc directory contains a list of files that can be read either as plain-text or as formatted HTML in a web browser. We're still developing more complete documentation, so please bear with its current state.
 
-To start up the documentation server, first make sure the compiler is fully built, then run one of the following commands from /doc:
+To start up the documentation server with HipHop itself, first make sure the compiler is fully built, then run one of the following commands from /doc:
 
 @make server@
 
@@ -8,4 +8,4 @@ Or, if you want to run the documentation server in the background:
 
 @make daemon@
 
-Then read the documentation from a Web browser with a URL like "http://myserver/index.php".
+Then read the documentation from a web browser with a URL like "http://myserver/index.php".
