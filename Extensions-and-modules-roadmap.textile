@@ -80,3 +80,16 @@ Notes: About two days to code it. For best performance, implementation will be d
 * %{color:black}[->] geoip_region_by_name%
 * %{color:black}[->] geoip_region_name_by_code%
 * %{color:black}[->] geoip_time_zone_by_country_and_region%
+
+h2. Bzip2
+
+Extension name: mod_bzip2
+Progress: 100%
+Maintainer: Hui Chen <usa.chen /at/ gmail.com>
+Release date: Unknown
+Next commit: Unknown
+Status: Waiting for Git merge
+Git-repo: http://github.com/huichen/hiphop-php-tomerge  (bzip2 branch)
+
+Implementation (unclear, waiting for release):
+* %{color:green}[OK] (all done)%
