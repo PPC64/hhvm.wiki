@@ -1,4 +1,5 @@
 HipHop has been developed on CentOS and Fedora, building on Ubuntu 9.10 is experimental.
+At the moment, HipHop can only run on 64 bits systems.
 
 h3. Packages installation
 
