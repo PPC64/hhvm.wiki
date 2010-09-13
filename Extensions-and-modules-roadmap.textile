@@ -37,9 +37,9 @@ Implementation:
 * %{color:gray}[/] session_unset%
 * %{color:gray}[/] session_write_close%
 
-h2. Memcache
+h2. Memcache client
 
-Extension name: mod_session
+Extension name: mod_memcache
 Progress: 20%
 Maintainer: Arnaud Granal <serphen /at/ gmail.com>
 Release date: ETA first usable basic release 2010-03-15
