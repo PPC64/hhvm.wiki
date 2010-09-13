@@ -2,7 +2,7 @@ This page has been created to coordinate the efforts of all contributors on HipH
 
 / = %{color:gray}uninmplemented%
 -> = %{color:black}planned for implementation%
-! = %{color:blue}partial implementation%
+! = %{color:orange}partial implementation%
 OK = %{color:green}implemented%
 
 h2. Session handling
@@ -31,7 +31,7 @@ Git-repo: http://github.com/serphen/hiphop-php
 Notes: Maintainer is looking for new persons to contribute !
 
 Implementation:
-* %{color:blue}[!] Memcache_add%
+* %{color:orange}[!] Memcache_add%
 * %{color:gray}[/] Memcache_addServer%
 * %{color:green}[OK] Memcache_close%
 * %{color:green}[OK] Memcache_connect%
