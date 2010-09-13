@@ -1,4 +1,4 @@
-"HipHop for PHP":http://facebook.github.com/hiphop-php/ transforms PHP source code into highly optimized C++.  It was developed by Facebook and is scheduled to be released as open source in early 2010.
+"HipHop for PHP":http://facebook.github.com/hiphop-php/ transforms PHP source code into highly optimized C++.  It was developed by Facebook and was released as open source in early 2010.
 
 HipHop transforms your PHP source code into highly optimized C++ and then compiles it with g++ to build binary files. You keep coding in simpler PHP, then HipHop executes your source code in a semantically equivalent manner and sacrifices some rarely used features - such as eval() - in exchange for improved performance.
 
