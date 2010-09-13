@@ -30,6 +30,7 @@ There are two kinds of stacktraces: (1) C++ stacktrace, which is hex-encoded and
 - MaxMessagesPerRequest
 
 Controls maximum number of messages each request can log, in case some pages flood error logs.
+If you prefix "filename" with pipe character " | ", e.g. |access.log, logging will be done in access.log and log will be cleared at every startup.
 
 <pre>
 <code>    # error log settings
