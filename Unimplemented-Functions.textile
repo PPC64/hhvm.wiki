@@ -19,7 +19,6 @@ Functions not implemented:
 * output_add_rewrite_var, output_reset_rewrite_vars, ob_get_status, ob_gzhandler,zlib_get_coding_type
 * unserialize_callback_func
 * get_browser
-* register_shutdown_function
 * zend_logo_guid
 * zend_version
 * parse_str
