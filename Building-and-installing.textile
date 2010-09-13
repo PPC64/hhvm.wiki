@@ -27,6 +27,7 @@ h3. Required Packages
 * "Oniguruma":http://www.geocities.jp/kosako3/oniguruma/
 * libpcre3
 * libexpat
+* libmemcached
 
 h3. Custom Packages
 
