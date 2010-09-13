@@ -3,6 +3,7 @@ The prequisites for HipHop are extensive due to the need to build everything sta
 
 h3. Required Packages
 
+* cmake __2.6 is the minimum version__
 * g++
 * gcc
 * Boost __1.3.7 newer versions cause issues__
@@ -16,6 +17,7 @@ h3. Required Packages
 * gd
 * zlib
 * tbb __Intel's Thread Building Blocks__
+* "Oniguruma":http://www.geocities.jp/kosako3/oniguruma/
 
 h3. Custom Packages
 
@@ -24,3 +26,8 @@ The following packages have had slight modifications added to them, patches are 
 * "libevent 1.4":http://www.monkey.org/~provos/libevent/ __libevent.fb-changes.diff__
 
 h3. Bundled Packages
+
+* external-libs/
+** libafdt
+** libch
+** libmbfl
