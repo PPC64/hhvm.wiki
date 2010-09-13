@@ -16,7 +16,7 @@ _checkout and build instructions_
 
 HipHop currently supports PHP version 5.2 and will be updated to support 5.3.  The software is open source and we hope that it's useful to many companies around the World.
 
-You can learn more on [[Building-and-installing]].
+You can learn more on [[building-and-installing]].
 
 h2. Discussion and support
 
