@@ -9,7 +9,7 @@ h3. Required Packages
 * cmake __2.6 is the minimum version__
 * g++
 * gcc
-* Boost __1.3.7 newer versions cause issues__
+* Boost __1.37 newer versions cause issues__
 * flex
 * bison
 * libmysql
