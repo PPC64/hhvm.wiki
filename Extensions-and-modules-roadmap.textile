@@ -86,7 +86,7 @@ h2. Bzip2
 Extension name: mod_bzip2
 Progress: 100%
 Maintainer: Hui Chen <usa.chen /at/ gmail.com>
-Release date: Unknown
+Release date: 2010-07-21
 Next commit: Unknown
 Status: Waiting for Git merge
 Git-repo: http://github.com/huichen/hiphop-php-tomerge  (bzip2 branch)
