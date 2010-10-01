@@ -8,8 +8,8 @@ The prequisites for HipHop are extensive due to the need to build everything sta
 h3. Required Packages
 
 * cmake __2.6.4 is the minimum version__
-* g++/gcc __4.1 is the minimum version__
-* Boost __1.37 is the minimum version__
+* g++/gcc __4.3 is the minimum version__
+* Boost __1.39 is the minimum version__
 * flex
 * bison
 * re2c __0.13.0 is the minimum version__
