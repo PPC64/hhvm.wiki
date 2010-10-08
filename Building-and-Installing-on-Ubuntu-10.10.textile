@@ -24,7 +24,7 @@ h3. Building third-party libraries
 
 h4. libmemcache
 
-You should have libmemcache 0.39 or later in order to compile correclty. Make sure to update/upgrade this library first. You can do that running an @apt-get update@ and @apt-get upgrade@.
+You should have libmemcache 0.39 or later in order to compile correctly. Make sure to check your version and update/upgrade this library if needed. You can do that running with @sudo@ or _root user_: @apt-get update@ and @apt-get upgrade@.
 
 h4. libevent
 
