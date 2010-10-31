@@ -41,7 +41,7 @@ To apply the patches, supposed your build environement is:
 Enter the following commands:
 @cd libevent-1.4.13-stable@
 @cp ../hiphop-php/src/third_party/libevent-1.4.13.fb-changes.diff .@
-@patch -p1 < libevent.fb-changes.diff@
+@patch -p1 < libevent-1.4.13.fb-changes.diff@
 @cd ..@
 @cd curl-7.20.0@
 @cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .@
