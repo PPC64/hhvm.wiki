@@ -28,6 +28,9 @@ h3. Required Packages
 * libpcre3
 * libexpat
 * libmemcached
+* libc-client2007e-dev
+* libbz2-dev
+* libreadline-dev
 
 h3. Custom Packages
 
