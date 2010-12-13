@@ -129,7 +129,7 @@ The @--include-path@ is needed, because PHPUnit has file includes relative to ro
 
 @-v "AllDynamic=true"@ With this option, we can support dynamic function calls and dynamic method calls without any problems. Recommended to turn on, if coding has them. It will sacrifice performance a little bit, but it's safe to have it.
 
-@-v "AllVolatile=true"@ With this option, we can support dynamic declarations of functions and classes without any problems. This is not recommended to turn on, unless your coding has crazy testing of @function_exists()@ or @class_exits()@ before or after declarations and the order is meaningful. PHPUnit happens to call @get_declared_classes()@ before and after loading some class files and compare their returns to find new classes. Therefore, we need to add this switch to PHPUnit. Most likely, you don't have to. It sacrifices performance in various degrees.
+@-v "AllVolatile=true"@ With this option, we can support dynamic declarations of functions and classes without any problems. This is not recommended to turn on, unless your coding has crazy testing of @function_exists()@ or @class_exists()@ before or after declarations and the order is meaningful. PHPUnit happens to call @get_declared_classes()@ before and after loading some class files and compare their returns to find new classes. Therefore, we need to add this switch to PHPUnit. Most likely, you don't have to. It sacrifices performance in various degrees.
 
 
 4. Now you should have a compiled PHPUnit binary. Report any problems to us, if you cannot reach this far. To run the binary,
