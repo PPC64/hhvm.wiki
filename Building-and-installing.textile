@@ -91,3 +91,5 @@ To build HipHop use the following
 Once this is done you can generate the build file and this will return you to the shell, finally to build run make, if any errors occur it may be required to remove the CMakeCache.txt directory in the checkout.
 
 @make@
+
+hphpi binary can be found in src/hphpi folder and is calles hphpi
