@@ -46,6 +46,8 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 h3. Building HipHop
 
 @cd hiphop-php@
+@git submodule init@
+@git submodule update@
 @cmake .@
 @make@
 
