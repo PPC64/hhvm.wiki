@@ -77,4 +77,4 @@ h3. Building HipHop
 @cmake .@
 @make@
 
-hphpi binary can be found in src/hphp folder and is called hphp
+hphp binary can be found in src/hphp folder and is called hphp
