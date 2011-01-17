@@ -76,3 +76,5 @@ h3. Building HipHop
 @cd hiphop-php@
 @cmake .@
 @make@
+
+hphpi binary can be found in src/hphpi folder and is calles hphpi
