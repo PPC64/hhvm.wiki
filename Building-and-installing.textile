@@ -92,4 +92,4 @@ Once this is done you can generate the build file and this will return you to th
 
 @make@
 
-hphpi binary can be found in src/hphpi folder and is calles hphpi
+hphp binary can be found in src/hphp folder and is calles hphp
