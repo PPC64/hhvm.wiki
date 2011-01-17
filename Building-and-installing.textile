@@ -92,4 +92,4 @@ Once this is done you can generate the build file and this will return you to th
 
 @make@
 
-hphp binary can be found in src/hphp folder and is calles hphp
+hphp binary can be found in src/hphp folder and is called hphp
