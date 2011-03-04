@@ -88,7 +88,7 @@ Create file /etc/nginx/sites-enabled/default and put
 <pre>
 <code>
 server {
-        listen *:80;
+        listen *:80 default;
         server_name _;
 
 	location / {
@@ -98,7 +98,7 @@ server {
 </code>
 </pre>
 
-This will setup a default vhost that denies all requests.
+This will setup a default vhost that denies all requests. 
 It happens that some people buy a domain name and points their CNAME www to your domain name.
 In consequence, you get penalized by Google for duplicate content. This rule prevents this.
 
