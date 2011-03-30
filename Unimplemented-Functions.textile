@@ -39,7 +39,7 @@ Generally you should avoid sloppy coding practices, such as:
 * Coercing variables into arrays or objects by using inappropriate operators on them
 * Generally it's best to try and be type-strict in order to get maximum performance
 * Relying on Zend PHP's weird automatic casting to integers (which HPHP will not do), such as '0.0'=='0'
-* Treating the wrong data types are resources. For instance, this produces a fatal error on HPHP: $test=NULL; @xml_parser_free($test);
+* Treating the wrong data types as resources. For instance, this produces a fatal error on HPHP: $test=NULL; @xml_parser_free($test);
 
 
 "An insightful presentation on the design of HipHop PHP is available":http://www.scribd.com/doc/26375470/HipHop-for-PHP-Tech-Tasting
