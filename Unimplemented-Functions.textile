@@ -8,6 +8,7 @@ General PHP features not supported:
 Some extensions that people commonly use are not supported, particularly:
 * Zip ("replacement":http://www.esurfers.com/m-zip/)
 * FTP ("replacement":http://freelancer.mirrors.phpclasses.org/package/3174-PHP-Client-to-access-FTP-servers-in-pure-PHP-code.html)
+* filter (module added in PHP 5.2+)
 * PostgreSQL (and other non-MySQL database APIs)
 * The SimpleXML extension is implemented but is currently very buggy
 
@@ -16,6 +17,7 @@ Functions not implemented:
 * highlight_string, highlight_file, show_source
 * getlastmod
 * stream_context_set_option
+* stream_get_wrappers
 * output_add_rewrite_var, output_reset_rewrite_vars, ob_get_status, ob_gzhandler,zlib_get_coding_type
 * unserialize_callback_func
 * get_browser
