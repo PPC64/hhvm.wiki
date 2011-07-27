@@ -31,6 +31,7 @@ h3. Required Packages
 * libc-client2007e-dev
 * libbz2-dev
 * libreadline-dev
+* openldap-dev
 
 h3. Custom Packages
 
