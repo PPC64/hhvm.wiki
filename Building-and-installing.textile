@@ -27,7 +27,7 @@ h3. Required Packages
 * "Oniguruma":http://www.geocities.jp/kosako3/oniguruma/
 * libpcre3
 * libexpat
-* libmemcached
+* libmemcached __0.39 is the minimum version__
 * libc-client2007e-dev
 * libbz2-dev
 * libreadline-dev
