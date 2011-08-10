@@ -143,9 +143,6 @@ h3. Server
     # SmartAllocator's usage for each thread to stdout.
     CheckMemory = false
 
-    # Recommend to turn this on for faster array operations.
-    UseZendArray = true
-
     # If ServerName is not specified for a virtual host, use prefix + this
     # suffix to compose one
     DefaultServerNameSuffix = default_domain.com
@@ -190,7 +187,6 @@ How long to wait for dangling server to respond.
     EnableEarlyFlush = true
     ForceChunkedEncoding = false
     MaxPostSize = 8  # in MB
-    EnableFileUploads = true
     LibEventSyncSend = true
     ResponseQueueCount = 0
 </pre>
