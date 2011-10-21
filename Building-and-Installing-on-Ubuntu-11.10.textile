@@ -45,10 +45,10 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 @patch -p1 < libcurl.fb-changes.diff@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 
-As per:  https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852
+As per:  "https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852":https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852
 * Edit lib/ssluse.c
 
-As per:  https://github.com/facebook/hiphop-php/issues/319#issuecomment-1445537
+As per:  "https://github.com/facebook/hiphop-php/issues/319#issuecomment-1445537":https://github.com/facebook/hiphop-php/issues/319#issuecomment-1445537
 * Edit runtime/ext/extension.cpp
 
 @make@
