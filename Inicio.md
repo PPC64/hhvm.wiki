@@ -4,7 +4,7 @@ HipHop transforma un código PHP a código C++ muy optimizado y entonces lo comp
 
 Facebook considera un ahorro del 50% en el uso de CPU cuando sirve cantidades similares de tráfico Web en comparación a Apache y PHP. La API de Facebook puede servir el doble de tráfico utilizando un 30% menos de CPU. 
 
-h2. Por qué HipHop
+## Por qué HipHop
 
 Una de las principales cualidades es que HipHop tiene la habilidad de permitir seguir escribiendo lógica compleja directamente mediante PHP.  Empresas con grandes bases de código PHP generalmente reescriben sus complejas funciones directamente como extensiones PHP en C o C++.  Si esto se hace, reduce el número de personas capaces de trabajar en el código fuente.  Al mantener esta lógica en PHP, Facebook es capaz de actuar con rapidez y mantener un alto número de ingenieros capaces de trabajar en el código fuente.
 
