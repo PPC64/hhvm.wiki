@@ -3,7 +3,7 @@ At the moment, HipHop can only run on 64 bits systems.
 
 h2. Prequisites
 
-The prequisites for HipHop are extensive due to the need to build everything statically, most packages can be installed directly from your distributions package management system.
+The prequisites for HipHop are extensive due to the need to build everything statically, most packages can be installed directly from your distribution's package management system.
 
 h3. Required Packages
 
