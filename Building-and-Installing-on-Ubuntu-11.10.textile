@@ -49,7 +49,7 @@ As per:  "https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d312
 * Edit lib/ssluse.c
 
 As per:  "https://github.com/facebook/hiphop-php/issues/319#issuecomment-1445537":https://github.com/facebook/hiphop-php/issues/319#issuecomment-1445537
-* Edit runtime/ext/extension.cpp - not sure if this is needed anymore
+* Edit runtime/ext/extension.cpp
 
 @make@
 @sudo make install@
