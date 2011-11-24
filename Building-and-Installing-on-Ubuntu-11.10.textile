@@ -63,7 +63,7 @@ h4. libmemcached
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
 @sudo make install@
-cd ..
+@cd ..@
 
 h3. Building HipHop
 
