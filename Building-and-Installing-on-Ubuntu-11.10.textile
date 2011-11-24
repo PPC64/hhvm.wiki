@@ -31,7 +31,7 @@ h4. libevent
 @patch -p1 < libevent-1.4.14.fb-changes.diff@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
-@make install@
+@sudo make install@
 @cd ..@
 
 h4. libCurl
@@ -49,10 +49,10 @@ As per:  "https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d312
 * Edit lib/ssluse.c
 
 As per:  "https://github.com/facebook/hiphop-php/issues/319#issuecomment-1445537":https://github.com/facebook/hiphop-php/issues/319#issuecomment-1445537
-* Edit runtime/ext/extension.cpp
+* Edit runtime/ext/extension.cpp - not sure if this is needed anymore
 
 @make@
-@make install@
+@sudo make install@
 @cd ..@
 
 h4. libmemcached
@@ -62,7 +62,7 @@ h4. libmemcached
 @cd libmemcached-0.49@
 @./configure --prefix=$CMAKE_PREFIX_PATH@
 @make@
-@make install@
+@sudo make install@
 cd ..
 
 h3. Building HipHop
