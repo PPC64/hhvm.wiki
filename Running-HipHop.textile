@@ -46,7 +46,7 @@ curl http://localhost:8080/test.php
 
 Run this command to administer your server:
 
-bc. curl http://localhost:8088
+bc. curl http://localhost:8080
 
 You can also run the server as a daemon:
 
