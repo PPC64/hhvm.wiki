@@ -67,3 +67,63 @@ src/runtime/base/builtin_functions.cpp:1087
 # endif
 #endif	
 </pre>
+
+
+# HipHop-PHP build script
+
+Download **libevent** from: https://github.com/downloads/libevent/libevent/libevent-1.4.13-stable.tar.gz
+
+Download **curl** from: http://curl.haxx.se/download/curl-7.20.0.tar.gz
+
+**build.hphp.freebsd.sh:**
+<pre>
+#!/bin/tcsh
+# HipHop-PHP build script by LouiSe@louise.hu
+
+setenv BUILD_HOME /home/louise/hiphop
+
+setenv CC /usr/local/bin/gcc43
+setenv CXX /usr/local/bin/g++43
+setenv CPP /usr/local/bin/g++43
+
+## Get latest sources from GIT repository
+git clone git://github.com/facebook/hiphop-php.git
+cd hiphop-php
+git submodule init
+git submodule update
+cd ..
+
+## Patch libevent
+rm -rf libevent-1.4.13-stable
+tar xvzpf libevent-1.4.13-stable.tar.gz
+cd libevent-1.4.13-stable
+cp ../hiphop-php/src/third_party/libevent-1.4.13.fb-changes.diff .
+patch -p1 < libevent-1.4.13.fb-changes.diff
+./configure --prefix=${BUILD_HOME}
+make
+make install
+cd ..
+
+## Patch curl
+rm -rf curl-7.20.0
+tar xvzpf curl-7.20.0.tar.gz
+cd curl-7.20.0
+cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .
+patch -p1 < libcurl.fb-changes.diff
+./configure --prefix=${BUILD_HOME}
+make
+make install
+cd ..
+
+## Initializing HipHop and CMAKE environment
+setenv HPHP_HOME ${BUILD_HOME}/hiphop-php
+setenv HPHP_LIB ${HPHP_HOME}/bin
+setenv CMAKE_PREFIX_PATH ${HPHP_HOME}/../
+
+## Build HipHop
+cd hiphop-php
+rm CMakeCache.txt
+cmake .
+make
+cd ..
+</pre>
