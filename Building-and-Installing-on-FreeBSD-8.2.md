@@ -22,7 +22,7 @@
 
 > ln -s libc-client4.so.9 libc-client.so.9
 
-# Require code fixes for current GIT sources
+# Some code fixes for current GIT sources - until official fixes
 
 src/runtime/base/util/thrift_buffer.h:
 <pre>
