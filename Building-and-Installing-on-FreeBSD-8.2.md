@@ -25,45 +25,45 @@
 # Require code fixes for current GIT sources
 
 src/runtime/base/util/thrift_buffer.h:
-`
+<pre>
 	#ifdef __FreeBSD__
 	#define __FREEBSD__ 1
 	#endif
-`
+</pre>
 
 src/runtime/base/zend/zend_string.cpp:
-`
+<pre>
 	#ifdef __FreeBSD__
 	#define __FREEBSD__ 1
 	#endif
-`
+</pre>
 
-mcedit /opt/doxcore/environment/hiphop/hiphop-php/src/runtime/ext/ext_ipc.cpp
-{{{
+src/runtime/ext/ext_ipc.cpp:
+<pre>
 	#ifdef __FreeBSD__
 	#define __FREEBSD__ 1
 	#endif
-}}}
+</pre>
 
-mcedit /opt/doxcore/environment/hiphop/hiphop-php/src/runtime/ext/ext_posix.cpp
-{{{
+src/runtime/ext/ext_posix.cpp:
+<pre>
 	#ifdef __FreeBSD__
 	#define __FREEBSD__ 1
 	#endif
-}}}
-	
-mcedit /opt/doxcore/environment/hiphop/hiphop-php/src/runtime/ext/ext_thrift.cpp
-{{{
-	#ifdef __FreeBSD__
-	#define __FREEBSD__ 1
-	#endif
-}}}
+</pre>
 
-mcedit /opt/doxcore/environment/hiphop/hiphop-php/src/runtime/base/builtin_functions.cpp:1087
-{{{
+src/runtime/ext/ext_thrift.cpp:
+<pre>
+	#ifdef __FreeBSD__
+	#define __FREEBSD__ 1
+	#endif
+</pre>
+
+src/runtime/base/builtin_functions.cpp:1087
+<pre>
 #ifdef __FreeBSD__
 # ifdef isset
 #  undef isset
 # endif
 #endif	
-}}}	
+</pre>
