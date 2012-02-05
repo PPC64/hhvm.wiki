@@ -7,8 +7,8 @@ Using sudo or as root user:
 
 h3. Getting HipHop source-code
 
-@mkdir dev@
-@cd dev@
+@mkdir hiphop@
+@cd hiphop@
 @git clone git://github.com/facebook/hiphop-php.git@
 @cd hiphop-php@
 @export CMAKE_PREFIX_PATH=`/bin/pwd`/../@
