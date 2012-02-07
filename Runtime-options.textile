@@ -556,9 +556,9 @@ A sandbox has pre-defined setup that maps some directory to be source root of a 
 <pre>
 <code>  Sandbox {
     SandboxMode = false
-    Pattern = www.[user]-[sandbox].[machine].facebook.com
+    Pattern = regex pattern with at least one capture group, eg. www.([^-]*(-[^-]*)?).facebook.com
     Home = /home
-    ConfFile = ~/.hphp
+    ConfFile = .hphp
 
     ServerVariables {
       name = value
@@ -569,13 +569,20 @@ A sandbox has pre-defined setup that maps some directory to be source root of a 
 
 - Sandbox Configuration
 
-First, pick a name. "default" has special meaning, then URL would be www.[user].[machine].facebook.com. Say the name is "sandbox", the configuration will look like this,
+The capture group in the regex defines the 'user' and the 'sandbox' to use. The group is split on the '-' character, and the first token is the 'user', the second (optional) token is the sandbox for that user. So, for example, www.bovik-test.facebook.com would be interpreted to mean "use the 'test' sandbox of user 'bovik'".
 
-  [sandbox].path = path
-  [sandbox].log = path
-  [sandbox].accesslog = path
+Sandboxes are defined by a configuration file per user. In the example above, the configuration file would be located at /home/bovik/.hphp. This configuration file as the following format:
+
+<pre>
+<code>[sandbox].path = path # eg. /home/bovik/www-test
+[sandbox].log = path
+[sandbox].accesslog = path
+</pre>
+</code>
 
 "path" points to PHP source files. "log" points to error log location and "accesslog" points to access log location.
+
+In the event that the 'sandbox' token is omitted from the url (eg. www.bovik.facebook.com), then the sandbox name 'default' is used. If 'default' were substituted for [sandbox] in the configuration above, then loading www.bovik.facebook.com would serve files out of /home/bovik/www-test.
 
 - Machine Sharing
 
