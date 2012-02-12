@@ -91,7 +91,7 @@ patch &lt; ../hphp-libmemcached-1.0.patch
 </pre>
 
 ## Configure libmap
-Since we're using new gcc, we should make HipHop use new libstdc++. Put this to /etc/libmap.conf:
+Since we're using new gcc, we should make HipHop to use new libstdc++. Put this to /etc/libmap.conf:
 <pre>
 [hphp]
 libstdc++.so.6 gcc44/libstdc++.so.6
