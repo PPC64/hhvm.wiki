@@ -1,5 +1,5 @@
-# HipHop-PHP install in FreeBSD 8.2
-You can try to build on any FreeBSD with gcc44 available, I've successfully built ot on 8.1, 8.2 and 9.0, all 64bit.
+# Building and Installing on FreeBSD 8.2
+This walkthrough is tested with 64-bit 8.1, 8.2 and 9.0, but generally any FreeBSD with gcc44 should do.
 
 ## Fix before FreeBSD update
 > mkdir -p /usr/src/lib/libc/gen
@@ -12,14 +12,12 @@ You can try to build on any FreeBSD with gcc44 available, I've successfully buil
 ## Add required packages to build HPHP and HPHPI
 > pkg_add -r cmake flex bison re2c openssl gd libxml2 pcre oniguruma boost-libs libmemcached libmcrypt binutils expat mysql50-client wget tbb icu openldap24-client libexecinfo gcc44 gawk git cclient mc
 
- _* gcc44 seems to be the most optimal option since other versions produce broken or buggy builds._
+ _* gcc44 seems to be the most optimal option since other versions may produce broken or buggy builds._
 
 ## Fix for CClient 2007
 <pre>
 cd /usr/local/lib
-ln -s libc-client4.a libc-client.a
 ln -s libc-client4.so libc-client.so
-ln -s libc-client4.so.9 libc-client.so.9
 </pre>
 
 ## Create a directory for build
@@ -43,10 +41,6 @@ export CC=/usr/local/bin/gcc44
 export CXX=/usr/local/bin/g++44
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
-</pre>
-With FreeBSD 9.0, you're also have to explicitly link to iconv library:
-<pre>
-export LDFLAGS="-liconv"
 </pre>
 
 ## Build patched libevent
@@ -78,11 +72,11 @@ rm -rf curl-7.20.0
 
 ## Apply unofficial patches (until official fixes)
 <pre>
-fetch http://cpp.in/dev/hphp-freebsd-20120211.patch
+fetch http://cpp.in/dev/hphp-freebsd-20120212.patch
 cd hiphop-php
-patch &lt; ../hphp-freebsd-20120211.patch
+patch &lt; ../hphp-freebsd-20120212.patch
 </pre>
-For FreeBSD 9.0 you need to download and apply additional libmemcached patch:
+For FreeBSD 9.0 you're also need to apply libmemcached-1.0 support patch:
 <pre>
 cd ..
 fetch http://cpp.in/dev/hphp-libmemcached-1.0.patch
@@ -91,7 +85,7 @@ patch &lt; ../hphp-libmemcached-1.0.patch
 </pre>
 
 ## Configure libmap
-Since we're using new gcc, we should make HipHop to use new libstdc++. Put this to /etc/libmap.conf:
+Since we're using non-base gcc, we should make HipHop to use specific libstdc++. Put this to /etc/libmap.conf:
 <pre>
 [hphp]
 libstdc++.so.6 gcc44/libstdc++.so.6
