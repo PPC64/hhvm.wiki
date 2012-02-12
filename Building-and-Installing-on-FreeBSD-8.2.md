@@ -6,6 +6,7 @@ You can try to build on any FreeBSD with gcc44 available, I've successfully buil
 
 ## Update FreeBSD
 > freebsd-update fetch
+
 > freebsd-update install
 
 ## Add required packages to build HPHP and HPHPI
