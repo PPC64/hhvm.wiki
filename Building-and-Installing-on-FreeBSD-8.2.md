@@ -15,10 +15,12 @@ You can try to build on any FreeBSD with gcc44 available, I've successfully buil
  _* gcc44 seems to be the most optimal option since other versions produce broken or buggy builds._
 
 ## Fix for CClient 2007
-> cd /usr/local/lib
-> ln -s libc-client4.a libc-client.a
-> ln -s libc-client4.so libc-client.so
-> ln -s libc-client4.so.9 libc-client.so.9
+<pre>
+cd /usr/local/lib
+ln -s libc-client4.a libc-client.a
+ln -s libc-client4.so libc-client.so
+ln -s libc-client4.so.9 libc-client.so.9
+</pre>
 
 ## Create a directory for build
 <pre>
