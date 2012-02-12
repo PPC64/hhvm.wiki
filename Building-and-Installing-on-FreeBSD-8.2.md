@@ -34,7 +34,6 @@ git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
 git submodule init
 git submodule update
-cd ..
 </pre>
 
 ## Configure environment
@@ -48,6 +47,7 @@ export HPHP_LIB=`pwd`/bin
 
 ## Build patched libevent
 <pre>
+cd ..
 fetch https://github.com/downloads/libevent/libevent/libevent-1.4.13-stable.tar.gz
 tar -zxf libevent-1.4.13-stable.tar.gz
 cd libevent-1.4.13-stable
