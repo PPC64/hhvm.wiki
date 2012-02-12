@@ -44,6 +44,10 @@ export CXX=/usr/local/bin/g++44
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
 </pre>
+With FreeBSD 9.0, you're also have to explicitly link to iconv library:
+<pre>
+export LDFLAGS="-liconv"
+</pre>
 
 ## Build patched libevent
 <pre>
