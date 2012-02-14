@@ -102,3 +102,6 @@ libstdc++.so.6 gcc44/libstdc++.so.6
 cmake .
 make
 </pre>
+
+## Misc
+In case you're expiriencing occasional segfaults with 8.1R, you should apply the patch from this PR: http://www.freebsd.org/cgi/query-pr.cgi?pr=154073
