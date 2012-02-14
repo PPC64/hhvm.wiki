@@ -72,9 +72,9 @@ rm -rf curl-7.20.0
 
 ## Apply unofficial patches (until official fixes)
 <pre>
-fetch http://cpp.in/dev/hphp-freebsd-20120212.patch
+fetch http://cpp.in/dev/hphp-freebsd-20120214.patch
 cd hiphop-php
-patch &lt; ../hphp-freebsd-20120212.patch
+patch &lt; ../hphp-freebsd-20120214.patch
 </pre>
 For FreeBSD 9.0 you're also need to apply libmemcached-1.0 support patch:
 <pre>
@@ -85,7 +85,7 @@ patch &lt; ../hphp-libmemcached-1.0.patch
 </pre>
 
 ## Configure libmap
-Since we're using non-base gcc, we should make HipHop to use specific libstdc++. Put this to /etc/libmap.conf:
+Since HipHop is compiled with non-base gcc, you should make HipHop to use specific libstdc++. Put this to /etc/libmap.conf:
 <pre>
 [hphp]
 libstdc++.so.6 gcc44/libstdc++.so.6
@@ -104,4 +104,4 @@ make
 </pre>
 
 ## Misc
-In case you're expiriencing occasional segfaults with 8.1R, you should apply the patch from this PR: http://www.freebsd.org/cgi/query-pr.cgi?pr=154073
+In case you're expiriencing occasional segfaults with 8.1, you should apply the patch from this PR: http://www.freebsd.org/cgi/query-pr.cgi?pr=154073
