@@ -42,7 +42,7 @@ export CC=/usr/local/bin/gcc44
 export CXX=/usr/local/bin/g++44
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
-export CMAKE_PREFIX_PATH=`/bin/pwd`/../libs
+export CMAKE_PREFIX_PATH=`pwd`/../libs
 </pre>
 
 ## Build patched libevent
