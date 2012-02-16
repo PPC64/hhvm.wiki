@@ -24,6 +24,7 @@ ln -s libc-client4.so libc-client.so
 <pre>
 mkdir ~/hhbuild
 cd ~/hhbuild
+mkdir libs
 </pre>
 
 ## Get the latest HipHop code
@@ -41,6 +42,7 @@ export CC=/usr/local/bin/gcc44
 export CXX=/usr/local/bin/g++44
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
+export CMAKE_PREFIX_PATH=`/bin/pwd`/../libs
 </pre>
 
 ## Build patched libevent
@@ -50,7 +52,7 @@ fetch https://github.com/downloads/libevent/libevent/libevent-1.4.13-stable.tar.
 tar -zxf libevent-1.4.13-stable.tar.gz
 cd libevent-1.4.13-stable
 patch -p1 &lt; ../hiphop-php/src/third_party/libevent-1.4.13.fb-changes.diff
-./configure
+./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
 cd ..
@@ -63,7 +65,7 @@ fetch http://curl.haxx.se/download/curl-7.20.0.tar.gz
 tar -zxf curl-7.20.0.tar.gz
 cd curl-7.20.0
 patch -p1 &lt; ../hiphop-php/src/third_party/libcurl.fb-changes.diff
-./configure
+./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
 cd ..
