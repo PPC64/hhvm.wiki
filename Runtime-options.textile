@@ -574,7 +574,7 @@ The capture group in the regex defines the 'user' and the 'sandbox' to use. The 
 Sandboxes are defined by a configuration file per user. In the example above, the configuration file would be located at /home/bovik/.hphp. This configuration file as the following format:
 
 <pre>
-<code>[sandbox].path = path # eg. /home/bovik/www-test
+<code>[sandbox].path = path # relative to user's homedir, eg. www-test
 [sandbox].log = path
 [sandbox].accesslog = path
 </pre>
@@ -582,7 +582,7 @@ Sandboxes are defined by a configuration file per user. In the example above, th
 
 "path" points to PHP source files. "log" points to error log location and "accesslog" points to access log location.
 
-In the event that the 'sandbox' token is omitted from the url (eg. www.bovik.facebook.com), then the sandbox name 'default' is used. If 'default' were substituted for [sandbox] in the configuration above, then loading www.bovik.facebook.com would serve files out of /home/bovik/www-test.
+In the event that the 'sandbox' token is omitted from the url (eg. www.bovik.facebook.com), then the sandbox name 'default' is used. If 'default' were substituted for [sandbox] in the configuration above, then loading www.bovik.facebook.com would serve files out of /home/bovik/www-test. Depending on your configuration, you can also get files served from the directory where hphp is run.
 
 - Machine Sharing
 
