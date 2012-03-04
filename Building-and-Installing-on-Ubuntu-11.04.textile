@@ -43,22 +43,6 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 @make install@
 @cd ..@
 
-If you get an error (../lib/.libs/libcurl.so: undefined reference to `SSLv2_client_method')
-Go to /lib/ssluse.c
-around line 1457, you will see a line that looks like this(github line 1461):
-<pre><code>case CURL_SSLVERSION_SSLv2:
-....
-break;</code></pre>Change your case/break statement to only contain what is in the following snippet
-<pre><code>#ifdef USE_TLS_SRP
-if (data->set.ssl.authtype == CURL_TLSAUTH_SRP)
-return CURLE_SSL_CONNECT_ERROR;
-#endif
-#ifdef OPENSSL_NO_SSL2
-failf(data, "openSSL was compiled without SSLv2 support");
-return CURLE_SSL_CONNECT_ERROR;
-#endif
-req_method = SSLv2_client_method();
-use_sni(FALSE);</code></pre>"source":http://anebg.net/2012/01/25/lib-libslibcurl-so-undefined-reference-to-sslv2_client_method/
 
 h4. libmemcached
 
@@ -69,9 +53,6 @@ h4. libmemcached
 @make@
 @make install@
 @cd ..@
-
-If you get the error (libmemcached/protocol/ascii_handler.c loop optimizations can only be used if the libcloog-ppl0 package is installed)
-@sudo apt-get install libcloog-ppl0@
 
 h3. Building HipHop
 
