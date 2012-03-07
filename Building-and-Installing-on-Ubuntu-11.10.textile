@@ -91,6 +91,6 @@ If your failure was on the @make@ command, try to correct the error and run @mak
 
 h3. VM-Branche compile error
 
-if you try to compile (make) the vm-branche, you became an error betwen 85-90%.
+if you try to compile (make) the vm-branche, you became an error between 85-90%.
 on the follow issue you find a quick solution
 "https://github.com/facebook/hiphop-php/issues/447":https://github.com/facebook/hiphop-php/issues/447
