@@ -9,6 +9,9 @@ These packages and their repository are sponsored by "examiner.com":http://exami
 Run:
 @yum install hiphop-php -y@
 
+***
+*Alternate method to build your own RPMs - may be outdated, proceed with care!*
+
 h2. To build your own hiphop-php rpm packages
 
 HipHop has been developed on CentOS and Fedora, but only based on source code and some patches. You may found this way is hard.
