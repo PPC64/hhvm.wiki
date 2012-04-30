@@ -105,5 +105,7 @@ cmake .
 make
 </pre>
 
+hphp binary can be found in src/hphp folder and is called hphp
+
 ## Misc
 In case you're expiriencing occasional segfaults with 8.1, you should apply the patch from this PR: http://www.freebsd.org/cgi/query-pr.cgi?pr=154073
