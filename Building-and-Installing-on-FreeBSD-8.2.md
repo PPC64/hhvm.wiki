@@ -38,11 +38,11 @@ git submodule update
 ## Configure environment
 You'll have to do this every time you're going to use HipHop.
 <pre>
-export CC=/usr/local/bin/gcc44
-export CXX=/usr/local/bin/g++44
-export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
-export CMAKE_PREFIX_PATH=`pwd`/../libs
+setenv CC /usr/local/bin/gcc44
+setenv CXX /usr/local/bin/g++44
+setenv HPHP_HOME `pwd`
+setenv HPHP_LIB `pwd`/bin
+setenv CMAKE_PREFIX_PATH `pwd`/../libs
 </pre>
 
 ## Build patched libevent
