@@ -18,11 +18,11 @@ First, create a file called test.php. Populate it with some text, like, "echo He
 
 *Mode 1:* Compiling HipHop and running it directly.
 
-bc. hphp/hphp test.php
+bc. $HPHP_HOME/src/hphp/hphp test.php
 
 *Mode 2:* Compiling HipHop in a temporary directory and running the compiled program from the command line.
 
-bc. hphp/hphp test.php --keep-tempdir=1 --log=3
+bc. $HPHP_HOME/src/hphp/hphp test.php --keep-tempdir=1 --log=3
 /tmp/hphp_p6vSsP/program    (use your own temporary directory name from output)
 
 @--keep-tempdir=1@ can also be specified with @-k 1@. Note it's single dash and there is a space, not "=" between "k" and "1". This is something to watch out when working with boost command line options.
@@ -31,7 +31,7 @@ bc. hphp/hphp test.php --keep-tempdir=1 --log=3
 
 *Mode 3:* Compiling HipHop in a temporary directory and running the compiled program as a web server.
 
-bc. hphp/hphp test.php --keep-tempdir=1 --log=3
+bc. $HPHP_HOME/src/hphp/hphp test.php --keep-tempdir=1 --log=3
 sudo /tmp/hphp_p6vSsP/program -m server
 
 Then, from another window, run:  
@@ -40,7 +40,7 @@ bc. curl localhost/test.php
 
 If you don't want to use sudo, you can run HipHop on port 8080.
 
-bc. hphp/hphp test.php --keep-tempdir=1 --log=3
+bc. $HPHP_HOME/src/hphp/hphp test.php --keep-tempdir=1 --log=3
 /tmp/hphp_p6vSsP/program -m server -p 8080
 curl http://localhost:8080/test.php
 
@@ -54,11 +54,11 @@ bc. sudo /tmp/hphp_p6vSsP/program -m daemon
 
 *Mode 4:* Interpreting HipHop directly.
 
-bc. hphpi/hphpi -f test.php  (note the "-f" flag)
+bc. $HPHP_HOME/src/hphp/hphp -f test.php  (note the "-f" flag)
 
 *Mode 5:* Starting a Web server or daemon and interpreting HipHop on the fly.
 
-bc. sudo hphpi/hphpi -m server (or daemon)
+bc. sudo $HPHP_HOME/src/hphpi/hphpi -m server (or daemon)
 curl localhost/test.php
 curl localhost:8088
 
@@ -66,7 +66,7 @@ h2. Compiling a Large Codebase
 
 First, familiarize yourself with the various of switches of the compiler:
 
-bc. hphp/hphp --help
+bc. $HPHP_HOME/src/hphp/hphp --help
 
 There are 3 ways to specify some flags. (1) by a configuration file in HDF format. Please read doc/hdf for more details with the format. Then use @--config@ to specify the config file. (2) For almost every option in HDF file, you can list it directly in its dot notation format. For example, @-v "node.subnode=value"@. (3) We created some shortcuts for most frequently used ones. They will look like @--force@.
 
