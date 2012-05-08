@@ -36,7 +36,7 @@ h3. Required Packages
 h3. Custom Packages
 
 The following packages have had slight modifications added to them, patches are provided and should be made against the current source copies.
-* "libcurl":http://curl.haxx.se/download.html __src/third_party/libcurl.fb-changes.diff__
+* "libcurl 7.20":http://curl.haxx.se/download.html __src/third_party/libcurl.fb-changes.diff__
 * "libevent 1.4":http://www.monkey.org/~provos/libevent/ __src/third_party/libevent.fb-changes.diff__
 
 To apply the patches, supposed your build environement is:
