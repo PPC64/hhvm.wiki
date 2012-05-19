@@ -35,11 +35,20 @@ git submodule init
 git submodule update
 </pre>
 
-## Configure environment
+## Configure environment for GCC 4.4
 You'll have to do this every time you're going to use HipHop.
 <pre>
 setenv CC /usr/local/bin/gcc44
 setenv CXX /usr/local/bin/g++44
+setenv HPHP_HOME `pwd`
+setenv HPHP_LIB `pwd`/bin
+setenv CMAKE_PREFIX_PATH `pwd`/../libs
+</pre>
+
+## OR Configure environment for CLang 3.0 ( cd /usr/ports/lang/clang; make install clean )
+<pre>
+setenv CC /usr/bin/clang
+setenv CXX /usr/bin/clang++
 setenv HPHP_HOME `pwd`
 setenv HPHP_LIB `pwd`/bin
 setenv CMAKE_PREFIX_PATH `pwd`/../libs
