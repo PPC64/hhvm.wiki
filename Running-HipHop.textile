@@ -166,7 +166,7 @@ h2. Example: Compiling WordPress
 
 1. Get a copy of WordPress. Please note, we identified 2 or 3 problems with WordPress that need to be fixed before HipHop can compile it.  These have been fixed in trunk of the Wordpress SVN but not backported.
 
-bc. wget http://wordpress.org/latest.tar.gz
+bc. wget http://wordpress.org/wordpress-2.9.1.tar.gz
 tar zxvf wordpress-2.9.1.tar.gz
 cd wordpress
 [patch to fix some PHP coding problems that will cause compilation errors]
