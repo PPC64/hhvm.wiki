@@ -14,6 +14,16 @@ This walkthrough was tested with 64-bit 8.1, 8.2 and 9.0, but generally any Free
 
  _* gcc44 seems to be the most optimal option since other versions may produce broken or buggy builds._
 
+## Add  Jemalloc Support
+<pre>
+cd /usr/src/contrib/
+git clone git://canonware.com/jemalloc.git
+autoconf
+./configure --prefix=/usr/local
+gmake
+gmake install
+</pre>
+
 ## Fix for CClient 2007
 <pre>
 cd /usr/local/lib
