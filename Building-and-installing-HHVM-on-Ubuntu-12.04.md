@@ -53,7 +53,7 @@ patch -p1 < libcurl.fb-changes.diff
 
 Note: you'll likely need to add the following change:
 
-As per:  "https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852":https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852
+As per: https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852
 * Edit lib/ssluse.c
 
 ```sh
