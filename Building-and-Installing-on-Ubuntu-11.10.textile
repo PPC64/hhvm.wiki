@@ -49,8 +49,6 @@ patch -p1 < libcurl.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 ```
 
-Note: the following two changes may no longer be needed.
-
 As per:  "https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852":https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852
 * Edit lib/ssluse.c
 
