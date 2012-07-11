@@ -54,7 +54,7 @@ bc. sudo /tmp/hphp_p6vSsP/program -m daemon
 
 *Mode 4:* Interpreting HipHop directly.
 
-bc. $HPHP_HOME/src/hphp/hphp -f test.php  (note the "-f" flag)
+bc. $HPHP_HOME/src/hphpi/hphpi -f test.php  (note the "-f" flag)
 
 *Mode 5:* Starting a Web server or daemon and interpreting HipHop on the fly.
 
