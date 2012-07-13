@@ -9,9 +9,9 @@ Using sudo or as root user:
 ```sh
 sudo apt-get install git-core
 git clone git://github.com/ambelovsky/easy-ubuntu.git
-cd easy-ubuntu
-chmod 777 ./install-hiphop-php.sh
-./install-hiphop-php.sh
+cd easy-ubuntu/hiphop-php
+sudo chmod 777 ./install.sh
+sudo ./install.sh
 ```
 
 ## Standard Installation
