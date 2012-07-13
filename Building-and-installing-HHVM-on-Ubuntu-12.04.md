@@ -1,5 +1,23 @@
 _(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for Ubuntu 12.04 64bit. HHVM is currently found only in the VM branch)_
 
+## Easy installation
+
+There is an easy installation script that will install all dependencies, patch files where appropriate, and install hiphop-php (hphp) as well as the hiphop-vm (hhvm).  The easy installation does not include the optional JEMalloc 3.0 support however.  This script is included as a part of the [easy-ubuntu project](https://github.com/ambelovsky/easy-ubuntu).  To install using [easy-ubuntu](https://github.com/ambelovsky/easy-ubuntu), do the following:
+
+Using sudo or as root user:
+
+```sh
+sudo apt-get install git-core
+git clone git://github.com/ambelovsky/easy-ubuntu.git
+cd easy-ubuntu
+chmod 777 ./install-hiphop-php.sh
+./install-hiphop-php.sh
+```
+
+## Standard Installation
+
+By building manually, you can optionally include JEMalloc 3.0 support.
+
 ### Packages installation
 
 Using sudo or as root user:
@@ -78,8 +96,7 @@ cd ..
 
 ```sh
 wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
-bunzip2 jemalloc-3.0.0.tar.bz2
-tar xvf jemalloc-3.0.0.tar
+tar xjvf jemalloc-3.0.0.tar.bz2
 cd jemalloc-3.0.0
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
