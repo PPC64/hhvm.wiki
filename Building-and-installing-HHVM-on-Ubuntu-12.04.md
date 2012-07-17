@@ -45,7 +45,7 @@ cd ..
 #### libevent
 
 ```sh
-git clone https://github.com/libevent/libevent.git
+git clone git://github.com/libevent/libevent.git
 cd libevent
 git checkout release-1.4.14b-stable
 cat ../hiphop-php/src/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
@@ -61,7 +61,7 @@ cd ..
 Make sure that your system time is correct, otherwise ./configure will fail.
 
 ```sh
-git clone https://github.com/bagder/curl.git
+git clone git://github.com/bagder/curl.git
 cd curl
 cat ../hiphop-php/src/third_party/libcurl.fb-changes.diff | patch -p1
 ./buildconf
