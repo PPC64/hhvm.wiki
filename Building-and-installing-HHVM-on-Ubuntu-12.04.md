@@ -33,7 +33,7 @@ mkdir dev
 cd dev
 git clone -b vm git://github.com/facebook/hiphop-php.git
 cd hiphop-php
-export CMAKE_PREFIX_PATH=`/bin/pwd`/../
+export CMAKE_PREFIX_PATH=`/bin/pwd`/../usr
 export HPHP_HOME=`/bin/pwd`
 export HPHP_LIB=`/bin/pwd`/bin
 export USE_HHVM=1
@@ -45,11 +45,11 @@ cd ..
 #### libevent
 
 ```sh
-wget http://www.monkey.org/~provos/libevent-1.4.14b-stable.tar.gz
-tar -xzvf libevent-1.4.14b-stable.tar.gz
-cd libevent-1.4.14b-stable
-cp ../hiphop-php/src/third_party/libevent-1.4.14.fb-changes.diff .
-patch -p1 < libevent-1.4.14.fb-changes.diff
+git clone https://github.com/libevent/libevent.git
+cd libevent
+git checkout release-1.4.14b-stable
+cat ../hiphop-php/src/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
+./autogen.sh
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
@@ -61,11 +61,10 @@ cd ..
 Make sure that your system time is correct, otherwise ./configure will fail.
 
 ```sh
-wget http://curl.haxx.se/download/curl-7.21.2.tar.gz
-tar -xvzf curl-7.21.2.tar.gz
-cd curl-7.21.2
-cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .
-patch -p1 < libcurl.fb-changes.diff
+git clone https://github.com/bagder/curl.git
+cd curl
+cat ../hiphop-php/src/third_party/libcurl.fb-changes.diff | patch -p1
+./buildconf
 ./configure --prefix=$CMAKE_PREFIX_PATH
 ```
 
