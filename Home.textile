@@ -14,15 +14,28 @@ One of the explicit design goals leading into HipHop was the ability to continue
 
 HipHop is not the right solution for everyone deploying PHP.  We think it will be useful to companies running very large PHP infrastructures who do not wish to rewrite complex logic within C or C++.
 
-h2. Using HipHop
+h2. Building HPHPc/HPHPi
 
-_checkout and build instructions_
+HPHPc is the oldest form of HipHop requiring scripts to be statically compiled to binary code.  While this is the fastest form of HipHop, it is also the least flexible in terms of development.  HPHPi offers the convenience of dynamically compiled scripts (ideal for development), but without some of the speed advantages of HPHPc.  Refer to the following guides to build HPHPc/HPHPi from either the master or vm branch.
 
-@git clone git://github.com/facebook/hiphop-php.git@
+* [[Building and installing]]
+* [[Building and installing on Ubuntu 9.10]]
+* [[Building and installing on Ubuntu 10.10]]
+* [[Building and installing on Ubuntu 11.04]]
+* [[Building and installing on Ubuntu 11.10]]
+* [[Building and Installing on FreeBSD 8.2]]
 
-HipHop currently supports most features of PHP version 5.3. The software is open source and we hope that it's useful to many companies around the world.
+See [[Running HipHop]] to learn more about compiling your source code.
 
-You can learn more on [[Building and installing]], [[Building and installing on Ubuntu 9.10]] or [[Building and installing on Ubuntu 10.10]] or [[Building and installing on Ubuntu 11.04]] or [[Building and installing on Ubuntu 11.10]] or [[Building and Installing on FreeBSD 8.2]] or [[Building and installing HHVM on Ubuntu 12.04]]. See [[Running HipHop]] to learn more about compiling your source code.
+h2. Building HHVM
+
+Current development of the hiphop project is happening on the vm branch.  Once we've fixed some issues with building this version of HipHop, we'll be merging back to trunk.  In the mean time, please refer to the following guides for how to get HipHop up and running on your distro:
+
+* [[Building and installing HHVM on Ubuntu 12.04]]
+* CentOS - Coming Very Soon
+* Mac OSX - Coming Soon
+* FreeBSD - Coming Soon
+* Other distros: TBD
 
 h2. Discussion and support
 
