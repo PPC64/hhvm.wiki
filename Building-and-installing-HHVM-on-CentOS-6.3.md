@@ -53,17 +53,9 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 ```sh
 git clone git://github.com/bagder/curl.git
 cd curl
-cat ../hiphop-php/src/third_party/libcurl.fb-changes.diff | patch -p1
+cat ../hiphop-php/src/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ./buildconf
 ./configure --prefix=$CMAKE_PREFIX_PATH
-```
-
-Note: You may need to add the following change:
-
-As per: https://github.com/bagder/curl/commit/26b487a5d6ed9da5bc8e4a134a88d3125884b852
-* Edit lib/ssluse.c
-
-```sh
 make
 make install
 cd ..
