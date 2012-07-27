@@ -3,14 +3,24 @@ _(This page is a work in progress. Instructions are for building the HipHop VM, 
 ### Packages installation
 
 ```sh
-sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-c++ boost-devel mysql-devel pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel
+sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel
+```
+
+#### libmcrypt
+
+Although CentOS doesn't provide libmcrypt, we can borrow from another repo and get the files we need.
+
+```sh
+mkdir dev
+cd dev
+wget 'ftp://rpmfind.net/linux/epel/beta/6/x86_64/libmcrypt-devel-2.5.8-9.el6.x86_64.rpm'
+wget 'ftp://rpmfind.net/linux/epel/beta/6/x86_64/libmcrypt-2.5.8-9.el6.x86_64.rpm'
+sudo rpm -i libmcrypt-*.rpm
 ```
 
 ### Getting HipHop source-code
 
 ```sh
-mkdir dev
-cd dev
 git clone -b vm git://github.com/facebook/hiphop-php.git
 cd hiphop-php
 export CMAKE_PREFIX_PATH=`/bin/pwd`/../usr
@@ -116,7 +126,7 @@ cd libdwarf/libdwarf
 ./configure
 make
 sudo cp libdwarf.a /usr/lib64/
-sudo cp libdwarh.h /usr/include/
+sudo cp libdwarf.h /usr/include/
 sudo cp dwarf.h /usr/include/
 cd ..
 ```
