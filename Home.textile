@@ -32,7 +32,7 @@ h2. Building HHVM
 Current development of the hiphop project is happening on the vm branch.  Once we've fixed some issues with building this version of HipHop, we'll be merging back to trunk.  In the mean time, please refer to the following guides for how to get HipHop up and running on your distro:
 
 * [[Building and installing HHVM on Ubuntu 12.04]]
-* CentOS - Coming Very Soon
+* [[Building and installing HHVM on CentOS 6.3]]
 * Mac OSX - Coming Soon
 * FreeBSD - Coming Soon
 * Other distros: TBD
