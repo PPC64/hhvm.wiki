@@ -120,7 +120,7 @@ make
 sudo cp libdwarf.a /usr/lib64/
 sudo cp libdwarf.h /usr/include/
 sudo cp dwarf.h /usr/include/
-cd ..
+cd ../..
 ```
 
 ### Building HipHop
