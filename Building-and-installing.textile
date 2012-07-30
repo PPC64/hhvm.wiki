@@ -85,6 +85,10 @@ To build HipHop use the following
 @cd hiphop-php@
 @git submodule init@
 @git submodule update@
+
+(Optional) If you wish to build the older (pre-HHVM) version of HipHop, jump back to that point in the sourcecode with:
+@git checkout pre-hhvm@
+
 @export HPHP_HOME=`pwd`@
 @export HPHP_LIB=`pwd`/bin@
 @cmake .@
