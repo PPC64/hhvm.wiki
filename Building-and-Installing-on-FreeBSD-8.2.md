@@ -45,6 +45,10 @@ git submodule init
 git submodule update
 </pre>
 
+## (Optional) To build the older non-HHVM version
+We're still working on getting HHVM building smoothly on all platforms, if you run into trouble you can't resolve, try reverting to an older version of the codebase using:
+@git checkout pre-hhvm@
+
 ## Configure environment for GCC 4.4
 You'll have to do this every time you're going to use HipHop.
 <pre>
