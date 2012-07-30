@@ -91,8 +91,10 @@ If any errors occur, it may be required to remove the CMakeCache.txt directory i
 
 If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
 
-h3. VM-Branche compile error
+h3. (Optional) To build the older non-HHVM version
 
-if you try to compile (make) the vm-branche, you became an error between 85-90%.
-on the follow issue you find a quick solution
-"https://github.com/facebook/hiphop-php/issues/447":https://github.com/facebook/hiphop-php/issues/447
+We're still working on getting HHVM building smoothly on all platforms, if you run into trouble you can't resolve, try reverting to an older version of the codebase using:
+
+```sh
+git checkout pre-hhvm
+```
