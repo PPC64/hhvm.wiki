@@ -78,3 +78,10 @@ h3. Building HipHop
 @make@
 
 hphp binary can be found in src/hphp folder and is called hphp
+
+
+h3. (Optional) To build the older non-HHVM version
+
+We're still working on getting HHVM building smoothly on all platforms, if you run into trouble you can't resolve, try reverting to an older version of the codebase using:
+
+@git checkout pre-hhvm@
