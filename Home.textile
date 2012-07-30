@@ -1,6 +1,6 @@
 [[Inicio (en español)|Inicio]]
 
-__The most up-to-date instructions on compiling and building the HipHop Virtual Machine (HHVM) from the VM branch can be found here:__ ["Building-and-installing-HHVM-on-Ubuntu-12.04":https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-Ubuntu-12.04]. 
+__The most up-to-date instructions on compiling and building the HipHop Virtual Machine (HHVM) can be found here:__ ["Building-and-installing-HHVM-on-Ubuntu-12.04":https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-Ubuntu-12.04]. 
 
 "HipHop for PHP":http://github.com/facebook/hiphop-php/ transforms PHP source code into highly optimized C++.  It was developed by Facebook and was released as open source in early 2010.
 
