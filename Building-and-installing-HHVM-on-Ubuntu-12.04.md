@@ -31,7 +31,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-
 ```sh
 mkdir dev
 cd dev
-git clone -b vm git://github.com/facebook/hiphop-php.git
+git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
 export CMAKE_PREFIX_PATH=`/bin/pwd`/../usr
 export HPHP_HOME=`/bin/pwd`
