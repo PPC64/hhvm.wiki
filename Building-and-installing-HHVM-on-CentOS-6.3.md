@@ -131,12 +131,14 @@ git submodule init
 git submodule update
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
-cmake .
+mkdir build
+cd build
+cmake ../
 make
 ```
 
-hphp binary can be found in src/hphp folder and is called hphp
-hhvm binary can be found in src/hhvm folder and is called hhvm
+hphp binary can be found in $HPHP_HOME/build/src/hphp folder and is called hphp
+hhvm binary can be found in $HPHP_HOME/build/src/hhvm folder and is called hhvm
 
 If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
 
