@@ -1,29 +1,11 @@
 _(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for Ubuntu 12.04 64bit. HHVM is currently found only in the VM branch)_
 
-## Easy installation
-
-There is an easy installation script that will install all dependencies, patch files where appropriate, and install hiphop-php (hphp) as well as the hiphop-vm (hhvm).  The easy installation does not include the optional JEMalloc 3.0 support however.  This script is included as a part of the [easy-ubuntu project](https://github.com/ambelovsky/easy-ubuntu).  To install using [easy-ubuntu](https://github.com/ambelovsky/easy-ubuntu), do the following:
-
-Using sudo or as root user:
-
-```sh
-sudo apt-get install git-core
-git clone git://github.com/ambelovsky/easy-ubuntu.git
-cd easy-ubuntu/hiphop-php
-sudo chmod 777 ./install.sh
-sudo ./install.sh
-```
-
-## Standard Installation
-
-By building manually, you can optionally include JEMalloc 3.0 support.
-
 ### Packages installation
 
 Using sudo or as root user:
 
 ```sh
-sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev libcloog-ppl0 libelf-dev libdwarf-dev
+sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev libcloog-ppl0 libelf-dev libdwarf-dev libunwind7-dev
 ```
 
 ### Getting HipHop source-code
