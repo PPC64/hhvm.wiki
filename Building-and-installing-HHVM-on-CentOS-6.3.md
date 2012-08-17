@@ -131,9 +131,7 @@ git submodule init
 git submodule update
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
-mkdir build
-cd build
-cmake ../
+cmake .
 make
 ```
 
