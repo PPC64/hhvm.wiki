@@ -61,12 +61,12 @@ make install
 cd ..
 ```
 
-#### libmemcached
+#### libunwind
 
 ```sh
-wget http://launchpad.net/libmemcached/1.0/0.49/+download/libmemcached-0.49.tar.gz
-tar -xzvf libmemcached-0.49.tar.gz
-cd libmemcached-0.49
+wget 'http://download.savannah.gnu.org/releases/libunwind/libunwind-1.0.tar.gz'
+tar -zxf libunwind-1.0.tar.gz
+cd libunwind-1.0
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
@@ -117,9 +117,9 @@ git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf
 cd libdwarf/libdwarf
 ./configure
 make
-sudo cp libdwarf.a /usr/lib64/
-sudo cp libdwarf.h /usr/include/
-sudo cp dwarf.h /usr/include/
+cp libdwarf.a $CMAKE_PREFIX_PATH/lib64/
+cp libdwarf.h $CMAKE_PREFIX_PATH/include/
+cp dwarf.h $CMAKE_PREFIX_PATH/include/
 cd ../..
 ```
 
