@@ -4,7 +4,7 @@ __The most up-to-date instructions on compiling and building the HipHop Virtual 
 
 "HipHop for PHP":http://github.com/facebook/hiphop-php/ is a set of PHP execution engines. HipHop was developed by Facebook and was released as open source in early 2010. To date, Facebook has achieved more than a 6x reduction in CPU utilization for the site using HipHop as compared with Apache and Zend PHP.
 
-The HipHop static compiler (HPHPc) works by transforming PHP source code into C++ and then compiling together with a webserver and runtime using g++ to build binary files. HPHPc executes your PHP source code in a semantically equivalent manner but sacrifices some rarely used features - such as eval() - in exchange for improved performance.
+The HipHop static compiler (HPHPc) works by transforming PHP source code into C++ and then compiling it together with the HipHop webserver and runtime using g++ to build binary files. HPHPc executes your PHP source code in a semantically equivalent manner but sacrifices some rarely used features - such as eval() - in exchange for improved performance.
 
 The HipHop virtual machine (HHVM) is a newer PHP execution engine that seeks to deliver equal or better performance than HPHPc while still supporting rapid sandbox development and full language support (including eval()).
 
