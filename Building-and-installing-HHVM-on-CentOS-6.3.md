@@ -74,6 +74,16 @@ make install
 cd ..
 ```
 
+#### libmemcached
+```sh
+wget http://launchpad.net/libmemcached/1.0/0.49/+download/libmemcached-0.49.tar.gz
+tar -xzvf libmemcached-0.49.tar.gz
+cd libmemcached-0.49
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+make install
+cd ..
+```
 #### (optional) JEMalloc 3.0
 
 ```sh
