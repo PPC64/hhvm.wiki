@@ -73,6 +73,19 @@ make install
 cd ..
 ```
 
+h4. libunwind
+
+```sh
+wget 'http://download.savannah.gnu.org/releases/libunwind/libunwind-1.0.1.tar.gz'
+tar -zxf libunwind-1.0.1.tar.gz
+cd libunwind-1.0.1
+autoreconf -i -f
+./configure --prefix=$CMAKE_PREFIX_PATH
+make CFLAGS=-U_FORTIFY_SOURCE
+make install
+cd ..
+```
+
 h3. Building HipHop
 
 ```sh
