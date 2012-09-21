@@ -14,6 +14,14 @@ One of the explicit design goals leading into HipHop was the ability to continue
 
 HipHop is not the right solution for everyone deploying PHP.  We think it will be useful to companies running very large PHP infrastructures who do not wish to rewrite complex logic within C or C++.
 
+h2. Installing pre-built packages (HPHPc and HHVM delivered together
+
+Prebuilt packages for some distributions are available as shown below:
+
+* [[Prebuilt packages on Ubuntu 12.04]]
+* CentOS 6.3: TBD
+* FreeBSD 9: TBD
+
 h2. Building the HipHop static compiler (HPHPc)
 
 The HipHop static compiler (HPHPc) works by statically compiling scripts to binary code.  While HPHPc is currently the faster HipHop engine, it is less flexible in terms of development.
@@ -33,8 +41,8 @@ Here are some guides for how to get HipHop VM up and running on your distro:
 
 * [[Building and installing HHVM on Ubuntu 12.04]]
 * [[Building and installing HHVM on CentOS 6.3]]
-* Mac OSX - Coming Soon
-* FreeBSD - Coming Soon
+* FreeBSD - TBD
+* Mac OSX - TBD
 * Other distros: TBD
 
 h2. Discussion and support
