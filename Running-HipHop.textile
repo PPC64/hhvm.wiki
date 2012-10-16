@@ -1,4 +1,4 @@
-*Note:* These code examples assume the HipHop compiler is fully built.
+*Note:* These code examples assume the HipHop compiler is fully built in non-HHVM mode.  (USE_HHVM was not set when hiphop was built)
 
 h2. Setting Up Your Environment
 
