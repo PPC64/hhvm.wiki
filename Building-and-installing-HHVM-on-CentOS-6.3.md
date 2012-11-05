@@ -154,5 +154,6 @@ If any errors occur, it may be required to remove the CMakeCache.txt directory i
 If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
 
 If you met some issues on build, You could also try to upgrade your Boost to 1.50 version and GCC to 4.6.1 version:
-You could follow this instruction for build BOOST: https://github.com/jackywei/Ubuntu1204-Prepare-for-HHVM/wiki/Build-&-install-Boost-1.50-in-CentOS-(CentOS5.2-&-6.3-are-both-verified)
-You could follow this instruction for build GCC4.6.1: https://github.com/jackywei/Ubuntu1204-Prepare-for-HHVM/wiki/Build-&-Install-GCC4.6.1-in-CentOS(5.2-or-6.3-are-both-verified)
+You could follow this instruction for build BOOST: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-install-Boost-1.50-in-CentOS-(CentOS5.2-&-6.3-are-both-verified)
+
+You could follow this instruction for build GCC4.6.1: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-GCC4.6.1-in-CentOS(5.2-or-6.3-are-both-verified)
