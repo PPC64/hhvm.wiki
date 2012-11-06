@@ -16,7 +16,7 @@ One of the explicit design goals leading into HipHop was the ability to continue
 
 HipHop is not the right solution for everyone deploying PHP.  We think it will be useful to companies running very large PHP infrastructures who do not wish to rewrite complex logic within C or C++.
 
-h2. Installing pre-built packages (HPHPc and HHVM delivered together
+h2. Installing pre-built packages (HPHPc and HHVM delivered together)
 
 Prebuilt packages for some distributions are available as shown below:
 
