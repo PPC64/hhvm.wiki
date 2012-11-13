@@ -73,15 +73,15 @@ setenv CMAKE_PREFIX_PATH `pwd`/../libs
 ## Build patched libevent
 <pre>
 cd ..
-fetch https://github.com/downloads/libevent/libevent/libevent-1.4.13-stable.tar.gz
-tar -zxf libevent-1.4.13-stable.tar.gz
-cd libevent-1.4.13-stable
-patch -p1 &lt; ../hiphop-php/src/third_party/libevent-1.4.13.fb-changes.diff
+fetch https://github.com/downloads/libevent/libevent/libevent-1.4.14-stable.tar.gz
+tar -zxf libevent-1.4.14-stable.tar.gz
+cd libevent-1.4.14-stable
+patch -p1 &lt; ../hiphop-php/src/third_party/libevent-1.4.14.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
 cd ..
-rm -rf libevent-1.4.13-stable
+rm -rf libevent-1.4.14-stable
 </pre>
 
 ## Build patched CURL
