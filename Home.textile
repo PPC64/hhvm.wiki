@@ -1,22 +1,30 @@
 [[Inicio (en español)|Inicio]]
 
-For the latest news about HipHop for PHP, be sure to like our "page":https://www.facebook.com/pages/HipHop-for-PHP/282425744325 on Facebook.
-
-__The most up-to-date instructions on compiling and building the HipHop Virtual Machine (HHVM) can be found here:__ ["Building-and-installing-HHVM-on-Ubuntu-12.04":https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-Ubuntu-12.04]. 
+For the latest news about HipHop for PHP, be sure to like our "page":http://www.facebook.com/pages/HipHop-for-PHP/282425744325 on Facebook and check out our "blog":http://www.hiphop-php.com/wp/.
 
 "HipHop for PHP":http://github.com/facebook/hiphop-php/ is a set of PHP execution engines. HipHop was developed by Facebook and was released as open source in early 2010. To date, Facebook has achieved more than a 6x reduction in CPU utilization for the site using HipHop as compared with Apache and Zend PHP.
-
-The HipHop static compiler (HPHPc) works by transforming PHP source code into C++ and then compiling it together with the HipHop webserver and runtime using g++ to build binary files. HPHPc executes your PHP source code in a semantically equivalent manner but sacrifices some rarely used features - such as eval() - in exchange for improved performance.
-
-The HipHop virtual machine (HHVM) is a newer PHP execution engine that seeks to deliver equal or better performance than HPHPc while still supporting rapid sandbox development and full language support (including eval()).
 
 h2. Why HipHop
 
 One of the explicit design goals leading into HipHop was the ability to continue writing complex logic directly within PHP.  Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++.  Doing so ends up reducing the number of people who are able to work on the company's entire codebase.  By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
 
-HipHop is not the right solution for everyone deploying PHP.  We think it will be useful to companies running very large PHP infrastructures who do not wish to rewrite complex logic within C or C++.
+h2. HPHPc versus HHVM (and HPHPi)
 
-h2. Installing pre-built packages (HPHPc and HHVM delivered together)
+HipHop has evolved over the years.  Initially it took the form of what we call "HPHPc", which translates PHP to C++ code, then passes that to gcc to compile into one monolithic binary representing a site's entire code tree.  This worked well, giving significant performance gains, but it was awkward for deployment, and downright untenable for iterative development.  After all, you use PHP in part to avoid having to recompile after every little change.  Note also, that because of the need to pass through gcc, dynamic features such as eval() were simply dropped from the language.
+
+HPHPi came shortly thereafter as an "interactive" version of HPHP.  This provided much of the automatic recompile on change behavior web developers expect, but it required a fairly ugly hack which resulted in slightly different behavior between development and production machines.
+
+HHVM was created with the intent to replace both HPHPi and HPHPc.  Unlike its predecessors, HHVM does not call out to gcc (or libgcc) to build transformed source code.  Instead, HHVM operates more similarly to regular PHP in that it compiles PHP scripts into Bytecode (semantic representations of individual instructions) and executes those in a virtual machine environment.
+
+Of course, if it stopped there, then HHVM would be only slightly more performant than normal PHP (due to its optimizer).  Fortunately, it doesn't.  When running in production mode, there are a number of "additional options":http://www.hiphop-php.com/wp/?p=257 which can be enabled to perform Just in Time (JIT) compilation on that bytecode turning it into native machine code.
+
+Using this approach, a single compiler/execution engine (HHVM) can perform the high-performance work of a production engine (HPHPc) while still maintaining the flexibility of a development engine (HPHPi).
+
+Currently (2012-11-16), HHVM outperforms HPHPc in production configurations by up to 2x (largely dependent on PHP script layout and use-case).  Because of this, and the fact that it fills the need for a development environment, HHVM should be used in favor of HPHPc and HPHPi in all cases.
+
+**HPHPi has already been deprecated and support for building it removed.  Support for HPHPc will be removed by early to mid 2013.**
+
+h2. Installing pre-built packages (HHVM)
 
 Prebuilt packages for some distributions are available as shown below:
 
@@ -24,28 +32,20 @@ Prebuilt packages for some distributions are available as shown below:
 * CentOS 6.3: TBD
 * FreeBSD 9: TBD
 
-h2. Building the HipHop static compiler (HPHPc)
-
-The HipHop static compiler (HPHPc) works by statically compiling scripts to binary code.  While HPHPc is currently the faster HipHop engine, it is less flexible in terms of development.
-
-* [[Building and installing]]
-* [[Building and installing on Ubuntu 9.10]]
-* [[Building and installing on Ubuntu 10.10]]
-* [[Building and installing on Ubuntu 11.04]]
-* [[Building and installing on Ubuntu 11.10]]
-* [[Building and Installing on FreeBSD 8.2]]
-
-See [[Running HipHop]] to learn more about compiling your source code.
-
 h2. Building the HipHop virtual machine (HHVM)
+
+HipHop is currently under heavy development and we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros, and support for FreeBSD and Mac OS X will be coming shortly after the retirement of HPHPc.
 
 Here are some guides for how to get HipHop VM up and running on your distro:
 
 * [[Building and installing HHVM on Ubuntu 12.04]]
 * [[Building and installing HHVM on CentOS 6.3]]
-* FreeBSD - TBD
-* Mac OSX - TBD
-* Other distros: TBD
+
+h2. Building the HipHop static compiler (HPHPc)
+
+**Don't do it.**  HPHPc is being phased out of use and will be removed from the HipHop distribution in a few months.  You'll still be able to get it from the git repository, of course, but HHVM will be the only version of HipHop supported in the very near future.
+
+If you're already using HPHPc, then you probably know how to already.  If you're just a little curious, or you forgot some element, take a look at our old [[Building HPHPc]] page.
 
 h2. Discussion and support
 
