@@ -12,6 +12,7 @@ Using sudo or as root user:
     export CMAKE_PREFIX_PATH=`/bin/pwd`/../
     export HPHP_HOME=`/bin/pwd`
     export HPHP_LIB=`/bin/pwd`/bin
+    export USE_HPHPC=1
     cd ..
 
 ## Building third-party libraries
