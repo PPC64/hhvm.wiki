@@ -18,6 +18,7 @@ h3. Getting HipHop source-code
 @export CMAKE_PREFIX_PATH=`/bin/pwd`/../@
 @export HPHP_HOME=`/bin/pwd`@
 @export HPHP_LIB=`/bin/pwd`/bin@
+@export USE_HPHPC=1@
 @git submodule init@
 @git submodule update@
 @cd ..@
