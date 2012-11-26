@@ -106,7 +106,7 @@ As of this writing, libdwarf is not available with CentOS 6.3, and the version o
 #### tbb
 
 ```sh
-wget 'http://threadingbuildingblocks.org/uploads/77/187/4.0%20update%205/tbb40_20120613oss_src.tgz'
+wget 'http://threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb40_20120613oss_src.tgz'
 tar -zxf tbb40_20120613oss_src.tgz
 cd tbb40_20120613oss
 make
