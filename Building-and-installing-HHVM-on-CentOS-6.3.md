@@ -14,8 +14,8 @@ sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-
 Although CentOS doesn't provide libmcrypt, we can borrow from another repo and get the files we need.
 
 ```sh
-mkdir dev
-cd dev
+#mkdir dev
+cd /dev
 wget 'ftp://rpmfind.net/linux/epel/beta/6/x86_64/libmcrypt-devel-2.5.8-9.el6.x86_64.rpm'
 wget 'ftp://rpmfind.net/linux/epel/beta/6/x86_64/libmcrypt-2.5.8-9.el6.x86_64.rpm'
 sudo rpm -i libmcrypt-*.rpm
@@ -26,7 +26,8 @@ sudo rpm -i libmcrypt-*.rpm
 ```sh
 git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
-export CMAKE_PREFIX_PATH=`/bin/pwd`/../usr
+export CMAKE_PREFIX_PATH=/usr
+#export CMAKE_PREFIX_PATH=`/bin/pwd`/../usr
 export HPHP_HOME=`/bin/pwd`
 export HPHP_LIB=`/bin/pwd`/bin
 export USE_HHVM=1
