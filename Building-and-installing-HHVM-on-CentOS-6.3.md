@@ -21,6 +21,10 @@ wget 'ftp://rpmfind.net/linux/epel/beta/6/x86_64/libmcrypt-2.5.8-9.el6.x86_64.rp
 sudo rpm -i libmcrypt-*.rpm
 ```
 
+### Installing GCC 4.6
+
+The version of GCC which comes with CentOS is too old for the C++11 features used by HipHop.  Either find another RPM from a nearby distro, or try using @jackwei's instructions for installing GCC 4.6.1 https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-GCC4.6.1-in-CentOS(5.2-or-6.3-are-both-verified)
+
 ### Getting HipHop source-code
 
 ```sh
@@ -159,5 +163,3 @@ If your failure was on the @make@ command, try to correct the error and run @mak
 
 If you met some issues on build, You could also try to upgrade your Boost to 1.50 version and GCC to 4.6.1 version:
 You could follow this instruction for build BOOST: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-install-Boost-1.50-in-CentOS-(CentOS5.2-&-6.3-are-both-verified)
-
-You could follow this instruction for build GCC4.6.1: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-GCC4.6.1-in-CentOS(5.2-or-6.3-are-both-verified)
