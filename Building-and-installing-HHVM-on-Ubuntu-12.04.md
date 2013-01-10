@@ -58,6 +58,17 @@ Note: If you're building a version of cURL older than 7.28.0 (for whatever reaso
 cat ../hiphop-php/src/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ```
 
+#### Google glog
+
+```sh
+svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog
+cd google-glog
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+make install
+cd ..
+```
+
 #### (optional) JEMalloc 3.0
 
 ```sh
