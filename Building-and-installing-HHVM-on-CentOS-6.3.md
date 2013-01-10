@@ -61,12 +61,17 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 ```sh
 git clone git://github.com/bagder/curl.git
 cd curl
-cat ../hiphop-php/src/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ./buildconf
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
 cd ..
+```
+
+Note: If you're building a version of cURL older than 7.28.0 (for whatever reason), you'll need to apply the patch in src/third_party to update it prior to the make step.
+
+```sh
+cat ../hiphop-php/src/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ```
 
 #### libunwind
@@ -76,6 +81,17 @@ wget 'http://download.savannah.gnu.org/releases/libunwind/libunwind-1.0.tar.gz'
 tar -zxf libunwind-1.0.tar.gz
 cd libunwind-1.0
 autoreconf -i -f
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+make install
+cd ..
+```
+
+#### Google glog
+
+```sh
+svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog
+cd google-glog
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
