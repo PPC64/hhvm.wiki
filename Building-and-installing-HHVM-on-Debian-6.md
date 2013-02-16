@@ -2,6 +2,12 @@ _(This page is a work in progress. Instructions are for building the HipHop VM, 
 
 ### Packages installation
 
+```sh
+echo "deb http://ftp.nl.debian.org/debian testing main" >> /etc/apt/sources.list
+echo 'APT::Default-release "stable";' > /etc/apt/apt.conf.d/51stable
+apt-get update
+```
+
 Using sudo or as root user: (you may have to run `sudo apt-get update` first)
 
 ```sh
@@ -12,7 +18,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libboost-program-options-dev libboost-filesystem-dev wget memcached \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
-  libcloog-ppl0 libelf-dev libdwarf-dev libunwind7-dev subversion
+  libcloog-ppl0 libelf-dev libdwarf-dev libunwind7-dev subversion libtbb2/wheezy libtbb-dev/wheezy
 ```
 
 ### Getting HipHop source-code
@@ -85,24 +91,6 @@ cd jemalloc-3.0.0
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
-cd ..
-```
-### Install newer version of tbb
-As of writing (16 February 2013) libtbb is too old. Install version 4.0 by using the following instructions:
-```wget 'http://threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb40_20120613oss_src.tgz'
-tar -zxf tbb40_20120613oss_src.tgz
-cd tbb40_20120613oss
-make
-
-mkdir -p /usr/include/serial
-cp -a include/serial/* /usr/include/serial/
-
-mkdir -p /usr/include/tbb
-cp -a include/tbb/* /usr/include/tbb/
-
-cp build/linux_intel64_gcc_cc4.4.5_libc2.11.3_kernel2.6.32_release/libtbb.so.2 /usr/lib64/
-ln -sf /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so
-
 cd ..
 ```
 
