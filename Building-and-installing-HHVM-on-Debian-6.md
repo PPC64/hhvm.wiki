@@ -22,7 +22,7 @@ apt-get install git-core cmake libboost-dev libmysqlclient-dev \
   libarchive12/wheezy cmake-data/wheezy libacl1/wheezy libattr1/wheezy \
   g++/wheezy cpp/wheezy gcc/wheezy make/wheezy libboost-thread1.49.0/wheezy \
   libboost-thread-dev/wheezy libgd2-xpm-dev/squeeze libfontconfig1-dev/squeeze \
-  pkg-config/wheezy libdwarf-dev/wheezy
+  pkg-config/wheezy libdwarf-dev/wheezy binutils-dev/wheezy
 ```
 
 ### Getting HipHop source-code
