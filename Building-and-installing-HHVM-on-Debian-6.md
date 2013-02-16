@@ -6,19 +6,22 @@ _(This page is a work in progress. Instructions are for building the HipHop VM, 
 echo "deb http://ftp.nl.debian.org/debian testing main" >> /etc/apt/sources.list
 echo 'APT::Default-release "stable";' > /etc/apt/apt.conf.d/51stable
 apt-get update
-```
 
-Using sudo or as root user: (you may have to run `sudo apt-get update` first)
-
-```sh
-sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
+apt-get install git-core cmake libboost-dev libmysqlclient-dev \
   libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
   libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev \
   autoconf libtool libcurl4-openssl-dev libboost-system-dev \
   libboost-program-options-dev libboost-filesystem-dev wget memcached \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
-  libcloog-ppl0 libelf-dev libdwarf-dev libunwind7-dev subversion libtbb2/wheezy libtbb-dev/wheezy
+  libcloog-ppl0 libelf-dev libdwarf-dev libunwind7-dev subversion \
+  libtbb2/wheezy libtbb-dev/wheezy g++-4.7/wheezy gcc-4.7/wheezy \
+  libc6-dev/wheezy libmpfr4/wheezy libgcc1/wheezy binutils/wheezy \
+  libc6/wheezy libc-dev-bin/wheezy libc-bin/wheezy libgomp1/wheezy \
+  libstdc++6-4.7-dev/wheezy libstdc++6/wheezy cmake/wheezy \
+  libarchive12/wheezy cmake-data/wheezy libacl1/wheezy libattr1/wheezy \
+  g++/wheezy cpp/wheezy gcc/wheezy make/wheezy libboost-thread1.49.0/wheezy \
+  libboost-thread-dev/wheezy
 ```
 
 ### Getting HipHop source-code
