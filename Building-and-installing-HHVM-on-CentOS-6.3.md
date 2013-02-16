@@ -23,7 +23,7 @@ sudo rpm -i libmcrypt-*.rpm
 
 ### Installing GCC 4.6
 
-The version of GCC which comes with CentOS is too old for the C++11 features used by HipHop.  Either find another RPM from a nearby distro, or try using @jackwei's instructions for installing GCC 4.6.1 https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-GCC4.6.1-in-CentOS(5.2-or-6.3-are-both-verified)
+The version of GCC which comes with CentOS is too old for the C++11 features used by HipHop.  Either find another RPM from a nearby distro, or try using @jackwei's instructions for installing GCC 4.6.3 https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-GCC4.6.3-in-CentOS-(5.2-&-6.3))
 
 ### Getting HipHop source-code
 
