@@ -2,7 +2,7 @@
 
 To install prebuilt packages for Debian 6 (amd64), add the repository to your /etc/apt/sources.list:
 ```sh
-echo "deb http://packages.kiezo.nl/apt/debian squeeze main" >> /etc/apt/sources.list
+echo "deb http://packages.kiezo.nl/repos/apt/debian squeeze main" >> /etc/apt/sources.list
 ```
 
 Currently, you have to install dependencies manually. I will fix this next week.
