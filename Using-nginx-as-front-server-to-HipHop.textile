@@ -21,7 +21,7 @@ h3. Building
 To build nginx, use the following:
 ```sh
 ./configure --with-http_ssl_module --conf-path=/etc/nginx/nginx.conf \
-  --error-log-path=/var/log/nginx_error.log --http-log-path=/var/log/nginx_access.log@
+  --error-log-path=/var/log/nginx_error.log --http-log-path=/var/log/nginx_access.log
 ```
 
 If you want to use geolocalisation, add to the command line: --with-http_geoip_module
