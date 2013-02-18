@@ -7,6 +7,24 @@ Go to your hiphop-php directory:
 cd ~/dev/hiphop-php
 mkdir debian
 ```
+
+Edit **debian/control**:
+```
+Source: hiphop-php
+Section: unknown
+Priority: extra
+Maintainer: Your Name <your-email@example.com>
+Build-Depends: debhelper (>= 7), cmake
+Standards-Version: 3.8.1
+Homepage: http://github.com/facebook/hiphop-php
+
+Package: hiphop-php
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}, mcrypt
+Description: the php to c++ compiler
+ experimental debian packaging
+```
+
 Edit **debian/changelog**:
 ```sh
 hiphop-php (0.1-1) unstable; urgency=low
