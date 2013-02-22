@@ -91,7 +91,7 @@ cd ..
 ### Building HipHop
 
 ```sh
-cd dev/hiphop-php
+cd hiphop-php
 git submodule init
 git submodule update
 export HPHP_HOME=`pwd`
