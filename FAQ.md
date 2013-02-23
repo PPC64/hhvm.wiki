@@ -2,4 +2,4 @@
 
 > It looks like the list of supported extensions can be found in the runtime/ext directory.
 > 
-> https://github.com/facebook/hiphop-php/tree/master/src/runtime/ext
+> https://github.com/facebook/hiphop-php/tree/master/hphp/runtime/ext
