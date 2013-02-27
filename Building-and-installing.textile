@@ -1,6 +1,10 @@
 HipHop has been developed on CentOS and Fedora, building on other operating systems may not currently be functional. Support will be added as soon as its ready. If you are using CentOS, you can download RPM's for everything below using the instructions at [[Installing or Building HipHop PHP via RPM on CentOS 5]].
 At the moment, HipHop can only run on 64 bits systems.
 
+h2. System Requirements
+
+At this time, HipHop is only supported on 64-bit architectures.
+
 h2. Prequisites
 
 The prequisites for HipHop are extensive due to the need to build everything statically, most packages can be installed directly from your distribution's package management system.
