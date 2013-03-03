@@ -1,16 +1,19 @@
 **Warning: this page is a work in progress!**
 
-To install prebuilt packages for Debian 6 (amd64), add the repository to your /etc/apt/sources.list:
+To install prebuilt packages for Debian 7 (amd64), add the repository to your /etc/apt/sources.list:
 ```sh
-echo "deb http://packages.kiezo.nl/repos/apt/debian squeeze main" >> /etc/apt/sources.list
+echo "deb http://packages.kiezo.nl/repos/apt/debian wheezy main" >> /etc/apt/sources.list
 ```
 
-Currently, you have to install dependencies manually. I will fix this next week.
-```sh
-echo "deb http://ftp.nl.debian.org/debian testing main" >> /etc/apt/sources.list
-echo 'APT::Default-release "stable";' > /etc/apt/apt.conf.d/51stable
-apt-get update
+Then import the public key and update the package index:
 
+```sh
+wget -O - http://packages.kiezo.nl/repos/apt/debian/public.gpg.key|apt-key add -
+apt-get update
+```
+
+Currently you have to install dependencies manually, as I don't know which packages are required. I will fix as soon as possible.
+```sh
 apt-get install git-core cmake libmysqlclient-dev \
   libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
   libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev \
@@ -29,15 +32,24 @@ apt-get install git-core cmake libmysqlclient-dev \
   libboost-program-options1.49-dev/wheezy libboost-filesystem1.49-dev/wheezy
 ```
 
-Then import the public key and update your package index:
-
+You need temporarily do the following:
 ```sh
-wget -O - http://packages.kiezo.nl/repos/apt/debian/public.gpg.key|apt-key add -
-apt-get update
+echo '/usr/hiphop-php/lib' > /etc/ld.so.conf.d/hiphop-php.conf
+ldconfig
 ```
 
-Finally, you can install (or update) your package with the normal apt-get install process:
-
+Finally, you can install hiphop-php by:
 ```sh
 apt-get install hiphop-php
+```
+## Testing HHVM
+
+Create a test file:
+```sh
+echo '<?php phpinfo();' > /tmp/phpinfo.php
+```
+
+Then run hhvm, it should say "HipHop".
+```sh
+hhvm -f /tmp/phpinfo.php
 ```
