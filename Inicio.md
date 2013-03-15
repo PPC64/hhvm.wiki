@@ -18,5 +18,5 @@ _Instrucciones de compilación_
 
 HipHop actualmente soporta numerosas funcionalidades de PHP 5.3. El software es Open Source (código abierto) y es usado por numerosas empresas alrededor del mundo. 
 
-Puedes leer más en [[Building and installing]], [[Building and installing on Ubuntu 9.10]] o [[Building and installing on Ubuntu 10.10]] o [[Building and installing on Ubuntu 11.04]] o [[Building and installing on Ubuntu 11.10]]. Vea [[Running HipHop]] para aprender más sobre cómo compilar HipHop
+Puedes leer más en [[Building and installing]], [[Building and installing on Ubuntu 9.10]] o [[Building and installing on Ubuntu 10.10]] o [[Building and installing on Ubuntu 11.04]] o [[Building and installing on Ubuntu 11.10]]. Vea [[Running HPHPc]] para aprender más sobre cómo compilar HipHop
 
