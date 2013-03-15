@@ -1,4 +1,4 @@
-*Note: These code examples assume you are using an older version of HipHop that supports HPHPc and was fully built in non-HHVM mode (i.e. USE_HHVM was not set when HipHop was built). HPHPc is no longer supported, and HHVM should be used instead.*
+*Note: These code examples assume you are using an older version of HipHop (2012 or earlier) that supports HPHPc and was fully built in non-HHVM mode (i.e. USE_HHVM was not set when HipHop was built). HPHPc is no longer supported, and HHVM should be used instead.*
 
 h2. Setting Up Your Environment
 
@@ -18,11 +18,11 @@ First, create a file called test.php. Populate it with some text, like, "echo He
 
 *Mode 1:* Compiling HipHop and running it directly.
 
-bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp test.php
+bc. $HPHP_HOME/src/hhvm/hhvm --hphp test.php
 
 *Mode 2:* Compiling HipHop in a temporary directory and running the compiled program from the command line.
 
-bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp test.php --keep-tempdir=1 --log=3
+bc. $HPHP_HOME/src/hhvm/hhvm --hphp test.php --keep-tempdir=1 --log=3
 /tmp/hphp_p6vSsP/program    (use your own temporary directory name from output)
 
 @--keep-tempdir=1@ can also be specified with @-k 1@. Note it's single dash and there is a space, not "=" between "k" and "1". This is something to watch out when working with boost command line options.
@@ -31,7 +31,7 @@ bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp test.php --keep-tempdir=1 --log=3
 
 *Mode 3:* Compiling HipHop in a temporary directory and running the compiled program as a web server.
 
-bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp test.php --keep-tempdir=1 --log=3
+bc. $HPHP_HOME/src/hhvm/hhvm --hphp test.php --keep-tempdir=1 --log=3
 sudo /tmp/hphp_p6vSsP/program -m server
 
 Then, from another window, run:  
@@ -40,7 +40,7 @@ bc. curl localhost/test.php
 
 If you don't want to use sudo, you can run HipHop on port 8080.
 
-bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp test.php --keep-tempdir=1 --log=3
+bc. $HPHP_HOME/src/hhvm/hhvm --hphp test.php --keep-tempdir=1 --log=3
 /tmp/hphp_p6vSsP/program -m server -p 8080
 curl http://localhost:8080/test.php
 
@@ -56,7 +56,7 @@ h2. Compiling a Large Codebase
 
 First, familiarize yourself with the various of switches of the compiler:
 
-bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp --help
+bc. $HPHP_HOME/src/hhvm/hhvm --hphp --help
 
 There are 3 ways to specify some flags. (1) by a configuration file in HDF format. Please read doc/hdf for more details with the format. Then use @--config@ to specify the config file. (2) For almost every option in HDF file, you can list it directly in its dot notation format. For example, @-v "node.subnode=value"@. (3) We created some shortcuts for most frequently used ones. They will look like @--force@.
 
@@ -105,7 +105,7 @@ This prepares a list of all PHP files we want to compile.
 
 3. Now we're ready to compile the project.
 
-bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp --input-list=files.list -k 1 --log=3 \
+bc. $HPHP_HOME/src/hhvm/hhvm --hphp --input-list=files.list -k 1 --log=3 \
   --include-path="." --force=1 --cluster-count=50 \
   -v "AllDynamic=true" -v "AllVolatile=true" 
 
@@ -161,7 +161,7 @@ bc. find . -name "*.php" > files.list
 
 4. Now we're ready to compile the project.
 
-bc. $HPHP_HOME/hphp/hhvm/hhvm --hphp --input-list=files.list -k 1 --log=3 \
+bc. $HPHP_HOME/src/hhvm/hhvm --hphp --input-list=files.list -k 1 --log=3 \
   --force=1 --cluster-count=50
 
 This is simpler than PHPUnit, because WordPress doesn't have as much dynamic coding as PHPUnit does.
