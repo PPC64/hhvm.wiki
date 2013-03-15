@@ -8,7 +8,7 @@ h2. Why HipHop
 
 One of the explicit design goals leading into HipHop was the ability to continue writing complex logic directly within PHP. Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++. Doing so ends up reducing the number of people who are able to work on the company's entire codebase. By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
 
-h2. HHVM versus previous HipHop execution engines (HPHPc and HPHPi)
+h2. HipHop VM (HHVM) versus previous HipHop execution engines (HPHPc and HPHPi)
 
 HipHop has evolved over the years. Initially it took the form of what we call "HPHPc", which translates PHP to C++ code, then passes that to gcc to compile into one monolithic binary representing a site's entire code tree. This worked well, giving significant performance gains, but it was awkward for deployment, and downright untenable for iterative development. After all, you use PHP in part to avoid having to recompile after every little change. Note also, that because of the need to pass through gcc, dynamic features such as eval() were simply dropped from the language.
 
