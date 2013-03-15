@@ -1,4 +1,4 @@
-** Note: These code examples assume you are using an older version of HipHop that supports HPHPc and was fully built in non-HHVM mode (i.e. USE_HHVM was not set when HipHop was built). HPHPc is no longer supported, and HHVM should be used instead.
+*Note: These code examples assume you are using an older version of HipHop that supports HPHPc and was fully built in non-HHVM mode (i.e. USE_HHVM was not set when HipHop was built). HPHPc is no longer supported, and HHVM should be used instead.*
 
 h2. Setting Up Your Environment
 
