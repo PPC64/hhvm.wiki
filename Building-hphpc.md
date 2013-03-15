@@ -1,7 +1,6 @@
+** NOTE: HPHPc is no longer supported, please use HipHop VM (HHVM) instead. **
 
-**NOTE: Building HPHPc is deprecated, please consider using HHVM instead.**
-
-The HipHop static compiler (HPHPc) works by statically compiling scripts to binary code.  While HPHPc is currently the faster HipHop engine, it is less flexible in terms of development.
+The HipHop static compiler (HPHPc) works by statically compiling scripts to binary code. HPHPc is not as fast as HHVM, and HPHPc is less flexible in terms of development.
 
 * [[Building and installing]]
 * [[Building and installing on Ubuntu 9.10]]
