@@ -20,7 +20,7 @@ Of course, if it stopped there, then HHVM would be only slightly more performant
 
 Using this approach, a single compiler/execution engine (HHVM) can perform the high-performance work of a production engine (HPHPc) while still maintaining the flexibility of a development engine (HPHPi).
 
-** Support for HPHPc and HPHPi has been removed. **
+**Support for HPHPc and HPHPi has been removed.**
 
 h2. Installing pre-built packages (HHVM)
 
