@@ -588,25 +588,6 @@ In the event that the 'sandbox' token is omitted from the url (eg. www.bovik.fac
 
 The benefit is, same server can have one "Sandbox" configuration, and many users can use the same machine serving their own source files.
 
-h3. HPHPi Settings
-
-<pre>
-<code>  Eval {
-    # XHP extension
-    EnableXHP = true
-
-    # error level, strict mode is a lot more picky about coding errors
-    EnableStrict = false
-    StrictLevel = 1     # StrictBasic
-    StrictFatal = false
-
-    # experimental, please ignore
-    BytecodeInterpreter = false
-    DumpBytecode = false
-  }
-</code>
-</pre>
-
 h3. MySQL
 
 <pre>
