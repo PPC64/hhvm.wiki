@@ -52,16 +52,6 @@ You can also run the server as a daemon:
 
 bc. sudo /tmp/hphp_p6vSsP/program -m daemon
 
-*Mode 4:* Interpreting HipHop directly.
-
-bc. $HPHP_HOME/src/hphpi/hphpi -f test.php  (note the "-f" flag)
-
-*Mode 5:* Starting a Web server or daemon and interpreting HipHop on the fly.
-
-bc. sudo $HPHP_HOME/src/hphpi/hphpi -m server (or daemon)
-curl localhost/test.php
-curl localhost:8088
-
 h2. Compiling a Large Codebase
 
 First, familiarize yourself with the various of switches of the compiler:
@@ -154,13 +144,6 @@ bc. ls -altrd /tmp/hphp_* | tail -1
 (2) You may run out of disk space with too many temporary directories. Just rm all HipHop temps like this,
 
 bc. rm -fR /tmp/hphp_*
-
-h2. Example: Running PHPUnit under HPHPi
-
-bc. $HPHP_HOME/src/hphpi/hphpi -f phpunit.php
-$HPHP_HOME/src/hphpi/hphpi -f phpunit.php PHPUnit/Tests/Framework/SuiteTest.php
-
-<font color=red>Haiping: We can pass all in SuiteTest.php, but we do have several other tests under PHPUnit/Tests/Framework that we're not able to fully pass yet, due to some local disk assumption in PHPUnit and perhaps some minor bugs. Still debugging to see if we can fix all these issues.</font>
 
 h2. Example: Compiling WordPress
 
