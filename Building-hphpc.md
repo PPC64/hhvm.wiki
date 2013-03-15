@@ -9,4 +9,4 @@ The HipHop static compiler (HPHPc) works by statically compiling scripts to bina
 * [[Building and installing on Ubuntu 11.10]]
 * [[Building and Installing on FreeBSD 8.2]]
 
-See [[Running HipHop]] to learn more about compiling your source code.
+See [[Running HPHPc]] to learn more about compiling your source code with HPHPc.
