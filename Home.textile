@@ -20,9 +20,7 @@ Of course, if it stopped there, then HHVM would be only slightly more performant
 
 Using this approach, a single compiler/execution engine (HHVM) can perform the high-performance work of a production engine (HPHPc) while still maintaining the flexibility of a development engine (HPHPi).
 
-At present, HHVM outperforms HPHPc in production configurations by up to 2x (largely dependent on PHP script layout and use-case). Because of this, and the fact that it fills the need for a development environment, HHVM should be used in favor of HPHPc and HPHPi in all cases.
-
-**HPHPi has already been deprecated and support for building it removed. Support for HPHPc will be removed by early to mid 2013.**
+** Support for HPHPc and HPHPi has been removed. **
 
 h2. Installing pre-built packages (HHVM)
 
@@ -40,12 +38,6 @@ Here are some guides for how to get HipHop VM up and running on your distro:
 
 * [[Building and installing HHVM on Ubuntu 12.04]]
 * [[Building and installing HHVM on CentOS 6.3]]
-
-h2. Building the HipHop static compiler (HPHPc)
-
-**Don't do it.**  HPHPc is being phased out of use and will be removed from the HipHop distribution in a few months.  You'll still be able to get it from the git repository, of course, but HHVM will be the only version of HipHop supported in the very near future.
-
-If you're already using HPHPc, then you probably know how to already.  If you're just a little curious, or you forgot some element, take a look at our old [[Building HPHPc]] page.
 
 h2. Discussion and support
 
