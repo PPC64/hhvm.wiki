@@ -36,7 +36,7 @@ HipHop is currently under heavy development and at present we only actively test
 
 Here are some guides for how to get HipHop VM up and running on your distro:
 
-* [[Building and installing HHVM on Ubuntu 12.04]]
+* [[Building and installing HHVM on Ubuntu 12.04]] / [[12.10|Building-and-installing-HHVM-on-Ubuntu-12.10-(tested-at-AWS)]]
 * [[Building and installing HHVM on CentOS 6.3]]
 
 h2. Discussion and support
