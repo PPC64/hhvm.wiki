@@ -4,7 +4,7 @@
 
 For the latest news about HipHop, be sure to like our "page":http://www.facebook.com/pages/HipHop-for-PHP/282425744325 on Facebook and check out our "blog":http://www.hiphop-php.com/wp/.
 
-h2. Why HipHop VM (HHVM)?
+h2. Why HipHop VM (HHVM)
 
 One of the explicit design goals leading into HipHop VM was the ability to continue writing complex logic directly within PHP. Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++. Doing so ends up reducing the number of people who are able to work on the company's entire codebase. By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
 
