@@ -13,7 +13,7 @@ h3. Required Packages
 
 * cmake __2.6.4 is the minimum version__
 * g++/gcc __4.3 is the minimum version__
-* Boost __1.39 is the minimum version__
+* Boost __1.48 is the minimum version__
 * flex
 * bison
 * re2c __0.13.0 is the minimum version__
