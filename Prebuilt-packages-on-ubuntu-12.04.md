@@ -1,4 +1,4 @@
-To install prebuilt packages for Ubuntu 12.04 (amd64), add the hiphop repository to your /etc/apt/sources.list
+To install prebuilt packages for Ubuntu 12.04 (amd64), add the hiphop repository to your `/etc/apt/sources.list`
 
 ```
 deb http://dl.hiphop-php.com/ubuntu precise main
