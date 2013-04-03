@@ -111,5 +111,5 @@ If your failure was on the @make@ command, try to correct the error and run @mak
 ### Questions after compiling...
 
 Assuming all of the above has been successful, can we substitute the hphp binary
-for php in apache/nginx conf files, and away we go? Further configs needed? 
-Or, do individual sitesa/apps need to be compiled? 
+for php in apache/nginx conf files, and away we go? Or are further configs needed? 
+Or do individual sites/apps need to be compiled? 
