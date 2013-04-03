@@ -107,3 +107,9 @@ hhvm binary can be found in src/hhvm folder and is called hhvm
 If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
 
 If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
+
+### Questions after compiling...
+
+Assuming all of the above has been successful, can we substitute the hphp binary
+for php in apache/nginx conf files, and away we go? Further configs needed? 
+Or, do individual sitesa/apps need to be compiled? 
