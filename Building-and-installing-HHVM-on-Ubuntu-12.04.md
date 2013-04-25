@@ -97,9 +97,9 @@ cmake .
 make
 ```
 
-hphp binary can be found in src/hphp folder and is called hphp
-hhvm binary can be found in src/hhvm folder and is called hhvm
+The hphp binary can be found in `src/hphp` folder and is called `hphp`.
+The hhvm binary can be found in `src/hhvm` folder and is called `hhvm`.
 
 If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
 
-If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
+If your failure was on the `make` command, try to correct the error and run `make` again, it should restart from the point it stops. If don't, try to remove as explained above.
