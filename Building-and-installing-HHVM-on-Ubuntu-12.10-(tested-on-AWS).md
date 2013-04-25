@@ -24,8 +24,6 @@ cd dev
 git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
 export CMAKE_PREFIX_PATH=`/bin/pwd`/..
-export HPHP_HOME=`/bin/pwd`
-export HPHP_LIB=`/bin/pwd`/bin
 export USE_HHVM=1
 cd ..
 ```
