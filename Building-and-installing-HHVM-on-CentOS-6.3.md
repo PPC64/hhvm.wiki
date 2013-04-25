@@ -33,8 +33,6 @@ cd hiphop-php
 export CMAKE_PREFIX_PATH=/usr
 #export CMAKE_PREFIX_PATH=`/bin/pwd`/../usr
 export HPHP_HOME=`/bin/pwd`
-export HPHP_LIB=`/bin/pwd`/bin
-export USE_HHVM=1
 cd ..
 ```
 
