@@ -13,7 +13,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libelf-dev libdwarf-dev libunwind8-dev subversion \
-  libboost-regex-dev
+  libboost-regex-dev libcurl4-openssl-dev
 ```
 
 ### Getting HipHop source-code
@@ -42,26 +42,6 @@ cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
 make
 make install
 cd ..
-```
-
-#### libCurl
-
-Make sure that your system time is correct, otherwise ./configure will fail.
-
-```sh
-git clone git://github.com/bagder/curl.git
-cd curl
-./buildconf
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
-
-Note: If you're building a version of cURL older than 7.28.0 (for whatever reason), you'll need to apply the patch in src/third_party to update it prior to the make step.
-
-```sh
-cat ../hiphop-php/src/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ```
 
 #### Google glog
