@@ -1,4 +1,7 @@
-**Warning: this page is a work in progress!**
+**Warning: these packages won't work as I moved to FBSD. Maybe I built them again on a nightly base later. **
+
+***
+
 
 To install prebuilt packages for Debian 7 (amd64), add the repository to your /etc/apt/sources.list:
 ```sh
