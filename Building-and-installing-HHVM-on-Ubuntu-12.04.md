@@ -60,7 +60,7 @@ cd ..
 Note: If you're building a version of cURL older than 7.28.0 (for whatever reason), you'll need to apply the patch in src/third_party to update it prior to the make step.
 
 ```sh
-cat ../hiphop-php/src/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
+cat ../hiphop-php/hphp/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ```
 
 #### Google glog
