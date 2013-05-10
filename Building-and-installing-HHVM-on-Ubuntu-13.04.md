@@ -13,7 +13,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libelf-dev libdwarf-dev libunwind8-dev subversion \
-  libboost-regex-dev libcurl4-openssl-dev
+  libboost-regex-dev libcurl4-openssl-dev libgoogle-glog-dev libjemalloc-dev
 ```
 
 ### Getting HipHop source-code
@@ -38,29 +38,6 @@ cd libevent
 git checkout release-1.4.14b-stable
 cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
 ./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
-
-#### Google glog
-
-```sh
-svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog
-cd google-glog
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
-
-#### (optional) JEMalloc 3.0
-
-```sh
-wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
-tar xjvf jemalloc-3.0.0.tar.bz2
-cd jemalloc-3.0.0
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
