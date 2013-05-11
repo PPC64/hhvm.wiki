@@ -48,7 +48,7 @@ cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
 ./autogen.sh
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
-make install
+sudo make install
 cd ..
 ```
 
@@ -62,7 +62,7 @@ cd curl
 ./buildconf
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
-make install
+sudo make install
 cd ..
 ```
 
@@ -81,7 +81,7 @@ cd libunwind-1.0
 autoreconf -i -f
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
-make install
+sudo make install
 cd ..
 ```
 
@@ -92,7 +92,7 @@ svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog
 cd google-glog
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
-make install
+sudo make install
 cd ..
 ```
 
@@ -103,7 +103,7 @@ tar -xzvf libmemcached-0.49.tar.gz
 cd libmemcached-0.49
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
-make install
+sudo make install
 cd ..
 ```
 #### (optional) JEMalloc 3.0
@@ -150,9 +150,9 @@ git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf
 cd libdwarf/libdwarf
 ./configure
 make
-cp libdwarf.a $CMAKE_PREFIX_PATH/lib64/
-cp libdwarf.h $CMAKE_PREFIX_PATH/include/
-cp dwarf.h $CMAKE_PREFIX_PATH/include/
+sudo cp libdwarf.a /usr/lib64/
+sudo cp libdwarf.h /usr/include/
+sudo cp dwarf.h /usr/include/
 cd ../..
 ```
 
