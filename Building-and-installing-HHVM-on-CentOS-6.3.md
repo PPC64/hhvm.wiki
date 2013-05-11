@@ -44,7 +44,7 @@ cd ..
 git clone git://github.com/libevent/libevent.git
 cd libevent
 git checkout release-1.4.14b-stable
-cat ../hiphop-php/src/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
+cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
 ./autogen.sh
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
@@ -69,7 +69,7 @@ cd ..
 Note: If you're building a version of cURL older than 7.28.0 (for whatever reason), you'll need to apply the patch in src/third_party to update it prior to the make step.
 
 ```sh
-cat ../hiphop-php/src/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
+cat ../hiphop-php/hphp/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ```
 
 #### libunwind
