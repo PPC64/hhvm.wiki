@@ -1,4 +1,4 @@
-_(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for Ubuntu 13.04 64bit.)_
+_(Instructions are for building the HipHop VM, or HHVM for Ubuntu 13.04 64bit.)_
 
 ### Packages installation
 
