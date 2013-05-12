@@ -1,4 +1,4 @@
-_(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for CentOS 6.3 64bit. HHVM is currently found only in the VM branch)_
+_(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for CentOS 6.3 64bit.)_
 
 If your build environment does not have internet access, You could refer to this to build your hhvm in centos6.3 by scripts: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-HHVM-in-CentOS6.3-(w-o-internet-access-for-build-env.)
 
@@ -106,7 +106,7 @@ make
 sudo make install
 cd ..
 ```
-#### (optional) JEMalloc 3.0
+#### JEMalloc 3.0
 
 ```sh
 wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
