@@ -1,4 +1,4 @@
-_(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for Ubuntu 12.04 64bit.)_
+_(Instructions are for building the HipHop VM, or HHVM for Ubuntu 12.04 64bit.)_
 
 ### Packages installation
 
@@ -74,7 +74,7 @@ make install
 cd ..
 ```
 
-#### (optional) JEMalloc 3.0
+#### JEMalloc 3.0
 
 ```sh
 wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
