@@ -75,7 +75,7 @@ make install
 cd ..
 ```
 
-#### (optional) JEMalloc 3.0
+#### JEMalloc 3.0
 
 ```sh
 wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
