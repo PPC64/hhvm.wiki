@@ -19,11 +19,8 @@ brew install cmake git jemalloc libtool \
 ```sh
 mkdir dev
 cd dev
+export CMAKE_PREFIX_PATH=`/bin/pwd`
 git clone git://github.com/facebook/hiphop-php.git
-cd hiphop-php
-export CMAKE_PREFIX_PATH=`/bin/pwd`/..
-export HPHP_HOME=`/bin/pwd`
-cd ..
 ```
 
 #### libevent
@@ -46,8 +43,7 @@ Note, you may have issues with configure.in which can be solved by manually edit
 
 ```sh
 cd hiphop-php
-git submodule init
-git submodule update
+git submodule update --init
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
 cmake . -DCMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH -DMYSQL_INCLUDE_DIR=/usr/local/include/
