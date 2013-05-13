@@ -21,11 +21,8 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
 ```sh
 mkdir dev
 cd dev
+export CMAKE_PREFIX_PATH=`/bin/pwd`
 git clone git://github.com/facebook/hiphop-php.git
-cd hiphop-php
-export CMAKE_PREFIX_PATH=`/bin/pwd`/..
-export HPHP_HOME=`/bin/pwd`
-cd ..
 ```
 
 ### Building third-party libraries
@@ -48,8 +45,7 @@ cd ..
 
 ```sh
 cd hiphop-php
-git submodule init
-git submodule update
+git submodule update --init
 export HPHP_HOME=`pwd`
 export HPHP_LIB=`pwd`/bin
 cmake .
