@@ -57,7 +57,7 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 
 ## Running programs
 
-The hhvm binary can be found in @hphp/hhvm/hhvm@.
+The hhvm binary can be found in `hphp/hhvm/hhvm`.
 
 ## Errors
 
