@@ -1,13 +1,33 @@
-*Note:* These code examples assume the HipHop compiler is fully built in HHVM mode.  (USE_HHVM was set when hiphop was built)
+## Hello World
 
-## getting started with "hello world" program
+First, create `hello.php`:
 
-At first, you create hello.php program.  
-`echo -e "<?php\n echo \"Hello Hiphop-PHP\";\n?>" > hello.php`  
-Next, launch hhvm as below.  
-`sudo hhvm -m server ./`  
-If you build hhvm as [the guidance for building](https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-Ubuntu-12.04), hhvm is in ./hiphop-php/hphp/hhvm/hhvm
+```
+echo -e "<?php\necho 'Hello from Hiphop';" > hello.php
+```
 
-## set port number
+Next, run hhvm as a server:
+
+```
+sudo hphp/hhvm/hhvm -m server ./
+```
+
+And it's running:
+
+```
+curl localhost/hello.php
+```
+
+## Set port number
 If you want to set a port number, add -p option as below.  
-`sudo hhvm -m server -p 8000 ./` 
+```
+hphp/hhvm/hhvm -m server -p 8000 ./
+```
+
+## More options
+
+For more complicated setups, you'll want to create a `config.hdf` file. See the [documentation](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/options.compiled) for possible options. Then run it like:
+
+```
+hphp/hhvm/hhvm -m server -c config.hdf
+```
