@@ -6,10 +6,10 @@ First, create `hello.php`:
 echo -e "<?php\necho 'Hello from Hiphop';" > hello.php
 ```
 
-Next, run hhvm as a server:
+Next, run hhvm as a server (if you installed from source it is in `hphp/hhvm/hhvm`):
 
 ```
-sudo hphp/hhvm/hhvm -m server ./
+sudo hhvm -m server ./
 ```
 
 And it is that easy:
@@ -21,7 +21,7 @@ curl localhost/hello.php
 ## Set port number
 If you want to set a port number, add -p option as below.  
 ```
-hphp/hhvm/hhvm -m server -p 8000 ./
+hhvm -m server -p 8000 ./
 ```
 
 ## More options
