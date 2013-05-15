@@ -89,10 +89,7 @@ cd ..
 
 ```sh
 cd hiphop-php
-git submodule init
-git submodule update
 export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
 cmake .
 make
 ```
