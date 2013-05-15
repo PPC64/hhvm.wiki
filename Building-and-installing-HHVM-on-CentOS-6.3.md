@@ -160,20 +160,20 @@ cd ../..
 
 ```sh
 cd hiphop-php
-git submodule init
-git submodule update
 export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
 cmake .
 make
 ```
 
-hphp binary can be found in $HPHP_HOME/build/src/hphp folder and is called hphp
-hhvm binary can be found in $HPHP_HOME/build/src/hhvm folder and is called hhvm
+### Running programs
 
-If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
+The hhvm binary can be found in `hphp/hhvm/hhvm`.
 
-If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
+## Errors
+
+If any errors occur, it may be required to remove the `CMakeCache.txt` directory in the checkout. 
+
+If your failure was on the `make` command, try to correct the error and run `make` again, it should restart from the point it stops. If don't, try to remove as explained above.
 
 If you met some issues on build, You could also try to upgrade your Boost to 1.50 version and GCC to 4.6.1 version:
 You could follow this instruction for build BOOST: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-install-Boost-1.50-in-CentOS-(CentOS5.2-&-6.3-are-both-verified)
