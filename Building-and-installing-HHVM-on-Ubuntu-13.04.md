@@ -19,7 +19,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
 ```sh
 mkdir dev
 cd dev
-export CMAKE_PREFIX_PATH=`/bin/pwd`
+export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/facebook/hiphop-php.git
 ```
 
