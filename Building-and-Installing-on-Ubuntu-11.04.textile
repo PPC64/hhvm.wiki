@@ -13,10 +13,8 @@ mkdir dev
 cd dev
 git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
-export CMAKE_PREFIX_PATH=`/bin/pwd`/../
-export HPHP_HOME=`/bin/pwd`
-export HPHP_LIB=`/bin/pwd`/bin
-export USE_HPHPC=1
+export CMAKE_PREFIX_PATH=`pwd`/../
+export HPHP_HOME=`pwd`
 cd ..
 ```
 
@@ -68,8 +66,6 @@ h3. Building HipHop
 
 ```
 cd hiphop-php
-git submodule init
-git submodule update
 cmake .
 make
 ```
