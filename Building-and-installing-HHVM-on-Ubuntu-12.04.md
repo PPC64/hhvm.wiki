@@ -1,5 +1,3 @@
-_(Instructions are for building the HipHop VM, or HHVM for Ubuntu 12.04 64bit.)_
-
 ### Packages installation
 
 Using sudo or as root user: (you may have to run `sudo apt-get update` first)
@@ -97,8 +95,11 @@ cmake .
 make
 ```
 
-The hphp binary can be found in `src/hphp` folder and is called `hphp`.
-The hhvm binary can be found in `src/hhvm` folder and is called `hhvm`.
+### Running programs
+
+The hhvm binary can be found in `hphp/hhvm/hhvm`.
+
+## Errors
 
 If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
 
