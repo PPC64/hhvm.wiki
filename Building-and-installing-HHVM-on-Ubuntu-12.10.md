@@ -1,5 +1,3 @@
-_(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for Ubuntu 12.10 64bit.)_
-
 ### Packages installation
 
 Using sudo or as root user: (you may have to run `sudo apt-get update` first)
@@ -99,15 +97,12 @@ cmake .
 make
 ```
 
-hphp binary can be found in src/hphp folder and is called hphp
-hhvm binary can be found in src/hhvm folder and is called hhvm
+### Running programs
+
+The hhvm binary can be found in `hphp/hhvm/hhvm`.
+
+## Errors
 
 If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
 
 If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
-
-### Questions after compiling...
-
-Assuming all of the above has been successful, can we substitute the hphp binary
-for php in apache/nginx conf files, and away we go? Or are further configs needed? 
-Or do individual sites/apps need to be compiled? 
