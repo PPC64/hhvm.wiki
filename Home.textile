@@ -17,7 +17,7 @@ Prebuilt packages for some distributions are available as shown below:
 
 h2. Building HHVM
 
-HipHop is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros, and support for FreeBSD and Mac OS X will be coming shortly after the retirement of HPHPc.
+HipHop is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros, and support for FreeBSD and Mac OS X will be coming shortly.
 
 Here are some guides for how to get HipHop VM up and running on your distro:
 
