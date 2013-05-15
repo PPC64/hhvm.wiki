@@ -21,8 +21,8 @@ mkdir dev
 cd dev
 git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
-export CMAKE_PREFIX_PATH=`/bin/pwd`/..
-export HPHP_HOME=`/bin/pwd`
+export CMAKE_PREFIX_PATH=`pwd`/..
+export HPHP_HOME=`pwd`
 cd ..
 ```
 
