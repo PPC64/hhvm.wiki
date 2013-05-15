@@ -85,8 +85,10 @@ cd ..
 
 h3. Building HipHop
 
+```
 cd hiphop-php
 cmake .
 make
+```
 
 hphp binary can be found in `hphp/hhvm/hhvm`.
