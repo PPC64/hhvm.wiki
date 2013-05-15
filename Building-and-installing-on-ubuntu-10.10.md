@@ -11,8 +11,6 @@ Using sudo or as root user:
     cd hiphop-php
     export CMAKE_PREFIX_PATH=`/bin/pwd`/../
     export HPHP_HOME=`/bin/pwd`
-    export HPHP_LIB=`/bin/pwd`/bin
-    export USE_HPHPC=1
     cd ..
 
 ## Building third-party libraries
@@ -54,19 +52,15 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 ## Building HipHop
 
     cd hiphop-php
-    git submodule init
-    git submodule update
     cmake .
     make
 
-`hphp` binary can be found in `src/hphp` folder and is called `hphp`
+## Running programs
+
+The hhvm binary can be found in @hphp/hhvm/hhvm@.
+
+## Errors
 
 If any errors occur, it may be required to remove the `CMakeCache.txt` directory in the checkout. 
 
 If your failure was on the `make` command, try to correct the error and run `make` again, it should restart from the point it stops. If don't, try to remove as explained above.
-
-### (Optional) To build the older non-HHVM version
-
-We're still working on getting HHVM building smoothly on all platforms, if you run into trouble you can't resolve, try reverting to an older version of the codebase using:
-
-    git checkout pre-hhvm
