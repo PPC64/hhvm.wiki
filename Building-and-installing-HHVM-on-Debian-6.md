@@ -34,8 +34,6 @@ git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
 export CMAKE_PREFIX_PATH=`/bin/pwd`/..
 export HPHP_HOME=`/bin/pwd`
-export HPHP_LIB=`/bin/pwd`/bin
-export USE_HHVM=1
 cd ..
 ```
 
@@ -86,7 +84,7 @@ make install
 cd ..
 ```
 
-#### (optional) JEMalloc 3.0
+#### JEMalloc 3.0
 
 ```sh
 wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
@@ -102,18 +100,18 @@ cd ..
 
 ```sh
 cd hiphop-php
-git submodule init
-git submodule update
 export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
 export CMAKE_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:/lib/x86_64-linux-gnu
 cmake .
 make
 ```
 
-hphp binary can be found in src/hphp folder and is called hphp
-hhvm binary can be found in src/hhvm folder and is called hhvm
+### Running programs
 
-If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
+The hhvm binary can be found in `hphp/hhvm/hhvm`.
 
-If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
+## Errors
+
+If any errors occur, it may be required to remove the `CMakeCache.txt` directory in the checkout. 
+
+If your failure was on the `make` command, try to correct the error and run `make` again, it should restart from the point it stops. If don't, try to remove as explained above.
