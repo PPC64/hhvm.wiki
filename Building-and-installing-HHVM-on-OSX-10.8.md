@@ -1,4 +1,4 @@
-As of yet, HHVM does not completely work on HHVM. This page serves as a work in progress for getting it partially working.
+As of yet, HHVM does not completely work on OSX. This page serves as a work in progress for getting it partially working.
 
 ### Packages installation
 
