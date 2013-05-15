@@ -14,10 +14,8 @@ mkdir dev
 cd dev
 git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
-export CMAKE_PREFIX_PATH=`/bin/pwd`/../
-export HPHP_HOME=`/bin/pwd`
-export HPHP_LIB=`/bin/pwd`/bin
-export USE_HPHPC=1
+export CMAKE_PREFIX_PATH=`pwd`/../
+export HPHP_HOME=`/pwd`
 cd ..
 ```
 
@@ -91,17 +89,17 @@ h3. Building HipHop
 
 ```sh
 cd hiphop-php
-git submodule init
-git submodule update
 export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
 cmake .
 make
 ```
 
-hphp binary can be found in src/hphp folder and is called hphp
+### Running programs
 
+The hhvm binary can be found in `hphp/hhvm/hhvm`.
 If any errors occur, it may be required to remove the CMakeCache.txt directory in the checkout. 
+
+## Errors
 
 If your failure was on the @make@ command, try to correct the error and run @make@ again, it should restart from the point it stops. If don't, try to remove as explained above.
 
