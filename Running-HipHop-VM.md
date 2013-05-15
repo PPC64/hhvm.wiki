@@ -12,7 +12,7 @@ Next, run hhvm as a server:
 sudo hphp/hhvm/hhvm -m server ./
 ```
 
-And it's running:
+And it is that easy:
 
 ```
 curl localhost/hello.php
