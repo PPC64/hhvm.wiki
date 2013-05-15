@@ -26,7 +26,7 @@ hphp/hhvm/hhvm -m server -p 8000 ./
 
 ## More options
 
-For more complicated setups, you'll want to create a `config.hdf` file. See the [documentation](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/options.compiled) for possible options. Then run it like:
+For more complicated setups, you'll want to create a `config.hdf` file. See the [documentation](https://github.com/facebook/hiphop-php/wiki/Runtime-options) for possible options. Then run it like:
 
 ```
 hphp/hhvm/hhvm -m server -c config.hdf
