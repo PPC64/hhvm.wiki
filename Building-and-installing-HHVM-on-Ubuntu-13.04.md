@@ -43,9 +43,7 @@ cd ..
 
 ```sh
 cd hiphop-php
-git submodule update --init
 export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
 cmake .
 make
 ```
