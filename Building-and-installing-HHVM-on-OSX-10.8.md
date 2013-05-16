@@ -10,6 +10,12 @@ Install the following packages with homebrew:
 brew install cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ dwarf
 ```
 
+Install cclient separately, since it is not yet part of official homebrew repository yet:
+
+```sh
+brew install https://raw.github.com/msonnabaum/megalodon/master/formulas/cclient.rb
+```
+
 ### Getting HipHop source-code
 
 ```sh
