@@ -16,13 +16,6 @@ Install cclient separately, since it is not yet part of official homebrew reposi
 brew install https://raw.github.com/msonnabaum/megalodon/master/formulas/cclient.rb
 ```
 
-Same goes for libunwind, but we can tap it:
-
-```sh
-brew tap henrik-muehe/hyper
-brew install libunwind
-```
-
 ### Getting HipHop source-code
 
 ```sh
