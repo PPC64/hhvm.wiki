@@ -45,9 +45,7 @@ Note, you may have issues with configure.in which can be solved by manually edit
 
 ```sh
 cd hiphop-php
-git submodule update --init
 export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
 cmake . -DCMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH -DMYSQL_INCLUDE_DIR=/usr/local/include/ -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include -DICU_LIBRARY=$(brew --prefix icu4c)/lib -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix dwarf)/include -DLIBDWARF_LIBRARIES=$(brew --prefix dwarf)/lib -DBINUTIL_LIB=$(brew --prefix binutils)/lib -DLIBUNWIND_INCLUDE_DIR=/usr/include/ -DLIBUNWIND_LIBRARY=/usr/lib
 make
 ```
