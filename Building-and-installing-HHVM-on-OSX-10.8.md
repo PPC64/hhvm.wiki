@@ -20,7 +20,7 @@ We need gcc to build:
 
 ```sh
 brew tap homebrew/versions
-brew install --enable-cxx gcc48 
+brew install --enable-cxx gcc47
 ```
 
 Ensure you have cmake 2.8.11. There is <a href="http://public.kitware.com/Bug/view.php?id=8193">a bug</a> in 2.8.10 (current homebrew version, <a href="https://github.com/mxcl/homebrew/pull/19894">pull request pending</a>) that doesn't allow us to swap out clang.
@@ -66,8 +66,8 @@ cmake . \
     -DBINUTIL_LIB=$(brew --prefix binutils)/lib \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
     -DLIBUNWIND_LIBRARY=/usr/lib \
-    -DCMAKE_CXX_COMPILER=$(brew --prefix gcc48)/bin/g++-4.8 \
-    -DCMAKE_C_COMPILER=$(brew --prefix gcc48)/bin/gcc-4.8 \
-    -DCMAKE_ASM_COMPILER=$(brew --prefix gcc48)/bin/gcc-4.8
+    -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
+    -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
+    -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7
 make
 ```
