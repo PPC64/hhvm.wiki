@@ -23,6 +23,8 @@ brew tap homebrew/versions
 brew install --enable-cxx gcc48 
 ```
 
+Ensure you have cmake 2.8.11. There is a bug in 2.8.10 (current homebrew version, pull request pending) that doesn't allow us to swap out clang.
+
 ### Getting HipHop source-code
 
 ```sh
