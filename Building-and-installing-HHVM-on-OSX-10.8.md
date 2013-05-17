@@ -63,6 +63,7 @@ cmake . \
 	-DLIBDWARF_LIBRARIES=$(brew --prefix dwarf)/lib \
 	-DBINUTIL_LIB=$(brew --prefix binutils)/lib \
 	-DLIBUNWIND_INCLUDE_DIR=/usr/include \
-	-DLIBUNWIND_LIBRARY=/usr/lib -DCMAKE_CXX_COMPILER=/usr/bin/g++
+	-DLIBUNWIND_LIBRARY=/usr/lib \
+	-DCMAKE_CXX_COMPILER=/usr/bin/g++
 make
 ```
