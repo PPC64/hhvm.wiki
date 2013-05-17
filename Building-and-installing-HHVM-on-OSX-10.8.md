@@ -16,6 +16,13 @@ Install cclient separately, since it is not yet part of official homebrew reposi
 brew install https://raw.github.com/msonnabaum/megalodon/master/formulas/cclient.rb
 ```
 
+We need gcc to build:
+
+```sh
+brew tap homebrew/versions
+brew install --enable-cxx gcc48 
+```
+
 ### Getting HipHop source-code
 
 ```sh
@@ -46,6 +53,6 @@ Note, you may have issues with configure.in which can be solved by manually edit
 ```sh
 cd hiphop-php
 export HPHP_HOME=`pwd`
-cmake . -DCMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH -DMYSQL_INCLUDE_DIR=/usr/local/include/ -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include -DICU_LIBRARY=$(brew --prefix icu4c)/lib -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix dwarf)/include -DLIBDWARF_LIBRARIES=$(brew --prefix dwarf)/lib -DBINUTIL_LIB=$(brew --prefix binutils)/lib -DLIBUNWIND_INCLUDE_DIR=/usr/include/ -DLIBUNWIND_LIBRARY=/usr/lib
+cmake . -DCMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH -DMYSQL_INCLUDE_DIR=$(brew --prefix mysql)/include -DMYSQL_LIB_DIR=$(brew --prefix mysql)/lib -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include -DICU_LIBRARY=$(brew --prefix icu4c)/lib -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix dwarf)/include -DLIBDWARF_LIBRARIES=$(brew --prefix dwarf)/lib -DBINUTIL_LIB=$(brew --prefix binutils)/lib -DLIBUNWIND_INCLUDE_DIR=/usr/include -DLIBUNWIND_LIBRARY=/usr/lib -DCMAKE_CXX_COMPILER=/usr/bin/g++
 make
 ```
