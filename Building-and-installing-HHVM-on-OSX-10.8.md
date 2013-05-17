@@ -66,6 +66,8 @@ cmake . \
 	-DBINUTIL_LIB=$(brew --prefix binutils)/lib \
 	-DLIBUNWIND_INCLUDE_DIR=/usr/include \
 	-DLIBUNWIND_LIBRARY=/usr/lib \
-	-DCMAKE_CXX_COMPILER=/usr/bin/g++
+	-DCMAKE_CXX_COMPILER=$(brew --prefix gcc48)/bin/g++-4.8 \
+	-DCMAKE_C_COMPILER=$(brew --prefix gcc48)/bin/gcc-4.8 \
+	-DCMAKE_ASM_COMPILER=$(brew --prefix gcc48)/bin/gcc-4.8
 make
 ```
