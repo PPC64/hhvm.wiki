@@ -1,0 +1,17 @@
+If you're having problems with HipHop, here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
+
+## Use the latest build
+
+Make sure you are running the latest build. Make sure you do a `git pull && make` and see if the problem was already fixed.
+
+## Include as much info as possible
+
+Include ` hhvm --version`, your linux distro and version and anything that can possibly be relevant. More info is always better.
+
+## Make your test case small
+
+Please don't say "While running this million lines of code, HipHop dies after a few hours". If you can make a php file that is < 10 lines which shows the issue that is a **MUCH** higher chance we can easily fix it. 
+
+## Examples
+
+https://github.com/facebook/hiphop-php/issues/766
