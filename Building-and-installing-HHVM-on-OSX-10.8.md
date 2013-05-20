@@ -71,3 +71,5 @@ cmake . \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7
 make
 ```
+
+And sadly there is an **ERROR**: hphp/util/alloc.h:94:39: error: 'dallocm' was not declared in this scope
