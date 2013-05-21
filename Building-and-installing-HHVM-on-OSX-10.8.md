@@ -26,7 +26,7 @@ brew install --enable-cxx --use-llvm gcc47
 Install patched cmake (<a href="https://github.com/mxcl/homebrew/pull/19894">PR pending</a>):
 
 ```sh
-brew install https://gist.github.com/danslo/5621408
+brew install https://gist.github.com/danslo/5621408/raw/3fd4b4747f7c4d077ff05772c46138034604a947/cmake.rb
 ```
 
 Homebrew carries a package called dwarf, but it is not libdwarf from elftoolchain. Install this custom libdwarf formula until homebrew creates an elftoolchain package.
