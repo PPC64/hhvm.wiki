@@ -71,8 +71,8 @@ cmake . \
     -DMYSQL_LIB_DIR=$(brew --prefix mysql)/lib \
     -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
     -DICU_LIBRARY=$(brew --prefix icu4c)/lib \
-    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix dwarf)/include \
-    -DLIBDWARF_LIBRARIES=$(brew --prefix dwarf)/lib \
+    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include \
+    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib \
     -DBINUTIL_LIB=$(brew --prefix binutils)/lib \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
     -DLIBUNWIND_LIBRARY=/usr/lib \
