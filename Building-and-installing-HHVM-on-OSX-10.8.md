@@ -26,7 +26,13 @@ brew install --enable-cxx --use-llvm gcc47
 Install patched cmake (<a href="https://github.com/mxcl/homebrew/pull/19894">PR pending</a>):
 
 ```sh
-brew install https://raw.github.com/danslo/homebrew/master/Library/Formula/cmake.rb
+brew install https://gist.github.com/danslo/5621408
+```
+
+Homebrew carries a package called dwarf, but it is not libdwarf from elftoolchain. Install this custom libdwarf formula until homebrew creates an elftoolchain package.
+
+```sh
+brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
 ```
 
 ### Getting HipHop source-code
