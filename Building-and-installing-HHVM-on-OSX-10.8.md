@@ -23,10 +23,9 @@ brew tap homebrew/versions
 brew install --enable-cxx gcc47
 ```
 
-Install patched cmake (<a href="https://github.com/mxcl/homebrew/pull/19894">PR pending</a>) and libdwarf (<a href="https://github.com/mxcl/homebrew/pull/19972">PR pending</a>):
+Install patched cmake (<a href="https://github.com/mxcl/homebrew/pull/19894">PR pending</a>):
 
 ```sh
-brew install https://raw.github.com/danslo/homebrew/libdwarf/Library/Formula/dwarf.rb
 brew install https://raw.github.com/danslo/homebrew/master/Library/Formula/cmake.rb
 ```
 
