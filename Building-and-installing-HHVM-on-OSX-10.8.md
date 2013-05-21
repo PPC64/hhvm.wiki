@@ -20,7 +20,7 @@ We need gcc to build:
 
 ```sh
 brew tap homebrew/versions
-brew install --enable-cxx gcc47
+brew install --enable-cxx --use-llvm gcc47
 ```
 
 Install patched cmake (<a href="https://github.com/mxcl/homebrew/pull/19894">PR pending</a>):
