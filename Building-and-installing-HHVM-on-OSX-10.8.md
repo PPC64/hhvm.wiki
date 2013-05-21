@@ -7,7 +7,7 @@ Install [homebrew](http://mxcl.github.io/homebrew/).
 Install the following packages with homebrew:
 
 ```sh
-brew install cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ dwarf binutils
+brew install git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils
 ```
 
 Install cclient separately, since it is not yet part of official homebrew repository yet:
@@ -23,7 +23,12 @@ brew tap homebrew/versions
 brew install --enable-cxx gcc47
 ```
 
-Ensure you have cmake 2.8.11. There is <a href="http://public.kitware.com/Bug/view.php?id=8193">a bug</a> in 2.8.10 (current homebrew version, <a href="https://github.com/mxcl/homebrew/pull/19894">pull request pending</a>) that doesn't allow us to swap out clang.
+Install patched cmake (<a href="https://github.com/mxcl/homebrew/pull/19894">PR pending</a>) and libdwarf (<a href="https://github.com/mxcl/homebrew/pull/19972">PR pending</a>):
+
+```sh
+brew install https://raw.github.com/danslo/homebrew/libdwarf/Library/Formula/dwarf.rb
+brew install https://raw.github.com/danslo/homebrew/master/Library/Formula/cmake.rb
+```
 
 ### Getting HipHop source-code
 
