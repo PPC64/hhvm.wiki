@@ -35,9 +35,20 @@ Homebrew carries a package called dwarf, but it is not libdwarf from elftoolchai
 brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
 ```
 
+Downgrade libmemcached due to <a href="https://github.com/facebook/hiphop-php/issues/560">this</a> bug.
+
+```sh
+cd /usr/local
+git checkout e029db5 Library/Formula/libmemcached.rb
+brew unlink libmemcached
+brew install libmemcached
+brew switch libmemcached 1.0.4
+```
+
 ### Getting HipHop source-code
 
 ```sh
+cd ~
 mkdir dev
 cd dev
 export CMAKE_PREFIX_PATH=`/bin/pwd`
