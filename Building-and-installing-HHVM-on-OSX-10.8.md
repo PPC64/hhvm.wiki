@@ -7,7 +7,7 @@ Install [homebrew](http://mxcl.github.io/homebrew/).
 Install the following packages with homebrew:
 
 ```sh
-brew install git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils
+brew install git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses
 ```
 
 Install cclient separately, since it is not yet part of official homebrew repository yet:
