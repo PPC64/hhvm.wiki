@@ -78,7 +78,10 @@ cmake . \
     -DLIBUNWIND_LIBRARY=/usr/lib \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
-    -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7
+    -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
+    -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
+    -DREADLINE_LIBRARY=$(brew --prefix readline)/lib \
+    -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib
 make
 ```
 
