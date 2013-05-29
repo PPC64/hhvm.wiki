@@ -27,7 +27,7 @@ hhvm -m server -p 8000 ./
 ## Pre-compiling
 To get some more performance (10% - 25%) out of your scripts, you can pre-compile them. To pre-compile the PHP files `file1.php` and `file2.php` and place them into a bytecode archive named `hhvm.hhbc`, execute this command:
 ```
-hhvm --hphp -thhbc -l0 -k1 -o some_dir file1.php file2.php
+hhvm --hphp -thhbc -o some_dir file1.php file2.php
 ```
 
 Now you will have a pre-compiled archive file named `some_dir/hhvm.hhbc`. The file `hhvm.hhbc` is actually an sqlite database file - you can even view the structure of the file using sqlite. This is similar to a java `.jar` or a python `.par` file. It is a stand-alone version of your scripts. To run the program `file1.php`, use this command:
