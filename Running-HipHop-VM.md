@@ -30,7 +30,7 @@ To get some more performance (10% - 25%) out of your scripts, you can pre-compil
 hhvm --hphp -thhbc -l0 -k1 -o some_dir file1.php file2.php
 ```
 
-Now you will have a pre-compiled archive file named `some_dir/hhvm.hhbc`. The file `hhvm.hhbc` is actually an sqlite database file - you can even view the contents using sqlite. This is similar to a java `.jar` or a python `.par` file. It is a stand-alone version of your scripts. To run the program `file1.php`, use this command:
+Now you will have a pre-compiled archive file named `some_dir/hhvm.hhbc`. The file `hhvm.hhbc` is actually an sqlite database file - you can even view the structure of the file using sqlite. This is similar to a java `.jar` or a python `.par` file. It is a stand-alone version of your scripts. To run the program `file1.php`, use this command:
 ```
 hhvm -vRepo.Authoritative=true -vRepo.Central.Path=some_dir/hhvm.hhbc file1.php
 ```
