@@ -35,7 +35,7 @@ Now you will have a pre-compiled database in `some_dir/hhvm.hhbc`. This is simil
 hhvm -vRepo.Authoritative=true -vRepo.Central.Path=some_dir/hhvm.hhbc file1.php
 ```
 
-Note: If you get `Unable to find/load systemlib.php`, make sure you are pointing at the `hhvm.hhbc` file, and not the directory.
+Note: If you get `Unable to find/load systemlib.php`, make sure you are pointing at the `hhvm.hhbc` file and not the directory.
 
 ## More options
 
