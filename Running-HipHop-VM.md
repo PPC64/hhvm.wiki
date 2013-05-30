@@ -9,7 +9,7 @@ echo -e "<?php\necho 'Hello from Hiphop';" > hello.php
 Next, run hhvm as a server (if you installed from source it is in `hphp/hhvm/hhvm`):
 
 ```
-sudo hhvm -m server ./
+sudo hhvm -m server
 ```
 
 And it is that easy:
