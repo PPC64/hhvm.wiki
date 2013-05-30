@@ -81,12 +81,12 @@ cmake . \
     -DMYSQL_INCLUDE_DIR=$(brew --prefix mysql)/include \
     -DMYSQL_LIB_DIR=$(brew --prefix mysql)/lib \
     -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
-    -DICU_LIBRARY=$(brew --prefix icu4c)/lib/libicui18n.a \
+    -DICU_LIBRARY=$(brew --prefix icu4c)/lib \
     -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include \
     -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.a \
     -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
-    -DLIBUNWIND_INCLUDE_DIR=$(brew --prefix libunwind)/include \
-    -DLIBUNWIND_LIBRARY=$(brew --prefix libunwind)/lib/libunwind.a \
+    -DLIBUNWIND_INCLUDE_DIR=/usr/include \
+    -DLIBUNWIND_LIBRARY=/usr/lib \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
