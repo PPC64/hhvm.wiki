@@ -21,7 +21,7 @@ curl localhost/hello.php
 ## Set port number
 If you want to set a port number, add -p option as below.  
 ```
-hhvm -m server -p 8000 ./
+hhvm -m server -p 8000
 ```
 
 ## Pre-compiling
