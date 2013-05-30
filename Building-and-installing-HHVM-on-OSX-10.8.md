@@ -81,18 +81,18 @@ cmake . \
     -DMYSQL_INCLUDE_DIR=$(brew --prefix mysql)/include \
     -DMYSQL_LIB_DIR=$(brew --prefix mysql)/lib \
     -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
-    -DICU_LIBRARY=$(brew --prefix icu4c)/lib \
+    -DICU_LIBRARY=$(brew --prefix icu4c)/lib/libicui18n.a \
     -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include \
-    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib \
-    -DBINUTIL_LIB=$(brew --prefix binutils)/lib \
+    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.a \
+    -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
-    -DLIBUNWIND_LIBRARY=/usr/lib \
+    -DLIBUNWIND_LIBRARY=/usr/lib/system/libunwind.dylib \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
-    -DREADLINE_LIBRARY=$(brew --prefix readline)/lib \
-    -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib
+    -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.a \
+    -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib/libncurses.a
 make
 ```
 
