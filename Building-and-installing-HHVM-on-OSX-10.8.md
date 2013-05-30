@@ -38,7 +38,7 @@ brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea54926509
 Install custom libunwind because the one in homebrew is broken.
 
 ```sh
-brew install https://gist.github.com/danslo/5677985/raw/bba9da0bcf23ee264dd5364a1d7193ec1cf260dd/libunwind.rb
+brew install https://gist.github.com/danslo/5677985/raw/4e87a82ed37f6a2e4e6a8cad38a50f69ea756500/libunwind.rb
 ```
 
 Downgrade libmemcached due to <a href="https://github.com/facebook/hiphop-php/issues/560">this</a> bug.
