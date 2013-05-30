@@ -35,6 +35,12 @@ Homebrew carries a package called dwarf, but it is not libdwarf from elftoolchai
 brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
 ```
 
+Install custom libunwind because the one in homebrew is broken.
+
+```sh
+brew install https://gist.github.com/danslo/5677985/raw/749561fddde6059583b015eebb03261f39549ae9/libunwind.rb
+```
+
 Downgrade libmemcached due to <a href="https://github.com/facebook/hiphop-php/issues/560">this</a> bug.
 
 ```sh
@@ -85,8 +91,8 @@ cmake . \
     -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include \
     -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.a \
     -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
-    -DLIBUNWIND_INCLUDE_DIR=/usr/include \
-    -DLIBUNWIND_LIBRARY=/usr/lib/system/libunwind.dylib \
+    -DLIBUNWIND_INCLUDE_DIR=$(brew --prefix libunwind)/include \
+    -DLIBUNWIND_LIBRARY=$(brew --prefix libunwind)/lib/libunwind.a \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
