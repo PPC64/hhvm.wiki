@@ -117,7 +117,7 @@ tar xjvf jemalloc-3.0.0.tar.bz2
 cd jemalloc-3.0.0
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
-make install
+sudo make install
 cd ..
 ```
 
