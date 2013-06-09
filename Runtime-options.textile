@@ -604,7 +604,7 @@ h3. MySQL
 
 - KillOnTimeout
 
-When a query takes long time to execute on server, client has a chance to kill it to avoid extra server cost by turning on KillOnTimeout.
+When a query takes a long time to execute on server, client has a chance to kill it to avoid extra server cost by turning on KillOnTimeout.
 
 h3. HTTP Monitoring
 
