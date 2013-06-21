@@ -588,6 +588,21 @@ In the event that the 'sandbox' token is omitted from the url (eg. www.bovik.fac
 
 The benefit is, same server can have one "Sandbox" configuration, and many users can use the same machine serving their own source files.
 
+h3. Debugger Configuration
+
+By default, HHVM does not listen for connections from the HipHop Debugger (hphpd). To enable this you need to first setup the sandbox environment described above, then add the following to your config:
+
+<pre>
+<code>  Eval.Debugger {
+    EnableDebugger = true                                          
+    EnableDebuggerServer = true
+    Port = 8089
+    DefaultSandboxPath = path to source files, probably the same as Server.SourceRoot
+  }</code>
+</pre> 
+
+This will cause HHVM to start a debugger server, and you should see an entry in the log indicating the debugger server has started before the entry about all servers having been started.
+
 h3. MySQL
 
 <pre>
