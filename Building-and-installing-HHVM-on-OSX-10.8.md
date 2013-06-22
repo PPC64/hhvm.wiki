@@ -39,10 +39,11 @@ brew install libmemcached
 brew switch libmemcached 1.0.4
 ```
 
-Force icu4c to link, because it is keg-only and CMake does not like thos.
+These libraries are keg-only, so for now force them to symlink.
 
 ```sh
 brew link --force icu4c
+brew link --force readline
 ```
 
 ### Getting HipHop source-code
@@ -80,7 +81,7 @@ cmake . \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
-    -DCMAKE_INCLUDE_PATH="/usr/include:/usr/local/include" \
-    -DCMAKE_LIBRARY_PATH="/usr/lib:/usr/local/lib"
+    -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include:" \
+    -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib"
 make
 ```
