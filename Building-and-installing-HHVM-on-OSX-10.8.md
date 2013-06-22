@@ -58,7 +58,6 @@ git clone git://github.com/facebook/hiphop-php.git
 cd hiphop-php
 export HPHP_HOME=`pwd`
 cmake . \
-    -DCMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
@@ -66,6 +65,8 @@ cmake . \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
-    -DLIBUNWIND_LIBRARY=/usr/lib
+    -DLIBUNWIND_LIBRARY=/usr/lib \
+    -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib \
+    -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include
 make
 ```
