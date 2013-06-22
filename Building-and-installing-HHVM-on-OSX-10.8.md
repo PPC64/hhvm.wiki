@@ -7,7 +7,7 @@ Install [homebrew](http://mxcl.github.io/homebrew/).
 Install the following packages with homebrew:
 
 ```sh
-brew install git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses
+brew install cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses
 ```
 
 Install cclient separately, since it is not yet part of official homebrew repository yet:
@@ -21,12 +21,6 @@ We need gcc to build:
 ```sh
 brew tap homebrew/versions
 brew install --enable-cxx --use-llvm gcc47
-```
-
-Install patched cmake (<a href="https://github.com/mxcl/homebrew/pull/19894">PR pending</a>):
-
-```sh
-brew install https://gist.github.com/danslo/5621408/raw/3fd4b4747f7c4d077ff05772c46138034604a947/cmake.rb
 ```
 
 Homebrew carries a package called dwarf, but it is not libdwarf from elftoolchain. Install this custom libdwarf formula until homebrew creates an elftoolchain package.
