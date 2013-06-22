@@ -10,23 +10,19 @@ Install the following packages with homebrew:
 brew install cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses
 ```
 
-Install cclient separately, since it is not yet part of official homebrew repository yet:
+Install some packages that are not (yet) part of homebrew:
 
 ```sh
 brew install https://raw.github.com/msonnabaum/megalodon/master/formulas/cclient.rb
+brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
+brew install https://gist.github.com/danslo/5841552/raw/6499e946b298d82f02e34e9c846eb8a2369e459b/libeventfb.rb
 ```
 
-We need gcc to build:
+Install GCC:
 
 ```sh
 brew tap homebrew/versions
 brew install --enable-cxx --use-llvm gcc47
-```
-
-Homebrew carries a package called dwarf, but it is not libdwarf from elftoolchain. Install this custom libdwarf formula until homebrew creates an elftoolchain package.
-
-```sh
-brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
 ```
 
 Downgrade libmemcached due to <a href="https://github.com/facebook/hiphop-php/issues/560">this</a> bug.
@@ -54,20 +50,6 @@ mkdir dev
 cd dev
 export CMAKE_PREFIX_PATH=`/bin/pwd`
 git clone git://github.com/facebook/hiphop-php.git
-```
-
-#### libevent
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
 ```
 
 ### Building HipHop
