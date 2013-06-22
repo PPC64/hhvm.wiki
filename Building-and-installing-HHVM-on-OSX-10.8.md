@@ -66,7 +66,7 @@ cmake . \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
     -DLIBUNWIND_LIBRARY=/usr/lib \
-    -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib \
+    -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib/libevent.dylib \
     -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include
 make
 ```
