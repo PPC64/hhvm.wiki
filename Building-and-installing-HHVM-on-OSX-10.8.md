@@ -39,6 +39,12 @@ brew install libmemcached
 brew switch libmemcached 1.0.4
 ```
 
+Force icu4c to link, because it is keg-only and CMake does not like thos.
+
+```sh
+brew link --force icu4c
+```
+
 ### Getting HipHop source-code
 
 ```sh
@@ -63,8 +69,6 @@ make install
 cd ..
 ```
 
-Note, you may have issues with configure.in which can be solved by manually editing the file.
-
 ### Building HipHop
 
 ```sh
@@ -72,22 +76,11 @@ cd hiphop-php
 export HPHP_HOME=`pwd`
 cmake . \
     -DCMAKE_PREFIX_PATH=$CMAKE_PREFIX_PATH \
-    -DMYSQL_INCLUDE_DIR=$(brew --prefix mysql)/include \
-    -DMYSQL_LIB_DIR=$(brew --prefix mysql)/lib \
-    -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
-    -DICU_LIBRARY=$(brew --prefix icu4c)/lib \
-    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include \
-    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.a \
-    -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
-    -DLIBUNWIND_INCLUDE_DIR=/usr/include \
-    -DLIBUNWIND_LIBRARY=/usr/lib \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
-    -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
-    -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.a \
-    -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib/libncurses.a
+    -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
+    -DCMAKE_INCLUDE_PATH="/usr/include:/usr/local/include" \
+    -DCMAKE_LIBRARY_PATH="/usr/lib:/usr/local/lib"
 make
 ```
-
-And sadly there is an **ERROR**: hphp/util/alloc.h:94:39: error: 'dallocm' was not declared in this scope
