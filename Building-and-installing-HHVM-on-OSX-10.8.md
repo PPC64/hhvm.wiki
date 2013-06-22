@@ -64,6 +64,8 @@ cmake . \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc47)/bin/gcc-4.7 \
     -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
-    -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib"
+    -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
+    -DLIBUNWIND_INCLUDE_DIR=/usr/include \
+    -DLIBUNWIND_LIBRARY=/usr/lib \
 make
 ```
