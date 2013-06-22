@@ -66,6 +66,6 @@ cmake . \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
-    -DLIBUNWIND_LIBRARY=/usr/lib \
+    -DLIBUNWIND_LIBRARY=/usr/lib
 make
 ```
