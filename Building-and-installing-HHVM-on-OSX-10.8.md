@@ -45,10 +45,6 @@ brew link --force readline
 ### Getting HipHop source-code
 
 ```sh
-cd ~
-mkdir dev
-cd dev
-export CMAKE_PREFIX_PATH=`/bin/pwd`
 git clone git://github.com/facebook/hiphop-php.git
 ```
 
