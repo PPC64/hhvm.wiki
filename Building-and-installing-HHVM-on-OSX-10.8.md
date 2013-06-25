@@ -16,7 +16,7 @@ Install some packages that are not (yet) part of homebrew:
 ```sh
 brew install https://gist.github.com/danslo/5841970/raw/9177250ed1a7466f0acf3147c9c1ca0ff8ab233b/cclient.rb
 brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
-brew install https://gist.github.com/danslo/5841552/raw/6499e946b298d82f02e34e9c846eb8a2369e459b/libeventfb.rb
+HOMEBREW_MAKE_JOBS=1 brew install https://gist.github.com/danslo/5841552/raw/6499e946b298d82f02e34e9c846eb8a2369e459b/libeventfb.rb
 ```
 
 Install GCC:
