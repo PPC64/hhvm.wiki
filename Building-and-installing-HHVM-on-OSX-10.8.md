@@ -7,6 +7,7 @@ Install [homebrew](http://mxcl.github.io/homebrew/).
 Install the following packages with homebrew:
 
 ```sh
+brew tap homebrew/dupes
 brew install cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses
 ```
 
