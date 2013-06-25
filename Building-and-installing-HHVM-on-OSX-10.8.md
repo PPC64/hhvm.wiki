@@ -8,7 +8,7 @@ Install the following packages with homebrew:
 
 ```sh
 brew tap homebrew/dupes
-brew install gettext cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses gettext
+brew install gettext cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses
 ```
 
 Install some packages that are not (yet) part of homebrew:
