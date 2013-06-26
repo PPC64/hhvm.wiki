@@ -8,7 +8,7 @@ Install the following packages with homebrew:
 
 ```sh
 brew tap homebrew/dupes
-brew install gettext cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses
+brew install gettext cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses curl
 ```
 
 Install some packages that are not (yet) part of homebrew:
@@ -39,9 +39,7 @@ brew switch libmemcached 1.0.4
 These libraries are keg-only, so for now force them to symlink.
 
 ```sh
-brew link --force icu4c
-brew link --force readline
-brew link --force gettext
+brew link --force icu4c readline gettext curl
 ```
 
 ### Getting HipHop source-code
