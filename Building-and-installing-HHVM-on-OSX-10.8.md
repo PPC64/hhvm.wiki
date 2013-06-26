@@ -41,6 +41,7 @@ These libraries are keg-only, so for now force them to symlink.
 ```sh
 brew link --force icu4c
 brew link --force readline
+brew link --force gettext
 ```
 
 ### Getting HipHop source-code
@@ -64,7 +65,6 @@ cmake . \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
     -DLIBUNWIND_LIBRARY=/usr/lib \
     -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib/libevent.dylib \
-    -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include \
-    -DLIBINTL_LIBRARIES=$(brew --prefix gettext)/lib
+    -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include
 make
 ```
