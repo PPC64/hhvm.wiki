@@ -11,6 +11,13 @@ brew tap homebrew/dupes
 brew install gettext cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses curl
 ```
 
+Install GCC:
+
+```sh
+brew tap homebrew/versions
+brew install --enable-cxx --use-llvm gcc47
+```
+
 Install some packages that are not (yet) part of homebrew:
 
 ```sh
@@ -18,13 +25,6 @@ brew install https://gist.github.com/danslo/5841970/raw/9177250ed1a7466f0acf3147
 brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
 brew install https://gist.github.com/danslo/5841552/raw/12e593ac59478feb42ed435e30a18e269f2891a5/libeventfb.rb
 brew install https://gist.github.com/danslo/5881669/raw/8c5a05e01e89604a2e8af5fa25482e025a85b44f/boostfb.rb
-```
-
-Install GCC:
-
-```sh
-brew tap homebrew/versions
-brew install --enable-cxx --use-llvm gcc47
 ```
 
 Downgrade libmemcached due to <a href="https://github.com/facebook/hiphop-php/issues/560">this</a> bug.
