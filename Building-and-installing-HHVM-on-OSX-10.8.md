@@ -40,7 +40,7 @@ brew switch libmemcached 1.0.4
 These libraries are keg-only, so for now force them to symlink.
 
 ```sh
-brew link --force icu4c readline gettext curl
+brew link --force gettext
 ```
 
 ### Getting HipHop source-code
@@ -65,6 +65,15 @@ cmake . \
     -DLIBUNWIND_LIBRARY=/usr/lib \
     -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib/libevent.dylib \
     -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include \
+    -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
+    -DICU_LIBRARY=$(brew --prefix icu4c)/lib/libicuuc.dylib \
+    -DICU_I18N_LIBRARY=$(brew --prefix icu4c)/lib/libicui18n.dylib \
+    -DICU_DATA_LIBRARY=$(brew --prefix icu4c)/lib/libicudata.dylib \
+    -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
+    -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.dylib \
+    -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib/libncurses.dylib \
+    -DCURL_INCLUDE_DIR=$(brew --prefix curl)/include \
+    -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
     -DBOOST_ROOT=$(brew --prefix boostfb)
 make
 ```
