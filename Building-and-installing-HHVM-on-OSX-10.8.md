@@ -8,7 +8,7 @@ Install the following packages with homebrew:
 
 ```sh
 brew tap homebrew/dupes
-brew install gettext cmake git jemalloc libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses curl
+brew install gettext cmake git libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses curl
 ```
 
 Install GCC:
@@ -25,6 +25,7 @@ brew install https://gist.github.com/danslo/5841970/raw/9177250ed1a7466f0acf3147
 brew install https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb
 brew install https://gist.github.com/danslo/5841552/raw/12e593ac59478feb42ed435e30a18e269f2891a5/libeventfb.rb
 brew install https://gist.github.com/danslo/5881669/raw/8c5a05e01e89604a2e8af5fa25482e025a85b44f/boostfb.rb
+brew install https://gist.github.com/danslo/6034879/raw/00be8488d2dea232b750ab8207a788032d9135b6/jemallocfb.rb
 ```
 
 Downgrade libmemcached due to <a href="https://github.com/facebook/hiphop-php/issues/560">this</a> bug.
@@ -76,6 +77,8 @@ cmake . \
     -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
     -DBOOST_INCLUDEDIR=$(brew --prefix boostfb)/include \
     -DBOOST_LIBRARYDIR=$(brew --prefix boostfb)/lib \
-    -DBoost_USE_STATIC_LIBS=ON
+    -DBoost_USE_STATIC_LIBS=ON \
+    -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemallocfb)/include \
+    -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib
 make
 ```
