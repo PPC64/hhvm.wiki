@@ -38,12 +38,6 @@ brew install libmemcached
 brew switch libmemcached 1.0.4
 ```
 
-These libraries are keg-only, so for now force them to symlink.
-
-```sh
-brew link --force gettext
-```
-
 ### Getting HipHop source-code
 
 ```sh
