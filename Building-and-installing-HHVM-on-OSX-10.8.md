@@ -73,6 +73,8 @@ cmake . \
     -DBOOST_LIBRARYDIR=$(brew --prefix boostfb)/lib \
     -DBoost_USE_STATIC_LIBS=ON \
     -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemallocfb)/include \
-    -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib
+    -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib \
+    -DLIBINTL_LIBRARIES=$(brew --prefix gettext)/lib/libintl.dylib \
+    -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include
 make
 ```
