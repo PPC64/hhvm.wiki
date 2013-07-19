@@ -62,7 +62,7 @@ cmake . \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
     -DLIBUNWIND_INCLUDE_DIR=/usr/include \
-    -DLIBUNWIND_LIBRARY=/usr/lib \
+    -DLIBUNWIND_LIBRARY=/System/Library/Frameworks/System.framework/System \
     -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib/libevent.dylib \
     -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include \
     -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
@@ -74,6 +74,8 @@ cmake . \
     -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib/libncurses.dylib \
     -DCURL_INCLUDE_DIR=$(brew --prefix curl)/include \
     -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
-    -DBOOST_ROOT=$(brew --prefix boostfb)
+    -DBOOST_INCLUDEDIR=$(brew --prefix boostfb)/include \
+    -DBOOST_LIBRARYDIR=$(brew --prefix boostfb)/lib \
+    -DBoost_USE_STATIC_LIBS=ON
 make
 ```
