@@ -51,7 +51,6 @@ setenv CC /usr/local/bin/gcc46
 setenv CXX /usr/local/bin/g++46
 setenv HPHP_HOME `pwd`
 setenv HPHP_LIB `pwd`/bin
-setenv USE_HPHPC=1
 setenv CMAKE_PREFIX_PATH `pwd`/../libs
 </pre>
 
