@@ -44,17 +44,11 @@ git submodule init
 git submodule update
 </pre>
 
-## (Optional) To build the older HPHPc version (pre-HHVM)
-If you're interested in using older HPHPc version of the codebase using:
-<pre>
-git checkout pre-hhvm
-</pre>
-
 ## Configure environment for GCC 4.6
 You'll have to do this every time you're going to use HipHop.
 <pre>
-setenv CC /usr/local/bin/gcc44
-setenv CXX /usr/local/bin/g++44
+setenv CC /usr/local/bin/gcc46
+setenv CXX /usr/local/bin/g++46
 setenv HPHP_HOME `pwd`
 setenv HPHP_LIB `pwd`/bin
 setenv USE_HPHPC=1
@@ -114,10 +108,7 @@ patch &lt; ../hphp-libmemcached-1.0.patch
 ## Configure libmap
 Since HipHop is compiled with non-base gcc, you should make HipHop to use specific libstdc++. Put this to /etc/libmap.conf:
 <pre>
-[hphp]
-libstdc++.so.6 gcc46/libstdc++.so.6
-
-[hphpi]
+[hhvm]
 libstdc++.so.6 gcc46/libstdc++.so.6
 
 [program]
