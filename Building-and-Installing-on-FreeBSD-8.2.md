@@ -16,6 +16,7 @@ This walkthrough was tested with 64-bit 8.1, 8.2 and 9.0, but generally any Free
 <pre>
 cd /usr/src/contrib/
 git clone git://canonware.com/jemalloc.git
+cd jemalloc
 autoconf
 ./configure --prefix=/usr/local
 gmake
