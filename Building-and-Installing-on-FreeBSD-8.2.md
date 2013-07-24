@@ -1,5 +1,5 @@
 # Building and Installing on FreeBSD 8.2
-This walkthrough was tested with 64-bit 8.1, 8.2 and 9.0, but generally any FreeBSD with gcc44 should do.
+This walkthrough was tested with 64-bit 8.1, 8.2 and 9.0, but generally any FreeBSD with gcc46 should do.
 
 ## Fix before FreeBSD update
 > mkdir -p /usr/src/lib/libc/gen
