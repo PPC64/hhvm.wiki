@@ -49,7 +49,7 @@ If you're interested in using older HPHPc version of the codebase using:
 git checkout pre-hhvm
 </pre>
 
-## Configure environment for GCC 4.4
+## Configure environment for GCC 4.6
 You'll have to do this every time you're going to use HipHop.
 <pre>
 setenv CC /usr/local/bin/gcc44
