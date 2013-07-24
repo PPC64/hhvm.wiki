@@ -114,13 +114,13 @@ patch &lt; ../hphp-libmemcached-1.0.patch
 Since HipHop is compiled with non-base gcc, you should make HipHop to use specific libstdc++. Put this to /etc/libmap.conf:
 <pre>
 [hphp]
-libstdc++.so.6 gcc44/libstdc++.so.6
+libstdc++.so.6 gcc46/libstdc++.so.6
 
 [hphpi]
-libstdc++.so.6 gcc44/libstdc++.so.6
+libstdc++.so.6 gcc46/libstdc++.so.6
 
 [program]
-libstdc++.so.6 gcc44/libstdc++.so.6
+libstdc++.so.6 gcc46/libstdc++.so.6
 </pre>
 
 ## Build HipHop
