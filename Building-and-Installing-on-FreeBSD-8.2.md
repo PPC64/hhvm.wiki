@@ -69,7 +69,7 @@ cd ..
 fetch https://github.com/downloads/libevent/libevent/libevent-1.4.14b-stable.tar.gz
 tar -zxf libevent-1.4.14b-stable.tar.gz
 cd libevent-1.4.14b-stable
-patch -p1 &lt; ../hiphop-php/src/third_party/libevent-1.4.14.fb-changes.diff
+patch -p1 &lt; ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
@@ -82,7 +82,7 @@ rm -rf libevent-1.4.14b-stable
 fetch http://curl.haxx.se/download/curl-7.20.0.tar.gz
 tar -zxf curl-7.20.0.tar.gz
 cd curl-7.20.0
-patch -p1 &lt; ../hiphop-php/src/third_party/libcurl.fb-changes.diff
+patch -p1 &lt; ../hiphop-php/hphp/third_party/libcurl.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
@@ -120,7 +120,7 @@ cmake .
 make
 </pre>
 
-hphp binary can be found in src/hphp folder and is called hphp
+hhvm binary can be found in hphp/hhvm folder and is called hhvm
 
 ## Misc
 In case you're expiriencing occasional segfaults with 8.1, you should apply the patch from this PR: http://www.freebsd.org/cgi/query-pr.cgi?pr=154073
