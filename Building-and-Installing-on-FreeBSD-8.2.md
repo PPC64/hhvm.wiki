@@ -10,9 +10,7 @@ This walkthrough was tested with 64-bit 8.1, 8.2 and 9.0, but generally any Free
 > freebsd-update install
 
 ## Add required packages to build HPHP and HPHPI
-> pkg_add -r cmake flex bison re2c openssl gd libxml2 pcre oniguruma boost-libs libmemcached libmcrypt binutils expat mysql50-client wget tbb icu openldap24-client libexecinfo gcc44 gawk git cclient mc
-
- _* gcc44 seems to be the most optimal option since other versions may produce broken or buggy builds._
+> pkg_add -r cmake flex bison re2c openssl gd libxml2 pcre oniguruma boost-libs libmemcached libmcrypt binutils expat mysql50-client wget tbb icu openldap24-client libexecinfo gcc46 gawk git cclient mc
 
 ## Add  Jemalloc Support
 <pre>
