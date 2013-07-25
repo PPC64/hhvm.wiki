@@ -1,6 +1,8 @@
 ### Install homebrew
 
-``ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"``
+```sh
+ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+```
 
 ### Tap additional repositories
 
