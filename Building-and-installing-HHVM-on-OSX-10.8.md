@@ -1,7 +1,4 @@
-As of yet, HHVM does not completely work on OSX. This page serves as a work in progress for getting it partially working.
-
 ### Packages installation
-
 Install [homebrew](http://mxcl.github.io/homebrew/).
 
 Tap some additional repositories:
