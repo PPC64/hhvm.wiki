@@ -7,7 +7,7 @@ portsnap fetch
 portsnap extract
 </pre>
 
-If you already have a ports tree, update it:
+If you already have a ports tree, you may want to update it:
 <pre>
 portsnap fetch update
 </pre>
