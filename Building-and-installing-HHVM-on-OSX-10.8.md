@@ -1,15 +1,15 @@
-### Packages installation
-Install [homebrew](http://mxcl.github.io/homebrew/).
+### Install homebrew
 
-Tap some additional repositories:
+``ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"``
+
+### Tap additional repositories
 
 ```sh
 brew tap homebrew/dupes
 brew tap homebrew/versions
 ```
 
-Install the following packages with homebrew:
-
+### Install dependencies
 ```sh
 brew install gettext cmake git libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached mysql-connector-c pkg-config tbb boost imagemagick mysql-connector-c++ binutils ncurses curl
 ```
@@ -40,13 +40,13 @@ brew install libmemcached
 brew switch libmemcached 1.0.4
 ```
 
-### Getting HipHop source-code
+### Get HHVM
 
 ```sh
 git clone git://github.com/facebook/hiphop-php.git
 ```
 
-### Building HipHop
+### Build HHVM
 
 ```sh
 cd hiphop-php
