@@ -77,9 +77,7 @@ http {
 
 You can change ??debug?? value of error_log to fail if you want to reduce verbosity.
 
-Beware, a lot of guides on the Internet are telling you that you should use ??access_log off;?? to disable logging.
-In fact, writing ??access_log off;?? means that all requests are wrote in a file called ??off?? (default on /usr).
-Because the / partition will likely be filled quickly, this can lead to __a full crash of the system.__
+Beware, a lot of guides on the Internet are telling you that you should use ??error_log off;?? to disable logging. In fact, writing ??error_log off;?? means that all requests are wrote in a file called ??off?? (default on /usr). Because the / partition will likely be filled quickly, this can lead to __a full crash of the system.__. Do note that the "off" value works as expected for ??"access_log":http://wiki.nginx.org/HttpLogModule??, just not for ??"error_log":http://wiki.nginx.org/CoreModule#error_log??.
 
 
 
