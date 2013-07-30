@@ -506,7 +506,6 @@ h3. Stats
     Malloc = false
     APC = false
     APCKey = false
-    Memcache = false
     SQL = false
 
     XSL = xsl filename
@@ -534,9 +533,6 @@ h3. Debug Settings
 
     CoreDumpEmail = email address
     CoreDumpReport = true
-
-    LocalMemcache = false
-    MemcacheReadOnly = false
   }
 </pre>
 </code>
@@ -608,7 +604,6 @@ h3. MySQL
 <pre>
 <code>  MySQL {
     ReadOnly = false
-    Localize = false           # true for native driver that's faster
     ConnectTimeout = 1000      # in ms
     ReadTimeout = 1000         # in ms
     SlowQueryThreshold = 1000  # in ms, log slow queries as errors
