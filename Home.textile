@@ -27,7 +27,7 @@ Here are some guides for how to get HipHop VM up and running on your distro:
 Mac OS X and FreeBSD are not officially supported or tested but for those who want to experiment or help out:
 
 * [[Building and installing HHVM on FreeBSD from ports]] *(unofficial)*
-* [[Building and installing HHVM on OSX 10.8]] *(unofficial, interpreter only, needs work)*
+* [[Building and installing HHVM on OSX 10.8]] *(unofficial, interpreter only for now, needs work)*
 
 h2. Discussion and support
 
