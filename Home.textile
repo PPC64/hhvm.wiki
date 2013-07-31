@@ -17,12 +17,17 @@ Prebuilt packages for some distributions are available as shown below:
 
 h2. Building HHVM
 
-HipHop is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros, and support for FreeBSD and Mac OS X will be coming shortly.
+HipHop is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros.
 
 Here are some guides for how to get HipHop VM up and running on your distro:
 
 * [[Building and installing HHVM on Ubuntu 12.04]] / [[12.10|Building-and-installing-HHVM-on-Ubuntu-12.10]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]]
 * [[Building and installing HHVM on CentOS 6.3]]
+
+Mac OS X and FreeBSD are not officially supported or tested but for those who want to experiment or help out:
+
+* [[Building-and-Installing-on-FreeBSD-from-ports]] *(unofficial)*
+* [[Building and installing HHVM on Mac OS X 10.8]] *(unofficial, interpreter only, needs work)*
 
 h2. Discussion and support
 
