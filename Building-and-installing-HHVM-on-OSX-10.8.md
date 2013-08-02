@@ -79,6 +79,8 @@ cmake . \
     -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemallocfb)/include \
     -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib \
     -DLIBINTL_LIBRARIES=$(brew --prefix gettext)/lib/libintl.dylib \
-    -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include
+    -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include \
+    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.3.dylib \
+    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include
 make
 ```
