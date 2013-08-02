@@ -1,10 +1,10 @@
-HipHop VM (HHVM) is a new open-source virtual machine designed for executing programs written in PHP. HHVM uses a just-in-time compilation approach to achieve superior performance while maintaining the flexibility that PHP developers are accustomed to. HipHop VM (and older versions of HipHop before it) has realized > 5x increase in throughput for Facebook compared with Zend PHP 5.2.
+HHVM is a new open-source virtual machine designed for executing programs written in PHP. HHVM uses a just-in-time compilation approach to achieve superior performance while maintaining the flexibility that PHP developers are accustomed to. HHVM has realized > 6x increase in web request throughput for Facebook compared with Zend PHP 5.2.
 
-For the latest news about HipHop VM, find us on "Facebook":http://www.facebook.com/pages/HipHop-for-PHP/282425744325 and check out our "WordPress blog":http://www.hiphop-php.com/wp/.
+For the latest news about HHVM, find us at "hhvm.com":http://www.hhvm.com/.
 
-h2. Why HipHop VM (HHVM)
+h2. Why HHVM
 
-One of the explicit design goals leading into HipHop VM was the ability to continue writing complex logic directly within PHP. Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++. Doing so ends up reducing the number of people who are able to work on the company's entire codebase. By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
+One of the explicit design goals of HHVM was the ability to continue writing complex logic directly within PHP. Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++. Doing so ends up reducing the number of people who are able to work on the company's entire codebase. By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
 
 h2. Installing pre-built packages for HHVM
 
@@ -17,9 +17,9 @@ Prebuilt packages for some distributions are available as shown below:
 
 h2. Building HHVM
 
-HipHop is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros.
+HHVM is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros.
 
-Here are some guides for how to get HipHop VM up and running on your distro:
+Here are some guides for how to get HHVM up and running on your distro:
 
 * [[Building and installing HHVM on Ubuntu 12.04]] / [[12.10|Building-and-installing-HHVM-on-Ubuntu-12.10]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]]
 * [[Building and installing HHVM on CentOS 6.3]]
@@ -31,6 +31,6 @@ Mac OS X and FreeBSD are not officially supported or tested but for those who wa
 
 h2. Discussion and support
 
-You can discuss HipHop for PHP and report bugs on our "Facebook  page":http://www.facebook.com/hphp, submit a ticket or Pull Request here on github, or check out the "HipHop for PHP Blog":http://www.hiphop-php.com/wp.  Note that the old Google Group HipHop developer mailing list is no longer active.
+You can discuss HHVM and report bugs on our "Facebook  page":http://www.facebook.com/hphp, submit a ticket or Pull Request here on github, or check out the "HipHop for PHP Blog":http://www.hiphop-php.com/wp.  Note that the old Google Group HipHop developer mailing list is no longer active.
 
 The wiki content is licensed under "Creative Commons Attribution-ShareAlike License":http://creativecommons.org/licenses/by-sa/3.0/
