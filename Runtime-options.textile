@@ -40,7 +40,7 @@ If you prefix "filename" with pipe character " | ", e.g. |access.log, logging wi
     File = filename
 
     # access log settings
-    AccessLogDefaultFormat = %h %l %u %t \"%r\" %>s %b
+    AccessLogDefaultFormat = %h %l %u %t "%r" %>s %b
     Access {
       * {
         File = filename
