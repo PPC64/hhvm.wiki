@@ -1,5 +1,11 @@
-**git address:**
+
+**hhvm version 1.0 stable,this version have extesion ice,mssql,mongodb,xcache:<br>**
+### **hiphop-php_20121224_stable git address**:<br>
+https://github.com/huzhiguang/hiphop-php_20121224_stable<br>
+
+### **extension souce git address:**<br>
 https://github.com/huzhiguang/hiphop_extension<br>
+
 
 # 1.	Hiphop extension introduce
 Currently developed ice, MSSQL, redis, mongodb, xcache features, share it out.<br>
