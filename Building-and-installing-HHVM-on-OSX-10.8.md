@@ -82,5 +82,5 @@ cmake . \
     -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include \
     -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.3.dylib \
     -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include
-make
+make -j4
 ```
