@@ -112,7 +112,7 @@ h4. libunwind
 ```
 wget http://download.savannah.gnu.org/releases/libunwind/libunwind-1.1.tar.gz
 tar -xzvf libunwind-1.1.tar.gz
-cd libunwind-1.1.tar.gz
+cd libunwind-1.1
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
