@@ -4,7 +4,7 @@ Using sudo or as root user:
 
 ```
 sudo apt-get update
-sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libicu-dev libbz2-dev libc-client2007e-dev php5-mcrypt php5-imagick libboost-regex-dev subversion bzip2 libcloog-ppl0 libelf-dev libdwarf-dev
+sudo apt-get install git-core cmake libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libicu-dev libbz2-dev libc-client2007e-dev php5-mcrypt php5-imagick libboost-regex-dev subversion bzip2 libcloog-ppl0 libelf-dev libdwarf-dev python-software-properties
 ```
 
 h3. Getting HipHop source-code
@@ -21,6 +21,13 @@ cd ..
 ```
 
 h3. Building third-party libraries
+
+h4. g++-4.6
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+apt-get install gcc-4.6 g++-4.6
+```
 
 h4. libevent
 
@@ -109,6 +116,17 @@ cd libunwind-1.1.tar.gz
 make
 make install
 cd ..
+
+h4. boost
+
+```
+wget 'http://downloads.sourceforge.net/project/boost/boost/1.48.0/boost_1_48_0.tar.gz?r=http%3A%2F%2Fsourceforge.net%2Fprojects%2Fboost%2Ffiles%2Fboost%2F1.48.0%2F&ts=1376612902&use_mirror=hivelocity' -O boost_1_48_0.tar.gz
+tar zxvf boost_1_48_0.tar.gz
+cd boost_1_48_0
+./bootstrap.sh --prefix=$CMAKE_PREFIX_PATH
+./b2 install
+cd ..
+```
 
 h3. Building HipHop
 
