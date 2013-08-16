@@ -26,6 +26,7 @@ h4. g++-4.6
 
 ```
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
 apt-get install gcc-4.6 g++-4.6
 ```
 
