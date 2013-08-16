@@ -74,13 +74,13 @@ cd cmake-2.8.11.2
 make
 make install
 cd ..
-``
+```
 
 h3. Building HipHop
 
 ```
 cd hiphop-php
-../../cmake-2.8.11.2/bin/cmake .
+../cmake-2.8.11.2/bin/cmake .
 make
 ```
 
