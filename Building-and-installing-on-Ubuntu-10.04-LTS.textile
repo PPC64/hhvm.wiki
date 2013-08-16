@@ -64,13 +64,23 @@ make install
 cd ..
 ```
 
+h4. cmake
+
+```
+wget http://www.cmake.org/files/v2.8/cmake-2.8.11.2.tar.gz
+tar -xzvf cmake-2.8.11.2.tar.gz
+cd cmake-2.8.11.2
+./configure
+make
+make install
+cd ..
+``
+
 h3. Building HipHop
 
 ```
 cd hiphop-php
-git submodule init
-git submodule update
-cmake .
+../../cmake-2.8.11.2/bin/cmake .
 make
 ```
 
