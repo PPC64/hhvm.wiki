@@ -1,0 +1,138 @@
+```
+sudo apt-get update
+sudo apt-get -y install git-core libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev wget libreadline-dev libncurses-dev libicu-dev libbz2-dev libc-client2007e-dev subversion bzip2 python-software-properties gawk memcached
+
+export CMAKE_PREFIX_PATH=`pwd`
+```
+
+# gcc
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get -y install gcc-4.6 g++-4.6
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 20
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 20
+```
+
+# hiphop-base
+```
+git clone git://github.com/facebook/hiphop-php.git
+```
+
+# libevent
+```
+git clone git://github.com/libevent/libevent.git
+cd libevent
+git checkout release-1.4.14b-stable
+cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
+./autogen.sh
+./configure --prefix=$CMAKE_PREFIX_PATH
+make -j
+make install
+cd ..
+```
+
+# curl
+```
+git clone git://github.com/bagder/curl.git
+cd curl
+./buildconf
+./configure --prefix=$CMAKE_PREFIX_PATH
+make -j
+make install
+cd ..
+```
+
+# libmemcached
+```
+wget http://launchpad.net/libmemcached/1.0/0.49/+download/libmemcached-0.49.tar.gz
+tar -xzvf libmemcached-0.49.tar.gz
+cd libmemcached-0.49
+sudo apt-get install -y libcloog-ppl0
+./configure --prefix=$CMAKE_PREFIX_PATH
+make -j
+make install
+cd ..
+```
+
+# cmake
+```
+wget http://www.cmake.org/files/v2.8/cmake-2.8.11.2.tar.gz
+tar -xzvf cmake-2.8.11.2.tar.gz
+cd cmake-2.8.11.2
+./configure
+make -j
+make install
+cd ..
+```
+
+# glog
+```
+svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog
+cd google-glog
+./configure --prefix=$CMAKE_PREFIX_PATH
+make -j
+make install
+cd ..
+```
+
+# jemaloc
+```
+wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
+tar xjvf jemalloc-3.0.0.tar.bz2
+cd jemalloc-3.0.0
+./configure --prefix=$CMAKE_PREFIX_PATH
+make -j
+make install
+cd ..
+```
+
+# libunwind
+```
+wget http://download.savannah.gnu.org/releases/libunwind/libunwind-1.1.tar.gz
+tar -xzvf libunwind-1.1.tar.gz
+cd libunwind-1.1
+./configure --prefix=$CMAKE_PREFIX_PATH
+make -j
+make install
+cd ..
+```
+
+# tbb
+```
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/t/tbb/libtbb2_4.0+r233-1_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/t/tbb/libtbb-dev_4.0+r233-1_amd64.deb
+sudo dpkg -i libtbb*
+```
+
+# boost
+```
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-regex1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-regex1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-program-options1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-program-options1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-system1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-system1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-filesystem1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-filesystem1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/main/i/icu/libicu48_4.8.1.1-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu//pool/main/i/icu/libicu-dev_4.8.1.1-3_amd64.deb
+sudo dpkg -i libboost* libicu*
+```
+
+# libelf
+```
+wget http://launchpadlibrarian.net/71053826/libelf1_0.152-1ubuntu1_amd64.deb
+wget http://launchpadlibrarian.net/76118581/libdwarf-dev_20110612-2_amd64.deb
+wget http://launchpadlibrarian.net/71053827/libelf-dev_0.152-1ubuntu1_amd64.deb
+sudo dpkg -i libelf-dev_0.152-1ubuntu1_amd64.deb libdwarf-dev_20110612-2_amd64.deb libelf1_0.152-1ubuntu1_amd64.deb
+```
+
+# hiphop
+```
+cd hiphop-php
+export HPHP_HOME=`pwd`
+../cmake-2.8.11.2/bin/cmake .
+make -j 8
+```
