@@ -19,7 +19,6 @@ brew install gettext cmake git libtool mcrypt glog oniguruma re2c autoconf libel
 Install GCC:
 
 ```sh
-brew tap homebrew/versions
 brew install --enable-cxx --use-llvm gcc47
 ```
 
