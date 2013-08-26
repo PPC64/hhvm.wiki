@@ -32,16 +32,6 @@ brew install https://gist.github.com/danslo/5841970/raw/9177250ed1a7466f0acf3147
     https://gist.github.com/danslo/6034879/raw/00be8488d2dea232b750ab8207a788032d9135b6/jemallocfb.rb
 ```
 
-Downgrade libmemcached due to <a href="https://github.com/facebook/hiphop-php/issues/560">this</a> bug.
-
-```sh
-cd /usr/local
-git checkout e029db5 Library/Formula/libmemcached.rb
-brew unlink libmemcached
-brew install libmemcached
-brew switch libmemcached 1.0.4
-```
-
 ### Get HHVM
 
 ```sh
