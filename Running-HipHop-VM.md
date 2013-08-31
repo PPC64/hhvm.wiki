@@ -3,7 +3,7 @@
 First, create `hello.php`:
 
 ```
-echo -e "<?php\necho 'Hello from Hiphop';" > hello.php
+<?php echo 'Hello from Hiphop'; ?>
 ```
 
 Next, run hhvm as a server (if you installed from source it is in `hphp/hhvm/hhvm`):
