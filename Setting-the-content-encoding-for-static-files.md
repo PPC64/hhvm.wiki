@@ -5,16 +5,16 @@ For example, the svgz extension denotes a gzipped SVG file. It should be served 
 An example config extract is:
 ```
 StaticFile {
-	Extensions {
-		svgz = image/svg+xml
-	}
-	FilesMatch {
-		* {
-			pattern = \.svgz$
-			headers {
-				* = Content-Encoding: gzip
-			}
-		}
-	}
+  Extensions {
+    svgz = image/svg+xml
+  }
+  FilesMatch {
+    * {
+      pattern = \.svgz$
+      headers {
+        * = Content-Encoding: gzip
+      }
+    }
+  }
 }
 ```
