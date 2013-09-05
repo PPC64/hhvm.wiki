@@ -1,4 +1,4 @@
-Reporting HHVM crashes properly (so the reports are actionable) takes a bit of effort at the moment (since we don't have a mechanism for automatically reporting crashes or even uploading cores) but it's important in getting the issues fixed both for the reporter and the entire community. We appreciate when you take the time to do so.
+Reporting HHVM crashes properly, so the reports are actionable, takes a bit of effort at the moment. We don't currently have a mechanism for automatically reporting crashes or even uploading cores but it's important in getting the issues fixed both for the reporter and the entire community. We appreciate when you take the time to do so.
 
 Here are some tips on how to report a crash in a way that someone familiar with the codebase can analyze without needing to immediately ask for more information:
 
@@ -17,4 +17,4 @@ Here are some tips on how to report a crash in a way that someone familiar with 
 
 If the crash is a JIT crash, then an IR dump will be needed to determine what HHVM was doing when it crashed. To produce such a dump, reproduce the crash with `TRACE=printir:2` in the environment and a logfile will be generated (by default /tmp/hphp.log) that contains the IR. 
 
-Please provide a link to this file (using gist or some other storage as it is likely to be large in any real PHP application) along with the backtrace.
+Please provide, along with the backtrace, a link to this file using gist or some other storage as it is likely to be large in any real PHP application.
