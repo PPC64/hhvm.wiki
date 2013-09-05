@@ -1,6 +1,6 @@
 Reporting HHVM crashes properly (so the reports are actionable) takes a bit of effort at the moment (since we don't have a mechanism for automatically reporting crashes or even uploading cores) but it's important in getting the issues fixed both for the reporter and the entire community. We appreciate when the community takes the time to do so.
 
-Given that we don't have a mechanism for uploading cores at the moment, here are some tips on how to report a crash report that someone familiar with the codebase can analyze without needing to immediately ask for more information:
+Here are some tips on how to report a crash in a way that someone familiar with the codebase can analyze without needing to immediately ask for more information:
 
 * Reproducing a crash in a debug build built from source ensures that the bug hasn't already been fixed and provides a maximum amount of diagnostic information. Please provide a backtrace gathered in this manner.
 
