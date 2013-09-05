@@ -6,7 +6,7 @@ Here are some tips on how to report a crash in a way that someone familiar with 
 
 * Providing a small and isolated case which can be used to reproduce the issue will exponentially increase the chances of someone being able to diagnose and fix the issue.
 
-* If a crash is in the machine code that HHVM (in JIT mode) generates at runtime, the backtrace alone is often completely unhelpful. Such crashes will always have the following two frames on the top of the stack:
+* If a crash is in the machine code that HHVM (in JIT mode) generates at runtime, the backtrace alone will be completely unhelpful by default. Such crashes will always have the following two frames on the top of the stack:
 
 ```
 (gdb) bt
@@ -15,6 +15,9 @@ Here are some tips on how to report a crash in a way that someone familiar with 
 ...
 ```
 
-If the crash is a JIT crash, then an IR dump will be needed to determine what HHVM was doing when it crashed. To produce such a dump, reproduce the crash with `TRACE=printir:2` in the environment and a logfile will be generated (by default /tmp/hphp.log) that contains the IR. 
+If the crash is a JIT crash, then an IR dump will be needed to determine what HHVM was doing when it crashed. To produce such a dump, reproduce the crash with `TRACE=printir:2` in the environment and a logfile will be generated (by default /tmp/hphp.log) that contains the IR.
+
+GDB will also produce more useful output if HHVM is run with the commandline arguments:
+`-vEval.SyncGdbChunks=1 -vEval.JitNoGdb=false`
 
 Please provide, along with the backtrace, a link to this file using gist or some other storage as it is likely to be large in any real PHP application.
