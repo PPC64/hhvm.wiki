@@ -13,6 +13,6 @@ Here are some tips to ensure that crash reports are as actionable as possible gi
 ...
 ```
 
-If the crash is a JIT crash, then an IR dump will be needed to determine what HHVM was doing when it crashed. To produce such a dump, reproduce the crash with `TRACE=printir:2` in the environment and a logfile will be generated (by default /tmp/hhvm.log) that contains the IR. 
+If the crash is a JIT crash, then an IR dump will be needed to determine what HHVM was doing when it crashed. To produce such a dump, reproduce the crash with `TRACE=printir:2` in the environment and a logfile will be generated (by default /tmp/hphp.log) that contains the IR. 
 
 Please provide a link to this file (using gist or some other storage as it is likely to be large in any real PHP application) along with the backtrace.
