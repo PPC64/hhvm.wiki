@@ -31,7 +31,7 @@ Mac OS X and FreeBSD are not officially supported or tested but for those who wa
 
 h2. Discussion and support
 
-For general discussion and news about HHVM, check out our "Facebook page":http://www.facebook.com/hphp and our "blog":http://www.hhvm.com/.
+For general discussion and news about HHVM, find us at "hhvm.com":http://www.hhvm.com/ and our "Facebook page":http://www.facebook.com/hphp.
 
 If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a github issue "here":https://github.com/facebook/hiphop-php/issues. We are also happy to review and take code contributions "here":https://github.com/facebook/hiphop-php/pulls.
 
