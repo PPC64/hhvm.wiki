@@ -31,6 +31,8 @@ Mac OS X and FreeBSD are not officially supported or tested but for those who wa
 
 h2. Discussion and support
 
-You can discuss HHVM and report bugs on our "Facebook  page":http://www.facebook.com/hphp, submit a ticket or Pull Request here on github, or check out the "HipHop for PHP Blog":http://www.hiphop-php.com/wp.  Note that the old Google Group HipHop developer mailing list is no longer active.
+For general discussion and news about HHVM, check out our "Facebook page":http://www.facebook.com/hphp and our "blog":http://www.hhvm.com/.
+
+If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a github issue "here":https://github.com/facebook/hiphop-php/issues. We are also happy to review and take code contributions "here":https://github.com/facebook/hiphop-php/pulls.
 
 The wiki content is licensed under "Creative Commons Attribution-ShareAlike License":http://creativecommons.org/licenses/by-sa/3.0/
