@@ -1,6 +1,6 @@
 HHVM is a new open-source virtual machine designed for executing programs written in PHP. HHVM uses a just-in-time compilation approach to achieve superior performance while maintaining the flexibility that PHP developers are accustomed to. HHVM has realized > 6x increase in web request throughput for Facebook compared with Zend PHP 5.2.
 
-For the latest news about HHVM, check out out "hhvm.com":http://www.hhvm.com/ and our "Facebook page":http://www.facebook.com/hphp.
+For general discussion and the latest news about HHVM, check out out "hhvm.com":http://www.hhvm.com/ and our "Facebook page":http://www.facebook.com/hphp.
 
 h2. Why HHVM
 
@@ -31,7 +31,7 @@ Mac OS X and FreeBSD are not officially supported or tested but for those who wa
 
 h2. Discussion and support
 
-For general discussion and news about HHVM, check out out "hhvm.com":http://www.hhvm.com/ and our "Facebook page":http://www.facebook.com/hphp.
+For general discussion and the latest news about HHVM, check out out "hhvm.com":http://www.hhvm.com/ and our "Facebook page":http://www.facebook.com/hphp.
 
 If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a github issue "here":https://github.com/facebook/hiphop-php/issues. We are also happy to review and take code contributions "here":https://github.com/facebook/hiphop-php/pulls.
 
