@@ -21,3 +21,5 @@ GDB will also produce more useful output if HHVM is run with the commandline arg
 `-vEval.SyncGdbChunks=1 -vEval.JitNoGdb=false`
 
 Please provide, along with the backtrace, a link to this file using gist or some other storage as it is likely to be large in any real PHP application.
+
+* If you are adept enough at C++ to debug the crash yourself, you may find the gdb macros [here](../tree/master/hphp/tools/gdb/hhvm.py) helpful in analyzing program state.
