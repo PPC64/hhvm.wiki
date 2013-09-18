@@ -50,8 +50,6 @@ cmake . \
     -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
-    -DLIBUNWIND_INCLUDE_DIR=/usr/include \
-    -DLIBUNWIND_LIBRARY=/System/Library/Frameworks/System.framework/System \
     -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib/libevent.dylib \
     -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include \
     -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
