@@ -58,10 +58,10 @@ When running the unit tests with HHVM, it is sometimes helpful to compare the ou
 
 4. From within the extracted directory, configure PHP for compilation:
     <pre>
-    `./configure --prefix=/path/to/install/php55 --with-mysql --with-pdo-mysql --with-curl
+    ./configure --prefix=/path/to/install/php55 --with-mysql --with-pdo-mysql --with-curl
     --with-openssl --with-mcrypt --enable-mbstring --enable-pcntl --with-mysqli --enable-intl
-    --with-pdo-pgsql --with-pgsql --with-libxml-dir --enable-opcache --enable-calendar
-    --enable-sockets --enable-zip --enable-soap --with-zlib --with-gd --with-bz2`
+    --with-pdo-pgsql --with-pgsql --with-libxml-dir --enable-opcache --enable-calendar  
+    --enable-sockets --enable-zip --enable-soap --with-zlib --with-gd --with-bz2
     </pre>
 
 5. Now install PHP
@@ -79,39 +79,36 @@ When running the unit tests with HHVM, it is sometimes helpful to compare the ou
 
 
     <pre>
-    `Warning: strtotime(): It is not safe to rely on the system's timezone settings. 
+    Warning: strtotime(): It is not safe to rely on the system's timezone settings. 
      Please use the date.timezone setting, the TZ environment variable or the 
      date_default_timezone_set() function. In case you used any of those methods and 
-     you are still getting this warning, you most likely misspelled the timezone identifier.`
+     you are still getting this warning, you most likely misspelled the timezone identifier.
     </pre>
 
 
 7. If you want XDebug, follow these steps:
    <pre>
-    % `wget http://pecl.php.net/get/xdebug-2.2.3.tgz`
-    % `tar -xvzf xdebug-2.2.3.tgz`
-    % `cd xdebug-2.2.3`
-    % `/path/to/install/php55/bin/phpize`
-    % `./configure --enable-xdebug --with-php-config=/path/to/install/php55/bin/php-config`
-    % `make`
-    % `make install`
+    % wget http://pecl.php.net/get/xdebug-2.2.3.tgz
+    % tar -xvzf xdebug-2.2.3.tgz
+    % cd xdebug-2.2.3
+    % /path/to/install/php55/bin/phpize
+    % ./configure --enable-xdebug --with-php-config=/path/to/install/php55/bin/php-config
+    % make
+    % make install
    </pre>
 
     In `php.ini` add the following line:
-   <pre>
+    
     `zend_extension="/path/to/install/php55/extensions/no-debug-non-zts-20121212/xdebug.so"`
-   </pre>
 
 
 Here are some useful links to help with the PHP 5.5.x install above:
 
-<pre>
-<http://www.thegeekstuff.com/2008/07/instruction-guide-to-install-php5-from-source-on-linux/>
-<http://www.php.net/manual/en/opcache.installation.php>
-<http://xdebug.org/docs/install>
-<http://pecl.php.net/package/xdebug>
-<http://www.php.net/manual/en/install.pecl.static.php>
-</pre>
+<http://www.thegeekstuff.com/2008/07/instruction-guide-to-install-php5-from-source-on-linux/><br/>
+<http://www.php.net/manual/en/opcache.installation.php><br/>
+<http://xdebug.org/docs/install><br/>
+<http://pecl.php.net/package/xdebug><br/>
+<http://www.php.net/manual/en/install.pecl.static.php><br/>
 
 
 ## The Frameworks
