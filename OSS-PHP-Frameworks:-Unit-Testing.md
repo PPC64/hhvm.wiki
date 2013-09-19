@@ -111,6 +111,13 @@ Here are some useful links to help with the PHP 5.5.x install above:
 <http://www.php.net/manual/en/install.pecl.static.php><br/>
 
 
+## Dealing with Fatals
+
+During the course of our unit testing, we ran into many instances where HHVM would fatal on a given test and the unit tests would halt. In order to allow the unit tests to continue, we added the following piece of code to the top of any test that was failing:
+
+`$this->fail("HHVM Fatals");`
+
+
 ## The Frameworks
 
 * Assetic
