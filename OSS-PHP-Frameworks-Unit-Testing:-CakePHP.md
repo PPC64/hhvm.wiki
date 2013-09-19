@@ -64,32 +64,32 @@ We are hoping this is a mistake on our end, but we had to make some code changes
 
 In `lib/Cake/Console/cake`, change the `exec` line to look like:
 
-`exec hhvm "$CONSOLE"/cake.php -working "$APP" "$@"`
+    exec hhvm "$CONSOLE"/cake.php -working "$APP" "$@"
 
 We removed `-q` as well from the line above.
 
 In `lib/Cake/TestSuite/CakeTestSuiteDispatcher.php`, we had to change
 
-`if (is_dir($vendor . DS . 'PHPUnit')) {`
+    if (is_dir($vendor . DS . 'PHPUnit')) {
 
 to
 
-`if (is_dir($vendor . DS . 'phpunit' . DS . 'phpunit' . DS . 'PHPUnit')) {`
+    if (is_dir($vendor . DS . 'phpunit' . DS . 'phpunit' . DS . 'PHPUnit')) {
 
 AND
 
-`include 'PHPUnit' . DS . 'Autoload.php';`
+    include 'PHPUnit' . DS . 'Autoload.php';
 
 to 
 
-`include 'phpunit'. DS . 'phpunit'. DS . 'PHPUnit' . DS . 'Autoload.php';`
+    include 'phpunit'. DS . 'phpunit'. DS . 'PHPUnit' . DS . 'Autoload.php';
 
 
 ## Testing
 
 To run the CakePHP unit tests, use the following command from the root CakePHP directory (`sudo` may be necessary):
 
-`[sudo] lib/Cake/Console/cake test core AllTests`
+    [sudo] lib/Cake/Console/cake test core AllTests
 
 
 ## Fatals
