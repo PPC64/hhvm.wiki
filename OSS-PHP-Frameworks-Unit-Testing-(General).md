@@ -121,7 +121,7 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 ## The Frameworks
 
 * Assetic
-* CakePHP
+* [CakePHP](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing-(General))
 * CodeIgniter
 * Composer
 * Doctrine 2
