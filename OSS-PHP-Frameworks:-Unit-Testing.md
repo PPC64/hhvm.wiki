@@ -80,9 +80,9 @@ When running the unit tests with HHVM, it is sometimes helpful to compare the ou
 
     <pre>
     Warning: strtotime(): It is not safe to rely on the system's timezone settings. 
-     Please use the date.timezone setting, the TZ environment variable or the 
-     date_default_timezone_set() function. In case you used any of those methods and 
-     you are still getting this warning, you most likely misspelled the timezone identifier.
+    Please use the date.timezone setting, the TZ environment variable or the 
+    date_default_timezone_set() function. In case you used any of those methods and 
+    you are still getting this warning, you most likely misspelled the timezone identifier.
     </pre>
 
 
