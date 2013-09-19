@@ -34,11 +34,11 @@ PHPUnit is the primary unit testing tool for the frameworks (although, it is imp
 Follow the phar based installation instructions. For our testing, we just placed the phpunit.phar into a directory (e.g., `~/bin`) and ran PHPUnit directly from the phar. It may be helpful to have the directory where the `composer.phar` is located as part of your `$PATH`.
 To run PHPUnit, use the following command line sequence from the directory specified in the particular framework's instructions below (usually the directory containing a `phpunit.xml` or `phpunit.xml.dist` file):
 
-% hhvm `[path-to-phpunit-phar]/phpunit.phar [optional arguments]`
+% `hhvm [path-to-phpunit-phar]/phpunit.phar [optional arguments]`
 
 It may be helpful to create an executable "shortcut" script to run PHPUnit. For example, create a script called `phpunit-hhvm` that has as its contents:
 
-hhvm `[path-to-phpunit-phar]/phpunit.phar "$@"
+`hhvm [path-to-phpunit-phar]/phpunit.phar "$@"`
 
 
 ## Zend
