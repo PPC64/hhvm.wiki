@@ -17,7 +17,9 @@ We followed the instructions for running the tests at the command line (see the 
 
 ## Initial Setup
 
-In order to run the CakePHP unit tests successfully, some initial configuration is required, particularly around a sample database and dependencies. 
+In order to run the CakePHP unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+
+Some initial configuration is required for CakePHP, particularly around a sample database and dependencies. 
 
 ### Sample Database
 
