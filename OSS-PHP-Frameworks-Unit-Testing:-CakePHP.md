@@ -12,7 +12,7 @@ Download the latest master branch from [Github](https://github.com/cakephp/cakep
 
 The documentation to run the unit tests are found here: <http://book.cakephp.org/2.0/en/development/testing.html>
 
-We followed the instructions for running the tests at the command line. Below are some additional steps we took to get the tests running correctly.
+We followed the instructions for running the tests at the command line (see the "Running tests from command line" in the link above). Below are some additional steps we took to get the tests running correctly.
 
 
 ## Initial Setup
@@ -55,3 +55,29 @@ The CakePHP source comes with an empty `vendors` directory, implying that some d
 
 Then we [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer).
 
+
+### Code Changes
+
+We are hoping this is a mistake on our end, but we had to make some code changes in order to get the tests to run correctly:
+
+In `lib/Cake/Console/cake`, change the `exec` line to look like:
+
+`exec hhvm "$CONSOLE"/cake.php -working "$APP" "$@"`
+
+We removed `-q` as well from the line above.
+
+In `lib/Cake/TestSuite/CakeTestSuiteDispatcher.php`, we had to change
+
+`if (is_dir($vendor . DS . 'PHPUnit')) {`
+
+to
+
+`if (is_dir($vendor . DS . 'phpunit' . DS . 'phpunit' . DS . 'PHPUnit')) {`
+
+AND
+
+`include 'PHPUnit' . DS . 'Autoload.php';`
+
+to 
+
+`include 'phpunit'. DS . 'phpunit'. DS . 'PHPUnit' . DS . 'Autoload.php';`
