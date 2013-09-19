@@ -178,3 +178,6 @@ $m = new MyTest();
 $m->styleText("<info>Welcome to CakePHP v2.4.0 Console</info>"); // DOESN'T WORK!
 ```
 
+## Call To Action
+
+There are obviously some fixes that need to be made on the HHVM side in order to get the CakePHP unit tests to run correctly. However, it would be great to discuss with CakePHP core developers about possibly changing the `String` class to another name.
