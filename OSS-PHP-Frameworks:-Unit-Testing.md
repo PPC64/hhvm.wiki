@@ -17,31 +17,101 @@ The unit tests are always being run with the latest internal build of HHVM. To e
 
 Many of the frameworks tests require additional dependencies beyond just the framework source in order to run the tests successfully. Composer is used to retrieve the dependencies since the frameworks provide a composer.json file specifying what needs to be downloaded. To install and use Composer with HHVM, follow these steps:
 
-* [Download the latest `composer.phar`](http://getcomposer.org/download/) to your development machine.
-* Place `composer.phar` in a directory of your choosing (e.g., `~/bin`). It may be helpful to have the directory where the `composer.phar` is located as part of your `$PATH`.
-* To download the dependencies for any given framework, run the following command from the directory containing the `composer.json` file:
+1. [Download the latest `composer.phar`](http://getcomposer.org/download/) to your development machine.
+2. Place `composer.phar` in a directory of your choosing (e.g., `~/bin`). It may be helpful to have the directory where the `composer.phar` is located as part of your `$PATH`.
+3. To download the dependencies for any given framework, run the following command from the directory containing the `composer.json` file:
 
-% `hhvm [path-to-composer-phar]/composer.phar install --dev`
+    `hhvm [path-to-composer-phar]/composer.phar install --dev`
 
-It may be helpful to create an executable "shortcut" script to run Compose when installing the dependencies. For example, create a script called `composer-install-hhvm` that has the above command as its contents.
+4. It may be helpful to create an executable "shortcut" script to run Compose when installing the dependencies. For example, create a script called `composer-install-hhvm` that has the above command as its contents.
 
 
 ## PHPUnit
 
 PHPUnit is the primary unit testing tool for the frameworks (although, it is important to note that not all frameworks use PHPUnit as their testing framework - these will be called out specifically when describing the testing for that framework). To install and use PHPUnit, follow these steps:
 
-[Download the latest phpunit.phar](http://phpunit.de/manual/3.7/en/installation.html#installation.phar) to your development machine
-Follow the phar based installation instructions. For our testing, we just placed the phpunit.phar into a directory (e.g., `~/bin`) and ran PHPUnit directly from the phar. It may be helpful to have the directory where the `composer.phar` is located as part of your `$PATH`.
-To run PHPUnit, use the following command line sequence from the directory specified in the particular framework's instructions below (usually the directory containing a `phpunit.xml` or `phpunit.xml.dist` file):
+1. [Download the latest phpunit.phar](http://phpunit.de/manual/3.7/en/installation.html#installation.phar) to your development machine
+2. Follow the phar based installation instructions. For our testing, we just placed the phpunit.phar into a directory (e.g., `~/bin`) and ran PHPUnit directly from the phar. It may be helpful to have the directory where the `composer.phar` is located as part of your `$PATH`.
+3. To run PHPUnit, use the following command line sequence from the directory specified in the particular framework's instructions below (usually the directory containing a `phpunit.xml` or `phpunit.xml.dist` file):
 
-% `hhvm [path-to-phpunit-phar]/phpunit.phar [optional arguments]`
+    `hhvm [path-to-phpunit-phar]/phpunit.phar [optional arguments]`
 
-It may be helpful to create an executable "shortcut" script to run PHPUnit. For example, create a script called `phpunit-hhvm` that has as its contents:
+4. It may be helpful to create an executable "shortcut" script to run PHPUnit. For example, create a script called `phpunit-hhvm` that has as its contents:
 
-`hhvm [path-to-phpunit-phar]/phpunit.phar "$@"`
-
-
-## Zend
+     `hhvm [path-to-phpunit-phar]/phpunit.phar "$@"`
 
 
-# The Frameworks
+## PHP 5.5.x
+
+When running the unit tests with HHVM, it is sometimes helpful to compare the output with the PHP runtime. Our comparison is against PHP 5.5.3. Here are the steps that we used to setup and install Zend:
+
+1. Ensure that you have any needed prerequisites for PHP installed on your development box. For example, the following packages should probably be installed.
+ 
+    curl: `sudo yum install curl-devel`<br/>
+    mcrypt: `sudo yum install libmcrypt libmcrypt-devel`<br/>
+    autoconf: `sudo yum install autoconf`<br/>
+
+2. [Download the PHP source code](http://www.php.net/downloads.php). We downloaded PHP 5.5.3 at the time; the latest version may be a bit higher but shouldn't affect the install or the running of the tests.
+3. Extract the PHP source tar file
+
+    `tar xzvf [PHP tar file]`
+
+4. From within the extracted directory, configure PHP for compilation:
+    <pre>
+    `./configure --prefix=/path/to/install/php55 --with-mysql --with-pdo-mysql --with-curl
+    --with-openssl --with-mcrypt --enable-mbstring --enable-pcntl --with-mysqli --enable-intl
+    --with-pdo-pgsql --with-pgsql --with-libxml-dir --enable-opcache --enable-calendar
+    --enable-sockets --enable-zip --enable-soap --with-zlib --with-gd --with-bz2`
+    </pre>
+
+5. Now install PHP
+
+    % `make`<br/>
+    % `make install`<br/>
+    % `cp php.ini-development /path/to/install/php55/lib/php.ini`<br/>
+
+
+6. Make some `php.ini` changes
+ 
+    _opcache_: See the section marked "[Recommended php.ini settings](http://www.php.net/manual/en/opcache.installation.php)"<br/>
+    _memory\_limit_: We changed the max memory limit to 512M<br/>
+    _date.timezone_: Change the timezone to your particular location (e.g., America/Los_Angeles). This will avoid warnings like this:
+
+
+    <pre>
+    `Warning: strtotime(): It is not safe to rely on the system's timezone settings. 
+     Please use the date.timezone setting, the TZ environment variable or the 
+     date_default_timezone_set() function. In case you used any of those methods and 
+     you are still getting this warning, you most likely misspelled the timezone identifier.`
+    </pre>
+
+
+7. If you want XDebug, follow these steps:
+   <pre>
+    % `wget http://pecl.php.net/get/xdebug-2.2.3.tgz`
+    % `tar -xvzf xdebug-2.2.3.tgz`
+    % `cd xdebug-2.2.3`
+    % `/path/to/install/php55/bin/phpize`
+    % `./configure --enable-xdebug --with-php-config=/path/to/install/php55/bin/php-config`
+    % `make`
+    % `make install`
+   </pre>
+
+    In `php.ini` add the following line:
+   <pre>
+    `zend_extension="/path/to/install/php55/extensions/no-debug-non-zts-20121212/xdebug.so"`
+   </pre>
+
+
+Here are some useful links to help with the PHP 5.5.x install above:
+
+<pre>
+<http://www.thegeekstuff.com/2008/07/instruction-guide-to-install-php5-from-source-on-linux/>
+<http://www.php.net/manual/en/opcache.installation.php>
+<http://xdebug.org/docs/install>
+<http://pecl.php.net/package/xdebug>
+<http://www.php.net/manual/en/install.pecl.static.php>
+</pre>
+
+
+## The Frameworks
