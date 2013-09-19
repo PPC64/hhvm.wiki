@@ -112,3 +112,30 @@ Here are some useful links to help with the PHP 5.5.x install above:
 
 
 ## The Frameworks
+
+* Assetic
+* CakePHP
+* CodeIgniter
+* Composer
+* Doctrine 2
+* Drupal
+* Facebook PHP SDK
+* Idiorm
+* Joomla
+* Laravel
+* Magento
+* Mediawiki
+* Paris
+* PEAR
+* phpBB
+* PHPMyAdmin
+* PHPUnit
+* Slim
+* Symfony
+* ThinkUp
+* Twig
+* twitteroauth
+* Typo3
+* Wordpress
+* yii
+* Zend Framework 2 (zf2)
