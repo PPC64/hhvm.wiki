@@ -143,6 +143,6 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 * Twig
 * twitteroauth
 * Typo3
-* Wordpress
+* [Wordpress](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-Wordpress)
 * yii
 * Zend Framework 2 (zf2)
