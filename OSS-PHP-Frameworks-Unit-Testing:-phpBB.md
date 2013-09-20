@@ -24,12 +24,12 @@ In MySQL
 
 ```SQL
 CREATE DATABASE phpbb_tests;
-CREATE USER 'phpbbtestuser'@'127.0.0.1' IDENTIFIED BY 'abcd1234';
-GRANT ALL PRIVILEGES ON phpbb_tests.* TO 'phpbbtestuser'@'127.0.0.1';
-GRANT CREATE, DROP, FILE ON *.* TO 'phpbbtestuser'@'127.0.0.1';
-CREATE USER 'phpbbtestuser'@'localhost' IDENTIFIED BY 'abcd1234';
-GRANT ALL PRIVILEGES ON phpbb_tests.* TO 'phpbbtestuser'@'localhost';
-GRANT CREATE, DROP, FILE ON *.* TO 'phpbbtestuser'@'localhost';
+CREATE USER 'phpbbuser'@'127.0.0.1' IDENTIFIED BY 'mypass';
+GRANT ALL PRIVILEGES ON phpbb_tests.* TO 'phpbbuser'@'127.0.0.1';
+GRANT CREATE, DROP, FILE ON *.* TO 'phpbbuser'@'127.0.0.1';
+CREATE USER 'phpbbuser'@'localhost' IDENTIFIED BY 'mypass';
+GRANT ALL PRIVILEGES ON phpbb_tests.* TO 'phpbbuser'@'localhost';
+GRANT CREATE, DROP, FILE ON *.* TO 'phpbbuser'@'localhost';
 ```
 
 Create `test_config.php` in tests direcotry
