@@ -138,7 +138,7 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 * PHPMyAdmin
 * PHPUnit
 * Slim
-* Symfony
+* [Symfony](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-Symfony)
 * ThinkUp
 * Twig
 * twitteroauth
