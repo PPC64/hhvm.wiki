@@ -134,7 +134,7 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 * Mediawiki
 * Paris
 * PEAR
-* phpBB
+* [phpBB](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-phpBB)
 * PHPMyAdmin
 * PHPUnit
 * Slim
