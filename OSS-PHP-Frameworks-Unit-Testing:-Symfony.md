@@ -115,7 +115,7 @@ src/Symfony/Component/Filesystem/Filesystem.php:remove() and toIterator()
 </pre>
 
 
-### str_getcsv
+### ~~str_getcsv~~
 
 ```bash
 HipHop Fatal error: Undefined function: Symfony\Component\HttpKernel\Profiler\str_getcsv in /data/users/joelm/php-open-source-projects/symfony/src/Symfony/Component/HttpKernel/Profiler/FileProfilerStorage.php on line 64
