@@ -135,6 +135,10 @@ NULL
 bool(false)
 ```
 
+We had to use our ["get around fatal"](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals) mechanism on lines 154 and 179 of:
+
+`tests/import/parser.php`
+
 
 ## Failures and Errors
 
