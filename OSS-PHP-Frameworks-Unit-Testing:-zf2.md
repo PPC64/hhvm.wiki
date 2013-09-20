@@ -20,7 +20,7 @@ Some initial configuration is required for zf2, particularly around dependencies
 
 ### Dependencies
 
-We [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root phpBB directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
+We [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root zf2 directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
 
 `hhvm [path-to-composer-phar]/composer.phar install --dev`
 
