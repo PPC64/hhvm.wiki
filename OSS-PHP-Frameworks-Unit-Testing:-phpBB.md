@@ -4,7 +4,7 @@ phpBB is a popular, free bulletin board system written in PHP.
 
 Download the latest master branch from [Github](https://github.com/phpbb/phpbb3)
 
-## Testing Documentation
+## Official Testing Documentation
 
 The general documentation to run the phpBB unit tests are found here: <https://github.com/phpbb/phpbb3/blob/develop/tests/RUNNING_TESTS.md>
 
