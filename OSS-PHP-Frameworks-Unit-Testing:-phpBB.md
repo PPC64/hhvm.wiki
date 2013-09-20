@@ -117,7 +117,7 @@ x
 HipHop Fatal error: Argument must implement interface Traversable in /data/users/joelm/php-open-source-projects/phpbb3/phpBB/vendor/twig/twig/lib/Twig/Extension/Core.php on line 624
 ```
 
-In order to get around this error, we modified the following files:
+In order to get around this error, we modified the following files with our "[get around fatals] ((https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals)" scheme:
 
 <pre>
 tests/template/template_test.php  [line 355/565]
