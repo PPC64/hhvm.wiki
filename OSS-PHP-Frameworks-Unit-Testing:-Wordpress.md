@@ -11,7 +11,7 @@ svn co http://develop.svn.wordpress.org/trunk/ wordpress-develop
 ```
 
 
-## Testing Documentation
+## Official Testing Documentation
 
 The documentation to run the unit tests are found here: https://github.com/kurtpayne/wordpress-unit-tests/blob/master/README.md, with some other information found here: http://make.wordpress.org/core/handbook/automated-testing/
 
