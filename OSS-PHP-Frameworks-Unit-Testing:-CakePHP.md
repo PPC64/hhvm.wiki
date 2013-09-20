@@ -8,7 +8,7 @@ _Note: This is a framework that does not directly use PHPUnit to run its unit te
 Download the latest master branch from [Github](https://github.com/cakephp/cakephp)
 
 
-## Testing Documentation
+## Official Testing Documentation
 
 The documentation to run the unit tests are found here: <http://book.cakephp.org/2.0/en/development/testing.html>
 
