@@ -26,7 +26,7 @@ We [used composer to install the dependencies](https://github.com/facebook/hipho
 
 `hhvm [path-to-composer-phar]/composer.phar install --dev`
 
-_Note_: We ran into an issue downloading the dependencies with hhvm, particularly with the `phing` depedency. We believe this is probably due to a proxy problem, but if you run into this type of issue:
+_Note_: We ran into an issue downloading the dependencies with HHVM, particularly with the `phing` depedency. We believe this is probably due to a proxy problem, but if you run into this type of issue:
 
 ```bash
 [Composer\Downloader\TransportException]
