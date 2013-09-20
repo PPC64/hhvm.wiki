@@ -27,7 +27,7 @@ We [used composer to install the dependencies](https://github.com/facebook/hipho
 
 ## Running the Tests
 
-We [used our `phpunit.phar` to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the zf2 unit tests, use the following command from the root zf2 directory:
+We [used our `phpunit.phar` to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the zf2 unit tests, use the following command from within the `tests` directory (e.g., `zf2/tests`):
 
     `hhvm [path-to-phpunit-phar]/phpunit.phar`
 
