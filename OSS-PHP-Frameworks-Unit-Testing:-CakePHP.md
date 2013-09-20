@@ -85,7 +85,7 @@ to
     include 'phpunit'. DS . 'phpunit'. DS . 'PHPUnit' . DS . 'Autoload.php';
 
 
-## Testing
+## Running the Tests
 
 To run the CakePHP unit tests, use the following command from the root CakePHP directory (`sudo` may be necessary):
 
