@@ -145,4 +145,4 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 * Typo3
 * [Wordpress](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-Wordpress)
 * yii
-* Zend Framework 2 (zf2)
+* [Zend Framework 2 (zf2)](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-zf2)
