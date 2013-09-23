@@ -30,8 +30,12 @@ cd /usr/ports/lang/hiphop-php
 make install
 </pre>
 
-Clean-up after install (if desired)
+Clean-up working source after install (if desired)
 <pre>
 make clean
 </pre>
 
+Clean-up tarball fetched (usually stored in ${PORTSDIR}/distfiles folder)
+<pre>
+make distclean
+</pre>
