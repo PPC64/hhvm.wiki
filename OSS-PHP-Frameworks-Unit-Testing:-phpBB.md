@@ -58,9 +58,9 @@ We did not install the [phpredis extension](https://github.com/nicolasff/phpredi
 
 ## Running the Tests
 
-We [used our `phpunit.phar` to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the phpBB unit tests, use the following command from the root phpBB directory:
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the phpBB unit tests, use the following command from the root phpBB directory:
 
-    `hhvm [path-to-phpunit-phar]/phpunit.phar` [--group slow]
+    `hhvm [path-to-vendor-parent]/vendor/bin/phpunit` [--group slow]
 
 Use the optional `--group slow` to run tests around UTF8 and DNS.
 
@@ -68,7 +68,7 @@ It is interesting to note that the phpBB testing documentation says to use the p
 
     `phpBB/vendor/bin/phpunit` [--group slow]
  
-This may actually be the better way to run the tests, but we don't believe any of our errors were as a result of using the `phpunit.phar` file instead of `phpunit` in the `vendor` directory.
+This may actually be the better way to run the tests, but we don't believe any of our errors were as a result of using the phpBB version of PHPUnit instead of ours that we installed.
 
 
 ## Fatals
