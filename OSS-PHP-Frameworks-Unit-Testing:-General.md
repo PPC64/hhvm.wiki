@@ -54,6 +54,7 @@ PHPUnit is the primary unit testing tool for the frameworks (although, it is imp
      `hhvm [path]/vendor/bin/phpunit "$@"`
 6. Finally, it may also be helpful to put the `vendor/bin` directory in your path.
 
+### Optional Install Method
 
 You may also try to follow this process to use PHPUnit as well; however, it is possible that different results could occur from the above method since the `.phar` file does not have all the optional packages that may be necessary to run the unit tests (e.g. `phpunit-selenium`):
 
