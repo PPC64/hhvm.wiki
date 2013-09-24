@@ -28,7 +28,34 @@ Many of the frameworks tests require additional dependencies beyond just the fra
 
 ## PHPUnit
 
-PHPUnit is the primary unit testing tool for the frameworks (although, it is important to note that not all frameworks use PHPUnit as their testing framework - these will be called out specifically when describing the testing for that framework). To install and use PHPUnit, follow these steps:
+PHPUnit is the primary unit testing tool for the frameworks (although, it is important to note that not all frameworks use PHPUnit as their testing framework - these will be called out specifically when describing the testing for that framework). To mimic the way we installed and used PHPUnit, follow these steps:
+
+1. Create a `composer.json` file in a directory where you want PHPUnit to be installed. The contents of the file should be:
+
+   ```json
+   {
+     "require-dev": {
+     "phpunit/phpunit": "3.7.*",
+     "phpunit/php-invoker": "1.1.3",
+     "phpunit/dbunit": "1.2.3",
+     "phpunit/phpunit-selenium": "1.3.2",
+     "phpunit/phpunit-story": "1.0.2"
+     }
+   }
+   ```
+2. Run Composer in the directory where the `composer.json` file is located using the method described in the Composer section above: `hhvm [path-to-composer-phar]/composer.phar install --dev`
+3. A `vendor` directory will be created. In this directory, you will notice a `bin` directory. The `phpunit` "binary" is located in there.
+4. To run PHPUnit:
+
+   `hhvm [path]/vendor/bin/phpunit [optional arguments]`
+
+5. It may be helpful to create an executable "shortcut" script to run PHPUnit. For example, create a script called `phpunit-hhvm` that has as its contents:
+
+     `hhvm [path]/vendor/bin/phpunit "$@"`
+6. Finally, it may also be helpful to put the `vendor/bin` directory in your path.
+
+
+You may also try to follow this process to use PHPUnit as well; however, it is possible that different results could occur from the above method since the `.phar` file does not have all the optional packages that may be necessary to run the unit tests (e.g. `phpunit-selenium`):
 
 1. [Download the latest phpunit.phar](http://phpunit.de/manual/3.7/en/installation.html#installation.phar) to your development machine
 2. Follow the phar based installation instructions. For our testing, we just placed the phpunit.phar into a directory (e.g., `~/bin`) and ran PHPUnit directly from the phar. It may be helpful to have the directory where the `composer.phar` is located as part of your `$PATH`.
