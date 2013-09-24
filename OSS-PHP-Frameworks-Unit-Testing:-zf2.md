@@ -26,13 +26,12 @@ We [used composer to install the dependencies](https://github.com/facebook/hipho
 
 
 ## Running the Tests
+    
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the zf2 unit tests, use the following command from within the `tests` directory (e.g., `zf2/tests`):
 
-We [used our `phpunit.phar` to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the zf2 unit tests, use the following command from within the `tests` directory (e.g., `zf2/tests`):
+    `hhvm [path-to-vendor-parent]/vendor/bin/phpunit`
 
-    `hhvm [path-to-phpunit-phar]/phpunit.phar`
-
-
-PHPUnit was installed in the `vendor` directory when we downloaded the composer-based dependencies. It might have been better to use that version of phpunit instead of our .phar since optional packages that the .phar may not have contained could be included there. However, in this case, it did not seem to hinder the running of the tests.
+PHPUnit was installed in the `zf2/vendor` directory when we downloaded the composer-based dependencies. It might have been better to use that version of PHPUnit instead of our version since it is possible (although unlikely) that optional packages that the our version may not have contained could be included there. However, in this case, it did not seem to hinder the running of the tests.
 
 
 ## Fatals
