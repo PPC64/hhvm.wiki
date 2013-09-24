@@ -40,9 +40,9 @@ use PHP 5.5 to download the dependencies.
 
 ## Running the Tests
 
-We [used our `phpunit.phar` to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Symfony unit tests, use the following command from the root Symfony directory:
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Symfony unit tests, use the following command from the root Symfony directory:
 
-    `hhvm [path-to-phpunit-phar]/phpunit.phar`
+    `hhvm [path-to-vendor-parent]/vendor/bin/phpunit`
 
 
 ## Fatals
