@@ -90,9 +90,9 @@ Perform the above commands for all necessary patches.
 
 ## Running the Tests
 
-We [used our `phpunit.phar` to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Wordpress unit tests, use the following command from the root `wordpress-unit-tests` directory:
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Wordpress unit tests, use the following command from the root Wordpress directory:
 
-    `hhvm [path-to-phpunit-phar]/phpunit.phar`
+    `hhvm [path-to-vendor-parent]/vendor/bin/phpunit`
 
 
 ## Fatals
