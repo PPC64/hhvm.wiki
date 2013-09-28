@@ -146,6 +146,12 @@ sudo cp dwarf.h /usr/include/
 cd ../..
 ```
 
+### Refreshing library cache ###
+
+```
+ldconfig
+```
+
 ### Building HipHop
 
 ```sh
