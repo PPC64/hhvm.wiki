@@ -1,4 +1,4 @@
-_(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for CentOS 6.3 64bit.)_
+_(This page is a work in progress. Instructions are for building the HipHop VM, or HHVM for CentOS 6.3 64bit. The instructions will also apply to Fedora 19.)_
 
 If your build environment does not have internet access, You could refer to this to build your hhvm in centos6.3 by scripts: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-HHVM-in-CentOS6.3-(w-o-internet-access-for-build-env.)
 
@@ -25,8 +25,12 @@ sudo rpm -i libmcrypt-*.rpm
 
 The version of GCC which comes with CentOS is too old for the C++11 features used by HipHop.  Either find another RPM from a nearby distro, or try using @jackywei's instructions for installing GCC 4.6.3 https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-GCC4.6.3-in-CentOS-(5.2-&-6.3))
 
+_(This does not apply to Fedora 19.)_
+
 ### Installing CMake
 The version of CMake which comes with CentOS6.3 is too old for the latest HHVM which requires CMake version >= 2.8.5. Either find another RPM from a nearby distro, or try using @jackywei's instructions for installing CMake 2.8.10.2 from https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-CMake-2.8.10.2-in-CentOS6.3
+
+_(This does not apply to Fedora 19.)_
 
 ### Getting HipHop source-code
 
