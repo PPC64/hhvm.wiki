@@ -10,8 +10,8 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libboost-program-options-dev libboost-filesystem-dev wget memcached \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
-  libelf-dev libdwarf-dev subversion \
-  libboost-regex-dev libcurl4-openssl-dev libgoogle-glog-dev libjemalloc-dev
+  libelf-dev libdwarf-dev libboost-regex-dev libcurl4-openssl-dev \
+  libgoogle-glog-dev libjemalloc-dev
 ```
 
 ### Getting HipHop source-code
