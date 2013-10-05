@@ -41,13 +41,14 @@ cd ..
 
 ### Building HipHop
 
+Make sure your machine has more than 1GB RAM
 ```sh
 cd hiphop-php
 export HPHP_HOME=`pwd`
 cmake .
 make
 ```
-* Make sure your machine has more than 1GB RAM *
+
 ### Running programs
 
 The hhvm binary can be found in `hphp/hhvm/hhvm`.
