@@ -6,6 +6,10 @@ First, create `hello.php`:
 <?php echo 'Hello from Hiphop'; ?>
 ```
 
+Here's how to run a PHP program at the command line:
+
+hhvm hello.php
+
 Next, run hhvm as a server (if you installed from source it is in `hphp/hhvm/hhvm`):
 
 ```
