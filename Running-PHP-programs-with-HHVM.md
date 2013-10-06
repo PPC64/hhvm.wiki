@@ -26,6 +26,13 @@ If you want to set a port number, add -p option as below.
 hhvm -m server -p 8000
 ```
 
+## Configuring HHVM
+If you need to change any of HHVM's default settings (which you probably will), you'll want to create a `config.hdf` file. See the [documentation](https://github.com/facebook/hiphop-php/wiki/Runtime-options) for possible options. When you run HHVM, you can point it at your config file like so:
+
+```
+hphp/hhvm/hhvm -c config.hdf <additional arguments>
+```
+
 ## Using RepoAuthoritative mode
 To get some more performance (10% - 25%) out of your scripts, you can use RepoAuthoritative mode. Note that RepoAuthoritative mode does not support eval(), and it is not recommended unless you really need that last additional bit of performance in a production environment.
 
@@ -44,11 +51,3 @@ hhvm -vRepo.Authoritative=true -vRepo.Central.Path=some_dir/hhvm.hhbc file2.php
 ```
 
 Note: If you get the error message `Unable to find/load systemlib.php`, make sure you are pointing at the `hhvm.hhbc` file and not the directory.
-
-## More options
-
-For more complicated setups, you'll want to create a `config.hdf` file. See the [documentation](https://github.com/facebook/hiphop-php/wiki/Runtime-options) for possible options. Then run it like:
-
-```
-hphp/hhvm/hhvm -m server -c config.hdf
-```
