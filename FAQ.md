@@ -14,6 +14,10 @@
 
 ### What platforms is HHVM supported on?
 
+* Linux: HHVM has broad support on various flavors of Linux (Ubuntu, Debian, CentOS)
+* Mac OS X: HHVM has some support for Mac OS X. It runs in interpreted mode only right now (no JITted code).
+* Windows: There is no support for HHVM on Windows currently.
+
 ### What is the roadmap for HHVM? 
 
 ### Are there are any videos, presentations, etc. about HHVM?
@@ -30,6 +34,10 @@
 # Users
 
 ### How do I install HHVM? Where are the binaries?
+
+On various flavors of Linux, HHVM can be installed [from pre-packaged binaries](https://github.com/facebook/hiphop-php/wiki#installing-pre-built-packages-for-hhvm) or [built from the HHVM source code](https://github.com/facebook/hiphop-php/wiki#building-hhvm). The pre-packaged binaries can be behind the source code builds in terms of functionality and bug fixes on the order of weeks.
+
+HHVM on Mac OS X can currently only be [built from the source code](https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-OSX-10.8).
 
 ### How do I configure HHVM? What are my options?
 
