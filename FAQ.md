@@ -12,6 +12,8 @@
 
 > Facebook's entire desktop site runs on HHVM. 
 
+### What platforms is HHVM supported on?
+
 ### What is the roadmap for HHVM? 
 
 ### Are there are any videos, presentations, etc. about HHVM?
