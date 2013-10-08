@@ -4,17 +4,17 @@
 
 # General
 
-What is the history of HHVM?
+### What is the history of HHVM?
 
 > For a history of what is now HHVM, please visit [our Wikipedia page](http://en.wikipedia.org/wiki/HHVM)
 
-How does Facebook use and run HHVM?
+### How does Facebook use and run HHVM?
 
 > Facebook's entire desktop site runs on HHVM. 
 
-What is the roadmap for HHVM? 
+### What is the roadmap for HHVM? 
 
-Are there are any videos, presentations, etc. about HHVM?
+### Are there are any videos, presentations, etc. about HHVM?
 
 > For a discussion about HHVM and its benefits, please see [this PHP UK Conference 2013 presentation]
  (http://www.youtube.com/watch?v=Dwek7dZDFN0)
@@ -41,7 +41,7 @@ When is HHVM going to run my code?
 
 When will HHVM support Apache?
 
-What PHP extensions does HHVM currently support?
+### What PHP extensions does HHVM currently support?
 
 > The list of supported extensions can be found in the extensions directory of the hhvm codebase: https://github.com/facebook/hiphop-php/tree/master/hphp/runtime/ext
 
