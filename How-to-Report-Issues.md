@@ -26,3 +26,7 @@ Please don't say "While running this million lines of code, HipHop dies after a 
 ## Good Examples
 
 https://github.com/facebook/hiphop-php/issues/766
+
+## Submit Your Issue
+
+Using the guidelines above, [submit your issue here](https://github.com/facebook/hiphop-php/issues?labels=zend+incompatibility&state=closed).
