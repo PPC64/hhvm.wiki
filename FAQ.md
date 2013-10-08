@@ -74,10 +74,10 @@
 
 ### Where are the technical specifications for the HHVM runtime (e.g., bytecode spec)?
 
-All of the HHVM technical specifications are located in the [`hphp/doc`](https://github.com/facebook/hiphop-php/tree/master/hphp/doc) directory. Some specifications of interest are:
+> All of the HHVM technical specifications are located in the [`hphp/doc`](https://github.com/facebook/hiphop-php/tree/master/hphp/doc) directory. Some specifications of interest are:
 
-* [Command line options when running hhvm](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/command.compiled)
-* [Options for HHVM when running a program](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/options.compiled)
-* [Bytecode specification](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/bytecode.specification)
+> * [Command line options when running hhvm](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/command.compiled)
+> * [Options for HHVM when running a program](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/options.compiled)
+> * [Bytecode specification](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/bytecode.specification)
 
 ### I need a feature, but don't know how to implement it? What can I do to get this feature into HHVM?
