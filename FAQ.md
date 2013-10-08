@@ -21,25 +21,25 @@
 > For a deep dive into the HHVM internals, please see [this QCon 2012 presentation](http://www.infoq.com/presentations/PHP-HHVM-Facebook).
 > Other information can be found in the references of [our Wikipedia page](http://en.wikipedia.org/wiki/HHVM).
 
-Who are the key players on the HHVM team?
+### Who are the key players on the HHVM team?
 
 > You can see a list of common contributors to HHVM [on the Github contributors page]. Key people include [Sara Golemon](https://github.com/sgolemon), [Paul Tarjan](https://github.com/ptarjan) and [Sean Cannella](https://github.com/scannell).
 
 # Users
 
-How do I install HHVM? Where are the binaries?
+### How do I install HHVM? Where are the binaries?
 
-How do I configure HHVM? What are my options?
+### How do I configure HHVM? What are my options?
 
-What code does HHVM currently run?
+### What code does HHVM currently run?
 
-What is known to be broken with HHVM?
+### What is known to be broken with HHVM?
 
-What do I do if I run into a problem (e.g., an error, fatal or segfault)?
+### What do I do if I run into a problem (e.g., an error, fatal or segfault)?
 
-When is HHVM going to run my code?
+### When is HHVM going to run my code?
 
-When will HHVM support Apache?
+### When will HHVM support Apache?
 
 ### What PHP extensions does HHVM currently support?
 
@@ -47,18 +47,18 @@ When will HHVM support Apache?
 
 # Contributors
 
-How do I contribute to HHVM?
+### How do I contribute to HHVM?
 
-What is the HHVM team currently working on?
+### What is the HHVM team currently working on?
 
-I want to port extensions to HHVM. How do I do that?
+### I want to port extensions to HHVM. How do I do that?
 
-Where are ported extensions located in the codebase?
+### Where are ported extensions located in the codebase?
 
-What is the process for committing code to HHVM?
+### What is the process for committing code to HHVM?
 
-How do I test code that I write for HHVM?
+### How do I test code that I write for HHVM?
 
-Where are the technical specifications for the HHVM runtime (e.g., bytecode spec)?
+### Where are the technical specifications for the HHVM runtime (e.g., bytecode spec)?
 
-I need a feature, but don't know how to implement it? What can I do to get this feature into HHVM?
+### I need a feature, but don't know how to implement it? What can I do to get this feature into HHVM?
