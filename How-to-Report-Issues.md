@@ -1,8 +1,8 @@
-If you're having problems with HipHop, here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
+If you're having problems with HipHop, please [submit an issue](https://github.com/facebook/hiphop-php/issues?labels=zend+incompatibility&state=closed). Here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
 
 ## Use the latest build
 
-Make sure you are running the latest build. Make sure you do a 
+Make sure you are running the latest build. If you have compiled from the source code, ensure that you do a 
 
 ```
 git pull && make
@@ -17,7 +17,7 @@ More info is always better. Include:
 ```
 hhvm --version
 ```
-your linux distro and version, the source of what you are running, any stacktraces, and anything that can possibly be relevant. 
+your linux distro and version, the source of what you are running, any stack traces, and anything that can possibly be relevant. 
 
 ## Make your test case small
 
