@@ -37,6 +37,10 @@
 
 ### What do I do if I run into a problem (e.g., an error, fatal or segfault)?
 
+Please [submit an issue](https://github.com/facebook/hiphop-php/wiki/How-to-Report-Issues).
+
+Other areas for discussion and support are on [#hhvm on IRC](http://webchat.freenode.net/?channels=hhvm), [HHVM on Facebook](https://www.facebook.com/hphp)
+
 ### When is HHVM going to run my code?
 
 ### When will HHVM support Apache?
