@@ -65,8 +65,8 @@
 
 > Tests are written in the same format as Zend PHP. 
 
-> * One `.php` file containing the test [example](https://github.com/facebook/hiphop-php/blob/master/hphp/test/quick/traits.php)
-> * One of a `.php.expect`, `.php.expectf`, or `.php.expectregex` file [example](https://github.com/facebook/hiphop-php/blob/master/hphp/test/quick/traits.php.expect)
+> * One `.php` file containing the test ([example](https://github.com/facebook/hiphop-php/blob/master/hphp/test/quick/traits.php))
+> * One of a `.php.expect`, `.php.expectf`, or `.php.expectregex` file ([example](https://github.com/facebook/hiphop-php/blob/master/hphp/test/quick/traits.php.expect))
 
 > A test is generally put in the `hphp/test/[quick | slow]` directory and run with the test runner script `hphp/test/run` (e.g., `hphp/test/run/ test/quick` runs all the tests in the quick directory).
 
