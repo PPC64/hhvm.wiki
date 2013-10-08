@@ -1,3 +1,7 @@
+* [General](https://github.com/facebook/hiphop-php/wiki/FAQ#general)
+* [Users](https://github.com/facebook/hiphop-php/wiki/FAQ#users)
+* [Contributors](https://github.com/facebook/hiphop-php/wiki/FAQ#contributors)
+
 # General
 
 What is the history of HHVM?
