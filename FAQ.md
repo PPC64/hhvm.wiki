@@ -10,7 +10,7 @@
 
 ### How does Facebook use and run HHVM?
 
-> Facebook's entire desktop site runs on HHVM. 
+> Facebook's entire desktop site runs on HHVM, both in development and production.
 
 ### What platforms is HHVM supported on?
 
@@ -22,10 +22,10 @@
 
 ### Are there are any videos, presentations, etc. about HHVM?
 
-> For a discussion about HHVM and its benefits, please see [this PHP UK Conference 2013 presentation]
+> * For a discussion about HHVM and its benefits, please see [this PHP UK Conference 2013 presentation]
  (http://www.youtube.com/watch?v=Dwek7dZDFN0)
-> For a deep dive into the HHVM internals, please see [this QCon 2012 presentation](http://www.infoq.com/presentations/PHP-HHVM-Facebook).
-> Other information can be found in the references of [our Wikipedia page](http://en.wikipedia.org/wiki/HHVM).
+> * For a deep dive into the HHVM internals, please see [this QCon 2012 presentation](http://www.infoq.com/presentations/PHP-HHVM-Facebook).
+> * Other information can be found in the references of [our Wikipedia page](http://en.wikipedia.org/wiki/HHVM).
 
 # Users
 
@@ -63,11 +63,11 @@
 
 ### When is HHVM going to run my code?
 
-Given our [parity work](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code), we hope to be able to run most PHP code by the end of 2013 or Q1 2014.
+> Given our [parity work](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code), we hope to be able to run most PHP code by the end of 2013 or Q1 2014.
 
 ### When will HHVM support Apache?
 
-Our goal is to support Apache by the end of 2013.
+> Our goal is to support Apache by the end of 2013.
 
 ### What PHP extensions does HHVM currently support?
 
