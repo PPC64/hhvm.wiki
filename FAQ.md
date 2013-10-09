@@ -79,9 +79,13 @@
 
 ### What is the HHVM team currently working on?
 
+> The HHVM teams is currently working on two primary areas: performance and parity. HHVM performance is a continuous effort given Facebook's scale. Parity and compatibility has become an extremely high priority for the HHVM team. Tactically, parity currently consists of [ensuring that HHVM does not fail when running many of the popular PHP frameworks](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code).
+
 ### I want to port extensions to HHVM. How do I do that?
 
 ### Where are ported extensions located in the codebase?
+
+> Depending on whether or the extensions are written in C++ or PHP, ported extensions can be found in `/hphp/runtime/ext` or `hphp/system/php`, respectively.
 
 ### What is the process for committing code to HHVM?
 
