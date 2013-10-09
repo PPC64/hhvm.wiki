@@ -27,10 +27,6 @@
 > For a deep dive into the HHVM internals, please see [this QCon 2012 presentation](http://www.infoq.com/presentations/PHP-HHVM-Facebook).
 > Other information can be found in the references of [our Wikipedia page](http://en.wikipedia.org/wiki/HHVM).
 
-### Who are the key players on the HHVM team?
-
-> You can see a list of common contributors to HHVM [on the Github contributors page]. Key people include [Sara Golemon](https://github.com/sgolemon), [Paul Tarjan](https://github.com/ptarjan) and [Sean Cannella](https://github.com/scannell).
-
 # Users
 
 ### How do I install HHVM? Where are the binaries?
