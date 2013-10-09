@@ -37,6 +37,14 @@
 
 ### How do I configure HHVM? What are my options?
 
+> Many times, HHVM can be run directly from the command line without any additional configuration: `hhvm file.php` or, for a server, `sudo hhvm -m server`.
+
+> However, we understand that more fine tuned configuration may be necessary, particularly in server mode.
+
+> HHVM allows for many [runtime option variations](https://github.com/facebook/hiphop-php/wiki/Runtime-options). For some configuration options, they can be set at the command line (e.g., `hhvm -m server -v Log.Level=Error`). However, many times you will use a `config.hdf` file and run HHVM with a command similar to: `hhvm -m server -c config.hdf`.
+
+> For other options that can be given to HHVM, type `hhvm --help` at the command line.
+
 ### What code does HHVM currently run?
 
 > * **Facebook**: HHVM runs Facebook.com in production. 
