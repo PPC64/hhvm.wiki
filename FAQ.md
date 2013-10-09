@@ -30,7 +30,7 @@
 >  * Support for Apache web server.
 >  * Support for `php.ini` and associated options.
 >  * Streamlining the installation process.
->  * Support for ARM.
+>  * Support for the ARMv8 (AArch64) architecture.
 
 > * Parity
 >  * Ensuring HHVM passes all unit tests for the top 20-30 PHP Frameworks.
