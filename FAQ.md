@@ -67,7 +67,11 @@
 
 ### When is HHVM going to run my code?
 
+Given our [parity work](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code), we hope to be able to run most PHP code by the end of 2013 or Q1 2014.
+
 ### When will HHVM support Apache?
+
+Our goal is to support Apache by the end of 2013.
 
 ### What PHP extensions does HHVM currently support?
 
