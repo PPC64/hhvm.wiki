@@ -96,7 +96,7 @@
 
 ### Where are ported extensions located in the codebase?
 
-> Depending on whether or the extensions are written in C++ or PHP, ported extensions can be found in `/hphp/runtime/ext` or `hphp/system/php`, respectively.
+> Depending on whether or the extensions are written in C++ or PHP, ported extensions can be found in [`/hphp/runtime/ext`](https://github.com/facebook/hiphop-php/tree/master/hphp/runtime/ext) or [`hphp/system/php`](https://github.com/facebook/hiphop-php/tree/master/hphp/system/php), respectively.
 
 ### What is the process for committing code to HHVM?
 
