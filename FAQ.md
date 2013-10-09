@@ -43,16 +43,22 @@
 
 ### What code does HHVM currently run?
 
-* **Facebook**: HHVM runs Facebook.com in production. 
-* **Wordpress**: [hhvm.com](http://hhvm.com), a Wordpress blog, is running on HHVM.
-* **Mediawiki**: Mediawiki installations can run on HHVM.
+> * **Facebook**: HHVM runs Facebook.com in production. 
+> * **Wordpress**: [hhvm.com](http://hhvm.com), a Wordpress blog, is running on HHVM.
+> * **Mediawiki**: Mediawiki installations can run on HHVM.
 
-Here are some other places HHVM is being used: https://github.com/facebook/hiphop-php/wiki/Users
+> Here are some other places HHVM is being used: https://github.com/facebook/hiphop-php/wiki/Users
 
-The HHVM team is on a [big push towards parity](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code). We are pushing very hard to pass the unit tests for the most popular PHP frameworks. This work will hopefully allow enough new functionality to be implemented, as well as bugs to be fixed, in order to run most of the PHP code out in the wild.
+> The HHVM team is on a [big push towards parity](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code). We are pushing very hard to pass the unit tests for the most popular PHP frameworks. This work will hopefully allow enough new functionality to be implemented, as well as bugs to be fixed, in order to run most of the PHP code out in the wild.
 
 ### What is known to be broken with HHVM?
 
+> There are definitely issues that need to be addressed with HHVM. We have many instances where [HHVM fatals when running unit tests for popular PHP frameworks](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code).
+
+> Also, the [HHVM GitHub issues](https://github.com/facebook/hiphop-php/issues?labels=&page=1&state=open) describe bugs that exist with the current implementation.
+
+> The HHVM team is working really hard to enhance functionality and fix bugs that currently exist.
+ 
 ### What do I do if I run into a problem (e.g., an error, fatal or segfault)?
 
 >Please [submit an issue](https://github.com/facebook/hiphop-php/wiki/How-to-Report-Issues).
