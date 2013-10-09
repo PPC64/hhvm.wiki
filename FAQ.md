@@ -20,6 +20,28 @@
 
 ### What is the roadmap for HHVM? 
 
+We are always working to increase the performance of HHVM. That is a continuous effort on the HHVM roadmap.
+
+We are also always working to ensure that we engage with the HHVM community as much as possible, and make it even easier for the community to engage with us. We take that relationship very seriously. 
+
+However, beyond performance and community, the team has established goals to ensure that HHVM is a first class runtime for PHP.
+
+* Enhance Underlying HHVM Infastructure
+ * Support for Apache web server.
+ * Support for `php.ini` and associated options.
+ * Streamlining the installation process.
+ * Support for ARM.
+
+* Parity
+ * Ensuring HHVM passes all unit tests for the top 20-30 PHP Frameworks.
+ * Continuing adding missing functionality and extensions so that more PHP code runs.
+ * Fixing bugs.
+
+* HHVM in the Real World
+ * Run the top 20-30 PHP Frameworks in real world scenarios.
+ * First-class documentation around HHVM.
+ * Super easy install on as many distributions as possible.
+
 ### Are there are any videos, presentations, etc. about HHVM?
 
 > * For a discussion about HHVM and its benefits, please see [this PHP UK Conference 2013 presentation]
