@@ -14,9 +14,9 @@
 
 ### What platforms is HHVM supported on?
 
-> * Linux: HHVM has broad support on various flavors of Linux (Ubuntu, Debian, CentOS)
-> * Mac OS X: HHVM has some support for Mac OS X. It runs in interpreted mode only right now (no JITted code).
-> * Windows: There is no support for HHVM on Windows currently.
+> * **Linux**: HHVM has broad support on various flavors of Linux (Ubuntu, Debian, CentOS)
+> * **Mac OS X**: HHVM has some support for Mac OS X. It runs in interpreted mode only right now (no JITted code).
+> * **Windows**: There is no support for HHVM on Windows currently.
 
 ### What is the roadmap for HHVM? 
 
