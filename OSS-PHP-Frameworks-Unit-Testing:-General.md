@@ -89,7 +89,7 @@ When running the unit tests with HHVM, it is sometimes helpful to compare the ou
     ./configure --prefix=/path/to/install/php55 --with-mysql --with-pdo-mysql --with-curl \
     --with-openssl --with-mcrypt --enable-mbstring --enable-pcntl --with-mysqli --enable-intl \
     --with-pdo-pgsql --with-pgsql --with-libxml-dir --enable-opcache --enable-calendar \
-    --enable-sockets --enable-zip --enable-soap --with-zlib --with-gd --with-bz2 \
+    --enable-sockets --enable-zip --enable-soap --with-zlib --with-gd --with-bz2
     </pre>
 
 5. Now install PHP
