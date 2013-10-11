@@ -31,4 +31,8 @@ Mac OS X and FreeBSD are not officially supported or tested but for those who wa
 * [[Building and installing HHVM on FreeBSD from ports]] *(unofficial)*
 * [[Building and installing HHVM on OSX 10.8]] *(unofficial)*
 
+h2. Other things you can do with HHVM
+
+* [[Tools]]
+
 The wiki content is licensed under "Creative Commons Attribution-ShareAlike License":http://creativecommons.org/licenses/by-sa/3.0/
