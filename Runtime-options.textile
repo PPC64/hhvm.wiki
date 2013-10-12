@@ -229,14 +229,11 @@ These control static content's response headers.
 
     APC {
       EnableApc = true
-      UseSharedMemory = false
-      SharedMemorySize = 1024  # in MB
+    }
 </pre>
 </code>
 
-- UseSharedMemory
-
-When off, APC will use regular process memory for faster access, but only limited to single process. Shared memory model allows sharing between two or more processes, but it has SharedMemorySize as upper limit.
+- APC Priming
 
 <pre>
 <code>      PrimeLibrary = filename
@@ -246,8 +243,6 @@ When off, APC will use regular process memory for faster access, but only limite
       }
 </pre>
 </code>
-
-- APC Priming
 
 There is a way to prepare APC items in dry format, serialized in binary files, and these files can be loaded (or "primed") extremely fast at startup time. To prepare these .cpp files, check bin/apc_sample_serializer.php for one way of doing it. Once prepared, we can compiled them into .so that can be loaded through PrimeLibrary option. The loading can be done in parallel with LoadThread count of threads. Once loading is done, it can write to APC with some specified keys in CompletionKeys to tell web application about priming.
 
