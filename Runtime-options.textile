@@ -135,10 +135,6 @@ h3. Server
     RequestTimeoutSeconds = -1
     RequestMemoryMaxBytes = -1
 
-    # Recommend to turn this on to avoid memory leaks and to enable warmup
-    # document features.
-    EnableMemoryManager = false
-
     # Only for debugging memory problems. When turned on, server will report
     # SmartAllocator's usage for each thread to stdout.
     CheckMemory = false
