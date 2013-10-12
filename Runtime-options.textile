@@ -492,6 +492,8 @@ h3. Static Content
 </pre>
 </code>
 
+Note that EnableStaticContentCache must be enabled for the extension mime-types to be recognised. If EnableStaticContentCache is not set, all resources served will be given a text/html content type.
+
 - Generators
 
 In addition to Static Content Cache, we also support Dynamic Content Cache. If static_resource.php generates identical files given the same HTTP input, it can be listed under Generators, so its generated content can be cached for next requests.
