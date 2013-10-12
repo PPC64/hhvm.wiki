@@ -1,4 +1,4 @@
-h2. Configurable Options for Compiled Program
+h2. Configurable Options
 
 Note that, in this documentation, we used "*" for names that the system doesn't care. In reality, one may always use a string or a name to better describe a node's purpose. Listed values are defaults, unless examples.
 
@@ -27,7 +27,7 @@ These settings control different logging levels. NoSilencer means even when sile
 
 These settings control log line formats. Header includes timestamp, process id, thread id, request id (counted from 1 since server starts), message id (counted from 1 since request started) and extra header text from command line option (see util/logger.cpp for implementation).
 
-There are two kinds of stacktraces: (1) C++ stacktrace, which is hex-encoded and printed on every line of logging right after header. These stacktraces can be translated into human readable frames by running "-m translate" with the compiled program. (2) PHP stacktrace from code injection. Generated C++ code injects stacktrace preparation code into every frame of functions and methods. InjectedStackTrace can turn on this PHP stacktrace, which sometimes is cleaner than the C++ stacktrace, which can be turned on and off by NativeStackTrace.
+There are two kinds of stacktraces: (1) C++ stacktrace, which is hex-encoded and printed on every line of logging right after header. These stacktraces can be translated into human readable frames by running with "-m translate". (2) PHP stacktrace from code injection. Generated C++ code injects stacktrace preparation code into every frame of functions and methods. InjectedStackTrace can turn on this PHP stacktrace, which sometimes is cleaner than the C++ stacktrace, which can be turned on and off by NativeStackTrace.
 
 - MaxMessagesPerRequest
 
@@ -214,7 +214,7 @@ These are fine tuning options for libevent server. LibEventSyncSend allows respo
 
 - EnableStaticContentCache, EnableStaticContentFromDisk
 
-A static content cache creates one single file from all static contents, including css, js, html, images and any other non-PHP files (or even PHP files, if CachePHPFile is turned on for compiler options). Normally this is prepared by compiler at compilation time, but it can also be prepared at run-time, if SourceRoot points to real file directory and EnableStaticContentFromDisk is true. Otherwise, use FileCache to point to the static content cache file created by the compiler.
+A static content cache creates one single file from all static contents, including css, js, html, images and any other non-PHP files (or even PHP files, if CachePHPFile is turned on). The cache will be prepared if SourceRoot points to a real file directory and EnableStaticContentFromDisk is true.
 
 - ExpiresActive, ExpiresDefault, DefaultCharsetName
 
@@ -545,7 +545,7 @@ These settings turn on error messages in HTTP responses with detailed stacktrace
 
 - RecordInput, ClearInputOnSuccess
 
-With these two settings, we can easily capture an HTTP request in a file that can be replayed with "-m replay" from the compiled program at command line. We can easily gdb that way to debug any problems. Watch error log for recorded file's location. ClearInputOnSuccess can automatically delete requests that had 200 responses and it's useful to capture 500 errors on production without capturing good responses.
+With these two settings, we can easily capture an HTTP request in a file that can be replayed with "-m replay" at command line. We can easily gdb that way to debug any problems. Watch error log for recorded file's location. ClearInputOnSuccess can automatically delete requests that had 200 responses and it's useful to capture 500 errors on production without capturing good responses.
 
 h3. Sandbox Environment
 
