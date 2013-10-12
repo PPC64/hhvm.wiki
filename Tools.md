@@ -1,3 +1,3 @@
 # Tools
 
-* [HPHPA](https://github.com/sebastianbergmann/hphpa/) is a convenience wrapper for HHVM's static analyzer.
+* [hhvm-wrapper](https://github.com/sebastianbergmann/hhvm-wrapper/) is a convenience wrapper for HHVM's static analyzer, for instance.
