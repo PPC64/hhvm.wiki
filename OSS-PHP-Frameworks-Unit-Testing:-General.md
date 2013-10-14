@@ -28,7 +28,7 @@ Many of the frameworks tests require additional dependencies beyond just the fra
 
 ## PHPUnit
 
-**Note:** _This section is for installing PHPUnit to run the framework unit tests. These are not the instructions for downloading the PHPUnit source code for the testing of itself. To test the actual PHPUnit framework, see [here](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-PHPUnit)_  
+**Note:** _This section is for installing PHPUnit to run the framework unit tests. These are not the instructions for downloading the PHPUnit source code for the testing of itself. To test the actual PHPUnit framework, see [here](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-PHPUnit)._  
 
 PHPUnit is the primary unit testing tool for the frameworks (although, it is important to note that not all frameworks use PHPUnit as their testing framework - these will be called out specifically when describing the testing for that framework). To mimic the way we installed and used PHPUnit, follow these steps:
 
