@@ -166,7 +166,7 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 * PEAR
 * [phpBB](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-phpBB)
 * PHPMyAdmin
-* PHPUnit
+* [PHPUnit](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-PHPUnit)
 * Slim
 * [Symfony](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-Symfony)
 * ThinkUp
