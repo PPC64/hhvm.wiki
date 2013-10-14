@@ -28,6 +28,8 @@ Many of the frameworks tests require additional dependencies beyond just the fra
 
 ## PHPUnit
 
+**Note:** _This section is for installing PHPUnit to run the framework unit tests. These are not the instructions for downloading the PHPUnit source code for the testing of itself._  
+
 PHPUnit is the primary unit testing tool for the frameworks (although, it is important to note that not all frameworks use PHPUnit as their testing framework - these will be called out specifically when describing the testing for that framework). To mimic the way we installed and used PHPUnit, follow these steps:
 
 1. Create a `composer.json` file in a directory where you want PHPUnit to be installed. The contents of the file should be:
