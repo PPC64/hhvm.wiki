@@ -33,6 +33,7 @@ Mac OS X and FreeBSD are not officially supported or tested but for those who wa
 
 h2. Other things you can do with HHVM
 
+* [[Extensions]]
 * [[Tools]]
 
 The wiki content is licensed under "Creative Commons Attribution-ShareAlike License":http://creativecommons.org/licenses/by-sa/3.0/
