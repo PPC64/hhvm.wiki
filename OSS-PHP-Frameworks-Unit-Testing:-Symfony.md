@@ -253,4 +253,4 @@ After getting through the fatals, we will then start to examine errors and failu
 
 ## Call To Action
 
-We need to fix all of the fatals. We have started work and made a bit of progress (e.g., implementing `str_getcsv), but there is more work to do.
+We need to fix all of the fatals. We have started work and made a bit of progress (e.g., implementing `str_getcsv`), but there is more work to do.
