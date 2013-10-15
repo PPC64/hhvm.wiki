@@ -9,10 +9,7 @@ sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-
 ```sh
 mkdir dev
 git clone git://github.com/facebook/hiphop-php.git
-cd hiphop-php
-export CMAKE_PREFIX_PATH=`pwd`/..
-export HPHP_HOME=`pwd`
-cd ..
+export CMAKE_PREFIX_PATH=`pwd`
 ```
 
 ### libevent
