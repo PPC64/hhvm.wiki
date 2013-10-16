@@ -1,6 +1,6 @@
 **This is a work in progress!**
 
-Please follow the instructions on https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-Debian-6 , but **skip** the "cmake" and "make" part. Credits go primarily to [Mark A. Hershberger](http://github.com/h4ck3rm1k3/).
+Please follow the instructions on [[Building-and-installing-HHVM-on-Debian-6]], but **skip** the "cmake" and "make" part. Credits go primarily to [Mark A. Hershberger](http://github.com/h4ck3rm1k3/).
 
 Go to your hhvm directory:
 ```sh
