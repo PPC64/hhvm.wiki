@@ -12,10 +12,9 @@ h2. Installing pre-built packages for HHVM
 
 Prebuilt packages for some distributions are available as shown below:
 
-* [[Prebuilt packages on Ubuntu 12.04]]
-* [[Prebuilt packages on Debian 7 (wheezy)]] *(unofficial)*
-* [[HHVM Pre built packages for Centos 6.4]] *(unofficial)*
-* FreeBSD 9: TBD
+* [[Ubuntu 12.04|Prebuilt packages on Ubuntu 12.04]]
+* [[Debian 7|Prebuilt packages on Debian 7 (wheezy)]] (unofficial)
+* [[CenOS 6.4|HHVM Pre built packages for Centos 6.4]] (unofficial)
 
 h2. Building HHVM
 
@@ -23,13 +22,17 @@ HHVM is currently under heavy development and at present we only actively test o
 
 Here are some guides for how to get HHVM up and running on your distro:
 
-* [[Building and installing HHVM on Ubuntu 12.04]] / [[12.10|Building-and-installing-HHVM-on-Ubuntu-12.10]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]]
-* [[Building and installing HHVM on CentOS 6.3]]
+* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[12.10|Building-and-installing-HHVM-on-Ubuntu-12.10]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]]
+* [[CentOS 6.3|Building-and-installing-HHVM-on-CentOS-6.3]]
+* [[Debian 6|Building-and-installing-HHVM-on-Debian-6]] / [[7|Building-and-installing-HHVM-on-Debian-7]]
+* [[Fedora 19|Building-and-installing-HHVM-on-Fedora-19]]
+* [[Mint 15|Building-and-installing-HHVM-on-Mint-15]]
+* [[Others|https://github.com/facebook/hhvm/wiki/_pages]]
 
 Mac OS X and FreeBSD are not officially supported or tested but for those who want to experiment or help out:
 
-* [[Building and installing HHVM on FreeBSD from ports]] *(unofficial)*
-* [[Building and installing HHVM on OSX 10.8]] *(unofficial)*
+* [[Building and installing HHVM on FreeBSD from ports]] (unofficial)
+* [[Building and installing HHVM on OSX 10.8]] (unofficial)
 
 h2. Other things you can do with HHVM
 
