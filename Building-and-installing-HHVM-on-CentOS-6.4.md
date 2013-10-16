@@ -81,3 +81,12 @@ make
 make install
 cd ..
 ```
+
+### Building HipHop
+
+```sh
+cd hhvm
+export HPHP_HOME=`pwd`
+cmake .
+make
+```
