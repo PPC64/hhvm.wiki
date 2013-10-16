@@ -14,9 +14,9 @@ mkdir hiphop
 cd hiphop
 git clone git://github.com/codeartists/hhvm.git
 cd hhvm
-export CMAKE_PREFIX_PATH=`/bin/pwd`/../
-export HPHP_HOME=`/bin/pwd`
-export HPHP_LIB=`/bin/pwd`/bin
+export CMAKE_PREFIX_PATH=`pwd`/../
+export HPHP_HOME=`pwd`
+export HPHP_LIB=`pwd`/bin
 cd ..
 ```
 
@@ -89,9 +89,9 @@ mkdir hiphop
 cd hiphop
 git clone git://github.com/codeartists/hhvm.git
 cd hhvm
-export CMAKE_PREFIX_PATH=`/bin/pwd`/../
-export HPHP_HOME=`/bin/pwd`
-export HPHP_LIB=`/bin/pwd`/bin
+export CMAKE_PREFIX_PATH=`pwd`/../
+export HPHP_HOME=`pwd`
+export HPHP_LIB=`pwd`/bin
 cd ..
 ```
 

@@ -38,8 +38,8 @@ _(This does not apply to Fedora 19.)_
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
 export CMAKE_PREFIX_PATH=/usr
-#export CMAKE_PREFIX_PATH=`/bin/pwd`/../usr
-export HPHP_HOME=`/bin/pwd`
+#export CMAKE_PREFIX_PATH=`pwd`/../usr
+export HPHP_HOME=`pwd`
 cd ..
 ```
 

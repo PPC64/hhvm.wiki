@@ -32,8 +32,8 @@ mkdir dev
 cd dev
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
-export CMAKE_PREFIX_PATH=`/bin/pwd`/..
-export HPHP_HOME=`/bin/pwd`
+export CMAKE_PREFIX_PATH=`pwd`/..
+export HPHP_HOME=`pwd`
 cd ..
 ```
 
