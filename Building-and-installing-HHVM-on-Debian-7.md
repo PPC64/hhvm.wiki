@@ -8,7 +8,7 @@ sudo apt-get install git-core cmake libmysqlclient-dev \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev libunwind7-dev subversion \
-  libtbb2 libtbb-dev g++-4.7 gcc-4.7 \
+  libtbb2 libtbb-dev g++-4.7 gcc-4.7 libjemalloc-dev \
   libc6-dev libmpfr4 libgcc1 binutils \
   libc6 libc-dev-bin libc-bin libgomp1 \
   libstdc++6-4.7-dev libstdc++6 cmake \
