@@ -19,5 +19,5 @@ $ sudo apt-get update
 Finally, you can install (or update) your package with the normal apt-get install process:
 
 ```sh
-$ sudo apt-get install hhvm
+$ sudo apt-get install hiphop-php
 ```
