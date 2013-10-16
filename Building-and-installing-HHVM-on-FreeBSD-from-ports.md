@@ -21,12 +21,12 @@ make install clean
 
 Install using portmaster
 <pre>
-portmaster lang/hiphop-php
+portmaster lang/hhvm
 </pre>
 
 ### Alternative: traditional install from port
 <pre>
-cd /usr/ports/lang/hiphop-php
+cd /usr/ports/lang/hhvm
 make install
 </pre>
 

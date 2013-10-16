@@ -15,14 +15,14 @@ There does not seem to be official documentation for self-testing PHPUnit. It is
 
 ## Initial Setup
 
-In order to run the PHPUnit unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+In order to run the PHPUnit unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
 
 Some initial configuration is required for PHPUnit, particularly around dependencies. 
 
 
 ### Dependencies
 
-We [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root PHPUnit source code directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
+We [used composer to install the dependencies](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root PHPUnit source code directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
 
 `hhvm [path-to-composer-phar]/composer.phar install --dev`
 

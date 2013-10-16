@@ -1,4 +1,4 @@
-If you're having problems with HipHop, please [submit an issue](https://github.com/facebook/hiphop-php/issues?labels=zend+incompatibility&state=closed). Here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
+If you're having problems with HipHop, please [submit an issue](https://github.com/facebook/hhvm/issues?labels=zend+incompatibility&state=closed). Here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
 
 ## Use the latest build
 
@@ -25,8 +25,8 @@ Please don't say "While running this million lines of code, HipHop dies after a 
 
 ## Good Examples
 
-https://github.com/facebook/hiphop-php/issues/766
+https://github.com/facebook/hhvm/issues/766
 
 ## Submit Your Issue
 
-Using the guidelines above, [submit your issue here](https://github.com/facebook/hiphop-php/issues?labels=zend+incompatibility&state=closed).
+Using the guidelines above, [submit your issue here](https://github.com/facebook/hhvm/issues?labels=zend+incompatibility&state=closed).

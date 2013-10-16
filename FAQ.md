@@ -1,6 +1,6 @@
-* [General](https://github.com/facebook/hiphop-php/wiki/FAQ#general)
-* [Users](https://github.com/facebook/hiphop-php/wiki/FAQ#users)
-* [Contributors](https://github.com/facebook/hiphop-php/wiki/FAQ#contributors)
+* [General](https://github.com/facebook/hhvm/wiki/FAQ#general)
+* [Users](https://github.com/facebook/hhvm/wiki/FAQ#users)
+* [Contributors](https://github.com/facebook/hhvm/wiki/FAQ#contributors)
 
 # General
 
@@ -53,9 +53,9 @@
 
 ### How do I install HHVM? Where are the binaries?
 
-> On various flavors of Linux, HHVM can be installed [from pre-packaged binaries](https://github.com/facebook/hiphop-php/wiki#installing-pre-built-packages-for-hhvm) or [built from the HHVM source code](https://github.com/facebook/hiphop-php/wiki#building-hhvm). The pre-packaged binaries can be behind the source code builds in terms of functionality and bug fixes on the order of weeks.
+> On various flavors of Linux, HHVM can be installed [from pre-packaged binaries](https://github.com/facebook/hhvm/wiki#installing-pre-built-packages-for-hhvm) or [built from the HHVM source code](https://github.com/facebook/hhvm/wiki#building-hhvm). The pre-packaged binaries can be behind the source code builds in terms of functionality and bug fixes on the order of weeks.
 
-> HHVM on Mac OS X can currently only be [built from the source code](https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-OSX-10.8).
+> HHVM on Mac OS X can currently only be [built from the source code](https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-OSX-10.8).
 
 ### How do I configure HHVM? What are my options?
 
@@ -63,7 +63,7 @@
 
 > However, we understand that more fine tuned configuration may be necessary, particularly in server mode.
 
-> HHVM allows for many [runtime option variations](https://github.com/facebook/hiphop-php/wiki/Runtime-options). For some configuration options, they can be set at the command line (e.g., `hhvm -m server -v Log.Level=Error`). However, many times you will use a `config.hdf` file and run HHVM with a command similar to: `hhvm -m server -c config.hdf`.
+> HHVM allows for many [runtime option variations](https://github.com/facebook/hhvm/wiki/Runtime-options). For some configuration options, they can be set at the command line (e.g., `hhvm -m server -v Log.Level=Error`). However, many times you will use a `config.hdf` file and run HHVM with a command similar to: `hhvm -m server -c config.hdf`.
 
 > For other options that can be given to HHVM, type `hhvm --help` at the command line.
 
@@ -73,7 +73,7 @@
 > * **Wordpress**: [hhvm.com](http://hhvm.com), a Wordpress blog, is running on HHVM.
 > * **Mediawiki**: Mediawiki installations can run on HHVM.
 
-> Here are some other places HHVM is being used: https://github.com/facebook/hiphop-php/wiki/Users
+> Here are some other places HHVM is being used: https://github.com/facebook/hhvm/wiki/Users
 
 > The HHVM team is on a [big push towards parity](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code). We are pushing very hard to pass the unit tests for the most popular PHP frameworks. This work will hopefully allow enough new functionality to be implemented, as well as bugs to be fixed, in order to run most of the PHP code out in the wild.
 
@@ -81,13 +81,13 @@
 
 > There are definitely issues that need to be addressed with HHVM. We have many instances where [HHVM fatals when running unit tests for popular PHP frameworks](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code).
 
-> Also, the [HHVM GitHub issues](https://github.com/facebook/hiphop-php/issues?labels=&page=1&state=open) describe bugs that exist with the current implementation.
+> Also, the [HHVM GitHub issues](https://github.com/facebook/hhvm/issues?labels=&page=1&state=open) describe bugs that exist with the current implementation.
 
 > The HHVM team is working really hard to enhance functionality and fix bugs that currently exist.
  
 ### What do I do if I run into a problem (e.g., an error, fatal or segfault)?
 
->Please [submit an issue](https://github.com/facebook/hiphop-php/wiki/How-to-Report-Issues).
+>Please [submit an issue](https://github.com/facebook/hhvm/wiki/How-to-Report-Issues).
 >
 >Other areas for discussion and support are on [#hhvm on IRC](http://webchat.freenode.net/?channels=hhvm), [HHVM on Facebook](https://www.facebook.com/hphp)
 
@@ -101,13 +101,13 @@
 
 ### What PHP extensions does HHVM currently support?
 
-> The list of supported extensions can be found in the extensions directory of the hhvm codebase: https://github.com/facebook/hiphop-php/tree/master/hphp/runtime/ext
+> The list of supported extensions can be found in the extensions directory of the hhvm codebase: https://github.com/facebook/hhvm/tree/master/hphp/runtime/ext
 
 # Contributors
 
 ### How do I contribute to HHVM?
 
-> We are trying to make [contributing to HHVM](https://github.com/facebook/hiphop-php/blob/master/README.md#contributing) as painless as possible.
+> We are trying to make [contributing to HHVM](https://github.com/facebook/hhvm/blob/master/README.md#contributing) as painless as possible.
 
 
 ### What is the HHVM team currently working on?
@@ -118,11 +118,11 @@
 
 ### Where are ported extensions located in the codebase?
 
-> Depending on whether or the extensions are written in C++ or PHP, ported extensions can be found in [`/hphp/runtime/ext`](https://github.com/facebook/hiphop-php/tree/master/hphp/runtime/ext) or [`hphp/system/php`](https://github.com/facebook/hiphop-php/tree/master/hphp/system/php), respectively.
+> Depending on whether or the extensions are written in C++ or PHP, ported extensions can be found in [`/hphp/runtime/ext`](https://github.com/facebook/hhvm/tree/master/hphp/runtime/ext) or [`hphp/system/php`](https://github.com/facebook/hhvm/tree/master/hphp/system/php), respectively.
 
 ### What is the process for committing code to HHVM?
 
-> Code is committed to HHVM via [pull requests](https://github.com/facebook/hiphop-php/pulls). After you provide a pull request, the HHVM will review the changes and either accept the diff or ask for further updates or clarifications. Once the pull request is accepted, it is pushed and landed into the HHVM source base. 
+> Code is committed to HHVM via [pull requests](https://github.com/facebook/hhvm/pulls). After you provide a pull request, the HHVM will review the changes and either accept the diff or ask for further updates or clarifications. Once the pull request is accepted, it is pushed and landed into the HHVM source base. 
 
 > We are looking to see if it is possible to make this process more direct moving forward.
 
@@ -130,19 +130,19 @@
 
 > Tests are written in the same format as Zend PHP. 
 
-> * One `.php` file containing the test ([example](https://github.com/facebook/hiphop-php/blob/master/hphp/test/quick/traits.php))
-> * One of a `.php.expect`, `.php.expectf`, or `.php.expectregex` file ([example](https://github.com/facebook/hiphop-php/blob/master/hphp/test/quick/traits.php.expect))
+> * One `.php` file containing the test ([example](https://github.com/facebook/hhvm/blob/master/hphp/test/quick/traits.php))
+> * One of a `.php.expect`, `.php.expectf`, or `.php.expectregex` file ([example](https://github.com/facebook/hhvm/blob/master/hphp/test/quick/traits.php.expect))
 
 > A test is generally put in the `hphp/test/[quick | slow]` directory and run with the test runner script `hphp/test/run` (e.g., `hphp/test/run/ test/quick` runs all the tests in the quick directory).
 
-> See the [test readme](https://github.com/facebook/hiphop-php/blob/master/hphp/test/README.md) for further information.
+> See the [test readme](https://github.com/facebook/hhvm/blob/master/hphp/test/README.md) for further information.
 
 ### Where are the technical specifications for the HHVM runtime (e.g., bytecode spec)?
 
-> All of the HHVM technical specifications are located in the [`hphp/doc`](https://github.com/facebook/hiphop-php/tree/master/hphp/doc) directory. Some specifications of interest are:
+> All of the HHVM technical specifications are located in the [`hphp/doc`](https://github.com/facebook/hhvm/tree/master/hphp/doc) directory. Some specifications of interest are:
 
-> * [Command line options when running hhvm](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/command.compiled)
-> * [Options for HHVM when running a program](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/options.compiled)
-> * [Bytecode specification](https://github.com/facebook/hiphop-php/blob/master/hphp/doc/bytecode.specification)
+> * [Command line options when running hhvm](https://github.com/facebook/hhvm/blob/master/hphp/doc/command.compiled)
+> * [Options for HHVM when running a program](https://github.com/facebook/hhvm/blob/master/hphp/doc/options.compiled)
+> * [Bytecode specification](https://github.com/facebook/hhvm/blob/master/hphp/doc/bytecode.specification)
 
 ### I need a feature, but don't know how to implement it? What can I do to get this feature into HHVM?

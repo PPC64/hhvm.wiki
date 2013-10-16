@@ -17,7 +17,7 @@ We followed the instructions for running the tests at the command line (see the 
 
 ## Initial Setup
 
-In order to run the CakePHP unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+In order to run the CakePHP unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
 
 Some initial configuration is required for CakePHP, particularly around a sample database and dependencies. 
 
@@ -55,7 +55,7 @@ The CakePHP source comes with an empty `vendors` directory, implying that some d
 }
 ```
 
-Then we [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer).
+Then we [used composer to install the dependencies](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer).
 
 
 ### Code Changes
@@ -136,8 +136,8 @@ HipHop Fatal error: Stack overflow in /data/users/joelm/php-open-source-projects
 
 Here are some good issue threads that deals with this issue: 
 
-<https://github.com/facebook/hiphop-php/issues/1036><br/>
-<https://github.com/facebook/hiphop-php/pull/959><br/>
+<https://github.com/facebook/hhvm/issues/1036><br/>
+<https://github.com/facebook/hhvm/pull/959><br/>
 
 
 ## Failures and Errors

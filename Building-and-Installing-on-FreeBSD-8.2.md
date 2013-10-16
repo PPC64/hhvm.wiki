@@ -38,8 +38,8 @@ mkdir libs
 
 ## Get the latest HipHop code
 <pre>
-git clone git://github.com/facebook/hiphop-php.git
-cd hiphop-php
+git clone git://github.com/facebook/hhvm.git
+cd hhvm
 git submodule init
 git submodule update
 </pre>
@@ -69,7 +69,7 @@ cd ..
 fetch https://github.com/downloads/libevent/libevent/libevent-1.4.14b-stable.tar.gz
 tar -zxf libevent-1.4.14b-stable.tar.gz
 cd libevent-1.4.14b-stable
-patch -p1 &lt; ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff
+patch -p1 &lt; ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
@@ -82,7 +82,7 @@ rm -rf libevent-1.4.14b-stable
 fetch http://curl.haxx.se/download/curl-7.20.0.tar.gz
 tar -zxf curl-7.20.0.tar.gz
 cd curl-7.20.0
-patch -p1 &lt; ../hiphop-php/hphp/third_party/libcurl.fb-changes.diff
+patch -p1 &lt; ../hhvm/hphp/third_party/libcurl.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
@@ -93,14 +93,14 @@ rm -rf curl-7.20.0
 ## Apply unofficial patches (until official fixes)
 <pre>
 fetch http://cpp.in/dev/hphp-freebsd-20120214.patch
-cd hiphop-php
+cd hhvm
 patch &lt; ../hphp-freebsd-20120214.patch
 </pre>
 For FreeBSD 9.0 you're also need to apply libmemcached-1.0 support patch:
 <pre>
 cd ..
 fetch http://cpp.in/dev/hphp-libmemcached-1.0.patch
-cd hiphop-php
+cd hhvm
 patch &lt; ../hphp-libmemcached-1.0.patch
 </pre>
 

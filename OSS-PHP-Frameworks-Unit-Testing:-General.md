@@ -10,7 +10,7 @@ The unit tests are being run on a CentOS 6.3 development machine with Dual 8-cor
 
 ## HHVM
 
-The unit tests are always being run with the latest internal build of HHVM. To ensure that you are working with the closest version of HHVM to our internal build, [use the instructions for building HHVM from the source on CentOS 6.3](https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-CentOS-6.3).
+The unit tests are always being run with the latest internal build of HHVM. To ensure that you are working with the closest version of HHVM to our internal build, [use the instructions for building HHVM from the source on CentOS 6.3](https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.3).
 
 
 ## Composer
@@ -28,7 +28,7 @@ Many of the frameworks tests require additional dependencies beyond just the fra
 
 ## PHPUnit
 
-**Note:** _This section is for installing PHPUnit to run the framework unit tests. These are not the instructions for downloading the PHPUnit source code for the testing of itself. To test the actual PHPUnit framework, see [here](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-PHPUnit)._  
+**Note:** _This section is for installing PHPUnit to run the framework unit tests. These are not the instructions for downloading the PHPUnit source code for the testing of itself. To test the actual PHPUnit framework, see [here](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-PHPUnit)._  
 
 PHPUnit is the primary unit testing tool for the frameworks (although, it is important to note that not all frameworks use PHPUnit as their testing framework - these will be called out specifically when describing the testing for that framework). To mimic the way we installed and used PHPUnit, follow these steps:
 
@@ -151,7 +151,7 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 ## The Frameworks
 
 * Assetic
-* [CakePHP](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-CakePHP)
+* [CakePHP](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-CakePHP)
 * CodeIgniter
 * Composer
 * Doctrine 2
@@ -164,15 +164,15 @@ During the course of our unit testing, we ran into many instances where HHVM wou
 * Mediawiki
 * Paris
 * PEAR
-* [phpBB](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-phpBB)
+* [phpBB](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-phpBB)
 * PHPMyAdmin
-* [PHPUnit](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-PHPUnit)
+* [PHPUnit](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-PHPUnit)
 * Slim
-* [Symfony](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-Symfony)
+* [Symfony](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-Symfony)
 * ThinkUp
 * Twig
 * twitteroauth
 * Typo3
-* [Wordpress](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-Wordpress)
+* [Wordpress](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-Wordpress)
 * yii
-* [Zend Framework 2 (zf2)](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-zf2)
+* [Zend Framework 2 (zf2)](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-zf2)

@@ -1,7 +1,7 @@
 
 **hhvm version 1.0 stable,this version have extesion ice,mssql,mongodb,xcache:<br>**
-### **hiphop-php_20121224_stable git address**:<br>
-https://github.com/huzhiguang/hiphop-php_20121224_stable<br>
+### **hhvm_20121224_stable git address**:<br>
+https://github.com/huzhiguang/hhvm_20121224_stable<br>
 
 ### **extension souce git address:**<br>
 https://github.com/huzhiguang/hiphop_extension<br>

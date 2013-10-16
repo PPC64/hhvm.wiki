@@ -14,7 +14,7 @@ The documentation above is generally sparse, but the overall takeaway is that PH
 
 ## Initial Setup
 
-In order to run the Doctrine unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+In order to run the Doctrine unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
 
 Some initial configuration is required for Doctrine, particularly around a sample database and dependencies. 
 
@@ -61,14 +61,14 @@ In the file `phpunit.xml.dist` (found in the root Doctrine directory), the datab
 ### Dependencies
 
 
-We [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root Doctrine directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
+We [used composer to install the dependencies](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root Doctrine directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
 
 `hhvm [path-to-composer-phar]/composer.phar install --dev`
 
 
 ## Running the Tests
 
-We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Doctrine unit tests, use the following command from the root Doctrine directory:
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Doctrine unit tests, use the following command from the root Doctrine directory:
 
     `hhvm [path-to-vendor-parent]/vendor/bin/phpunit`
 

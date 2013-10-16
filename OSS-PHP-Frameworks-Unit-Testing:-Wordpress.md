@@ -20,7 +20,7 @@ Below are some additional steps we took to get the tests running correctly.
 
 ## Initial Setup
 
-In order to run the Wordpress unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+In order to run the Wordpress unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
 
 Some initial configuration is required for Wordpress, particularly around a sample database and dependencies. 
 
@@ -90,7 +90,7 @@ Perform the above commands for all necessary patches.
 
 ## Running the Tests
 
-We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Wordpress unit tests, use the following command from the root `wordpress-unit-tests` directory:
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Wordpress unit tests, use the following command from the root `wordpress-unit-tests` directory:
 
     `hhvm [path-to-vendor-parent]/vendor/bin/phpunit`
 
@@ -135,7 +135,7 @@ NULL
 bool(false)
 ```
 
-We had to use our ["get around fatal"](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals) mechanism on lines 154 and 179 of:
+We had to use our ["get around fatal"](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals) mechanism on lines 154 and 179 of:
 
 `tests/import/parser.php`
 

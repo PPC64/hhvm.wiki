@@ -1,24 +1,24 @@
 **This is a work in progress!**
 
-Please follow the instructions on https://github.com/facebook/hiphop-php/wiki/Building-and-installing-HHVM-on-Debian-6 , but **skip** the "cmake" and "make" part. Credits go primarily to [Mark A. Hershberger](http://github.com/h4ck3rm1k3/).
+Please follow the instructions on https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-Debian-6 , but **skip** the "cmake" and "make" part. Credits go primarily to [Mark A. Hershberger](http://github.com/h4ck3rm1k3/).
 
-Go to your hiphop-php directory:
+Go to your hhvm directory:
 ```sh
-cd ~/dev/hiphop-php
+cd ~/dev/hhvm
 mkdir debian
 ```
 
 Edit **debian/control**:
 ```
-Source: hiphop-php
+Source: hhvm
 Section: unknown
 Priority: extra
 Maintainer: Your Name <your-email@example.com>
 Build-Depends: debhelper (>= 7), cmake
 Standards-Version: 3.8.1
-Homepage: http://github.com/facebook/hiphop-php
+Homepage: http://github.com/facebook/hhvm
 
-Package: hiphop-php
+Package: hhvm
 Architecture: amd64
 Depends: ${shlibs:Depends}, ${misc:Depends}, mcrypt
 Description: the php to c++ compiler
@@ -27,52 +27,52 @@ Description: the php to c++ compiler
 
 Edit **debian/changelog**:
 ```sh
-hiphop-php (0.1-1) unstable; urgency=low
+hhvm (0.1-1) unstable; urgency=low
 
   * Initial package
 
  -- Your Name <your-email@example.com>  Tue, 1 Jan 2013 0:0:0 +010
 ```
 
-Edit **debian/hiphop-php.install**:
+Edit **debian/hhvm.install**:
 ```
 hphp/hhvm/hhvm                          usr/bin/
 bin/systemlib.php                       usr/bin/
-hphp/doc/mime.hdf                       usr/share/hiphop-php/hdf/
-../lib/libevent_core-1.4.so.2           usr/hiphop-php/lib/
-../lib/libglog.so.0.0.0                 usr/hiphop-php/lib/
-../lib/libevent_core.so                 usr/hiphop-php/lib/
-../lib/libcurl.a                        usr/hiphop-php/lib/
-../lib/libevent_core-1.4.so.2.2.0       usr/hiphop-php/lib/
-../lib/libevent_extra-1.4.so.2.2.0      usr/hiphop-php/lib/
-../lib/pkgconfig                        usr/hiphop-php/lib/
-../lib/pkgconfig/libglog.pc             usr/hiphop-php/lib/
-../lib/pkgconfig/libcurl.pc             usr/hiphop-php/lib/
-../lib/libevent_extra.la                usr/hiphop-php/lib/
-../lib/libcurl.la                       usr/hiphop-php/lib/
-../lib/libevent_core.a                  usr/hiphop-php/lib/
-../lib/libjemalloc.so.1                 usr/hiphop-php/lib/
-../lib/libcurl.so.4.3.0                 usr/hiphop-php/lib/
-../lib/libjemalloc.a                    usr/hiphop-php/lib/
-../lib/libcurl.so                       usr/hiphop-php/lib/
-../lib/libglog.so.0                     usr/hiphop-php/lib/
-../lib/libcurl.so.4                     usr/hiphop-php/lib/
-../lib/libglog.la                       usr/hiphop-php/lib/
-../lib/libglog.a                        usr/hiphop-php/lib/
-../lib/libevent-1.4.so.2                usr/hiphop-php/lib/
-../lib/libglog.so                       usr/hiphop-php/lib/
-../lib/libevent_core.la                 usr/hiphop-php/lib/
-../lib/libevent_extra.a                 usr/hiphop-php/lib/
-../lib/libevent.a                       usr/hiphop-php/lib/
-../lib/libevent_extra.so                usr/hiphop-php/lib/
-../lib/libjemalloc_pic.a                usr/hiphop-php/lib/
-../lib/libevent_extra-1.4.so.2          usr/hiphop-php/lib/
-../lib/libevent.la                      usr/hiphop-php/lib/
-../lib/libevent-1.4.so.2.2.0            usr/hiphop-php/lib/
-../lib/libjemalloc.so                   usr/hiphop-php/lib/
-../lib/libevent.so                      usr/hiphop-php/lib/
+hphp/doc/mime.hdf                       usr/share/hhvm/hdf/
+../lib/libevent_core-1.4.so.2           usr/hhvm/lib/
+../lib/libglog.so.0.0.0                 usr/hhvm/lib/
+../lib/libevent_core.so                 usr/hhvm/lib/
+../lib/libcurl.a                        usr/hhvm/lib/
+../lib/libevent_core-1.4.so.2.2.0       usr/hhvm/lib/
+../lib/libevent_extra-1.4.so.2.2.0      usr/hhvm/lib/
+../lib/pkgconfig                        usr/hhvm/lib/
+../lib/pkgconfig/libglog.pc             usr/hhvm/lib/
+../lib/pkgconfig/libcurl.pc             usr/hhvm/lib/
+../lib/libevent_extra.la                usr/hhvm/lib/
+../lib/libcurl.la                       usr/hhvm/lib/
+../lib/libevent_core.a                  usr/hhvm/lib/
+../lib/libjemalloc.so.1                 usr/hhvm/lib/
+../lib/libcurl.so.4.3.0                 usr/hhvm/lib/
+../lib/libjemalloc.a                    usr/hhvm/lib/
+../lib/libcurl.so                       usr/hhvm/lib/
+../lib/libglog.so.0                     usr/hhvm/lib/
+../lib/libcurl.so.4                     usr/hhvm/lib/
+../lib/libglog.la                       usr/hhvm/lib/
+../lib/libglog.a                        usr/hhvm/lib/
+../lib/libevent-1.4.so.2                usr/hhvm/lib/
+../lib/libglog.so                       usr/hhvm/lib/
+../lib/libevent_core.la                 usr/hhvm/lib/
+../lib/libevent_extra.a                 usr/hhvm/lib/
+../lib/libevent.a                       usr/hhvm/lib/
+../lib/libevent_extra.so                usr/hhvm/lib/
+../lib/libjemalloc_pic.a                usr/hhvm/lib/
+../lib/libevent_extra-1.4.so.2          usr/hhvm/lib/
+../lib/libevent.la                      usr/hhvm/lib/
+../lib/libevent-1.4.so.2.2.0            usr/hhvm/lib/
+../lib/libjemalloc.so                   usr/hhvm/lib/
+../lib/libevent.so                      usr/hhvm/lib/
 ```
-Warning: the following script does not clean hiphop-php!
+Warning: the following script does not clean hhvm!
 Edit **debian/rules**:
 ```sh
 #!/usr/bin/make -f
@@ -141,7 +141,7 @@ install-arch:
         dh_prep -s  --exclude ./src/third_party/timelib/parse_date.c.orig
         dh_installdirs -s
 
-        $(MAKE) DESTDIR=$(CURDIR)/debian/hiphop-php install
+        $(MAKE) DESTDIR=$(CURDIR)/debian/hhvm install
 
         dh_install -s
 
@@ -180,13 +180,13 @@ binary: binary-arch binary-indep
 .PHONY: build clean binary-indep binary-arch binary install install-indep install-arch
 ```
 
-Edit **debian/hiphop-php.dirs**:
+Edit **debian/hhvm.dirs**:
 ```
-usr/hiphop-php
-usr/hiphop-php/lib
-usr/hiphop-php/lib/pkgconfig
-usr/share/hiphop-php
-usr/share/hiphop-php/hdf
+usr/hhvm
+usr/hhvm/lib
+usr/hhvm/lib/pkgconfig
+usr/share/hhvm
+usr/share/hhvm/hdf
 ```
 
 Now run the following to create binary packages:

@@ -16,7 +16,7 @@ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 20
 
 # hiphop-base
 ```
-git clone git://github.com/facebook/hiphop-php.git
+git clone git://github.com/facebook/hhvm.git
 ```
 
 # libevent
@@ -24,7 +24,7 @@ git clone git://github.com/facebook/hiphop-php.git
 git clone git://github.com/libevent/libevent.git
 cd libevent
 git checkout release-1.4.14b-stable
-cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
+cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
 ./autogen.sh
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make -j
@@ -131,7 +131,7 @@ sudo dpkg -i libelf-dev_0.152-1ubuntu1_amd64.deb libdwarf-dev_20110612-2_amd64.d
 
 # hiphop
 ```
-cd hiphop-php
+cd hhvm
 export HPHP_HOME=`pwd`
 ../cmake-2.8.11.2/bin/cmake .
 make -j 8

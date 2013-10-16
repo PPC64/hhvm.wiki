@@ -13,21 +13,21 @@ We did not find official documentation for running the zf2 source code unit test
 
 ## Initial Setup
 
-In order to run the zf2 unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+In order to run the zf2 unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
 
 Some initial configuration is required for zf2, particularly around dependencies. 
 
 
 ### Dependencies
 
-We [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root zf2 directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
+We [used composer to install the dependencies](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root zf2 directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
 
 `hhvm [path-to-composer-phar]/composer.phar install --dev`
 
 
 ## Running the Tests
     
-We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the zf2 unit tests, use the following command from within the `tests` directory (e.g., `zf2/tests`):
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the zf2 unit tests, use the following command from within the `tests` directory (e.g., `zf2/tests`):
 
     `hhvm [path-to-vendor-parent]/vendor/bin/phpunit`
 

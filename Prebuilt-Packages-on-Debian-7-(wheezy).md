@@ -17,12 +17,12 @@ apt-get update
 
 Finally, you can install (or update) your package with the normal apt-get install process:
 ```sh
-apt-get install hiphop-php
+apt-get install hhvm
 ```
 
 ## Testing HHVM
 
 ```sh
-hhvm  /opt/hiphop-php/hello.php
+hhvm  /opt/hhvm/hello.php
 ```
 It should say "Hello world!".

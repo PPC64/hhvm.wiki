@@ -14,7 +14,7 @@ We generally followed the instructions for running the tests given in the docume
 
 ## Initial Setup
 
-In order to run the Symfony unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+In order to run the Symfony unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
 
 Some initial configuration is required for Symfony, particularly around dependencies. 
 
@@ -22,7 +22,7 @@ Some initial configuration is required for Symfony, particularly around dependen
 ### Dependencies
 
 
-We [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root Symfony directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
+We [used composer to install the dependencies](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root Symfony directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
 
 `hhvm [path-to-composer-phar]/composer.phar install --dev`
 
@@ -40,14 +40,14 @@ use PHP 5.5 to download the dependencies.
 
 ## Running the Tests
 
-We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Symfony unit tests, use the following command from the root Symfony directory:
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the Symfony unit tests, use the following command from the root Symfony directory:
 
     `hhvm [path-to-vendor-parent]/vendor/bin/phpunit`
 
 
 ## Fatals
 
-We ran into quite a few fatals with Symfony. We used our "[get around fatals so we can continue testing](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals)" approach to make sure we could get through the entire suite of tests. 
+We ran into quite a few fatals with Symfony. We used our "[get around fatals so we can continue testing](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals)" approach to make sure we could get through the entire suite of tests. 
 
 ### Reflection and Abstract Methods
 

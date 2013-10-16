@@ -12,7 +12,7 @@ For the most part, we followed the instructions found in the phpBB testing docum
 
 ## Initial Setup
 
-In order to run the phpBB unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
+In order to run the phpBB unit tests successfully, make sure you have [HHVM, Composer and other basic packages ready to go](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General).
 
 Some initial configuration is required for phpBB, particularly around a sample database and dependencies. 
 
@@ -46,7 +46,7 @@ $dbpasswd = 'mypass';
 
 ### Dependencies
 
-We [used composer to install the dependencies](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root phpBB directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
+We [used composer to install the dependencies](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#composer). In the root phpBB directory, you will find the `composer.json` file that will be used to download the required dependencies to run the unit tests.
 
 `hhvm [path-to-composer-phar]/composer.phar install --dev`
 
@@ -58,7 +58,7 @@ We did not install the [phpredis extension](https://github.com/nicolasff/phpredi
 
 ## Running the Tests
 
-We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the phpBB unit tests, use the following command from the root phpBB directory:
+We [used our `phpunit` binary to run the unit tests](https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#phpunit). To run the phpBB unit tests, use the following command from the root phpBB directory:
 
     `hhvm [path-to-vendor-parent]/vendor/bin/phpunit` [--group slow]
 
@@ -117,7 +117,7 @@ x
 HipHop Fatal error: Argument must implement interface Traversable in /data/users/joelm/php-open-source-projects/phpbb3/phpBB/vendor/twig/twig/lib/Twig/Extension/Core.php on line 624
 ```
 
-In order to get around this error, we modified the following files with our "[get around fatals] ((https://github.com/facebook/hiphop-php/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals)" scheme:
+In order to get around this error, we modified the following files with our "[get around fatals] ((https://github.com/facebook/hhvm/wiki/OSS-PHP-Frameworks-Unit-Testing:-General#dealing-with-fatals)" scheme:
 
 <pre>
 tests/template/template_test.php  [line 355/565]

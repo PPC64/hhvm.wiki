@@ -18,8 +18,8 @@ sudo apt-get install git-core cmake g++ libboost1.48-dev libmysqlclient-dev \
 ```sh
 mkdir dev
 cd dev
-git clone git://github.com/facebook/hiphop-php.git
-cd hiphop-php
+git clone git://github.com/facebook/hhvm.git
+cd hhvm
 export CMAKE_PREFIX_PATH=`pwd`/..
 export HPHP_HOME=`pwd`
 cd ..
@@ -33,7 +33,7 @@ cd ..
 git clone git://github.com/libevent/libevent.git
 cd libevent
 git checkout release-1.4.14b-stable
-cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
+cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
 ./autogen.sh
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
@@ -58,7 +58,7 @@ cd ..
 Note: If you're building a version of cURL older than 7.28.0 (for whatever reason), you'll need to apply the patch in src/third_party to update it prior to the make step.
 
 ```sh
-cat ../hiphop-php/hphp/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
+cat ../hhvm/hphp/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
 ```
 
 #### Google glog
@@ -87,7 +87,7 @@ cd ..
 ### Building HipHop
 
 ```sh
-cd hiphop-php
+cd hhvm
 export HPHP_HOME=`pwd`
 cmake .
 make

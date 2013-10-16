@@ -12,8 +12,8 @@ h3. Getting HipHop source-code
 ```
 mkdir hiphop
 cd hiphop
-git clone git://github.com/codeartists/hiphop-php.git
-cd hiphop-php
+git clone git://github.com/codeartists/hhvm.git
+cd hhvm
 export CMAKE_PREFIX_PATH=`/bin/pwd`/../
 export HPHP_HOME=`/bin/pwd`
 export HPHP_LIB=`/bin/pwd`/bin
@@ -28,7 +28,7 @@ h4. libevent
 wget http://github.com/downloads/libevent/libevent/libevent-2.0.18-stable.tar.gz
 tar -xzvf libevent-2.0.18-stable.tar.gz
 cd libevent-2.0.18-stable
-cp ../hiphop-php/src/third_party/libevent-2.0.15-changes.diff .
+cp ../hhvm/src/third_party/libevent-2.0.15-changes.diff .
 patch -p1 < libevent-2.0.15-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
@@ -44,7 +44,7 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 wget http://curl.haxx.se/download/curl-7.21.2.tar.gz
 tar -xvzf curl-7.21.2.tar.gz
 cd curl-7.21.2
-cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .
+cp ../hhvm/src/third_party/libcurl.fb-changes.diff .
 patch -p1 < libcurl.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
@@ -67,7 +67,7 @@ cd ..
 h3. Building HipHop
 
 ```
-cd hiphop-php
+cd hhvm
 git submodule init
 git submodule update
 cmake .

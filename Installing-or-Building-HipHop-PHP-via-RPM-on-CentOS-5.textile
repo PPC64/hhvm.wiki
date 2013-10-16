@@ -1,6 +1,6 @@
 h2. Installing hiphop via yum repo
 
-"Tag1 Consulting":http://tag1consulting.com/ maintains a "Yum repository":http://tag1consulting.com/blog/hiphop-php-centos-rpms and "GitHub project":https://github.com/tag1consulting/hphp based off of the RPMs here that will pull in necessary dependencies.  It works alongside the EPEL and IUS repositories and can be installed with:
+"Tag1 Consulting":http://tag1consulting.com/ maintains a "Yum repository":http://tag1consulting.com/blog/hhvm-centos-rpms and "GitHub project":https://github.com/tag1consulting/hphp based off of the RPMs here that will pull in necessary dependencies.  It works alongside the EPEL and IUS repositories and can be installed with:
 
 @rpm -ivh http://epel.osuosl.org/5/x86_64/epel-release-5-4.noarch.rpm@
 @rpm -ivh http://dl.iuscommunity.org/pub/ius/stable/Redhat/5/x86_64/ius-release-1.0-10.ius.el5.noarch.rpm@
@@ -9,12 +9,12 @@ h2. Installing hiphop via yum repo
 These packages and their repository are sponsored by "examiner.com":http://examiner.com/
 
 Run:
-@yum install hiphop-php -y@
+@yum install hhvm -y@
 
 ***
 *Alternate method to build your own RPMs follows. This isn't required if you are using the yum repo above.*
 
-h2. To build your own hiphop-php rpm packages
+h2. To build your own hhvm rpm packages
 
 HipHop has been developed on CentOS and Fedora, but only based on source code and some patches. You may found this way is hard.
 So, I create some patched "RPM's for easy HipHop installation on CentOS 5":https://sourceforge.net/projects/hphp/files/CentOS%205%2064bit/

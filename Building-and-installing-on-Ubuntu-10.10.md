@@ -7,8 +7,8 @@ Using sudo or as root user:
 
     mkdir dev
     cd dev
-    git clone git://github.com/facebook/hiphop-php.git
-    cd hiphop-php
+    git clone git://github.com/facebook/hhvm.git
+    cd hhvm
     export CMAKE_PREFIX_PATH=`/bin/pwd`/../
     export HPHP_HOME=`/bin/pwd`
     cd ..
@@ -19,7 +19,7 @@ Using sudo or as root user:
     wget http://www.monkey.org/~provos/libevent-1.4.14b-stable.tar.gz
     tar -xzvf libevent-1.4.14b-stable.tar.gz
     cd libevent-1.4.14b-stable
-    cp ../hiphop-php/src/third_party/libevent-1.4.14.fb-changes.diff .
+    cp ../hhvm/src/third_party/libevent-1.4.14.fb-changes.diff .
     patch -p1 < libevent-1.4.14.fb-changes.diff
     ./configure --prefix=$CMAKE_PREFIX_PATH
     make
@@ -32,7 +32,7 @@ Make sure that your system time is correct, otherwise ./configure will fail.
     wget http://curl.haxx.se/download/curl-7.21.2.tar.gz
     tar -xvzf curl-7.21.2.tar.gz
     cd curl-7.21.2
-    cp ../hiphop-php/src/third_party/libcurl.fb-changes.diff .
+    cp ../hhvm/src/third_party/libcurl.fb-changes.diff .
     patch -p1 < libcurl.fb-changes.diff
     ./configure --prefix=$CMAKE_PREFIX_PATH
     make
@@ -51,7 +51,7 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 
 ## Building HipHop
 
-    cd hiphop-php
+    cd hhvm
     cmake .
     make
 

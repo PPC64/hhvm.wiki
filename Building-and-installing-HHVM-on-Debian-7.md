@@ -24,7 +24,7 @@ sudo apt-get install git-core cmake libmysqlclient-dev \
 ```sh
 mkdir dev
 cd dev
-git clone git://github.com/facebook/hiphop-php.git
+git clone git://github.com/facebook/hhvm.git
 export CMAKE_PREFIX_PATH=`pwd`
 ```
 
@@ -36,7 +36,7 @@ export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/libevent/libevent.git
 cd libevent
 git checkout release-1.4.14b-stable
-cat ../hiphop-php/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
+cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
 ./autogen.sh
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
@@ -58,7 +58,7 @@ cd ..
 ### Building HipHop
 
 ```sh
-cd hiphop-php
+cd hhvm
 export HPHP_HOME=`pwd`
 cmake .
 make
