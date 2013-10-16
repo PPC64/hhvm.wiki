@@ -1,4 +1,3 @@
-
 ***
 
 
@@ -17,7 +16,7 @@ apt-get update
 
 Finally, you can install (or update) your package with the normal apt-get install process:
 ```sh
-apt-get install hhvm
+apt-get install hiphop-php
 ```
 
 ## Testing HHVM
