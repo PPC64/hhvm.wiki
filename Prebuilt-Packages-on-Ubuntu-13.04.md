@@ -1,7 +1,7 @@
 To install prebuilt packages for Ubuntu 13.04 (amd64), add the HHVM repository to your `/etc/apt/sources.list`
 
 ```
-deb http://dl.hhvm.com/ubuntu precise main
+deb http://dl.hhvm.com/ubuntu raring main
 ```
 
 Then update your package index:
