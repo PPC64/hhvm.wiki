@@ -12,7 +12,7 @@ h2. Installing pre-built packages for HHVM
 
 Prebuilt packages for some distributions are available as shown below:
 
-* [[Ubuntu 12.04|Prebuilt packages on Ubuntu 12.04]]
+* [[Ubuntu 12.04|Prebuilt packages on Ubuntu 12.04]] / [[13.04|Prebuilt packages on Ubuntu 13.04]]
 * [[Debian 7|Prebuilt packages on Debian 7 (wheezy)]] (unofficial)
 * [[CenOS 6.4|HHVM Pre built packages for Centos 6.4]] (unofficial)
 
