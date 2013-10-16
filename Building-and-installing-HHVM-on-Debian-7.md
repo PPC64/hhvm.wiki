@@ -55,18 +55,6 @@ make install
 cd ..
 ```
 
-#### JEMalloc 3.0
-
-```sh
-wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
-tar xjvf jemalloc-3.0.0.tar.bz2
-cd jemalloc-3.0.0
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
-
 ### Building HipHop
 
 ```sh
