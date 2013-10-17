@@ -12,7 +12,7 @@ h2. Installing pre-built packages for HHVM
 
 Prebuilt packages for some distributions are available as shown below:
 
-* [[Ubuntu 12.04|Prebuilt packages on Ubuntu 12.04]] / [[13.04|Prebuilt packages on Ubuntu 13.04]]
+* [[Ubuntu 12.04|Prebuilt packages on Ubuntu 12.04]] / [[13.04|Prebuilt packages on Ubuntu 13.04]] / [[13.10|Prebuilt packages on Ubuntu 13.10]]
 * [[Mint 15|Prebuilt packages on Mint 15]]
 * [[Debian 7|Prebuilt packages on Debian 7]]
 * [[Fedora 19|Prebuilt packages on Fedora 19]]
