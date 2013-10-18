@@ -29,7 +29,7 @@ Here are some guides for how to get HHVM up and running on your distro:
 * [[Debian 6|Building-and-installing-HHVM-on-Debian-6]] / [[7|Building-and-installing-HHVM-on-Debian-7]]
 * [[Fedora 19|Building-and-installing-HHVM-on-Fedora-19]]
 * [[CentOS 6.3|Building-and-installing-HHVM-on-CentOS-6.3]]
-* [[Arch | https://aur.archlinux.org/packages/hiphop-git/?setlang=en]]
+* [[Arch | https://aur.archlinux.org/packages/hhvm]]
 * [[Others|https://github.com/facebook/hhvm/wiki/_pages]]
 
 Mac OS X and FreeBSD are not officially supported or tested but for those who want to experiment or help out:
