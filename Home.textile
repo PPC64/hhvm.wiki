@@ -24,7 +24,7 @@ HHVM is currently under heavy development and at present we only actively test o
 
 Here are some guides for how to get HHVM up and running on your distro:
 
-* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[12.10|Building-and-installing-HHVM-on-Ubuntu-12.10]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]]
+* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]]
 * [[Mint 15|Building-and-installing-HHVM-on-Mint-15]]
 * [[Debian 6|Building-and-installing-HHVM-on-Debian-6]] / [[7|Building-and-installing-HHVM-on-Debian-7]]
 * [[Fedora 19|Building-and-installing-HHVM-on-Fedora-19]]
