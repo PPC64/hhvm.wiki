@@ -86,6 +86,17 @@ make install && \
 cd ..
 ```
 
+### Intel TBB (4.0 or newer)
+
+```sh
+wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
+tar zxvf tbb42_20130725oss_src.tgz && \
+cd tbb42* && \
+cd src && \
+make && \
+cd ..
+```
+
 ### Building HipHop
 
 ```sh
