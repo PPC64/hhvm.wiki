@@ -94,7 +94,7 @@ tar zxvf tbb42_20130725oss_src.tgz && \
 cd tbb42* && \
 cd src && \
 make && \
-cd ..
+cd ../..
 ```
 
 ### Building HipHop
