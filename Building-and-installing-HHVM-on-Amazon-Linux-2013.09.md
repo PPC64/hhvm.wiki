@@ -1,4 +1,4 @@
-WORK IN PROGRESS (Very similar to CentOS 6.4)
+WORK IN PROGRESS
 
 ## Switch to root
 
