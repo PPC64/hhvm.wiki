@@ -24,7 +24,7 @@ sudo yum -y install \
 	libcap-devel \
 	libicu-devel \
 	libIDL-devel \
-	libmcrypt-devel
+	libmcrypt-devel \
 	libtool \
 	libxml2-devel \
 	make \
