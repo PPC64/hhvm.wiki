@@ -27,10 +27,16 @@ cd ..
 
 ```sh
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
-tar zxvf tbb42_20130725oss_src.tgz && \
+tar zxvf tbb42*.tgz && \
 cd tbb42* && \
 cd src && \
 make && \
+mkdir -p /usr/include/serial && \
+cp -a include/serial/* /usr/include/serial/ && \
+mkdir -p /usr/include/tbb && \
+cp -a include/tbb/* /usr/include/tbb/ && \
+cp build/linux_intel64*/libtbb.so.2 /usr/lib64/ && \
+ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
 cd ../..
 ```
 
