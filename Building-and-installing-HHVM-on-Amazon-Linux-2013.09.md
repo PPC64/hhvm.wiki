@@ -23,7 +23,7 @@ export HPHP_HOME=`pwd` && \
 cd ..
 ```
 
-### Intel TBB (4.0 or newer)
+### tbb (4.0 or newer)
 
 ```sh
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
@@ -37,6 +37,19 @@ mkdir -p /usr/include/tbb && \
 cp -a include/tbb/* /usr/include/tbb/ && \
 cp build/linux_intel64*/libtbb.so.2 /usr/lib64/ && \
 ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
+cd ../..
+```
+
+### libDwarf
+
+```sh
+git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
+cd libdwarf/libdwarf && \
+./configure && \
+make && \
+cp libdwarf.a /usr/lib64/ && \
+cp libdwarf.h /usr/include/ && \
+cp dwarf.h /usr/include/ && \
 cd ../..
 ```
 
@@ -91,6 +104,14 @@ cd ..
 ```
 
 ## Building HHVM
+
+### Refreshing library cache
+
+```sh
+ldconfig
+```
+
+### Compiling and installing
 
 ```sh
 cd hhvm && \
