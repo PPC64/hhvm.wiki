@@ -10,7 +10,27 @@ sudo apt-get install git-core cmake g++ libboost1.48-dev libmysqlclient-dev \
   libboost-program-options1.48-dev libboost-filesystem1.48-dev wget memcached \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
-  libcloog-ppl0 libelf-dev libdwarf-dev subversion
+  libcloog-ppl0 libelf-dev libdwarf-dev subversion python-software-properties
+```
+
+### Upgrading gcc to 4.7
+
+HHVM requires gcc >= 4.7.0, but Ubuntu 12.04 only ships with 4.6.  To get a more recent version, follow these steps:
+
+```sh
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc-4.7 g++-4.7
+```
+
+Then make gcc-4.7 the default compiler by updating the alternates db:
+
+```sh
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 60 \
+                         --slave /usr/bin/g++ g++ /usr/bin/g++-4.7
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 40 \
+                         --slave /usr/bin/g++ g++ /usr/bin/g++-4.6
+sudo update-alternatives --set gcc /usr/bin/gcc-4.7
 ```
 
 ### Getting HipHop source-code
