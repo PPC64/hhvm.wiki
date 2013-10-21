@@ -1,15 +1,10 @@
 WORK IN PROGRESS
 
-## Switch to root
-
-```sh
-sudo -i
-```
-
 ## Packages installation
 
 ```sh
-yum -y install \
+sudo yum -y update && \
+sudo yum -y install \
 	autoconf \
 	automake \
 	binutils-devel \
@@ -65,12 +60,12 @@ tar zxvf tbb42*.tgz && \
 cd tbb42* && \
 cd src && \
 make && \
-mkdir -p /usr/include/serial && \
-cp -a include/serial/* /usr/include/serial/ && \
-mkdir -p /usr/include/tbb && \
-cp -a include/tbb/* /usr/include/tbb/ && \
-cp build/linux_intel64*/libtbb.so.2 /usr/lib64/ && \
-ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
+sudo mkdir -p /usr/include/serial && \
+sudo cp -a include/serial/* /usr/include/serial/ && \
+sudo mkdir -p /usr/include/tbb && \
+sudo cp -a include/tbb/* /usr/include/tbb/ && \
+sudo cp build/linux_intel64*/libtbb.so.2 /usr/lib64/ && \
+sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
 cd ../..
 ```
 
@@ -81,9 +76,9 @@ git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
 cd libdwarf/libdwarf && \
 ./configure && \
 make && \
-cp libdwarf.a /usr/lib64/ && \
-cp libdwarf.h /usr/include/ && \
-cp dwarf.h /usr/include/ && \
+sudo cp libdwarf.a /usr/lib64/ && \
+sudo cp libdwarf.h /usr/include/ && \
+sudo cp dwarf.h /usr/include/ && \
 cd ../..
 ```
 
@@ -97,7 +92,7 @@ cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1 && \
 ./autogen.sh && \
 ./configure --prefix=$CMAKE_PREFIX_PATH && \
 make && \
-make install && \
+sudo make install && \
 cd ..
 ```
 
@@ -110,7 +105,7 @@ svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog && \
 cd google-glog && \
 ./configure --prefix=$CMAKE_PREFIX_PATH && \
 make && \
-make install && \
+sudo make install && \
 cd ..
 ```
 
@@ -121,7 +116,7 @@ tar -xzvf libmemcached-0.49.tar.gz && \
 cd libmemcached-0.49 && \
 ./configure --prefix=$CMAKE_PREFIX_PATH && \
 make && \
-make install && \
+sudo make install && \
 cd ..
 ```
 
@@ -130,7 +125,7 @@ cd ..
 ### Refreshing library cache
 
 ```sh
-ldconfig
+sudo ldconfig
 ```
 
 ### Compiling and installing
