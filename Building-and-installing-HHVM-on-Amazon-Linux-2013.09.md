@@ -1,18 +1,18 @@
 WORK IN PROGRESS (Very similar to CentOS 6.4)
 
-### Switch to root
+## Switch to root
 
 ```sh
 sudo -i
 ```
 
-### Packages installation
+## Packages installation
 
 ```sh
-yum -y install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel curl-devel
+yum -y install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel curl-devel chrpath cmake
 ```
 
-### Getting HHVM
+## Building Dependencies
 
 ```sh
 cd ~ && \
@@ -20,69 +20,6 @@ git clone git://github.com/facebook/hhvm.git && \
 cd hhvm && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
 export HPHP_HOME=`pwd` && \
-cd ..
-```
-
-#### cmake
-
-```sh
-wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz && \
-tar zxvf cmake-2.8.12.tar.gz && \
-cd cmake-2.8.12 && \
-./configure && \
-make && \
-sudo make install && \
-PATH=/usr/local/cmake/bin:$PATH && \
-cd ..
-```
-
-#### libevent
-
-```sh
-git clone git://github.com/libevent/libevent.git && \
-cd libevent && \
-git checkout release-1.4.14b-stable && \
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1 && \
-./autogen.sh && \
-./configure --prefix=$CMAKE_PREFIX_PATH && \
-make && \
-make install && \
-cd ..
-```
-
-#### Google glog
-
-```sh
-wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz && \
-tar zxvf glog-0.3.3.tar.gz && \
-svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog && \
-cd google-glog && \
-./configure --prefix=$CMAKE_PREFIX_PATH && \
-make && \
-make install && \
-cd ..
-```
-
-#### libmemcached
-```sh
-wget http://launchpad.net/libmemcached/1.0/0.49/+download/libmemcached-0.49.tar.gz && \
-tar -xzvf libmemcached-0.49.tar.gz && \
-cd libmemcached-0.49 && \
-./configure --prefix=$CMAKE_PREFIX_PATH && \
-make && \
-make install && \
-cd ..
-```
-
-#### JEMalloc 3.0
-
-```sh
-wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2 && \
-tar xjvf jemalloc-3.0.0.tar.bz2 && \
-cd jemalloc-3.0.0 && \
-./configure --prefix=$CMAKE_PREFIX_PATH && \
-make && \
-make install && \
 cd ..
 ```
 
@@ -97,7 +34,57 @@ make && \
 cd ../..
 ```
 
-### Building HipHop
+### libevent
+
+```sh
+git clone git://github.com/libevent/libevent.git && \
+cd libevent && \
+git checkout release-1.4.14b-stable && \
+cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1 && \
+./autogen.sh && \
+./configure --prefix=$CMAKE_PREFIX_PATH && \
+make && \
+make install && \
+cd ..
+```
+
+### Google glog
+
+```sh
+wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz && \
+tar zxvf glog-0.3.3.tar.gz && \
+svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog && \
+cd google-glog && \
+./configure --prefix=$CMAKE_PREFIX_PATH && \
+make && \
+make install && \
+cd ..
+```
+
+### libmemcached
+```sh
+wget http://launchpad.net/libmemcached/1.0/0.49/+download/libmemcached-0.49.tar.gz && \
+tar -xzvf libmemcached-0.49.tar.gz && \
+cd libmemcached-0.49 && \
+./configure --prefix=$CMAKE_PREFIX_PATH && \
+make && \
+make install && \
+cd ..
+```
+
+### JEMalloc 3.0
+
+```sh
+wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2 && \
+tar xjvf jemalloc-3.0.0.tar.bz2 && \
+cd jemalloc-3.0.0 && \
+./configure --prefix=$CMAKE_PREFIX_PATH && \
+make && \
+make install && \
+cd ..
+```
+
+## Building HHVM
 
 ```sh
 cd hhvm && \
