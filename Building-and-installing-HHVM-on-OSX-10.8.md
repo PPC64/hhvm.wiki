@@ -28,7 +28,6 @@ Install some packages that are not (yet) part of homebrew:
 brew install https://gist.github.com/danslo/5841970/raw/9177250ed1a7466f0acf3147c9c1ca0ff8ab233b/cclient.rb \
     https://gist.github.com/danslo/5621394/raw/7826e6046bf77bea549265099c306debfcbe6b04/libdwarf.rb \
     https://gist.github.com/danslo/5841552/raw/12e593ac59478feb42ed435e30a18e269f2891a5/libeventfb.rb \
-    https://gist.github.com/danslo/5881669/raw/8c5a05e01e89604a2e8af5fa25482e025a85b44f/boostfb.rb \
     https://gist.github.com/danslo/6034879/raw/00be8488d2dea232b750ab8207a788032d9135b6/jemallocfb.rb
 ```
 
@@ -56,19 +55,10 @@ cmake . \
     -DICU_LIBRARY=$(brew --prefix icu4c)/lib/libicuuc.dylib \
     -DICU_I18N_LIBRARY=$(brew --prefix icu4c)/lib/libicui18n.dylib \
     -DICU_DATA_LIBRARY=$(brew --prefix icu4c)/lib/libicudata.dylib \
-    -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
-    -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.dylib \
-    -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib/libncurses.dylib \
-    -DCURL_INCLUDE_DIR=$(brew --prefix curl)/include \
-    -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
-    -DBOOST_INCLUDEDIR=$(brew --prefix boostfb)/include \
-    -DBOOST_LIBRARYDIR=$(brew --prefix boostfb)/lib \
     -DBoost_USE_STATIC_LIBS=ON \
     -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemallocfb)/include \
     -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib \
     -DLIBINTL_LIBRARIES=$(brew --prefix gettext)/lib/libintl.dylib \
-    -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include \
-    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.3.dylib \
-    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include
+    -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include
 make -j4
 ```
