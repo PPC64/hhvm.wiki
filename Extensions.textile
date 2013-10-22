@@ -10,7 +10,7 @@ h2. Integrated Extensions
 * Hash
 * Image
 * IMAP
-* Intl
+* Intl (partially -- e.g., missing `NumberFormatter` right now)
 * IPC
 * JSON
 * LDAP
