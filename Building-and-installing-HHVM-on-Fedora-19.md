@@ -10,6 +10,9 @@ sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-
 mkdir dev
 git clone git://github.com/facebook/hhvm.git
 export CMAKE_PREFIX_PATH=`pwd`
+cd hhvm
+git submodule init
+cd ..
 ```
 
 ### libevent
@@ -43,7 +46,6 @@ cd ..
 ```sh
 cd hhvm
 export HPHP_HOME=`pwd`
-git submodule init
 git submodule update
 cmake .
 make
