@@ -26,9 +26,7 @@ sudo yum install hiphop-php
 ## Package naming convention
 
 ```
-hiphop-php-2.1.VERSION [VERSION -> hhvm/version (file without dots. Example: 2.1.0-dev is 210, 2.0.2 is 202)]
+hiphop-php-VERSION [VERSION -> hhvm/version)
 
-hiphop-php-2.1.202 is 2.0.2 HHVM
-hiphop-php-2.1.210 is 2.1.0 HHVM
-
+hiphop-php-2.2.0-1.x86_64.rpm is 2.2.0 HHVM Version
 ```
