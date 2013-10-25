@@ -21,6 +21,9 @@ mkdir dev
 cd dev
 export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/facebook/hhvm.git
+cd hhvm
+git submodule init
+cd ..
 ```
 
 ### Building third-party libraries
@@ -44,6 +47,7 @@ cd ..
 Make sure your machine has more than 1GB RAM
 ```sh
 cd hhvm
+git submodule update
 export HPHP_HOME=`pwd`
 cmake .
 make
