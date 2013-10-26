@@ -42,6 +42,7 @@ git clone git://github.com/facebook/hhvm.git
 
 ```sh
 cd hhvm
+git submodule init && git submodule update
 export HPHP_HOME=`pwd`
 cmake . \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
