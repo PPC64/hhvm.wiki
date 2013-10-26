@@ -35,14 +35,13 @@ brew install https://gist.github.com/danslo/5841970/raw/9177250ed1a7466f0acf3147
 ### Get HHVM
 
 ```sh
-git clone git://github.com/facebook/hhvm.git
+git clone --recursive git://github.com/facebook/hhvm.git
 ```
 
 ### Build HHVM
 
 ```sh
 cd hhvm
-git submodule init && git submodule update
 export HPHP_HOME=`pwd`
 cmake . \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc47)/bin/g++-4.7 \
