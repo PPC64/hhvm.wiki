@@ -35,3 +35,7 @@ h2. Integrated Extensions
 h2. Externally-provided Extensions
 
 * "pgsql":https://github.com/PocketRent/hphp-pgsql
+
+Writing your own extensions
+
+* [Extension API](http://github.com/facebook/hhvm/wiki/Extension-API)
