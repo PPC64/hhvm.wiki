@@ -38,4 +38,4 @@ h2. Externally-provided Extensions
 
 Writing your own extensions
 
-* [Extension API](http://github.com/facebook/hhvm/wiki/Extension-API)
+* "Extension API":http://github.com/facebook/hhvm/wiki/Extension-API
