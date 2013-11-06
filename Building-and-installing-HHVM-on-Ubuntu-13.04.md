@@ -7,8 +7,8 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
   libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev \
   autoconf libtool libcurl4-openssl-dev libboost-system-dev \
-  libboost-program-options-dev libboost-filesystem-dev memcached \
-  libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
+  libboost-program-options-dev libboost-filesystem-dev libboost-thread-dev \ 
+  memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libelf-dev libdwarf-dev libboost-regex-dev libcurl4-openssl-dev \
   libgoogle-glog-dev libjemalloc-dev libunwind8-dev
