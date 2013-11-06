@@ -1,8 +1,8 @@
-## Basics
+### Basics
 
 HHVM-FastCGI works much the same way as PHP-FPM. An application server (HHVM running in FastCGI mode) is started independently of the web server (Apache, Nginx, etc.). It listens on a TCP socket (by convention this is localhost:9000). The web server listens on port 80. When a new connection comes in, the web server makes a connection to the application server (or reuses one of the previously open connections) and communicates with it using FastCGI protocol. The web server decodes HTTP protocol and supplies application server with information such as the path of the file to be executed, request headers & body. The application server computes the response and sends it back to the web server, again using FastCGI protocol. The web server is then in charge of sending back the HTTP response back to the client. 
 
-## Running the server
+### Running the server
 
 To run the server in FastCGI mode pass the following parameters to hhvm runtime:
 
@@ -14,7 +14,7 @@ The server will now accept connections on localhost:9000 (only TCP sockets are s
 
 Note, all the usual options that are accepted by hhvm runtime can be used in FastCGI mode as well. In particular, `-vAdminServer.Port=9001` will create an additional "admin" server listening on a port 9001.
 
-## Making it work with Apache
+### Making it work with Apache
 
 The recommended way of integrating with Apache is using `mod_proxy` `mod_proxy_fcgi`. Enable the modules, then in your Apache configuration, add a line as so:
 
@@ -26,7 +26,7 @@ This will route *all* the traffic to the FastCGI server. If you want to route on
 
 Consult mod_proxy_fcgi docs for more details on how to use `ProxyPass` and `ProxyPassMatch`.
 
-## Making it work with Nginx
+### Making it work with Nginx
 
 The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following clause inside one of your `server` directives:
 
