@@ -28,12 +28,12 @@ Consult mod_proxy_fcgi docs for more details on how to use `ProxyPass` and `Prox
 
 ### Making it work with Nginx
 
-The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following clause inside one of your `server` directives:
+The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following directives inside one of your `location` directives:
 
-    location ~ \.php$ {
-        root /path/to/your/www/root/goes/here;
-        fastcgi_pass   127.0.0.1:9000;
-        fastcgi_index  index.php;
-        fastcgi_param  SCRIPT_FILENAME /path/to/your/www/root/goes/here$fastcgi_script_name;
-        include        fastcgi_params;
-    }
+    root /path/to/your/www/root/goes/here;
+    fastcgi_pass   127.0.0.1:9000;
+    fastcgi_index  index.php;
+    fastcgi_param  SCRIPT_FILENAME /path/to/your/www/root/goes/here$fastcgi_script_name;
+    include        fastcgi_params;
+
+The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
