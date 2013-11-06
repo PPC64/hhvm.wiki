@@ -24,7 +24,7 @@ This will route *all* the traffic to the FastCGI server. If you want to route on
 
     ProxyPassMatch ^/(.*\.php(/.*)?)$ fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/$1 
 
-Consult mod_proxy_fcgi docs for more details on how to use `ProxyPass` and `ProxyPassMatch`.
+Consult `mod_proxy_fcgi` docs for more details on how to use `ProxyPass` and `ProxyPassMatch`.
 
 ### Making it work with Nginx
 
