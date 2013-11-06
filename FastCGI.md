@@ -40,7 +40,7 @@ The traffic for the surrounding `location` directive will be now routed to the H
 
 ### Architecture
 
-All the I/O is non-blocking. The server uses two types of threads: I/O worker threads and HHVM interpreter worker threads:
+All the I/O is non-blocking. The server uses two types of threads: I/O worker threads and HHVM worker threads:
 - A single I/O worker thread is responsible for accepting connections.
 - A few I/O worker threads jointly handle I/O on the open connections. Under heavy load there will roughly be a single I/O thread per CPU which is the optimal setup. New connections are distributed among I/O threads using a round robin algorithm. I/O threads never block waiting on a single connection. An I/O thread will only block if there is no activity on either of the connections that it handles (it then waits on a call to `select` or a similar system routine).
-- HHVM interpreter threads are in charge of PHP execution. They may block waiting for the body of the message (this will typically happen only for large POSTs). Translation cache is shared by all the worker threads and lives on after request handling is finished. This approach works well with JIT. When the same file is executed multiple times, you will see significant speed-ups.
+- HHVM worker threads are in charge of PHP execution. They may block waiting for the body of the message (this will typically happen only for large POSTs). Translation cache is shared by all the worker threads and lives on after request handling is finished. This approach works well with JIT. When the same file is executed multiple times, you will see significant speed-ups.
