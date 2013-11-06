@@ -37,3 +37,10 @@ The default FastCGI configuration from Nginx should work just fine with HHVM-Fas
     include        fastcgi_params;
 
 The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
+
+### Architecture
+
+All the I/O is non-blocking. The server uses two types of threads: I/O worker threads and HHVM interpreter worker threads:
+- A single I/O worker thread is responsible for accepting connections.
+- A few I/O worker threads handle I/O on the open connections. There will be a single I/O thread per CPU which is the optimal setup. New connections are distributed amongst I/O threads using a round robin algorithm. I/O threads never block on a single connection. An I/O thread will block only if there is no activity on either of the connections that it handles (it then blocks on a call to `select` or a similar system routine).
+- HHVM interpreter threads are in charge of PHP execution. They may block waiting on more I/O (this will typically happen only for large POSTs). Translation cache is shared by all the worker threads and lives on after a request handling is finished. This approach works well with JIT. When the same file is executed multiple times, you will see significant speed-ups.
