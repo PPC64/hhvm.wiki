@@ -1,0 +1,41 @@
+# FastCGI support in HHVM
+
+## Basics
+
+HHVM-FastCGI works much the same way as PHP-FPM. An application server (HHVM running in FastCGI mode) is started independently of the web server (Apache, Nginx, etc.). It listens on a TCP socket (by convention this is localhost:9000). The web server listens on port 80. When a new connection comes in, the web server makes a connection to the application server (or reuses one of the previously open connections) and communicates with it using FastCGI protocol. The web server decodes HTTP protocol and supplies application server with information such as the path of the file to be executed, request headers & body. The application server computes the response and sends it back to the web server, again using FastCGI protocol. The web server is then in charge of sending back the HTTP response back to the client. 
+
+## Running the server
+
+To run the server in FastCGI mode pass the following parameters to hhvm runtime:
+
+    hhvm --mode server -vServer.Type=fastcgi -vServer.Port=9000
+
+The server will now accept connections on localhost:9000 (only TCP sockets are supported for now). To turn the server into a daemon, change the mode to server:
+
+    hhvm --mode daemon -vServer.Type=fastcgi -vServer.Port=9000
+
+Note, all the usual options that are accepted by hhvm runtime can be used in FastCGI mode as well. In particular, `-vAdminServer.Port=9001` will create an additional "admin" server listening on a port 9001.
+
+## Making it work with Apache
+
+The recommended way of integrating with Apache is using `mod_proxy` `mod_proxy_fcgi`. Enable the modules, then in your Apache configuration, add a line as so:
+
+    ProxyPass / fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/
+
+This will route *all* the traffic to the FastCGI server. If you want to route only certain requests (e.g. only those from a subdirectory or ending *.php, you can use `ProxyPassMatch`, e.g.
+
+    ProxyPassMatch ^/(.*\.php(/.*)?)$ fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/$1 
+
+Consult mod_proxy_fcgi docs for more details on how to use `ProxyPass` and `ProxyPassMatch`.
+
+## Making it work with Nginx
+
+The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following clause inside one of your `server` directives:
+
+    location ~ \.php$ {
+        root /path/to/your/www/root/goes/here;
+        fastcgi_pass   127.0.0.1:9000;
+        fastcgi_index  index.php;
+        fastcgi_param  SCRIPT_FILENAME /path/to/your/www/root/goes/here$fastcgi_script_name;
+        include        fastcgi_params;
+    }
