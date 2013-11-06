@@ -22,7 +22,7 @@ apt-get install git-core cmake libmysqlclient-dev \
   g++/wheezy cpp/wheezy gcc/wheezy make/wheezy libboost-thread1.49.0/wheezy \
   libboost-thread-dev/wheezy libgd2-xpm-dev/squeeze libfontconfig1-dev/squeeze \
   pkg-config/wheezy libdwarf-dev/wheezy binutils-dev/wheezy libboost-system1.49-dev/wheezy \
-  libboost-thread1.49-dev/wheezy libboost-program-options1.49-dev/wheezy \
+  libboost-program-options1.49-dev/wheezy \
   libboost-filesystem1.49-dev/wheezy libboost-regex1.49-dev/wheezy
 ```
 
