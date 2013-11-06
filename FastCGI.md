@@ -8,7 +8,7 @@ To run the server in FastCGI mode pass the following parameters to hhvm runtime:
 
     hhvm --mode server -vServer.Type=fastcgi -vServer.Port=9000
 
-The server will now accept connections on localhost:9000 (only TCP sockets are supported for now). To turn the server into a daemon, change the mode to server:
+The server will now accept connections on localhost:9000 (only TCP sockets are supported for now). To turn the server into a daemon, change the value of mode:
 
     hhvm --mode daemon -vServer.Type=fastcgi -vServer.Port=9000
 
