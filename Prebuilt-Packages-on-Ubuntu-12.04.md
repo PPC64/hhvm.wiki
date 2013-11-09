@@ -1,23 +1,7 @@
-To install prebuilt packages for Ubuntu 12.04 (amd64), add the hhvm repository to your `/etc/apt/sources.list`
-
-```
-deb http://dl.hhvm.com/ubuntu precise main
-```
-
-Also enable the `universe` component:
-
-```
-deb http://archive.ubuntu.com/ubuntu precise main universe
-```
-
-Then update your package index:
+To install prebuilt packages for Ubuntu 12.04 (amd64):
 
 ```sh
-$ sudo apt-get update
-```
-
-Finally, you can install (or update) your package with the normal apt-get install process:
-
-```sh
-$ sudo apt-get install hhvm
+echo deb http://dl.hhvm.com/ubuntu precise main | sudo tee /etc/apt/sources.list.d/hhvm.list
+sudo apt-get update
+sudo apt-get install hhvm
 ```
