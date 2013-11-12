@@ -4,6 +4,8 @@ HHVM-FastCGI works much the same way as PHP-FPM. An application server (HHVM run
 
 ### Running the server
 
+**For this to work, you need to build hhvm from source using the master branch**
+
 To run the server in FastCGI mode pass the following parameters to hhvm runtime:
 
     hhvm --mode server -vServer.Type=fastcgi -vServer.Port=9000
