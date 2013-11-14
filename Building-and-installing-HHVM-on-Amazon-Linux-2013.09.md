@@ -18,7 +18,7 @@ sudo yum -y install \
 	expat-devel \
 	gd-devel \
 	git \
-	gcc-c++ \
+	gcc47-c++ \
 	jemalloc-devel \
 	libc-client-devel \
 	libcap-devel \
@@ -60,13 +60,14 @@ tar zxvf tbb42*.tgz && \
 cd tbb42* && \
 cd src && \
 make && \
+cd .. && \
 sudo mkdir -p /usr/include/serial && \
 sudo cp -a include/serial/* /usr/include/serial/ && \
 sudo mkdir -p /usr/include/tbb && \
 sudo cp -a include/tbb/* /usr/include/tbb/ && \
 sudo cp build/linux_intel64*/libtbb.so.2 /usr/lib64/ && \
 sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
-cd ../..
+cd ..
 ```
 
 ### libDwarf
