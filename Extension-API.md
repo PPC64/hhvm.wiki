@@ -57,7 +57,7 @@ First, we define the extension binary we're building with `HHVM_EXTENSION(${exte
 
 Next, we select the PHP implementation to embed in this DSO as a mini-systemlib.  Unlike the CPP sources, only one file may be embedded as a systemlib.  If you want to split your project up into multiple systemlib sources, you'll need to compost them before compilation yourself.
 
-Since this file is CMake, we can also link in other libraries with normal CMake commands such as the followig:
+Since this file is CMake, we can also link in other libraries with normal CMake commands such as the following:
 ```
 find_package(LibFoo REQUIRED)
 include_directories(${LIBFOO_INCLUDE_DIR})
