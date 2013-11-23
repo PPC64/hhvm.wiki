@@ -12,6 +12,7 @@ git clone git://github.com/facebook/hhvm.git
 export CMAKE_PREFIX_PATH=`pwd`
 cd hhvm
 git submodule init
+git submodule update
 cd ..
 ```
 
@@ -46,7 +47,6 @@ cd ..
 ```sh
 cd hhvm
 export HPHP_HOME=`pwd`
-git submodule update
 cmake .
 make
 ```
