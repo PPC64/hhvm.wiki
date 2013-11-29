@@ -10,7 +10,7 @@ sudo rpm -Uvh http://dheche.fedorapeople.org/hhvm/el6/RPMS/x86_64/hhvm-release-6
 
 ```sh
 sudo yum install git cpp make autoconf automake libtool patch memcached gcc-c++ cmake \
-  wget expat-devel binutils-devel elfutils-libelf-devel rpmdevtools
+  wget expat-devel binutils-devel elfutils-libelf-devel rpmdevtools yum-utils
 ```
 
 ### Installation of Package that Needed by HHVM
