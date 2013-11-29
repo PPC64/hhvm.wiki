@@ -51,4 +51,4 @@ sudo yum localinstall ~/rpmbuild/RPMS/x86_64/hhvm-2.3.0-0.2.el6.x86_64.rpm
 * The hhvm binary can be found in `/usr/bin/hhvm`.
 * You can start hhvm as daemon using `sudo /etc/init.d/hhvm start`
 * If you want hhvm automagicly start every boot, run `sudo chkconfig hhvm on`
-* Log files located at `/var/log/hhvm`
+* Log files can be found in `/var/log/hhvm`
