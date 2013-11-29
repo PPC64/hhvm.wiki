@@ -19,6 +19,7 @@ Prebuilt packages for some distributions are available as shown below:
 * [[Debian 7|Prebuilt packages on Debian 7]]
 * [[Fedora 19|Prebuilt packages on Fedora 19]]
 * [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] (unofficial)
+* [[CentOS 6.x|Prebuilt HHVM 2.3 packages for Centos 6.x]] (unofficial)
 
 h2. Building HHVM
 
