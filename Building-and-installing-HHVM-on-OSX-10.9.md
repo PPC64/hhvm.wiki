@@ -93,3 +93,7 @@ cmake . \
     -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include
 make -j4
 ```
+
+### Notes
+
+Currently http://trac.macports.org/ticket/41033 affects compilation in debug builds. The workaround listed inside this issue appears to work.
