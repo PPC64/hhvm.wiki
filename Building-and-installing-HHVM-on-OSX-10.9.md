@@ -68,7 +68,7 @@ cmake . \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc48)/bin/g++-4.8 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc48)/bin/gcc-4.8 \
     -DCMAKE_ASM_COMPILER=$(brew --prefix gcc48)/bin/gcc-4.8 \
-    -DBINUTIL_LIB=$(brew --prefix binutils)/lib/x86_64/libiberty.a \
+    -DBINUTIL_LIB=$(brew --prefix gcc48)/lib/x86_64/libiberty.a \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
     -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib/libevent.dylib \
