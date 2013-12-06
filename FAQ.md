@@ -57,6 +57,8 @@
 
 > HHVM on Mac OS X can currently only be [built from the source code](https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-OSX-10.8).
 
+> Please note that HHVM is unsupported on 32-bit OSes and there are no current plans to ever add support.
+
 ### How do I configure HHVM? What are my options?
 
 > Many times, HHVM can be run directly from the command line without any additional configuration: `hhvm file.php` or, for a server, `sudo hhvm -m server`.
