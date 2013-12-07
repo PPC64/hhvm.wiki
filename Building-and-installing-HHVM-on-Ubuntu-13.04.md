@@ -1,3 +1,5 @@
+NB: 13.04 is not officially supported. Please use either 12.04 or 13.10 if you run into problems.
+
 ### Packages installation
 
 Using sudo or as root user: (you may have to run `sudo apt-get update` first)
