@@ -6,3 +6,4 @@ We're trying to keep track of people using HHVM, if you have a site using it fee
 * Tuenti
 * [SIAPKu](http://siapku.com)
 * [GREE](http://gree-corp.com)
+* SkyFMS.com
