@@ -114,8 +114,9 @@ Paste the following lines
 ```
 
 Reload Config
-
+```sh
 ldconfig
+```
 
 Move Old GCC and Replace With New Version
 
@@ -208,6 +209,7 @@ cd ..
 #### libmemcached
 There may be issues with 1.0.17 and your version of centos. If so, use 1.0.16
 
+```sh
 wget https://launchpad.net/libmemcached/1.0/1.0.17/+download/libmemcached-1.0.17.tar.gz
 tar -xzvf libmemcached-1.0.17.tar.gz
 cd libmemcached-1.0.17
