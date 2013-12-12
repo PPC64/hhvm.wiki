@@ -278,6 +278,7 @@ ldconfig
 
 ```sh
 cd hhvm
+git submodule init --recursive
 export HPHP_HOME=`pwd`
 cmake .
 make
