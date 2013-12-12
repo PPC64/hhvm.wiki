@@ -3,7 +3,7 @@ h2. Installing hiphop via yum repo
 "Tag1 Consulting":http://tag1consulting.com/ maintains a "Yum repository":http://tag1consulting.com/blog/hhvm-centos-rpms and "GitHub project":https://github.com/tag1consulting/hphp based off of the RPMs here that will pull in necessary dependencies.  It works alongside the EPEL and IUS repositories and can be installed with:
 
 @rpm -ivh http://epel.osuosl.org/5/x86_64/epel-release-5-4.noarch.rpm@
-@rpm -ivh http://dl.iuscommunity.org/pub/ius/stable/Redhat/5/x86_64/ius-release-1.0-10.ius.el5.noarch.rpm@
+@rpm -ivh http://dl.iuscommunity.org/pub/ius/stable/Redhat/5/x86_64/ius-release-1.0-11.ius.el5.noarch.rpm@
 @rpm -ivh http://pkg.tag1consulting.com/hphp/x86_64/hphp-release-1.0-2.el5.noarch.rpm@
 
 These packages and their repository are sponsored by "examiner.com":http://examiner.com/
