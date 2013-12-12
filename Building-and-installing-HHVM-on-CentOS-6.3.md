@@ -96,9 +96,9 @@ fi
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/mpc/lib:/usr/local/gmp/lib:/usr/local/mpfr/lib/
 
 make && make install
-```
 
 [ $? -eq 0 ] && echo install success
+```
 
 ### 5. set up the gcc env: 
 
@@ -117,6 +117,9 @@ Reload Config
 
 ldconfig
 
+Move Old GCC and Replace With New Version
+
+```sh
 mv /usr/bin/gcc  /usr/bin/gcc_old
 
 mv /usr/bin/g++  /usr/bin/g++_old
@@ -134,9 +137,10 @@ cp /usr/local/gcc/lib64/libstdc++.so.6.0.17 /usr/lib64/.
 mv /usr/lib64/libstdc++.so.6 /usr/lib64/libstdc++.so.6.bak
 
 ln -s -f /usr/lib64/libstdc++.so.6.0.17 /usr/lib64/libstdc++.so.6
+```
 
 ### 6. finished. 
-you could run gcc --version to check if the current gcc version is gcc4.6.3, and also need to check g++, to see if the version is changed to g++4.7.3 too.
+you could run gcc --version to check if the current gcc version is gcc4.7.3, and also need to check g++, to see if the version is changed to g++4.7.3 too.
  
 ### Installing CMake
 The version of CMake which comes with CentOS6.3 is too old for the latest HHVM which requires CMake version >= 2.8.5. Either find another RPM from a nearby distro, or try using @jackywei's instructions for installing CMake 2.8.10.2 from https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-CMake-2.8.10.2-in-CentOS6.3
