@@ -68,7 +68,7 @@ make &&make install
 cd ..
 ```
 
-## After build & install these libs, you could start to build & Install gcc4.6.3:
+## After build & install these libs, you could start to build & Install gcc4.7.3:
 
 ### 4. build & install gcc 4.7.3
 
