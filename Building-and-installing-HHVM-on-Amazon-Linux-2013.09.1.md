@@ -25,6 +25,7 @@ sudo yum -y install \
 	libicu-devel \
 	libIDL-devel \
 	libmcrypt-devel \
+	libmemcached-devel \
 	libtool \
 	libxml2-devel \
 	make \
@@ -106,17 +107,6 @@ wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz && \
 tar zxvf glog-0.3.3.tar.gz && \
 svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog && \
 cd google-glog && \
-./configure --prefix=$CMAKE_PREFIX_PATH && \
-make && \
-sudo make install && \
-cd ..
-```
-
-### libmemcached
-```sh
-wget http://launchpad.net/libmemcached/1.0/0.49/+download/libmemcached-0.49.tar.gz && \
-tar -xzvf libmemcached-0.49.tar.gz && \
-cd libmemcached-0.49 && \
 ./configure --prefix=$CMAKE_PREFIX_PATH && \
 make && \
 sudo make install && \
