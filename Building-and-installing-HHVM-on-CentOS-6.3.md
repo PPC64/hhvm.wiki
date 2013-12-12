@@ -27,6 +27,7 @@ The version of GCC which comes with CentOS is too old for the C++11 features use
 
 ### 1. build & install gmp:
 
+```sh
 wget https://gmplib.org/download/gmp/gmp-5.1.3.tar.bz2
 
 tar jxf gmp-5.1.3.tar.bz2 && cd gmp-5.1.3/
@@ -36,9 +37,12 @@ tar jxf gmp-5.1.3.tar.bz2 && cd gmp-5.1.3/
 make && make install
 
 cd ..
+```
+
 
 ### 2. build & install mpfr:
 
+```sh
 wget http://www.mpfr.org/mpfr-current/mpfr-3.1.2.tar.bz2
 
 tar jxf mpfr-3.1.2.tar.bz2 ;cd mpfr-3.1.2/
@@ -48,9 +52,11 @@ tar jxf mpfr-3.1.2.tar.bz2 ;cd mpfr-3.1.2/
 make && make install 
 
 cd ..
+```
 
 ### 3. build & install mpc:
 
+```sh
 wget http://www.multiprecision.org/mpc/download/mpc-1.0.1.tar.gz
 
 tar xzf mpc-1.0.1.tar.gz ;cd mpc-1.0.1
@@ -60,16 +66,19 @@ tar xzf mpc-1.0.1.tar.gz ;cd mpc-1.0.1
 make &&make install
 
 cd ..
+```
 
 ## After build & install these libs, you could start to build & Install gcc4.6.3:
 
 ### 4. build & install gcc 4.7.3
 
+```sh
 wget http://ftp.gnu.org/gnu/gcc/gcc-4.7.3/gcc-4.7.3.tar.bz2
 
 tar jxf gcc-4.7.3.tar.bz2 ;cd gcc-4.7.3
 
 ./configure --prefix=/usr/local/gcc -enable-threads=posix -disable-checking -disable-multilib -enable-languages=c,c++ -with-gmp=/usr/local/gmp -with-mpfr=/usr/local/mpfr/ -with-mpc=/usr/local/mpc/
+```
 
 if
 
@@ -83,11 +92,11 @@ echo "this gcc configure is failed"
 
 fi
 
-
+```sh
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/mpc/lib:/usr/local/gmp/lib:/usr/local/mpfr/lib/
 
 make && make install
-
+```
 
 [ $? -eq 0 ] && echo install success
 
@@ -97,10 +106,12 @@ vi /etc/ld.so.conf.d/gcc-4.7.3.conf
 
 Paste the following lines
 
+```sh
 /usr/local/gcc/lib/
 /usr/local/mpc/lib/
 /usr/local/gmp/lib/
 /usr/local/mpfr/lib/
+```
 
 Reload Config
 
