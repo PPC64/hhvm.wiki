@@ -130,7 +130,8 @@ sudo ldconfig
 cd hhvm && \
 export HPHP_HOME=`pwd` && \
 cmake . && \
-make
+make && \
+sudo make install
 ```
 
 ----
