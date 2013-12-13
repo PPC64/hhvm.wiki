@@ -48,7 +48,7 @@ sudo yum -y install \
 cd ~ && \
 git clone git://github.com/facebook/hhvm.git && \
 cd hhvm && \
-git checkout 2d963c4ffbf056bad01e68465d967b916ded3dd7 && \
+git checkout HHVM-2.2.0 && \
 git submodule init && \
 git submodule update && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
