@@ -160,6 +160,7 @@ make
 
 ## Running HHVM on Amazon EC2
 
+### t1.micro
 Because of its low memory, if you want to run HHVM on a `t1.micro` instance, you'll need to add the following to your `hhvm.hdf` file ([#1129](https://github.com/facebook/hhvm/issues/1129#issuecomment-25714483)):
 
 ```
