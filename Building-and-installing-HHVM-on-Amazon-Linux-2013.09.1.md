@@ -1,6 +1,6 @@
 WORK IN PROGRESS
 
-## Packages installation
+## Dependencies
 
 ```sh
 sudo yum -y update && \
@@ -42,7 +42,7 @@ sudo yum -y install \
 ;
 ```
 
-## Building Dependencies
+### Checkout HHVM and submodules
 
 ```sh
 cd ~ && \
@@ -57,6 +57,8 @@ cd ..
 ```
 
 ### Intel Thread Building Blocks (tbb) (4.0 or newer)
+
+This build of Amazon Linux only has TBB 2.x available, so we need to compile a newer version from source.
 
 ```sh
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
@@ -74,8 +76,9 @@ sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
 cd ..
 ```
 
-### libDwarf (20120410)
-As per issue [#1337](https://github.com/facebook/hhvm/issues/1337):
+### libDwarf
+
+As per issue [#1337](https://github.com/facebook/hhvm/issues/1337): Only the `20120410` tag seems to work.
 
 ```sh
 git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
@@ -90,6 +93,8 @@ cd ../..
 ```
 
 ### libevent
+
+Must apply a custom patch to the source before compiling.
 
 ```sh
 git clone git://github.com/libevent/libevent.git && \
