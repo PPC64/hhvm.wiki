@@ -248,7 +248,7 @@ sudo cp -a include/serial/* /usr/include/serial/
 sudo mkdir -p /usr/include/tbb
 sudo cp -a include/tbb/* /usr/include/tbb/
 
-sudo cp build/linux_intel64_gcc_cc4.4.6_libc2.12_kernel2.6.32_release/libtbb.so.2 /usr/lib64/
+sudo cp build/linux_intel64_gcc_cc4.7.3_libc2.12_kernel2.6.32_release/libtbb.so.2 /usr/lib64/
 sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so
 cd ..
 ```
@@ -278,7 +278,8 @@ ldconfig
 
 ```sh
 cd hhvm
-git submodule init --recursive
+git submodule init
+git submodule update --recursive
 export HPHP_HOME=`pwd`
 cmake .
 make
