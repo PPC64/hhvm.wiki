@@ -56,7 +56,7 @@ export HPHP_HOME=`pwd` && \
 cd ..
 ```
 
-### tbb (4.0 or newer)
+### Intel Thread Building Blocks (tbb) (4.0 or newer)
 
 ```sh
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
@@ -74,11 +74,12 @@ sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so && \
 cd ..
 ```
 
-### libDwarf
+### libDwarf (20120410)
 
 ```sh
 git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
 cd libdwarf/libdwarf && \
+git co 20120410 && \
 ./configure && \
 make && \
 sudo cp libdwarf.a /usr/lib64/ && \
