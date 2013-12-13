@@ -75,6 +75,7 @@ cd ..
 ```
 
 ### libDwarf (20120410)
+As per issue [#1337](https://github.com/facebook/hhvm/issues/1337):
 
 ```sh
 git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
