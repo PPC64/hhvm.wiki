@@ -80,7 +80,7 @@ As per issue [#1337](https://github.com/facebook/hhvm/issues/1337):
 ```sh
 git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
 cd libdwarf/libdwarf && \
-git co 20120410 && \
+git checkout 20120410 && \
 ./configure && \
 make && \
 sudo cp libdwarf.a /usr/lib64/ && \
