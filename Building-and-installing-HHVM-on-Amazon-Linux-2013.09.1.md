@@ -132,3 +132,36 @@ export HPHP_HOME=`pwd` && \
 cmake . && \
 make
 ```
+
+----
+
+## Updating HHVM
+
+Since the dependencies are already built, we just need to update and recompile HHVM itself.
+
+```sh
+cd ~/hhvm && \
+git checkout master && \
+git pull origin master --rebase && \
+git submodule update && \
+export CMAKE_PREFIX_PATH=`pwd`/.. && \
+export HPHP_HOME=`pwd` && \
+cmake . && \
+make
+```
+
+----
+
+## Running HHVM on Amazon EC2
+
+Because of its low memory, if you want to run HHVM on a `t1.micro` instance, you'll need to add the following to your `hhvm.hdf` file ([#1129](https://github.com/facebook/hhvm/issues/1129#issuecomment-25714483)):
+
+```
+Eval {
+    JitASize = 134217728
+    JitAStubsSize = 134217728
+    JitGlobalDataSize = 67108864
+}
+```
+
+Beefier instance types don't have this issue, although it would still be a good idea to tweak your settings for your instance type.
