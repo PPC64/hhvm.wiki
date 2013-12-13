@@ -97,7 +97,7 @@ cd libevent && \
 git checkout release-1.4.14b-stable && \
 cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1 && \
 ./autogen.sh && \
-./configure --prefix=$CMAKE_PREFIX_PATH && \
+./configure --prefix=/usr && \
 make && \
 sudo make install && \
 cd ..
@@ -110,7 +110,7 @@ wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz && \
 tar zxvf glog-0.3.3.tar.gz && \
 svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog && \
 cd google-glog && \
-./configure --prefix=$CMAKE_PREFIX_PATH && \
+./configure --prefix=/usr && \
 make && \
 sudo make install && \
 cd ..
