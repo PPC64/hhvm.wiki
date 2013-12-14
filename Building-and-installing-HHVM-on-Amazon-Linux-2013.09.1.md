@@ -145,8 +145,9 @@ Since the dependencies are already built, we just need to update and recompile H
 
 ```sh
 cd ~/hhvm && \
+git reset --hard HEAD && \
 git checkout master && \
-git pull origin master --rebase && \
+git pull --rebase origin && \
 git submodule update && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
 export HPHP_HOME=`pwd` && \
