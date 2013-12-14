@@ -148,7 +148,7 @@ cd ~/hhvm && \
 git reset --hard HEAD && \
 git checkout master && \
 git pull --rebase origin && \
-git submodule update && \
+git submodule update --init && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
 export HPHP_HOME=`pwd` && \
 cmake . && \
