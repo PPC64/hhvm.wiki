@@ -9,9 +9,9 @@ export CMAKE_PREFIX_PATH=`pwd`
 ```
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
-sudo apt-get -y install gcc-4.6 g++-4.6
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 20
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 20
+sudo apt-get -y install gcc-4.7 g++-4.7 gcc-4.7-base
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 20
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.7 20
 ```
 
 # hiphop-base
@@ -101,26 +101,30 @@ cd ..
 
 # tbb
 ```
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/t/tbb/libtbb2_4.0+r233-1_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/t/tbb/libtbb-dev_4.0+r233-1_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/t/tbb/libtbb2_4.0+r233-1_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/t/tbb/libtbb-dev_4.0+r233-1_amd64.deb
 sudo dpkg -i libtbb*
 ```
 
 # boost
 ```
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-regex1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-regex1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-program-options1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-program-options1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-system1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-system1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-filesystem1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-filesystem1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-thread1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/universe/b/boost1.48/libboost-thread1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/main/i/icu/libicu48_4.8.1.1-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu//pool/main/i/icu/libicu-dev_4.8.1.1-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-regex1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-regex1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-program-options1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-program-options1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-system1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-system1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-filesystem1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-filesystem1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-thread1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-thread1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-date-time1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-date-time1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-serialization1.48.0_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-serialization1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/main/i/icu/libicu48_4.8.1.1-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/main/i/icu/libicu-dev_4.8.1.1-3_amd64.deb
 sudo dpkg -i libboost* libicu*
 ```
 
