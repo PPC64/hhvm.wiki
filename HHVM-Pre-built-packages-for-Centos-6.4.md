@@ -19,7 +19,7 @@ sudo wget http://www.hop5.in/yum/el6/hop5.repo
 4. Install hhvm (hiphop-php)
 
 ```
-sudo yum install hiphop-php
+sudo yum install hhvm
 ```
 5. You can install olderversions from http://www.hop5.in/yum/el6/repoview/hiphop-php.html
 
