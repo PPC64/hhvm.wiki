@@ -9,7 +9,8 @@ sudo apt-get install git cmake g++ libboost-dev libmysqlclient-dev libxml2-dev \
   libboost-system-dev libboost-program-options-dev libboost-filesystem-dev libboost-thread-dev \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev libc-client2007e-dev \
   libgoogle-perftools-dev libelf-dev libdwarf-dev libboost-regex-dev libgoogle-glog-dev \
-  libjemalloc-dev libtool automake cmake
+  libjemalloc-dev libtool automake cmake libboost libboost-regex-dev libboost-filesystem-dev \
+  libboost-system-dev libboost-program-options-dev
 ```
 
 ### Getting HHVM source-code
