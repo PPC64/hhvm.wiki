@@ -11,7 +11,7 @@ sudo apt-get install git cmake g++ libboost-dev libmysqlclient-dev libxml2-dev \
   libgoogle-perftools-dev libelf-dev libdwarf-dev libboost-regex-dev libgoogle-glog-dev \
   libjemalloc-dev libtool automake cmake libboost libboost-regex-dev libboost-filesystem-dev \
   libboost-system-dev libboost-program-options-dev libmysqlclient-dev libmemcached-dev \
-  libpcre3-dev libcurl4-openssl-dev
+  libpcre3-dev libcurl4-openssl-dev libxml2-dev
 ```
 
 ### Getting HHVM source-code
