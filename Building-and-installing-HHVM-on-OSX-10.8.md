@@ -19,7 +19,7 @@ brew install gettext cmake git libtool mcrypt glog oniguruma re2c autoconf libel
 Install GCC:
 
 ```sh
-brew install --use-llvm gcc48
+brew install --cc=llvm-gcc gcc48
 ```
 
 Install some packages that are not (yet) part of homebrew:
