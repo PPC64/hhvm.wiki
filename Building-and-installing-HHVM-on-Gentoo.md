@@ -33,6 +33,15 @@ dev-php/hhvm ~amd64
 EOF
 ```
 
+### Add necessary USE flags
+
+```sh
+sudo cat >>/etc/portage/package.use <<EOF
+net-libs/c-client kerberos
+dev-libs/jemalloc stats
+EOF
+```
+
 ### Update gcc to 4.8.1
 
 ```sh
