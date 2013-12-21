@@ -1,6 +1,8 @@
-### Packages installation
+### Packages Installation
 
-Using sudo or as root user: (you may have to run `sudo apt-get update` first)
+> **Please Note:** You must be running a 64-bit OS to compile & install HHVM.
+
+Using sudo or as root user: (it is recommended to run `sudo apt-get update` first, or you may receive errors)
 
 ```sh
 sudo apt-get install git cmake g++ libboost-dev libmysqlclient-dev libxml2-dev \
@@ -16,7 +18,7 @@ sudo apt-get install git cmake g++ libboost-dev libmysqlclient-dev libxml2-dev \
   binutils-dev libboost-thread-dev
 ```
 
-### Getting HHVM source-code
+### Downloading the HHVM source-code
 
 ```sh
 mkdir dev
@@ -44,9 +46,9 @@ make install
 cd ..
 ```
 
-### Building HipHop
+### Building HHVM
 
-Make sure your machine has more than 1GB RAM
+Please ensure that your machine has more than 1GB of RAM
 ```sh
 cd hhvm
 git submodule update
