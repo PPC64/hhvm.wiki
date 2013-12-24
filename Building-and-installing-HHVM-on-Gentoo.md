@@ -14,6 +14,13 @@ sudo cat >>/etc/portage/make.conf <<EOF
 PORTDIR_OVERLAY="/usr/local/portage/javer \$PORTDIR_OVERLAY"
 EOF
 ```
+or
+
+```sh
+sudo wget -q -O /etc/layman/overlays/javer.xml https://raw.github.com/javer/gentoo-overlay/master/overlay.xml
+sudo layman -S
+sudo layman -a gentoo-rebel
+```
 
 ### Add necessary keywords
 
