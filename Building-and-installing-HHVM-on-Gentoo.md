@@ -19,7 +19,7 @@ or
 ```sh
 sudo wget -q -O /etc/layman/overlays/javer.xml https://raw.github.com/javer/gentoo-overlay/master/overlay.xml
 sudo layman -S
-sudo layman -a gentoo-rebel
+sudo layman -a javer
 ```
 
 ### Add necessary keywords
