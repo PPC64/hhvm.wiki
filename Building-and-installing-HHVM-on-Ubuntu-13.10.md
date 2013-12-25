@@ -5,17 +5,13 @@
 Using sudo or as root user: (it is recommended to run `sudo apt-get update` first, or you may receive errors)
 
 ```sh
-sudo apt-get install git cmake g++ libboost-dev libmysqlclient-dev libxml2-dev \
-  libmcrypt-dev libicu-dev build-essential binutils-dev libcap-dev libgd2-xpm-dev \
-  zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev \
-  libboost-system-dev libboost-program-options-dev libboost-filesystem-dev libboost-thread-dev \
-  libreadline-dev libncurses-dev libmemcached-dev libbz2-dev libc-client2007e-dev \
-  libgoogle-perftools-dev libelf-dev libdwarf-dev libboost-regex-dev libgoogle-glog-dev \
-  libjemalloc-dev libtool automake cmake libboost-regex-dev libboost-filesystem-dev \
-  libboost-system-dev libboost-program-options-dev libmysqlclient-dev libmemcached-dev \
-  libpcre3-dev libcurl4-openssl-dev libxml2-dev libexpat-dev libtbb-dev libmcrypt-dev \
-  libbz2-dev libonig-dev libreadline-dev libelf-dev libdwarf-dev libc-client-dev libcap-dev \
-  binutils-dev libboost-thread-dev
+sudo apt-get install autoconf automake binutils-dev build-essential cmake g++ git \
+  libboost-dev libboost-filesystem-dev libboost-program-options-dev libboost-regex-dev \
+  libboost-system-dev libboost-thread-dev libbz2-dev libc-client-dev \
+  libc-client2007e-dev libcap-dev libcurl4-openssl-dev libdwarf-dev libelf-dev \
+  libexpat-dev libgd2-xpm-dev libgoogle-glog-dev libgoogle-perftools-dev libicu-dev \
+  libjemalloc-dev libmcrypt-dev libmemcached-dev libmysqlclient-dev libncurses-dev \
+  libonig-dev libpcre3-dev libreadline-dev libtbb-dev libtool libxml2-dev zlib1g-dev
 ```
 
 ### Downloading the HHVM source-code
