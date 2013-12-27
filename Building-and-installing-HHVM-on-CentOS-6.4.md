@@ -31,7 +31,7 @@ PATH=/usr/local/cmake/bin:$PATH
 cd ..
 ```
 
-#### libevent
+#### libevent (Optional if you want builtin web-server support)
 
 ```sh
 git clone git://github.com/libevent/libevent.git

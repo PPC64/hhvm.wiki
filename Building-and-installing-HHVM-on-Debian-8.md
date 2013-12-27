@@ -30,7 +30,7 @@ export CMAKE_PREFIX_PATH=`pwd`
 
 ### Building third-party libraries
 
-#### libevent
+#### libevent (Optional if you want builtin web-server support)
 
 ```sh
 git clone git://github.com/libevent/libevent.git

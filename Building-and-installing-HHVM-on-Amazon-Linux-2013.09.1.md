@@ -90,9 +90,7 @@ sudo cp dwarf.h /usr/include/ && \
 cd ../..
 ```
 
-### libevent
-
-Must apply a custom patch to the source before compiling.
+### libevent (Optional if you want builtin web-server support)
 
 ```sh
 git clone git://github.com/libevent/libevent.git && \
