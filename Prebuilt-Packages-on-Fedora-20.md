@@ -4,12 +4,12 @@ To install prebuilt packages for Fedora 20 (amd64), add the HHVM repository to y
 [hhvm]
 name=HHVM for Fedora $releasever - $basearch
 baseurl=http://dl.hhvm.com/fedora/$releasever/$basearch/
-enabled=1
-gpgcheck=0
 ```
 
 You can now install (or update) your package with the normal yum install process:
 
 ```sh
+wget http://dl.hhvm.com/conf/hhvm.gpg.key
+sudo rpm --import hhvm.gpg.key
 sudo yum install hhvm
 ```
