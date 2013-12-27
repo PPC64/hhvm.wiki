@@ -56,12 +56,6 @@ sudo emerge gcc
 sudo gcc-config x86_64-pc-linux-gnu-4.8.1
 source /etc/profile
 ```
-### Manually download libdwarf
-
-The ebuild for libdwarf points to servers that no long have the tar.  So get it from the maintainers page.
-
-sudo wget http://www.prevanders.net/libdwarf-20120410.tar.gz -P /usr/portage/distfiles
-
 ### Build and install HHVM with all dependencies
 
 ```sh
