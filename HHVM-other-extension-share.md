@@ -1,4 +1,3 @@
-
 **hhvm version 1.0 stable,this version have extesion ice,mssql,mongodb,xcache:<br>**
 ### **hhvm_20121224_stable git address**:<br>
 https://github.com/huzhiguang/hhvm_20121224_stable<br>
@@ -57,6 +56,6 @@ git pull<br>
 Total:huzhiguang,wanghong,liulei<br>
 Ice:huzhiguang,wanghong<br>
 Mssql :wanghong<br>
-Reids:huzhiguang,liulei<br>
+Redis:huzhiguang,liulei<br>
 Mongodb:huzhiguang,liulei<br>
 Xcache:liulei<br>
