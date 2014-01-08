@@ -59,6 +59,10 @@
 
 > Please note that HHVM is unsupported on 32-bit OSes and there are no current plans to ever add support.
 
+### When does HHVM release a new version?
+
+> Every 8 weeks.
+
 ### How do I configure HHVM? What are my options?
 
 > Many times, HHVM can be run directly from the command line without any additional configuration: `hhvm file.php` or, for a server, `sudo hhvm -m server`.
