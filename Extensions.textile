@@ -34,7 +34,9 @@ h2. Integrated Extensions
 
 h2. Externally-provided Extensions
 
+* "dbase":https://github.com/skyfms/hhvm-ext_dbase
 * "pgsql":https://github.com/PocketRent/hphp-pgsql
+* "shp":https://github.com/skyfms/hhvm-ext_shape
 
 h2. Writing your own extensions
 
