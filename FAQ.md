@@ -101,9 +101,9 @@
 
 > Given our [parity work](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code), we hope to be able to run most PHP code by the end of 2013 or Q1 2014.
 
-### When will HHVM support Apache?
+### When will HHVM support Apache or Nginx?
 
-> Our goal is to support Apache by the end of 2013.
+> [We do.](https://github.com/facebook/hhvm/wiki/FastCGI)
 
 ### What PHP extensions does HHVM currently support?
 
