@@ -2,13 +2,13 @@ Our release cadence tries for every 8 weeks on Thusrdays. The branch for a parti
 
 # Schedule
 
-2.4.0 January 30th 2014
-2.5.0 March 27th 2014
+* 2.4.0 January 30th 2014
+* 2.5.0 March 27th 2014
 
 # Past
 
-[2.3.0](http://www.hhvm.com/blog/2393/hhvm-2-3-0-and-travis-ci) December 13th 2013
-[2.2.0](http://www.hhvm.com/blog/1301/hhvm-2-2-0) October 17th 2013 
+* [2.3.0](http://www.hhvm.com/blog/2393/hhvm-2-3-0-and-travis-ci) December 13th 2013
+* [2.2.0](http://www.hhvm.com/blog/1301/hhvm-2-2-0) October 17th 2013 
 
 # Why?
 
