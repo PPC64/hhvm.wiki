@@ -48,7 +48,6 @@ As you can see, the parameter and return types have a 1:1 mapping between the PH
 PHP Type | C++ Parameter Type | C++ Return Type | Comment
 --- | --- | --- | ---
 `void` | _N/A_ | `void` | Return type for constructors only
-`null` | _N/A_ | `null` | Return type for funcs/methods explicitly returning NULL
 `bool` | `bool` | `bool` | Boolean (true/false)
 `int` | `int64_t` | `int64_t` | 64-bit signed integer
 `float` | `double` | `double` | Double precision floating point
