@@ -2,8 +2,8 @@ Our release cadence tries for every 8 weeks on Thursdays. The branch for a parti
 
 # Dates
 
-* 2.4.0 January 30th 2014
-* 2.5.0 March 27th 2014
+* 2.4.0 January 30th 2014 - Branch cut January 20th 2014
+* 2.5.0 March 27th 2014 - Branch cut March 17th 2014
 
 # Previous Releases
 
