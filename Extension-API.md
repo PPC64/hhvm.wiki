@@ -10,21 +10,37 @@ To add your own function or class to _SystemLib_, place the implementation under
 
 ## PHP and C++ extensions
 
-Sometimes PHP just isn't enough and you need to duck into C++, perhaps to call a library function.  For this, HHVM provides HNI (HHVM-Native Interface).  An example of HNI can be seen in [hphp/system/php/hash/](http://github.com/facebook/hhvm/tree/master/hphp/system/php/hash/) and [hphp/runtime/ext/ext_hash.cpp](http://github.com/facebook/hhvm/blob/master/hphp/runtime/ext/ext_hash.cpp) which make up the Hash extension.  Right away, you'll notice functions in hash.php with no implementation body, prefixed by `<<__Native>>`.
+Sometimes PHP just isn't enough and you need to duck into C++, perhaps to call a library function.  For this, HHVM provides HNI (HHVM-Native Interface).  An example of HNI can be seen in [hphp/runtime/ext/fileinfo/](http://github.com/facebook/hhvm/tree/master/hphp/runtime/ext/fileinfo/) which makes up the fileinfo extension.  Right away, you'll notice functions in ext_fileinfo.php with no implementation body, prefixed by `<<__Native>>`.
 
 ```
 <<__Native>>
-function hash(string $algo, string $data,
-              bool $raw_output = false): mixed;
+function finfo_buffer(resource $finfo,
+                      ?string $string = NULL,
+                      int $options = FILEINFO_NONE,
+                      ?resource $context = NULL): string;
 ```
 
-These are HNI stubs.  The `<<__Native>>` attribute tells the compiler that rather than looking for a block of PHP code to be compiled, it should look for a symbol being exported by the C++ runtime named "hash".  Inside ext_hash.cpp, we see the function being registered within `moduleLoad()` as `HHVM_FE(hash);`.  This, in turn, points at the actual implementation further up in the file:
+These are HNI stubs.  The `<<__Native>>` attribute tells the compiler that rather than looking for a block of PHP code to be compiled, it should look for a symbol being exported by the C++ runtime named "finfo_buffer".  Inside ext_fileinfo.cpp, we see the function being registered within `moduleInit()` as `HHVM_FE(finfo_buffer);`.  We also see the mini-systemlib being loaded with `loadSystemlib();`.
 
 ```
-Variant HHVM_FUNCTION(hash, const String& algo, const String& data,
-                            bool raw_output /* = false */) {
-  return php_hash_do_hash(algo, data, false, raw_output);
-}
+class fileinfoExtension : public Extension {
+ public:
+  fileinfoExtension() : Extension("fileinfo") {}
+  void moduleInit() override {
+    /* etc... */
+    HHVM_FE(finfo_buffer);
+    /* etc... */
+    loadSystemlib();
+  }
+} s_finfo_extension;
+```
+
+This, in turn, points at the actual implementation further up in the file:
+
+```
+static String HHVM_FUNCTION(finfo_buffer,
+    CResRef finfo, CVarRef string,
+    int64_t options, CVarRef context) {
 ```
 
 As you can see, the parameter and return types have a 1:1 mapping between the PHP and C++ implementations.  It is IMPORTANT that your internal types match your external types exactly.  Failure will lead to undefined behavior (most likely a crash). See the table below for the types supported by HNI:
