@@ -1,4 +1,4 @@
-Our release cadence tries for every 8 weeks on Thursdays, matching Facebook's compiler push. The branch for a particular release is cut 10 days prior to that and then rigorously tested. It might be delayed if there are any issues found during testing. Point releases will be done as needed for major bugs.
+Our release cadence tries for every 8 weeks on Thursdays. The branch for a particular release is cut 10 days prior to that and then rigorously tested. It might be delayed if there are any issues found during testing. Point releases will be done as needed for major bugs.
 
 # Dates
 
