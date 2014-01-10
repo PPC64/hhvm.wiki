@@ -57,7 +57,9 @@ PHP Type | C++ Parameter Type | C++ Return Type | Comment
 `object` | `CObjRef` | `Object` | Object data type
 `mixed` | `CVarRef` | `Variant` | Able to represent any data type
 
-In addition, a specific class type may be used (like a normal type hint), and `CObjRef` / `Object` arg/return types will apply as expected.  Nullable (?type) and Soft (@type) typehints may be used, however they will fall back to CVarRef/Variant representation in the implementation's signature.  To pass an arg by reference, declare it in the PHP file with an ampersand as usual and use `VRefParam` as the internal type. See [API/References](http://github.com/facebook/hhvm/wiki/API/References) for more info on working with references.
+In addition, a specific class type may be used (like a normal type hint), and `CObjRef` / `Object` arg/return types will apply as expected.  Nullable (?type) and Soft (@type) typehints may be used, however they will fall back to CVarRef/Variant representation in the implementation's signature.
+
+To pass an arg by reference, declare it in the PHP file as `mixed` type with an ampersand as usual (e.g. `mixed &$foo`) and use `VRefParam` as the internal type. See [API/References](http://github.com/facebook/hhvm/wiki/API/References) for more info on working with references.
 
 ## Dynamically Loadable Objects
 
