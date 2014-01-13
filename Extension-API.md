@@ -59,19 +59,19 @@ PHP Type | C++ Parameter Type | C++ Return Type | Comment
 
 In addition, a specific class type may be used (like a normal type hint), and `CObjRef` / `Object` arg/return types will apply as expected.  Nullable (?type) and Soft (@type) typehints may be used, however they will fall back to CVarRef/Variant representation in the implementation's signature.
 
-You must reference the new extension from [hphp/hhvm/anchor-syms.cpp](http://github.com/facebook/hhvm/tree/master/hphp/hhvm/anchor-syms.cpp)
+To pass an arg by reference, declare it in the PHP file as `mixed` type with an ampersand as usual (e.g. `mixed &$foo`) and use `VRefParam` as the internal type. See [API/References](http://github.com/facebook/hhvm/wiki/API/References) for more info on working with references.
+
+You must reference the new extension from [hphp/hhvm/anchor-syms.cpp](http://github.com/facebook/hhvm/tree/master/hphp/hhvm/anchor-syms.cpp).
 ```
 namespace HPHP {
-/* etc... */
-extern Extension s_fileinfo_extension;
-const Extension *g_anchor_extensions[] = {
-  /* etc... */
-  &s_fileinfo_extension,
-};
+ /* etc... */
+ extern Extension s_fileinfo_extension;
+ const Extension *g_anchor_extensions[] = {
+   /* etc... */
+   &s_fileinfo_extension,
+ };
 }
 ```
-
-To pass an arg by reference, declare it in the PHP file as `mixed` type with an ampersand as usual (e.g. `mixed &$foo`) and use `VRefParam` as the internal type. See [API/References](http://github.com/facebook/hhvm/wiki/API/References) for more info on working with references.
 
 ## Dynamically Loadable Objects
 
