@@ -2,7 +2,7 @@ Reporting HHVM crashes properly, so the reports are actionable, takes a bit of e
 
 Here are some tips on how to report a crash in a way that someone familiar with the codebase can analyze without needing to immediately ask for more information:
 
-* Reproducing a crash in a debug build built from source ensures that the bug hasn't already been fixed and provides a maximum amount of diagnostic information. Please provide a backtrace gathered in this manner.
+* Reproducing a crash in a debug build built from source ensures that the bug hasn't already been fixed and provides a maximum amount of diagnostic information. Please provide a backtrace gathered in this manner. (To build a debug build, run cmake with `-DCMAKE_BUILD_TYPE=Debug`.)
 
 * Providing a small and isolated case which can be used to reproduce the issue will exponentially increase the chances of someone being able to diagnose and fix the issue.
 
