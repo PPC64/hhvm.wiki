@@ -6,7 +6,7 @@ For the simplest implementations, you can just write pure PHP code which will be
 
 Think of it like an auto_prepend_file, but handled in a persistent manner, so that the script isn't being reloaded each time.
 
-To add your own function or class to _SystemLib_, place the implementation under [hphp/system/php](http://github.com/facebook/hhvm/tree/master/hphp/system/php), and reference it from [hphp/system/php.txt](http://github.com/facebook/hhvm/blob/master/hphp/system/php.txt).  From here, the next time you compile HHVM, it will be included in the binary as part of the runtime.
+To add your own function or class to _SystemLib_, place the implementation under [hphp/system/php](http://github.com/facebook/hhvm/tree/master/hphp/system/php), and reference it from [hphp/system/php.txt](http://github.com/facebook/hhvm/blob/master/hphp/system/php.txt).  From here, the next time you rerun cmake and compile HHVM, it will be included in the binary as part of the runtime.
 
 ## PHP and C++ extensions
 
