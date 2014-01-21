@@ -38,7 +38,7 @@ git clone https://github.com/huzhiguang/hiphop_extension.git<br>
 git check redis<br>
 git pull<br>
 
-## 3.4.	Mongdodb:
+## 3.4.	Mongodb:
 See the mongodb branch：<br>
 https://github.com/huzhiguang/hiphop_extension/tree/mongodb<br>
 update branch:<br>
