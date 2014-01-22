@@ -124,3 +124,18 @@ The hhvm binary can be found in `hphp/hhvm/hhvm`.
 If any errors occur, it may be required to remove the `CMakeCache.txt` file in the checkout. 
 
 If your failure was on the `make` command, try to correct the error and run `make` again, it should restart from the point it stops.
+
+### ICU
+
+If CMake is complaining about libicu/ICU then you may need to build ICU manually before `cmake` will run:
+
+```sh
+wget wget http://download.icu-project.org/files/icu4c/4.6.1/icu4c-4_6_1-src.tgz
+tar -xzvf icu4c-4_6_1-src.tgz
+cd icu/source
+./configure
+make
+sudo make install
+```
+
+Then delete the `CMakeCache.txt` file in the hhvm directory if it exists to get a clean CMake run.
