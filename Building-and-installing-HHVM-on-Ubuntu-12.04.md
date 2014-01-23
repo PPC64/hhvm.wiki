@@ -130,10 +130,10 @@ If your failure was on the `make` command, try to correct the error and run `mak
 If CMake is complaining about libicu/ICU then you may need to build ICU manually before `cmake` will run:
 
 ```sh
-wget wget http://download.icu-project.org/files/icu4c/4.6.1/icu4c-4_6_1-src.tgz
-tar -xzvf icu4c-4_6_1-src.tgz
+wget http://download.icu-project.org/files/icu4c/52.1/icu4c-52_1-src.tgz
+tar -xzvf icu4c-52_1-src.tgz
 cd icu/source
-./configure
+./configure --prefix=$CMAKE_PREFIX_PATH
 make
 sudo make install
 ```
