@@ -2,7 +2,7 @@
 
 ```sh
 sudo emerge --sync
-sudo emerge git
+sudo emerge dev-vcs/git
 ```
 
 ### Download and include portage overlay
