@@ -26,7 +26,6 @@ sudo layman -a javer
 
 ```sh
 sudo cat >>/etc/portage/package.keywords <<EOF
-sys-devel/gcc ~amd64
 dev-libs/isl ~amd64
 dev-libs/cloog ~amd64
 dev-libs/libdwarf ~amd64
@@ -49,11 +48,11 @@ dev-libs/jemalloc stats
 EOF
 ```
 
-### Update gcc to 4.8.1
+### Update gcc to 4.7.0 or newer
 
 ```sh
 sudo emerge gcc
-sudo gcc-config x86_64-pc-linux-gnu-4.8.1
+sudo gcc-config x86_64-pc-linux-gnu-4.7.0
 source /etc/profile
 ```
 ### Build and install HHVM with all dependencies
