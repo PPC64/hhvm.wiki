@@ -17,6 +17,7 @@ Prebuilt packages for some distributions are available as shown below:
 * [[Ubuntu 12.04|Prebuilt packages on Ubuntu 12.04]] / [[13.10|Prebuilt packages on Ubuntu 13.10]]
 * [[Debian 7|Prebuilt packages on Debian 7]]
 * [[Fedora 20|Prebuilt packages on Fedora 20]]
+* [[Mint 16|Prebuilt packages on Mint 16]]
 * [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[6.x|Prebuilt HHVM 2.3 packages for Centos 6.x]] (unofficial)
 
 h2. Building HHVM
