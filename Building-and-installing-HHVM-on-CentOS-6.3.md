@@ -14,7 +14,7 @@ sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-
 Although CentOS doesn't provide libmcrypt, we can borrow from another repo and get the files we need.
 
 ```sh
-cd /dev
+cd ~/dev
 wget 'http://pkgs.repoforge.org/libmcrypt/libmcrypt-devel-2.5.7-1.2.el6.rf.x86_64.rpm'
 wget 'http://pkgs.repoforge.org/libmcrypt/libmcrypt-2.5.7-1.2.el6.rf.x86_64.rpm'
 rpm -Uhv libmcrypt-*.rpm
