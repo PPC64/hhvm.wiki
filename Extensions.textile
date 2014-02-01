@@ -8,7 +8,7 @@ h2. Integrated Extensions
 * cUrl
 * DOM
 * Hash
-* Image
+* Image (gd)
 * IMAP
 * Intl (__partially -- e.g., missing @NumberFormatter@ right now__)
 * IPC
