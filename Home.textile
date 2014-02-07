@@ -12,7 +12,7 @@ One of the explicit design goals of HHVM was the ability to continue writing com
 
 h2. Installing pre-built packages for HHVM
 
-Prebuilt packages (for 64-bit operating systems) for some distributions are available as shown below:
+Prebuilt (64-bit) packages for some distributions are available as shown below:
 
 * [[Ubuntu 12.04|Prebuilt packages on Ubuntu 12.04]] / [[13.10|Prebuilt packages on Ubuntu 13.10]]
 * [[Debian 7|Prebuilt packages on Debian 7]]
