@@ -183,6 +183,11 @@ How long to wait for dangling server to respond.
     ResponseQueueCount = 0
 </pre>
 </code>
+To further control idle connections, set
+<code>
+    ConnectionTimeoutSeconds = 120
+</code>
+This parameter controls how long libevent will timeout a connection after idle on read or write. It takes effect when EnableKeepAlive is enabled.  In fastcgi mode, scripts that run longer than this will cause the connection to the web server to drop.
 
 - EnableEarlyFlush, ForceChunkedEncoding
 
