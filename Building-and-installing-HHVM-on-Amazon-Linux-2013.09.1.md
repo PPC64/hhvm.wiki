@@ -137,9 +137,9 @@ sudo make install
 
 ----
 
-## Updating HHVM
+## Updating HHVM (Nightly builds/master)
 
-Since the dependencies are already built, we just need to update and recompile HHVM itself.
+Do this if you would like to taste HHVM in its latest flavor. This will pull all updates from the master branch. This may have significant bugs & issues that are being worked on. Since the dependencies are already built, we just need to update and recompile HHVM itself.
 
 ```sh
 cd ~/hhvm && \
