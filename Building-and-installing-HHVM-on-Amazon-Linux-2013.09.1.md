@@ -150,7 +150,8 @@ git submodule update --init && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
 export HPHP_HOME=`pwd` && \
 cmake . && \
-make
+make && \
+sudo make install
 ```
 
 ----
