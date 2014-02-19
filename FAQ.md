@@ -143,6 +143,12 @@
 
 > See the [test readme](https://github.com/facebook/hhvm/blob/master/hphp/test/README.md) for further information.
 
+### How to attach GDB to the HHVM Server process?
+
+> Prepend `gdb --args` to your `hhvm` start command, e.g.
+
+> $ gdb --args /usr/local/etc/dev/hhvm/hphp/hhvm/hhvm --mode server -vServer.Type=fastcgi -vServer.Port=9000
+
 ### Where are the technical specifications for the HHVM runtime (e.g., bytecode spec)?
 
 > All of the HHVM technical specifications are located in the [`hphp/doc`](https://github.com/facebook/hhvm/tree/master/hphp/doc) directory. Some specifications of interest are:
