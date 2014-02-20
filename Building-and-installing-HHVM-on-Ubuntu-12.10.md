@@ -11,7 +11,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev subversion \
-  libboost-regex-dev
+  libboost-regex-dev libmagickwand-dev
 ```
 
 ### Getting HipHop source-code

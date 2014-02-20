@@ -16,7 +16,8 @@ sudo apt-get install git-core cmake libmysqlclient-dev \
   g++ cpp gcc make libboost-thread1.49.0 \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config libdwarf-dev binutils-dev libboost-system1.49-dev \
-  libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev
+  libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
+  libmagickwand-dev
 ```
 
 ### Getting HipHop source-code

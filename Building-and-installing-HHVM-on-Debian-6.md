@@ -23,7 +23,8 @@ apt-get install git-core cmake libmysqlclient-dev \
   libboost-thread-dev/wheezy libgd2-xpm-dev/squeeze libfontconfig1-dev/squeeze \
   pkg-config/wheezy libdwarf-dev/wheezy binutils-dev/wheezy libboost-system1.49-dev/wheezy \
   libboost-program-options1.49-dev/wheezy \
-  libboost-filesystem1.49-dev/wheezy libboost-regex1.49-dev/wheezy
+  libboost-filesystem1.49-dev/wheezy libboost-regex1.49-dev/wheezy \
+  libmagickwand-dev
 ```
 
 ### Getting HipHop source-code
