@@ -1,6 +1,7 @@
 ### Packages Installation
 
 > **Please Note:** You must be running a 64-bit OS to compile & install HHVM.
+
 > **Please Note:** Ubuntu 14.04 Trusty Tahr is not currently released as stable, and may require packages
 > from earlier releases (e.g. from 13.10 'saucy')
 
