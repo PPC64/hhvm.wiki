@@ -2,7 +2,7 @@
 
 ```sh
 sudo apt-get install git-core cmake libmysqlclient-dev \
-  libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
+  libxslt1.1 libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
   libcap-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev \
   autoconf libtool libcurl4-openssl-dev wget memcached \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
