@@ -1,6 +1,6 @@
 ```
 sudo apt-get update
-sudo apt-get -y install git-core libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev wget libreadline-dev libncurses-dev libicu-dev libbz2-dev libc-client2007e-dev subversion bzip2 python-software-properties gawk memcached
+sudo apt-get -y install git-core libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev wget libreadline-dev libncurses-dev libicu-dev libbz2-dev libc-client2007e-dev subversion bzip2 python-software-properties gawk memcached libtool
 
 export CMAKE_PREFIX_PATH=`pwd`
 ```
@@ -9,9 +9,9 @@ export CMAKE_PREFIX_PATH=`pwd`
 ```
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
-sudo apt-get -y install gcc-4.7 g++-4.7 gcc-4.7-base
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 20
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.7 20
+sudo apt-get -y install gcc-4.8 g++-4.8 gcc-4.8-base
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 20
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 20
 ```
 
 # hiphop-base
