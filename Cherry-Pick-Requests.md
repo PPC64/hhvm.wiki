@@ -2,6 +2,6 @@ Do you want a specific commit to go out with the next point release? Link it her
 
 # Requests
 
-* [https://github.com/facebook/hhvm/commit/0000000000000000000000000000000000000000](Foo all the Bars) - closes a highly commented on task #1234 for asked for 2 times in IRC
+* (Foo all the Bars)[https://github.com/facebook/hhvm/commit/0000000000000000000000000000000000000000] - closes a highly commented on task #1234 for asked for 2 times in IRC
 
 # Merged
