@@ -64,18 +64,6 @@ In addition, a specific class type may be used (like a normal type hint), and `O
 
 To pass an arg by reference, declare it in the PHP file as `mixed` type with an ampersand as usual (e.g. `mixed &$foo`) and use `VRefParam` as the internal type. See [API/References](http://github.com/facebook/hhvm/wiki/API/References) for more info on working with references.
 
-You must reference the new extension from [hphp/hhvm/anchor-syms.cpp](http://github.com/facebook/hhvm/tree/master/hphp/hhvm/anchor-syms.cpp).
-```
-namespace HPHP {
- /* etc... */
- extern Extension s_fileinfo_extension;
- const Extension *g_anchor_extensions[] = {
-   /* etc... */
-   &s_fileinfo_extension,
- };
-}
-```
-
 ## Dynamically Loadable Objects
 
 In addition to built-in extensions, third-party developers may create an externally buildable DSO as is demonstrated by the [hhvm/example](http://github.com/hhvm/example) extension.  Here, you'll find a standalone mini-systemlib called `example.php` which performs the same introduction-the-the-compiler job as we saw in hash.php above.  The matching implementations can, as expected, be found in `example.cpp`.  The magic comes from `config.cmake` which instructs the build system on which files to build for which purpose.
