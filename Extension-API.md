@@ -40,9 +40,10 @@ class fileinfoExtension : public Extension {
 This, in turn, points at the actual implementation further up in the file:
 
 ```
-static String HHVM_FUNCTION(finfo_buffer,
-    CResRef finfo, CVarRef string,
-    int64_t options, CVarRef context) {
+static String HHVM_FUNCTION(finfo_buffer, const Resource& finfo,
+                                          const Variant& string,
+                                          int64_t options,
+                                          const Variant& context) {
 ```
 
 As you can see, the parameter and return types have a 1:1 mapping between the PHP and C++ implementations.  It is IMPORTANT that your internal types match your external types exactly.  Failure will lead to undefined behavior (most likely a crash). See the table below for the types supported by HNI:
@@ -54,12 +55,12 @@ PHP Type | C++ Parameter Type | C++ Return Type | Comment
 `int` | `int64_t` | `int64_t` | 64-bit signed integer
 `float` | `double` | `double` | Double precision floating point
 `string` | `const String&` | `String` | HHVM String, similar to std::string
-`array` | `CArrRef` | `Array` | HHVM Array, similar to std::map/std::vector
-`resource` | `CResRef` | `Resource` | Resource data type (e.g. file stream, db hangle, etc...)
-`object` | `CObjRef` | `Object` | Object data type
-`mixed` | `CVarRef` | `Variant` | Able to represent any data type
+`array` | `const Array&` | `Array` | HHVM Array, similar to std::map/std::vector
+`resource` | `const Resource&` | `Resource` | Resource data type (e.g. file stream, db hangle, etc...)
+`object` | `const Object&` | `Object` | Object data type
+`mixed` | `const Variant&` | `Variant` | Able to represent any data type
 
-In addition, a specific class type may be used (like a normal type hint), and `CObjRef` / `Object` arg/return types will apply as expected.  Nullable (?type) and Soft (@type) typehints may be used, however they will fall back to CVarRef/Variant representation in the implementation's signature.
+In addition, a specific class type may be used (like a normal type hint), and `Object` arg/return types will apply as expected.  Nullable (?type) and Soft (@type) typehints may be used, however they will fall back to `Variant` representation in the implementation's signature.
 
 To pass an arg by reference, declare it in the PHP file as `mixed` type with an ampersand as usual (e.g. `mixed &$foo`) and use `VRefParam` as the internal type. See [API/References](http://github.com/facebook/hhvm/wiki/API/References) for more info on working with references.
 
