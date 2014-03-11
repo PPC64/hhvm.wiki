@@ -3,7 +3,7 @@ WORK IN PROGRESS
 ### Packages installation
 
 ```sh
-sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel ImageMagick-devel
+sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel ImageMagick-devel libxslt-devel
 ```
 
 ### Getting HHVM
@@ -24,6 +24,8 @@ cd ..
 wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz
 tar zxvf cmake-2.8.12.tar.gz
 cd cmake-2.8.12
+nano Source/CMakeFiles/ccmake.dir/link.txt
+# add "-ltinfo" to the end of the only line 
 ./configure
 make
 sudo make install
@@ -87,6 +89,7 @@ cd ..
 ```sh
 cd hhvm
 export HPHP_HOME=`pwd`
+git submodule update —init
 cmake .
 make
 ```
