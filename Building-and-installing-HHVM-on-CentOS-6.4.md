@@ -89,7 +89,7 @@ cd ..
 ```sh
 cd hhvm
 export HPHP_HOME=`pwd`
-git submodule update —init
+git submodule update --init
 cmake .
 make
 ```
