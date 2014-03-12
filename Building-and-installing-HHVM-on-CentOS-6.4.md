@@ -103,3 +103,21 @@ git submodule update --init
 cmake .
 make
 ```
+
+--
+
+### Used LLVM
+GCC for VPS many memory usage, am using llvm speed-time and memory usage
+[Install RHEL + EPEL](http://www.rackspace.com/knowledge_center/article/installing-rhel-epel-repo-on-centos-5x-or-6x)
+
+```sh
+# yum install llvm clang
+# clang --version
+clang version 3.4 (tags/RELEASE_34/final)
+Target: x86_64-redhat-linux-gnu
+Thread model: posix
+# cmake \ 
+ -DCMAKE_CXX_COMPILER=/usr/bin/clang++ \
+ -DCMAKE_C_COMPILER=/usr/bin/clang \
+ -DCMAKE_ASM_COMPILER=/usr/bin/clang .
+```
