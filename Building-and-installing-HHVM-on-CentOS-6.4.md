@@ -24,15 +24,25 @@ cd ..
 wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz
 tar zxvf cmake-2.8.12.tar.gz
 cd cmake-2.8.12
-nano Source/CMakeFiles/ccmake.dir/link.txt
-# add "-ltinfo" to the end of the only line 
 ./configure
+nano Source/CMakeFiles/ccmake.dir/link.txt # add "-ltinfo" to the end of the only line 
 make
 sudo make install
 PATH=/usr/local/cmake/bin:$PATH
 cd ..
 ```
 
+#### boost (Request version 1.50+)
+
+```sh
+wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.gz/download -O boost_1_55_0.tar.gz
+tar xvzf boost_1_55_0.tar.gz
+cd boost_1_55_0
+./bootstrap.sh --prefix=$CMAKE_PREFIX_PATH --libdir=$CMAKE_PREFIX_PATH/lib
+./b2 --layout=system install
+export Boost_LIBRARYDIR=$CMAKE_PREFIX_PATH/include/boost/
+cd ..
+```
 #### libevent (Optional if you want builtin web-server support)
 
 ```sh
