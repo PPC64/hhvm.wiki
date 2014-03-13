@@ -1,4 +1,4 @@
-HipHop supports several core PHP extensions, with more being developed. Some are integrated into the virtual machine itself whereas others are separate extensions that are loaded dynamically.
+HHVM supports several core PHP extensions, with more being developed. Some are integrated into the virtual machine itself whereas others are separate extensions that are loaded dynamically.
 
 h2. Integrated Extensions
 
