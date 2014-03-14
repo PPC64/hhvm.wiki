@@ -17,7 +17,7 @@ sudo apt-get install git-core automake cmake libmysqlclient-dev \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config libdwarf-dev binutils-dev libboost-system1.49-dev \
   libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
-  libmagickwand-dev libxslt1-dev
+  libmagickwand-dev libxslt1-dev ocaml-native-compilers
 ```
 
 ### Getting HipHop source-code
