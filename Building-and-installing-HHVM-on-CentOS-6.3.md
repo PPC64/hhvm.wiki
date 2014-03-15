@@ -8,7 +8,10 @@ If your build environment does not have internet access, You could refer to this
 ```sh
 sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel libxslt-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel ImageMagick-devel
 ```
-
+* note: ImageMagick version 5.7+ is needed. you can get a more recent version from remi:
+```sh
+yum install ImageMagick-last* --enablerepo=remi
+```
 #### libmcrypt
 
 Although CentOS doesn't provide libmcrypt, we can borrow from another repo and get the files we need.
@@ -293,6 +296,8 @@ The hhvm binary can be found in `hphp/hhvm/hhvm`.
 If any errors occur, it may be required to remove the `CMakeCache.txt` directory in the checkout. 
 
 If your failure was on the `make` command, try to correct the error and run `make` again, it should restart from the point it stops. If don't, try to remove as explained above.
+
+If cmake or make are unable to find/compile the Imagick extension, use this gist: https://gist.github.com/sinaa/f6bd004ecad37411c238
 
 If you met some issues on build, You could also try to upgrade your Boost to 1.50 version and GCC to 4.6.1 version:
 You could follow this instruction for build BOOST: https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-install-Boost-1.50-in-CentOS-(CentOS5.2-&-6.3-are-both-verified)
