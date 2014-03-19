@@ -121,7 +121,7 @@ cd ..
 Please ensure that your machine has more than 1GB of RAM
 ```sh
 cd hhvm
-git submodule update
+git submodule update --init
 export HPHP_HOME=`pwd`
 cmake .
 make
