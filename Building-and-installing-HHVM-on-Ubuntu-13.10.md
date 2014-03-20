@@ -41,6 +41,10 @@ make
 
 The hhvm binary can be found in `hphp/hhvm/hhvm`.
 
+### The Hack language
+
+See <https://github.com/facebook/hhvm/wiki/Building-the-Hack-Typechecker>.
+
 ## Errors
 
 If any errors occur, it may be required to remove the `CMakeCache.txt` file in the checkout. 
