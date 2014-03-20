@@ -150,6 +150,17 @@ make install
 cd ..
 ```
 
+# imagemagick
+
+wget http://www.imagemagick.org/download/ImageMagick-6.8.8-9.tar.bz2
+tar xvf ImageMagick-6.8.8-9.tar.bz2
+cd ImageMagick-6.8.8-9
+./configure --prefix=$CMAKE_PREFIX_PATH
+make -j 8
+make install
+
+```
+
 # hiphop
 ```
 cd hhvm
