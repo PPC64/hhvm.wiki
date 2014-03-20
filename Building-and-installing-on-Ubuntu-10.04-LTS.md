@@ -111,21 +111,21 @@ sudo dpkg -i libtbb*
 
 # boost
 ```
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-regex1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-regex1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-program-options1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-program-options1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-system1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-system1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-filesystem1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-filesystem1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-thread1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-thread1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-date-time1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-date-time1.48-dev_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-serialization1.48.0_1.48.0-3_amd64.deb
-wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.48/libboost-serialization1.48-dev_1.48.0-3_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost1.49-dev_1.49.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-regex1.49-dev_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-regex1.49.0_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-program-options1.49-dev_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-program-options1.49.0_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-system1.49-dev_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-system1.49.0_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-filesystem1.49-dev_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-filesystem1.49.0_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-thread1.49-dev_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-thread1.49.0_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-date-time1.49.0_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-date-time1.49-dev_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-serialization1.49.0_1.48.0-4_amd64.deb
+wget http://ubuntu.wikimedia.org/ubuntu/pool/universe/b/boost1.49/libboost-serialization1.49-dev_1.48.0-4_amd64.deb
 wget http://ubuntu.wikimedia.org/ubuntu/pool/main/i/icu/libicu48_4.8.1.1-3_amd64.deb
 wget http://ubuntu.wikimedia.org/ubuntu/pool/main/i/icu/libicu-dev_4.8.1.1-3_amd64.deb
 sudo dpkg -i libboost* libicu*
