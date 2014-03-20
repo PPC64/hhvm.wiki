@@ -39,3 +39,7 @@ make
 ### Running programs
 
 The hhvm binary can be found in `hphp/hhvm/hhvm`.
+
+### The Hack language
+
+See <https://github.com/facebook/hhvm/wiki/Building-the-Hack-Typechecker>.
