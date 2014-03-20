@@ -126,6 +126,7 @@ sudo dpkg -i libelf-dev_0.152-1ubuntu1_amd64.deb libdwarf-dev_20110612-2_amd64.d
 # hiphop
 ```
 cd hhvm
+git submodule update --init
 ../cmake-2.8.11.2/bin/cmake .
 make -j 8
 ```
