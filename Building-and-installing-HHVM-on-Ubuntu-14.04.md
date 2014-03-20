@@ -31,22 +31,6 @@ git submodule init
 cd ..
 ```
 
-### Building third-party libraries
-
-#### libevent (Optional if you want builtin web-server support)
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
-
 ### Building HHVM
 
 Please ensure that your machine has more than 1GB of RAM

@@ -1,7 +1,7 @@
 ## Packages installation
 Using sudo or as root user:
     
-    sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-thread-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libicu-dev libbz2-dev libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev libmagickwand-dev
+    sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-thread-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libicu-dev libbz2-dev libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev libmagickwand-dev libevent-dev
 
 ## Getting HipHop source-code
 
@@ -13,17 +13,6 @@ Using sudo or as root user:
     cd ..
 
 ## Building third-party libraries
-### libevent
-
-    wget http://www.monkey.org/~provos/libevent-1.4.14b-stable.tar.gz
-    tar -xzvf libevent-1.4.14b-stable.tar.gz
-    cd libevent-1.4.14b-stable
-    cp ../hhvm/src/third_party/libevent-1.4.14.fb-changes.diff .
-    patch -p1 < libevent-1.4.14.fb-changes.diff
-    ./configure --prefix=$CMAKE_PREFIX_PATH
-    make
-    make install
-    cd ..
 
 ### libCurl
 Make sure that your system time is correct, otherwise ./configure will fail.

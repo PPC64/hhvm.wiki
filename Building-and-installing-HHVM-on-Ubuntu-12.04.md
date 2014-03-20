@@ -10,7 +10,7 @@ sudo apt-get install git-core cmake g++ libmysqlclient-dev \
   wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev subversion python-software-properties \
-  libmagickwand-dev libxslt1-dev ocaml-native-compilers
+  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
 ```
 
 ### Upgrading gcc to 4.7
@@ -58,20 +58,6 @@ cd ..
 ```
 
 ### Building third-party libraries
-
-#### libevent (Optional if you want builtin web-server support)
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
 
 #### libCurl
 

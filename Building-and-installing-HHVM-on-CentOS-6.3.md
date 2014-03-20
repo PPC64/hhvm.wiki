@@ -6,7 +6,7 @@ If your build environment does not have internet access, You could refer to this
 ### Packages installation
 
 ```sh
-sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel libxslt-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel ImageMagick-devel
+sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-c++ cmake wget boost-devel mysql-devel pcre-devel gd-devel libxml2-devel libxslt-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel ImageMagick-devel libevent-devel
 ```
 * note: ImageMagick version 5.7+ is needed. you can get a more recent version from remi:
 ```sh
@@ -161,20 +161,6 @@ cd ..
 ```
 
 ### Building third-party libraries
-
-#### libevent (Optional if you want builtin web-server support)
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-sudo make install
-cd ..
-```
 
 #### libCurl
 

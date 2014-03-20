@@ -14,14 +14,15 @@ sudo yum -y install \
 	curl-devel \
 	elfutils-libelf-devel \
 	expat-devel \
+	gcc47-c++ \
 	gd-devel \
 	git \
-	gcc47-c++ \
 	jemalloc-devel \
+	libIDL-devel \
 	libc-client-devel \
 	libcap-devel \
+	libevent-devel \
 	libicu-devel \
-	libIDL-devel \
 	libmcrypt-devel \
 	libmemcached-devel \
 	libtool \
@@ -87,21 +88,6 @@ sudo cp libdwarf.a /usr/lib64/ && \
 sudo cp libdwarf.h /usr/include/ && \
 sudo cp dwarf.h /usr/include/ && \
 cd ../..
-```
-
-### Custom libevent (Optional if you want builtin web-server support)
-Not needed if you are running HHVM in fastcgi mode.
-
-```sh
-git clone git://github.com/libevent/libevent.git && \
-cd libevent && \
-git checkout release-1.4.14b-stable && \
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1 && \
-./autogen.sh && \
-./configure --prefix=/usr && \
-make && \
-sudo make install && \
-cd ..
 ```
 
 ### Google glog

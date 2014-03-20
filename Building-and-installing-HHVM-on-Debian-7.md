@@ -17,7 +17,7 @@ sudo apt-get install git-core automake cmake libmysqlclient-dev \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config libdwarf-dev binutils-dev libboost-system1.49-dev \
   libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
-  libmagickwand-dev libxslt1-dev ocaml-native-compilers
+  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
 ```
 
 ### Getting HipHop source-code
@@ -33,20 +33,6 @@ cd ..
 ```
 
 ### Building third-party libraries
-
-#### libevent (Optional if you want builtin web-server support)
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
 
 #### Google glog
 

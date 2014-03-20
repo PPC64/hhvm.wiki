@@ -5,7 +5,7 @@ h3. Packages installation
 Using sudo or as root user:
 
 ```
-sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-thread-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libbz2-dev libc-client2007b-dev
+sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf libtool libcurl4-openssl-dev libboost-system-dev libboost-thread-dev libboost-program-options-dev libboost-filesystem-dev wget memcached libreadline-dev libncurses-dev libbz2-dev libc-client2007b-dev libevent-dev
 ```
 
 Note: libmemcached in the apt repository for Ubuntu 9.10 is out of date (0.31 and 0.39 is required), therefore you need to build it separately.
@@ -24,21 +24,6 @@ cd ..
 ```
 
 h3. Building third-party libraries
-
-
-h4. libevent
-
-```
-wget http://www.monkey.org/~provos/libevent-1.4.13-stable.tar.gz
-tar -xzvf libevent-1.4.13-stable.tar.gz
-cd libevent-1.4.13-stable
-cp ../hhvm/src/third_party/libevent-1.4.13.fb-changes.diff .
-patch -p1 < libevent-1.4.13.fb-changes.diff
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
 
 h4. ICU4
 

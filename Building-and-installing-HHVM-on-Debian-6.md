@@ -24,7 +24,7 @@ apt-get install git-core cmake libmysqlclient-dev \
   pkg-config/wheezy libdwarf-dev/wheezy binutils-dev/wheezy libboost-system1.49-dev/wheezy \
   libboost-program-options1.49-dev/wheezy \
   libboost-filesystem1.49-dev/wheezy libboost-regex1.49-dev/wheezy \
-  libmagickwand-dev
+  libmagickwand-dev libevent-dev
 ```
 
 ### Getting HipHop source-code
@@ -40,20 +40,6 @@ cd ..
 ```
 
 ### Building third-party libraries
-
-#### libevent (Optional if you want builtin web-server support)
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
 
 #### libCurl
 

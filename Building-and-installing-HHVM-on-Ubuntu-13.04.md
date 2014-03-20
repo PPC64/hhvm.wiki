@@ -14,7 +14,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libelf-dev libdwarf-dev libboost-regex-dev libcurl4-openssl-dev \
   libgoogle-glog-dev libjemalloc-dev libunwind8-dev libmagickwand-dev libxslt1-dev \
-  ocaml-native-compilers
+  ocaml-native-compilers libevent-dev
 ```
 
 ### Getting HipHop source-code
@@ -26,22 +26,6 @@ export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
 git submodule init
-cd ..
-```
-
-### Building third-party libraries
-
-#### libevent (Optional if you want builtin web-server support)
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
 cd ..
 ```
 
