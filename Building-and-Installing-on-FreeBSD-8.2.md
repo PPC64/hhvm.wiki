@@ -49,8 +49,6 @@ You'll have to do this every time you're going to use HipHop.
 <pre>
 setenv CC /usr/local/bin/gcc46
 setenv CXX /usr/local/bin/g++46
-setenv HPHP_HOME `pwd`
-setenv HPHP_LIB `pwd`/bin
 setenv CMAKE_PREFIX_PATH `pwd`/../libs
 </pre>
 
@@ -58,8 +56,6 @@ setenv CMAKE_PREFIX_PATH `pwd`/../libs
 <pre>
 setenv CC /usr/bin/clang
 setenv CXX /usr/bin/clang++
-setenv HPHP_HOME `pwd`
-setenv HPHP_LIB `pwd`/bin
 setenv CMAKE_PREFIX_PATH `pwd`/../libs
 </pre>
 
