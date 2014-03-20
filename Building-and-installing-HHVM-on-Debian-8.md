@@ -17,7 +17,7 @@ sudo apt-get install git-core cmake libmysqlclient-dev \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config libdwarf-dev binutils-dev libboost-system1.54-dev \
   libboost-program-options1.54-dev libboost-filesystem1.54-dev libboost-regex1.54-dev \
-  libmagickwand-dev libiberty-dev libevent-dev
+  libmagickwand-dev libiberty-dev libevent-dev libxslt-dev libgoogle-glog-dev 
 ```
 
 ### Getting HipHop source-code
@@ -29,38 +29,10 @@ git clone git://github.com/facebook/hhvm.git
 export CMAKE_PREFIX_PATH=`pwd`
 ```
 
-### Building third-party libraries
-
-#### libevent (Optional if you want builtin web-server support)
-
-```sh
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
-
-#### Google glog
-
-```sh
-svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog
-cd google-glog
-./configure --prefix=$CMAKE_PREFIX_PATH
-make
-make install
-cd ..
-```
-
 ### Building HipHop
 
 ```sh
 cd hhvm
-export HPHP_HOME=`pwd`
 cmake .
 make
 ```
