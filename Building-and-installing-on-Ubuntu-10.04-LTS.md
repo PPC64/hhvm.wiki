@@ -159,7 +159,6 @@ cd ImageMagick-6.8.8-9
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make -j 8
 make install
-
 ```
 
 # hiphop
