@@ -1,5 +1,5 @@
 ### Additional Repository Config Installation
-As CentOS doesn't provide some library/packages and some package provided by CentOS is too old, we can using EPEL and HHVM Repository for CentOS/RHEL.
+As CentOS doesn't provide some library/packages and some package provided by CentOS are too old, we can use the EPEL and HHVM Repository for CentOS/RHEL.
 
 ```sh
 sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
