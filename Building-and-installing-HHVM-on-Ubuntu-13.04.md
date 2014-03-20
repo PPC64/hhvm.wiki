@@ -51,7 +51,6 @@ Make sure your machine has more than 1GB RAM
 ```sh
 cd hhvm
 git submodule update
-export HPHP_HOME=`pwd`
 cmake .
 make
 ```

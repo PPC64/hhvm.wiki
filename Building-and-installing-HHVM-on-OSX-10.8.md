@@ -68,7 +68,6 @@ git clone --recursive git://github.com/facebook/hhvm.git
 
 ```sh
 cd hhvm
-export HPHP_HOME=`pwd`
 cmake . \
     -DCMAKE_CXX_COMPILER=$(brew --prefix gcc48)/bin/g++-4.8 \
     -DCMAKE_C_COMPILER=$(brew --prefix gcc48)/bin/gcc-4.8 \

@@ -54,7 +54,6 @@ git clone git://github.com/facebook/hhvm.git
 cd hhvm
 git submodule init
 export CMAKE_PREFIX_PATH=`pwd`/..
-export HPHP_HOME=`pwd`
 cd ..
 ```
 
@@ -122,7 +121,6 @@ Please ensure that your machine has more than 1GB of RAM
 ```sh
 cd hhvm
 git submodule update --init
-export HPHP_HOME=`pwd`
 cmake .
 make
 ```

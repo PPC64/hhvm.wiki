@@ -157,7 +157,6 @@ git clone git://github.com/facebook/hhvm.git
 cd hhvm
 export CMAKE_PREFIX_PATH=/usr
 #export CMAKE_PREFIX_PATH=`pwd`/../usr
-export HPHP_HOME=`pwd`
 cd ..
 ```
 
@@ -282,7 +281,6 @@ ldconfig
 cd hhvm
 git submodule init
 git submodule update --recursive
-export HPHP_HOME=`pwd`
 cmake .
 make
 ```

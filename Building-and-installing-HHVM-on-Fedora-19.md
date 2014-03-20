@@ -46,7 +46,6 @@ cd ..
 
 ```sh
 cd hhvm
-export HPHP_HOME=`pwd`
 cmake .
 make
 ```

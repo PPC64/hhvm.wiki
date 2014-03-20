@@ -64,7 +64,6 @@ cd ..
 ```sh
 cd hhvm
 git submodule update
-export HPHP_HOME=`pwd`
 cmake .
 make
 ```

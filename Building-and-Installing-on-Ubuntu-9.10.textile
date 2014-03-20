@@ -18,9 +18,6 @@ cd hiphop
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
 export CMAKE_PREFIX_PATH=`pwd`/../
-export HPHP_HOME=`pwd`
-export HPHP_LIB=`pwd`/bin
-export USE_HPHPC=1
 git submodule init
 git submodule update
 cd ..

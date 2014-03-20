@@ -50,7 +50,6 @@ git checkout HHVM-2.4.1 && \
 git submodule init && \
 git submodule update && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
-export HPHP_HOME=`pwd` && \
 cd ..
 ```
 
@@ -130,7 +129,6 @@ sudo ldconfig
 
 ```sh
 cd hhvm && \
-export HPHP_HOME=`pwd` && \
 cmake . && \
 make && \
 sudo make install
@@ -149,7 +147,6 @@ git checkout master && \
 git pull --rebase origin && \
 git submodule update --init && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
-export HPHP_HOME=`pwd` && \
 cmake . && \
 make && \
 sudo make install

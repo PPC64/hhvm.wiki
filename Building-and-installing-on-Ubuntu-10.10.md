@@ -10,7 +10,6 @@ Using sudo or as root user:
     git clone git://github.com/facebook/hhvm.git
     cd hhvm
     export CMAKE_PREFIX_PATH=`pwd`/../
-    export HPHP_HOME=`pwd`
     cd ..
 
 ## Building third-party libraries
