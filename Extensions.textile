@@ -9,12 +9,12 @@ h2. Integrated Extensions
 * DOM
 * Hash
 * Image (gd)
+* ImageMagick (Imagick)
 * IMAP
 * Intl (__partially -- e.g., missing @NumberFormatter@ right now__)
 * IPC
 * JSON
 * LDAP
-* Magick
 * Mailparse
 * MB
 * MCrypt
