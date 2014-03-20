@@ -150,6 +150,7 @@ cd ..
 # hiphop
 ```
 cd hhvm
+export PATH=$PATH:/home/ubuntu/bin
 git submodule update --init
 ../cmake-2.8.11.2/bin/cmake .
 make -j 8
