@@ -136,6 +136,17 @@ wget http://launchpadlibrarian.net/71053827/libelf-dev_0.152-1ubuntu1_amd64.deb
 sudo dpkg -i libelf-dev_0.152-1ubuntu1_amd64.deb libdwarf-dev_20110612-2_amd64.deb libelf1_0.152-1ubuntu1_amd64.deb
 ```
 
+# ocaml
+```
+wget http://caml.inria.fr/pub/distrib/ocaml-4.01/ocaml-4.01.0.tar.gz
+tar -xzpvf ocaml-4.01.0.tar.gz
+cd ocaml-4.01.0/
+./configure --prefix $CMAKE_PREFIX_PATH
+make world.opt
+make install
+cd ..
+```
+
 # hiphop
 ```
 cd hhvm
