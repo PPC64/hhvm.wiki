@@ -52,3 +52,7 @@ sudo yum localinstall ~/rpmbuild/RPMS/x86_64/hhvm-2.3.0-0.2.el6.x86_64.rpm
 * You can start hhvm as daemon using `sudo /etc/init.d/hhvm start`
 * If you want hhvm automagicly start every boot, run `sudo chkconfig hhvm on`
 * Log files can be found in `/var/log/hhvm`
+
+### The Hack language
+
+See <https://github.com/facebook/hhvm/wiki/Building-the-Hack-Typechecker>.
