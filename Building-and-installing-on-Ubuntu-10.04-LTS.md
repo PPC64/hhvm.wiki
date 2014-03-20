@@ -165,8 +165,8 @@ make install
 # hiphop
 ```
 cd hhvm
-export PATH=$PATH:/home/ubuntu/bin
+export PATH=$PATH:$CMAKE_PREFIX_PATH/bin
 git submodule update --init
-../cmake-2.8.11.2/bin/cmake .
+cmake .
 make -j 8
 ```
