@@ -152,6 +152,7 @@ cd ..
 
 # imagemagick
 
+```
 wget http://www.imagemagick.org/download/ImageMagick-6.8.8-9.tar.bz2
 tar xvf ImageMagick-6.8.8-9.tar.bz2
 cd ImageMagick-6.8.8-9
