@@ -32,9 +32,9 @@ cd ..
 
 # libmemcached
 ```
-wget http://launchpad.net/libmemcached/1.0/0.49/+download/libmemcached-0.49.tar.gz
-tar -xzvf libmemcached-0.49.tar.gz
-cd libmemcached-0.49
+wget https://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz
+tar -xzvf libmemcached-1.0.18.tar.gz
+cd libmemcached-1.0.18
 sudo apt-get install -y libcloog-ppl0
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make -j
