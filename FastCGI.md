@@ -33,7 +33,7 @@ The default FastCGI configuration from Nginx should work just fine with HHVM-Fas
     root /path/to/your/www/root/goes/here;
     fastcgi_pass   127.0.0.1:9000;
     fastcgi_index  index.php;
-    fastcgi_param  SCRIPT_FILENAME /path/to/your/www/root/goes/here$fastcgi_script_name;
+    fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
     include        fastcgi_params;
 
 The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
