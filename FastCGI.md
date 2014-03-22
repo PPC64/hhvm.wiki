@@ -52,7 +52,7 @@ This will make all .php and .hh files go over to the FastCGI server. The `/var/w
 
 Consult the `FastCGIExternalServer` documentation to see how to use a tcp host instead of socket if needed.
 
-### Making it work with Nginx
+## Making it work with Nginx
 
 The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following directives inside one of your `location` directives:
 
