@@ -16,6 +16,8 @@ Note, all the usual options that are accepted by hhvm runtime can be used in Fas
 
 ### Making it work with Apache
 
+## Apache 2.4
+
 The recommended way of integrating with Apache is using `mod_proxy` `mod_proxy_fcgi`. Enable the modules, then in your Apache configuration, add a line as so:
 
     ProxyPass / fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/
@@ -25,6 +27,30 @@ This will route *all* the traffic to the FastCGI server. If you want to route on
     ProxyPassMatch ^/(.*\.php(/.*)?)$ fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/$1 
 
 Consult `mod_proxy_fcgi` docs for more details on how to use `ProxyPass` and `ProxyPassMatch`.
+
+## Apache 2.2
+
+Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod-fastcgi` and then enable the module. Additionally you need the `actions` module which comes bundled with apache 2.2.
+
+    <IfModule mod_fastcgi.c>
+        Alias /hhvm.fastcgi /var/www/fastcgi/hhvm.fastcgi
+        FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -socket /path/to/hhvm.socket -pass-header Authorization -idle-timeout 300
+        <Directory "/var/www/fastcgi">
+            <Files "hhvm.fastcgi">
+                Order deny,allow
+            </Files>
+        </Directory>
+    
+        AddHandler hhvm-hack-extension .hh
+        AddHandler hhvm-php-extension .php
+
+        Action hhvm-hack-extension /hhvm.fastcgi virtual
+        Action hhvm-php-extension /hhvm.fastcgi virtual
+    </IfModule>
+
+This will make all .php and .hh files go over to the hhvm-fastcgi daemon. The `/var/www/fastcgi` folder above needs to exist and be writable by the webserver user.
+
+Consult the `FastCGIExternalServer` documentation to see how to use a tcp host instead of socket if needed.
 
 ### Making it work with Nginx
 
