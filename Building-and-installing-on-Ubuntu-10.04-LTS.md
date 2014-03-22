@@ -67,9 +67,9 @@ make install
 cd ..
 
 # jemaloc
-wget http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2
-tar xjvf jemalloc-3.0.0.tar.bz2
-cd jemalloc-3.0.0
+wget http://www.canonware.com/download/jemalloc/jemalloc-3.5.1.tar.bz2
+tar xjvf jemalloc-3.5.1.tar.bz2
+cd jemalloc-3.5.1
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make -j
 make install
