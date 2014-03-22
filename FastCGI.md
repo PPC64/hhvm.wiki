@@ -48,7 +48,7 @@ Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod
         Action hhvm-php-extension /hhvm.fastcgi virtual
     </IfModule>
 
-This will make all .php and .hh files go over to the hhvm-fastcgi daemon. The `/var/www/fastcgi` folder above needs to exist and be writable by the webserver user.
+This will make all .php and .hh files go over to the FastCGI server. The `/var/www/fastcgi` folder above needs to exist and be writable by the webserver user.
 
 Consult the `FastCGIExternalServer` documentation to see how to use a tcp host instead of socket if needed.
 
