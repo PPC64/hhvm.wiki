@@ -10,11 +10,11 @@ To run the server in FastCGI mode pass the following parameters to hhvm runtime:
 
 The server will now accept connections on localhost:9000. To use a UNIX socket, use the `Server.FileSocket` option instead:
 
-    hhvm --mode server -vServer.Type=fastcgi -vServer.FileSocket=/var/run/hhvm.sock
+    hhvm --mode server -vServer.Type=fastcgi -vServer.FileSocket=/var/run/hhvm/sock
 
 To turn the server into a daemon, change the value of mode:
 
-    hhvm --mode daemon -vServer.Type=fastcgi -vServer.FileSocket=/var/run/hhvm.sock
+    hhvm --mode daemon -vServer.Type=fastcgi -vServer.FileSocket=/var/run/hhvm/sock
 
 Note, all the usual options that are accepted by hhvm runtime can be used in FastCGI mode as well. In particular, `-vAdminServer.Port=9001` will create an additional "admin" server listening on a port 9001.
 
@@ -38,7 +38,7 @@ Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod
 
     <IfModule mod_fastcgi.c>
         Alias /hhvm.fastcgi /var/www/fastcgi/hhvm.fastcgi
-        FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -socket /path/to/hhvm.socket -pass-header Authorization -idle-timeout 300
+        FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
         <Directory "/var/www/fastcgi">
             <Files "hhvm.fastcgi">
                 Order deny,allow
@@ -61,12 +61,12 @@ Consult the `FastCGIExternalServer` documentation to see how to use a tcp host i
 The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following directives inside one of your `location` directives:
 
     root /path/to/your/www/root/goes/here;
-    fastcgi_pass   unix:/var/run/hhvm.sock;
+    fastcgi_pass   unix:/var/run/hhvm/sock;
     fastcgi_index  index.php;
     fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
     include        fastcgi_params;
 
-If using a TCP socket, replace `unix:/var/run/hhvm.sock` with `127.0.0.1:9000`. 
+If using a TCP socket, replace `unix:/var/run/hhvm/sock` with `127.0.0.1:9000`. 
 
 The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
 
