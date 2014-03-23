@@ -1,6 +1,6 @@
 ## Basics
 
-HHVM-FastCGI works much the same way as PHP-FPM. An application server (HHVM running in FastCGI mode) is started independently of the web server (Apache, Nginx, etc.). It listens on a TCP socket (by convention this is localhost:9000). The web server listens on port 80. When a new request comes in, the web server makes a connection to the application server (or reuses one of the previously open connections) and communicates with it using FastCGI protocol. The web server decodes HTTP protocol and supplies application server with information such as the path of the file to be executed, request headers & body. The application server computes the response and sends it back to the web server, again using FastCGI protocol. The web server is then in charge of sending back the HTTP response back to the client. 
+HHVM-FastCGI works much the same way as PHP-FPM. An application server (HHVM running in FastCGI mode) is started independently of the web server (Apache, Nginx, etc.). It listens on either a TCP socket (by convention this is localhost:9000) or UNIX socket. The web server listens on port 80. When a new request comes in, the web server makes a connection to the application server (or reuses one of the previously open connections) and communicates with it using FastCGI protocol. The web server decodes HTTP protocol and supplies application server with information such as the path of the file to be executed, request headers & body. The application server computes the response and sends it back to the web server, again using FastCGI protocol. The web server is then in charge of sending back the HTTP response back to the client. 
 
 ## Running the server
 
@@ -8,9 +8,13 @@ To run the server in FastCGI mode pass the following parameters to hhvm runtime:
 
     hhvm --mode server -vServer.Type=fastcgi -vServer.Port=9000
 
-The server will now accept connections on localhost:9000. To turn the server into a daemon, change the value of mode:
+The server will now accept connections on localhost:9000. To use a UNIX socket, use the `Server.FileSocket` option instead:
 
-    hhvm --mode daemon -vServer.Type=fastcgi -vServer.Port=9000
+    hhvm --mode server -vServer.Type=fastcgi -vServer.FileSocket=/var/run/hhvm.sock
+
+To turn the server into a daemon, change the value of mode:
+
+    hhvm --mode daemon -vServer.Type=fastcgi -vServer.FileSocket=/var/run/hhvm.sock
 
 Note, all the usual options that are accepted by hhvm runtime can be used in FastCGI mode as well. In particular, `-vAdminServer.Port=9001` will create an additional "admin" server listening on a port 9001.
 
@@ -57,10 +61,12 @@ Consult the `FastCGIExternalServer` documentation to see how to use a tcp host i
 The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following directives inside one of your `location` directives:
 
     root /path/to/your/www/root/goes/here;
-    fastcgi_pass   127.0.0.1:9000;
+    fastcgi_pass   unix:/var/run/hhvm.sock;
     fastcgi_index  index.php;
     fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
     include        fastcgi_params;
+
+If using a TCP socket, replace `unix:/var/run/hhvm.sock` with `127.0.0.1:9000`. 
 
 The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
 
