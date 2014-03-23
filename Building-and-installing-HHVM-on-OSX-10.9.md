@@ -40,7 +40,8 @@ brew tap homebrew/versions
 
 ### Install dependencies
 ```sh
-brew install freetype gettext cmake git libtool mcrypt glog oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached pkg-config tbb boost imagemagick mysql-connector-c++ binutils homebrew/dupes/ncurses curl homebrew/versions/gcc48 imap-uw libxslt
+brew install freetype gettext cmake git libtool mcrypt oniguruma re2c autoconf libelf readline automake mysql pcre gd icu4c libmemcached pkg-config tbb boost imagemagick mysql-connector-c++ binutils homebrew/dupes/ncurses curl homebrew/versions/gcc48 imap-uw libxslt
+brew install --cc=gcc-4.8 glog
 ```
 
 Install some packages that are not (yet) part of homebrew:
