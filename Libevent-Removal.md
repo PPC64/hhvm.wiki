@@ -2,7 +2,7 @@ With HHVM 3.0.0 we aren't going to ship an HTTP server anymore. That means `-m s
 
 1. About 1/2 of user questions were "how do you configure the server to do ...".
 1. It is largely unmaintained.
-1. Building a webserver isn't our core competetency and there are many wonderful options already out there.
+1. Building a webserver isn't our core competency and there are many wonderful options already out there.
 
 We built [FastCGI](fastcgi) support just for this purpose. The slowdown is negligible for most sites, but we feel the configurability you will gain is very much worth it.
 
