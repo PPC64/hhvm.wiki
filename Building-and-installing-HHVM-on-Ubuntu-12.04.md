@@ -92,10 +92,6 @@ cd ..
 
 Note: If you're not authenticated as the root user, use `sudo make install` instead of `make install`, or you will get problems on the cmake.
 
-```sh
-cat ../hhvm/hphp/third_party/libcurl-7.22.1.fb-changes.diff | patch -p1
-```
-
 #### JEMalloc 3.0
 
 ```sh
