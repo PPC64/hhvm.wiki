@@ -9,3 +9,4 @@ We're trying to keep track of people using HHVM, if you have a site using it fee
 * SkyFMS.com
 * [Miles By Motorcycle](http://miles-by-motorcycle.com/engineeringblog.html)
 * [Escalate.eu](http://escalate.eu/)
+* [Translatewiki.net](https://translatewiki.net/wiki/Thread:Support/HHVM)
