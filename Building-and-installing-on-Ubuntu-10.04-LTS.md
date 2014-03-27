@@ -28,11 +28,9 @@ make install
 cd ..
 
 # libevent
-git clone git://github.com/libevent/libevent.git
-cd libevent
-git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
-./autogen.sh
+wget https://github.com/downloads/libevent/libevent/libevent-2.0.21-stable.tar.gz
+tar -xzvf libevent-2.0.21-stable.tar.gz
+cd libevent-2.0.21-stable
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make -j
 make install
