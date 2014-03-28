@@ -96,7 +96,7 @@ h3. Resource Limits
 <pre>
 <code>  ResourceLimit {
     CoreFileSize = 0          # in bytes
-    MaxSocket = 0
+    MaxSocket = 10000         # must be not 0, otherwise HHVM will not start 
     SocketDefaultTimeout = 5  # in seconds
     MaxRSS = 0
     MaxRSSPollingCycle = 0    # in seconds, how often to check max memory
@@ -365,10 +365,12 @@ h3. Administration Server
 <code>  AdminServer {
     Port = 8088
     ThreadCount = 1
-    Password =
+    Password =  
   }
 </pre>
 </code>
+
+- If you set password, you should pass it as "auth" GET parameter
 
 h3. Satellite Servers
 
