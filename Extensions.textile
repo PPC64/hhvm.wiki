@@ -40,6 +40,7 @@ h2. Externally-provided Extensions
 * "shp":https://github.com/skyfms/hhvm-ext_shape
 * "ssdeep":https://github.com/treffynnon/hhvm-ssdeep
 * "uuid":https://github.com/vipsoft/hhvm-ext-uuid
+* "uv":https://github.com/chobie/hhvm-uv
 
 h2. Writing your own extensions
 
