@@ -30,6 +30,7 @@ h2. Integrated Extensions
 * SPL
 * SQLite3
 * XML
+* XSL
 * ZLib
 
 h2. Externally-provided Extensions
@@ -38,6 +39,7 @@ h2. Externally-provided Extensions
 * "pgsql":https://github.com/PocketRent/hphp-pgsql
 * "shp":https://github.com/skyfms/hhvm-ext_shape
 * "ssdeep":https://github.com/treffynnon/hhvm-ssdeep
+* "uuid":https://github.com/vipsoft/hhvm-ext-uuid
 
 h2. Writing your own extensions
 
