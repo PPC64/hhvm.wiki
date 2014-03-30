@@ -11,7 +11,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev subversion \
-  libboost-regex-dev libmagickwand-dev libevent-dev
+  libboost-regex-dev libmagickwand-dev libevent-dev ocaml-native-compilers
 ```
 
 ### Getting HipHop source-code
@@ -59,7 +59,7 @@ make install
 cd ..
 ```
 
-#### JEMalloc 3.0
+#### JEMalloc 3.x
 
 ```sh
 wget http://www.canonware.com/download/jemalloc/jemalloc-3.5.1.tar.bz2
