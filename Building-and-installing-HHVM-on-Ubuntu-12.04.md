@@ -92,7 +92,7 @@ cd ..
 
 Note: If you're not authenticated as the root user, use `sudo make install` instead of `make install`, or you will get problems on the cmake.
 
-#### JEMalloc 3.0
+#### JEMalloc 3.x
 
 ```sh
 wget http://www.canonware.com/download/jemalloc/jemalloc-3.5.1.tar.bz2
