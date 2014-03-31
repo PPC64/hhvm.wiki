@@ -9,7 +9,6 @@ baseurl=http://dl.hhvm.com/fedora/$releasever/$basearch/
 You can now install (or update) your package with the normal yum install process:
 
 ```
-wget http://dl.hhvm.com/conf/hhvm.gpg.key
-su -c 'rpm --import hhvm.gpg.key'
+su -c 'rpm --import http://dl.hhvm.com/conf/hhvm.gpg.key'
 su -c 'yum install hhvm'
 ```
