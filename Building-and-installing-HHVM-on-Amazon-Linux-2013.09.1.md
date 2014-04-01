@@ -1,4 +1,4 @@
-This process was tested against HHVM 2.3.
+This process was tested against HHVM 2.4.1. Build with an `m1.small` instance at the smallest.
 
 ## Dependencies
 
@@ -58,7 +58,7 @@ cd ..
 
 ### Intel Thread Building Blocks (tbb) (4.0 or newer)
 
-This build of Amazon Linux only has TBB 2.x available, so we need to compile a newer version from source.
+This build of Amazon Linux only has TBB 2.x available, so we need to compile a newer version from source. Known issues: [#1568](https://github.com/facebook/hhvm/issues/1568).
 
 ```sh
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
