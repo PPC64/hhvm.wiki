@@ -156,4 +156,12 @@ Eval {
 }
 ```
 
+Or the `config.ini` equivalent (not tested):
+
+```ini
+hhvm.eval.jit_a_size = 134217728
+hhvm.eval.jit_a_stubs_size = 134217728
+hhvm.eval.jit_global_data_size = 67108864
+```
+
 Beefier instance types don't have this issue, although it would still be a good idea to tweak your settings for your instance type.
