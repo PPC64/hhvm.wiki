@@ -1,3 +1,5 @@
+This process was tested against HHVM 2.3.
+
 ## Dependencies
 
 ```sh
