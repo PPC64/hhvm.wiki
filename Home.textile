@@ -34,7 +34,7 @@ Here are some guides for how to get HHVM up and running on your distro:
 * [[Arch | https://aur.archlinux.org/packages/hhvm]]
 * [[Gentoo|Building-and-installing-HHVM-on-Gentoo]]
 * [[Vagrant VM with Ubuntu 12.04|https://github.com/javer/hhvm-vagrant-vm]]
-* [[Amazon Linux 2013.09.1|Building-and-installing-HHVM-on-Amazon-Linux-2013.09.1]]
+* [[Amazon Linux 2014.03|Building-and-installing-HHVM-on-Amazon-Linux-2014.03]]
 * [[Others|https://github.com/facebook/hhvm/wiki/_pages]]
 
 Mac OS X and FreeBSD are not officially supported or tested but for those who want to experiment or help out:
