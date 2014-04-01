@@ -128,7 +128,7 @@
 
 ### What is the process for committing code to HHVM?
 
-> Code is committed to HHVM via [pull requests](https://github.com/facebook/hhvm/pulls). After you provide a pull request, the HHVM will review the changes and either accept the diff or ask for further updates or clarifications. Once the pull request is accepted, it is pushed and landed into the HHVM source base. 
+> Code is committed to HHVM via [pull requests](https://github.com/facebook/hhvm/pulls). After you provide a pull request, the HHVM team will review the changes and either accept the diff or ask for further updates or clarifications. Once the pull request is accepted, it is pushed and landed into the HHVM source base. 
 
 > We are looking to see if it is possible to make this process more direct moving forward.
 
