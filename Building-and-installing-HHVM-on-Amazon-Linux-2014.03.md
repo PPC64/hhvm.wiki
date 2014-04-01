@@ -80,12 +80,9 @@ cd ..
 
 ### libDwarf
 
-As per issue [#1337](https://github.com/facebook/hhvm/issues/1337): Only the `20120410` tag seems to work.
-
 ```sh
 git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
 cd libdwarf/libdwarf && \
-git checkout 20120410 && \
 ./configure && \
 make && \
 sudo cp libdwarf.a /usr/lib64/ && \
