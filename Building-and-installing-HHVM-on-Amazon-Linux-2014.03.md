@@ -18,7 +18,7 @@ sudo yum -y install \
 	curl-devel \
 	elfutils-libelf-devel \
 	expat-devel \
-	gcc47-c++ \
+	gcc-c++ \
 	gd-devel \
 	git \
 	jemalloc-devel \
