@@ -2,14 +2,15 @@ Our release cadence tries for every 8 weeks on Thursdays. The branch for a parti
 
 # Dates
 
-* 3.0.0 March 27th 2014 - Branch cut March 17th 2014
 * 3.1.0 May 22nd 2014 - Branch cut May 12th 2014
+* 3.2.0 July 7th 2014 - Branch cut July 17th 2014
 
 # Previous Releases
 
-* [2.4.0](http://www.hhvm.com/blog/3287/hhvm-2-4-0) February 1st 2014
-* [2.3.0](http://www.hhvm.com/blog/2393/hhvm-2-3-0-and-travis-ci) December 13th 2013
-* [2.2.0](http://www.hhvm.com/blog/1301/hhvm-2-2-0) October 17th 2013 
+* [3.0.0](http://hhvm.com/blog/4349/hhvm-3-0-0) March 27th 2014
+* [2.4.0](http://hhvm.com/blog/3287/hhvm-2-4-0) February 1st 2014
+* [2.3.0](http://hhvm.com/blog/2393/hhvm-2-3-0-and-travis-ci) December 13th 2013
+* [2.2.0](http://hhvm.com/blog/1301/hhvm-2-2-0) October 17th 2013 
 
 ## Why?
 
