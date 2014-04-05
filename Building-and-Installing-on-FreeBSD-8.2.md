@@ -23,6 +23,11 @@ gmake
 gmake install
 </pre>
 
+It seems that git above is down, but the site is up. So one can use:
+http://www.canonware.com/download/jemalloc/
+or
+https://github.com/jemalloc/jemalloc/tree/master
+
 ## Fix for CClient 2007
 <pre>
 cd /usr/local/lib
