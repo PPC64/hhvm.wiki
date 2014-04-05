@@ -4,7 +4,7 @@ HHVM is used by Facebook to serve billions of web requests per day. To date, HHV
 
 For general discussion and the latest news about HHVM, check out [hhvm.com](http://hhvm.com/) and our [Facebook page](http://www.facebook.com/hphp).
 
-If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a github issue [here](https://github.com/facebook/hhvm/issues). We are also happy to review and take code contributions [here](https://github.com/facebook/hhvm/pulls).
+If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a [github issue](https://github.com/facebook/hhvm/issues). We are also happy to review and take [code contributions](https://github.com/facebook/hhvm/pulls).
 
 ## Why HHVM
 
