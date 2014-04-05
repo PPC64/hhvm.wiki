@@ -1,16 +1,17 @@
-HHVM is an open-source virtual machine designed for executing programs written in Hack and PHP. HHVM uses a just-in-time compilation approach to achieve superior performance while maintaining the flexibility and ease of use that PHP developers are accustomed to (dynamic features like eval(), rapid run-edit-debug cycle, etc).
+Where we are now - 3.0, fastcgi, 100% frameworks, 
+Where are we going - Open Development, HNI changes, Bug Debt, HHVM is an open-source virtual machine designed for executing programs written in Hack and PHP. HHVM uses a just-in-time compilation approach to achieve superior performance while maintaining the flexibility and ease of use that PHP developers are accustomed to (dynamic features like eval(), rapid run-edit-debug cycle, etc).
 
 HHVM is used by Facebook to serve billions of web requests per day. To date, HHVM (and its predecessor HPHPc before it) has realized over a 9x increase in web request throughput and over a 5x reduction in memory consumption for Facebook compared with the Zend PHP 5.2 engine + APC.
 
-For general discussion and the latest news about HHVM, check out "hhvm.com":http://www.hhvm.com/ and our "Facebook page":http://www.facebook.com/hphp.
+For general discussion and the latest news about HHVM, check out [hhvm.com](http://hhvm.com/) and our [Facebook page](http://www.facebook.com/hphp).
 
-If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a github issue "here":https://github.com/facebook/hhvm/issues. We are also happy to review and take code contributions "here":https://github.com/facebook/hhvm/pulls.
+If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a github issue [here](https://github.com/facebook/hhvm/issues). We are also happy to review and take code contributions [here](https://github.com/facebook/hhvm/pulls).
 
-h2. Why HHVM
+## Why HHVM
 
 One of the explicit design goals of HHVM was the ability to continue writing complex logic directly within PHP. Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++. Doing so ends up reducing the number of people who are able to work on the company's entire codebase. By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
 
-h2. Installing pre-built packages for HHVM
+## Installing pre-built packages for HHVM
 
 Prebuilt (64-bit) packages for some distributions are available as shown below:
 
@@ -20,7 +21,7 @@ Prebuilt (64-bit) packages for some distributions are available as shown below:
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
 * [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[6.x|Prebuilt HHVM 2.3 packages for Centos 6.x]] (unofficial)
 
-h2. Building HHVM
+## Building HHVM
 
 HHVM is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros.
 
@@ -42,9 +43,9 @@ Mac OS X and FreeBSD are not officially supported or tested but for those who wa
 * [[Building and installing HHVM on FreeBSD from ports]] (unofficial)
 * [[Building and installing HHVM on OSX 10.8]]  / [[10.9|Building and installing HHVM on OSX 10.9]] (unofficial)
 
-h2. Other things you can do with HHVM
+## Other things you can do with HHVM
 
 * [[Extensions]]
 * [[Tools]]
 
-The wiki content is licensed under "Creative Commons Attribution-ShareAlike License":http://creativecommons.org/licenses/by-sa/3.0/
+The wiki content is licensed under [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/3.0/)
