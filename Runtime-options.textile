@@ -535,7 +535,7 @@ h3. Debug Settings
 
 - FullBacktrace, ServerStackTrace, ServerErrorMessage, TranslateSource
 
-These settings turn on error messages in HTTP responses with detailed stacktrace information. TranslateSource will translate C++ file and line numbers into original PHP file and line numbers.
+These settings turn on error messages in HTTP responses with detailed stacktrace information. TranslateSource will translate C++ file and line numbers into original PHP file and line numbers. ServerErrorMessage will send the error message to the output stream.
 
 - RecordInput, ClearInputOnSuccess
 
