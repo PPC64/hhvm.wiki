@@ -43,6 +43,7 @@ sudo yum -y install \
 	svn \
 	wget \
 	libxslt-devel \
+	ImageMagick-devel \
 ;
 ```
 
