@@ -7,3 +7,11 @@ echo deb http://dl.hhvm.com/ubuntu precise main | sudo tee /etc/apt/sources.list
 sudo apt-get update
 sudo apt-get install hhvm
 ```
+```sh
+# If you are getting segfaults
+sudo apt-get install hhvm-dbg
+# Living on the edge (rebuilt everyday, unstable)
+sudo apt-get install hhvm-nightly
+# Segfaults in the nightly
+sudo apt-get install hhvm-nightly-dbg
+```
