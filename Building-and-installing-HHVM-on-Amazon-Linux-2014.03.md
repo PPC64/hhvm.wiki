@@ -42,6 +42,7 @@ sudo yum -y install \
 	readline-devel \
 	svn \
 	wget \
+	libxslt-devel \
 ;
 ```
 
