@@ -34,13 +34,12 @@ ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"
 ### Tap additional repositories
 
 ```sh
-brew tap homebrew/dupes
 brew tap homebrew/versions
 ```
 
 ### Install dependencies
 ```sh
-brew install freetype gettext cmake git libtool mcrypt oniguruma re2c autoconf libelf readline automake mysql-connector-c pcre gd icu4c libmemcached pkg-config tbb boost imagemagick mysql-connector-c++ binutils homebrew/dupes/ncurses curl homebrew/versions/gcc48 imap-uw libxslt
+brew install freetype gettext cmake git libtool mcrypt oniguruma re2c autoconf libelf readline automake mysql-connector-c pcre gd icu4c libmemcached pkg-config tbb boost imagemagick mysql-connector-c++ binutils curl homebrew/versions/gcc48 imap-uw libxslt
 brew install --cc=gcc-4.8 glog
 ```
 
@@ -78,7 +77,6 @@ cmake . \
     -DICU_DATA_LIBRARY=$(brew --prefix icu4c)/lib/libicudata.dylib \
     -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
     -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.dylib \
-    -DNCURSES_LIBRARY=$(brew --prefix ncurses)/lib/libncurses.dylib \
     -DCURL_INCLUDE_DIR=$(brew --prefix curl)/include \
     -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
     -DBOOST_INCLUDEDIR=$(brew --prefix boostfb)/include \
