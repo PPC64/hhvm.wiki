@@ -28,7 +28,7 @@ Here are some guides for how to get HHVM up and running on your distro:
 
 * [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]]
 * [[Mint 15|Building-and-installing-HHVM-on-Mint-15]]
-* [[Debian 6|Building-and-installing-HHVM-on-Debian-6]] / [[7|Building-and-installing-HHVM-on-Debian-7]]
+* [[Debian 6|Building-and-installing-HHVM-on-Debian-6]] / [[7|Building-and-installing-HHVM-on-Debian-7]] / [[8|Building-and-installing-HHVM-on-Debian-8]]
 * [[Fedora 19|Building-and-installing-HHVM-on-Fedora-19]]
 * [[CentOS 6.3|Building-and-installing-HHVM-on-CentOS-6.3]] / [[6.x|Building-and-installing-HHVM-on-CentOS-6.x]]
 * [[Arch | https://aur.archlinux.org/packages/hhvm]]
