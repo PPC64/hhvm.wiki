@@ -15,22 +15,15 @@ sudo apt-get install autoconf automake binutils-dev build-essential cmake g++ gi
   libmagickwand-dev libxslt1-dev ocaml-native-compilers
 ```
 
-### Downloading the HHVM source-code
+### Downloading and building the HHVM source-code
+
+Please ensure that your machine has more than 1GB of RAM
 
 ```sh
 mkdir dev
 cd dev
 export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/facebook/hhvm.git
-cd hhvm
-git submodule init
-cd ../
-```
-
-### Building HHVM
-
-Please ensure that your machine has more than 1GB of RAM
-```sh
 cd hhvm
 git submodule update --init
 cmake .
