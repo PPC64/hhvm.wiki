@@ -1,3 +1,5 @@
+These are options you put in `/etc/hhvm/config.hdf`.
+
 h2. Configurable Options
 
 Note that, in this documentation, we used "*" for names that the system doesn't care. In reality, one may always use a string or a name to better describe a node's purpose. Listed values are defaults, unless examples.
