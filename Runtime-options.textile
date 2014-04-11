@@ -1,4 +1,4 @@
-These are options you put in `/etc/hhvm/config.hdf`.
+These are options you put in @/etc/hhvm/config.hdf.
 
 h2. Configurable Options
 
