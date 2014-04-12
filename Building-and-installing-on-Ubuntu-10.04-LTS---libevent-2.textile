@@ -12,7 +12,7 @@ h3. Getting HipHop source-code
 ```
 mkdir hiphop
 cd hiphop
-git clone git://github.com/codeartists/hhvm.git
+git clone git://github.com/facebook/hhvm.git
 cd hhvm
 export CMAKE_PREFIX_PATH=`pwd`/../
 export HPHP_LIB=`pwd`/bin
