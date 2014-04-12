@@ -11,8 +11,7 @@ mkdir dev
 git clone git://github.com/facebook/hhvm.git
 export CMAKE_PREFIX_PATH=`pwd`
 cd hhvm
-git submodule init
-git submodule update
+git submodule update --init --recursive
 cd ..
 ```
 

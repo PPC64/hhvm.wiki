@@ -25,7 +25,7 @@ cd dev
 export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
-git submodule update --init
+git submodule update --init --recursive
 cmake .
 make
 ```

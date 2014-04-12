@@ -84,7 +84,7 @@ cd ..
 
 ```sh
 cd hhvm
-git submodule update --init
+git submodule update --init --recursive
 cmake .
 make
 ```

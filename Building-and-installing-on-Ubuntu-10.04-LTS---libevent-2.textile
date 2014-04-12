@@ -67,8 +67,7 @@ h3. Building HipHop
 
 ```
 cd hhvm
-git submodule init
-git submodule update
+git submodule update --init --recursive
 cmake .
 make
 ```

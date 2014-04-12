@@ -123,7 +123,7 @@ make install
 # hiphop
 cd hhvm
 export PATH=$PATH:$CMAKE_PREFIX_PATH/bin
-git submodule update --init
+git submodule update --init --recursive
 cmake .
 make -j 8
 ```

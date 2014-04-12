@@ -265,8 +265,7 @@ ldconfig
 
 ```sh
 cd hhvm
-git submodule init
-git submodule update --recursive
+git submodule update --init --recursive
 cmake .
 make
 ```

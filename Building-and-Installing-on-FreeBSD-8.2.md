@@ -45,8 +45,7 @@ mkdir libs
 <pre>
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
-git submodule init
-git submodule update
+git submodule update --init --recursive
 </pre>
 
 ## Configure environment for GCC 4.6

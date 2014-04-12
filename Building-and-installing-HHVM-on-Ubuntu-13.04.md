@@ -25,7 +25,7 @@ cd dev
 export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
-git submodule init
+git submodule update --init --recursive
 cd ..
 ```
 
@@ -34,7 +34,6 @@ cd ..
 Make sure your machine has more than 1GB RAM
 ```sh
 cd hhvm
-git submodule update
 cmake .
 make
 ```
