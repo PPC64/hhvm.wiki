@@ -27,7 +27,7 @@ Make sure that your system time is correct, otherwise ./configure will fail.
 wget http://curl.haxx.se/download/curl-7.21.2.tar.gz
 tar -xvzf curl-7.21.2.tar.gz
 cd curl-7.21.2
-cp ../hhvm/src/third_party/libcurl.fb-changes.diff .
+cp ../hhvm/third-party/libcurl.fb-changes.diff .
 patch -p1 < libcurl.fb-changes.diff
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
