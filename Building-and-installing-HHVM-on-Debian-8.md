@@ -34,6 +34,7 @@ export CMAKE_PREFIX_PATH=`pwd`
 
 ```sh
 cd hhvm
+git submodule update --init    # check out the 'folly' library
 cmake .
 make
 ```
