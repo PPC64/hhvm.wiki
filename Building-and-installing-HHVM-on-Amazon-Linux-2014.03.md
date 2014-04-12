@@ -54,7 +54,7 @@ cd ~ && \
 git clone git://github.com/facebook/hhvm.git && \
 cd hhvm && \
 git checkout HHVM-3.0.1 && \
-git submodule update --init --recursive && ]
+git submodule update --init --recursive && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
 cd ..
 ```
