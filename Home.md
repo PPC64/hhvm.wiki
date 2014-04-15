@@ -12,8 +12,9 @@ One of the explicit design goals of HHVM was the ability to continue writing com
 
 ## Installing pre-built packages for HHVM
 
-Prebuilt (64-bit) packages for some distributions are available as shown below:
+Prebuilt (64-bit) packages for some distributions are available as shown below :
 
+* [package/build scripts github repo](https://github.com/hhvm/packaging/)
 * [[Ubuntu 10.04 (lucid)|Prebuilt packages on Ubuntu 10.04]] / [[Ubuntu 12.04 (precise)|Prebuilt packages on Ubuntu 12.04]] / [[Ubuntu 13.10 (saucy)|Prebuilt packages on Ubuntu 13.10]]
 * [[Debian 7 (wheezy)|Prebuilt packages on Debian 7]] / [[Debian 8 (jessie)|Prebuilt packages on Debian 8]]
 * [[Fedora 20|Prebuilt packages on Fedora 20]]
