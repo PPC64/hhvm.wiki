@@ -1,4 +1,4 @@
-Taken from [nareshv.blogspot.com](http://nareshv.blogspot.in/2013/05/install-hhvm-hhvm-on-centos-64-64.html)
+Taken from [nareshv.blogspot.com](http://nareshv.blogspot.com/2013/05/install-hhvm-hiphop-php-on-centos-64-64.html)
 
 1. Install Centos 6.4 64-bit (minimal is preferred)
 
