@@ -93,7 +93,3 @@ cmake . \
     -DLIBMAGICKWAND_LIBRARIES=$(brew --prefix imagemagick)/lib/libMagickWand-6.Q16.dylib
 make -j4
 ```
-
-### Notes
-
-Currently http://trac.macports.org/ticket/41033 affects compilation in debug builds. The workaround listed inside this issue appears to work.
