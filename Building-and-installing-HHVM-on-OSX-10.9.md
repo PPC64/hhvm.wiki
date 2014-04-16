@@ -43,7 +43,7 @@ brew install freetype gettext cmake git libtool mcrypt oniguruma re2c autoconf l
              readline automake mysql-connector-c pcre gd icu4c libmemcached pkg-config \
              tbb boost imagemagick mysql-connector-c++ binutils curl homebrew/versions/gcc48 \
              imap-uw libxslt libevent
-brew install -—build-from-source --cc=gcc-4.8 glog boost
+brew install --build-from-source --cc=gcc-4.8 glog boost
 ```
 
 Install some packages that are not (yet) part of homebrew:
