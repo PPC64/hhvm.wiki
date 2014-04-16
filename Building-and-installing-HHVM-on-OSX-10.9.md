@@ -70,8 +70,8 @@ cmake . \
     -DLIBIBERTY_LIB=$(brew --prefix gcc48)/lib/x86_64/libiberty-4.8.a \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
-    -DLIBEVENT_LIB=$(brew --prefix libeventfb)/lib/libevent.dylib \
-    -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libeventfb)/include \
+    -DLIBEVENT_LIB=$(brew --prefix libevent)/lib/libevent.dylib \
+    -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libevent)/include \
     -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
     -DICU_LIBRARY=$(brew --prefix icu4c)/lib/libicuuc.dylib \
     -DICU_I18N_LIBRARY=$(brew --prefix icu4c)/lib/libicui18n.dylib \
@@ -80,8 +80,8 @@ cmake . \
     -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.dylib \
     -DCURL_INCLUDE_DIR=$(brew --prefix curl)/include \
     -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
-    -DBOOST_INCLUDEDIR=$(brew --prefix boostfb)/include \
-    -DBOOST_LIBRARYDIR=$(brew --prefix boostfb)/lib \
+    -DBOOST_INCLUDEDIR=$(brew --prefix boost)/include \
+    -DBOOST_LIBRARYDIR=$(brew --prefix boost)/lib \
     -DBoost_USE_STATIC_LIBS=ON \
     -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemallocfb)/include \
     -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib \
