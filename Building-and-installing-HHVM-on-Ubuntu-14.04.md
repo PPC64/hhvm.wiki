@@ -18,9 +18,6 @@ sudo apt-get install autoconf automake binutils-dev build-essential cmake g++ gi
 ### Downloading the HHVM source-code
 
 ```sh
-mkdir dev
-cd dev
-export CMAKE_PREFIX_PATH=`pwd`
 git clone git://github.com/facebook/hhvm.git
 cd hhvm
 git submodule update --init --recursive
