@@ -1,7 +1,3 @@
-Mirrors:
-* http://dl.hhvm.com/debian/
-* http://mirror.mephi.ru/hhvm/debian/
-
 To install prebuilt packages for Debian 8 (amd64):
 
 ```sh
@@ -18,3 +14,5 @@ sudo apt-get install hhvm-nightly
 # Segfaults in the nightly
 sudo apt-get install hhvm-nightly-dbg
 ```
+
+If this repo is slow for you, choose a different [[Mirror]].

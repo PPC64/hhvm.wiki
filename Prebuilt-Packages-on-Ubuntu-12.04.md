@@ -1,7 +1,3 @@
-Mirrors:
-* http://dl.hhvm.com/ubuntu/
-* http://mirror.mephi.ru/hhvm/ubuntu/
-
 To install prebuilt packages for Ubuntu 12.04 (amd64):
 
 ```sh
@@ -20,3 +16,5 @@ sudo apt-get install hhvm-nightly
 # Segfaults in the nightly
 sudo apt-get install hhvm-nightly-dbg
 ```
+
+If this repo is slow for you, choose a different [[Mirror]].
