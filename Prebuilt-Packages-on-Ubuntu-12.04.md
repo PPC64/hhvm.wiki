@@ -1,3 +1,7 @@
+Mirrors:
+* http://dl.hhvm.com/ubuntu/
+* http://mirror.mephi.ru/hhvm/ubuntu/
+
 To install prebuilt packages for Ubuntu 12.04 (amd64):
 
 ```sh
