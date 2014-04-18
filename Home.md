@@ -18,7 +18,7 @@ Prebuilt (64-bit) packages for some distributions are available as shown below (
 * [[Debian 7 (wheezy)|Prebuilt packages on Debian 7]] / [[Debian 8 (jessie)|Prebuilt packages on Debian 8]]
 * [[Fedora 20|Prebuilt packages on Fedora 20]]
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
-* [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[6.x|Prebuilt HHVM 2.3 packages for Centos 6.x]] (unofficial)
+* [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[6.x|Prebuilt-Packages-on-Centos-6.x]] (unofficial)
 
 ## Building HHVM
 
