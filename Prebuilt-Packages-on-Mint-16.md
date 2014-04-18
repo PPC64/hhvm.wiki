@@ -1,3 +1,7 @@
+Mirrors:
+* http://dl.hhvm.com/mint/
+* http://mirror.mephi.ru/hhvm/mint/
+
 To install prebuilt packages for Ubuntu 13.10 (amd64):
 
 ```sh
