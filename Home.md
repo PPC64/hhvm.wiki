@@ -14,7 +14,7 @@ One of the explicit design goals of HHVM was the ability to continue writing com
 
 Prebuilt (64-bit) packages for some distributions are available as shown below (mostly built from [this repo](https://github.com/hhvm/packaging/)):
 
-* [[Ubuntu 10.04 (lucid)|Prebuilt packages on Ubuntu 10.04]] / [[Ubuntu 12.04 (precise)|Prebuilt packages on Ubuntu 12.04]] / [[Ubuntu 13.10 (saucy)|Prebuilt packages on Ubuntu 13.10]]
+* [[Ubuntu 10.04 (lucid)|Prebuilt packages on Ubuntu 10.04]] / [[Ubuntu 12.04 (precise)|Prebuilt packages on Ubuntu 12.04]] / [[Ubuntu 14.04 (saucy)|Prebuilt packages on Ubuntu 14.04]]
 * [[Debian 7 (wheezy)|Prebuilt packages on Debian 7]] / [[Debian 8 (jessie)|Prebuilt packages on Debian 8]]
 * [[Fedora 20|Prebuilt packages on Fedora 20]]
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
@@ -26,7 +26,7 @@ HHVM is currently under heavy development and at present we only actively test o
 
 Here are some guides for how to get HHVM up and running on your distro:
 
-* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.04|Building-and-installing-HHVM-on-Ubuntu-13.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]]
+* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]] / [[14.04|Building-and-installing-HHVM-on-Ubuntu-14.04]]
 * [[Mint 15|Building-and-installing-HHVM-on-Mint-15]]
 * [[Debian 6|Building-and-installing-HHVM-on-Debian-6]] / [[7|Building-and-installing-HHVM-on-Debian-7]] / [[8|Building-and-installing-HHVM-on-Debian-8]]
 * [[Fedora 19|Building-and-installing-HHVM-on-Fedora-19]]
