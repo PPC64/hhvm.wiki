@@ -1,3 +1,7 @@
+Mirrors:
+* http://dl.hhvm.com/debian/
+* http://mirror.mephi.ru/hhvm/debian/
+
 To install prebuilt packages for Debian 7 (amd64):
 
 ```sh
