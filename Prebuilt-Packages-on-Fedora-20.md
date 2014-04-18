@@ -1,3 +1,7 @@
+Mirrors:
+* http://dl.hhvm.com/fedora/
+* http://mirror.mephi.ru/hhvm/fedora/
+
 To install prebuilt packages for Fedora 20 (amd64), add the HHVM repository to your `/etc/yum.repos.d/hhvm.repo`
 
 ```
