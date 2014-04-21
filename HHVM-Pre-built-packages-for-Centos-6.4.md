@@ -1,4 +1,4 @@
-**These are community-provided packages not supported by the HHVM team**
+**These are community-provided packages not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.4**
 
 Taken from [nareshv.blogspot.com](http://nareshv.blogspot.com/2013/05/install-hhvm-hiphop-php-on-centos-64-64.html)
 
