@@ -4,7 +4,7 @@ _(This page is a work in progress. Instructions are for building the HipHop VM, 
 
 ```sh
 echo "deb http://ftp.nl.debian.org/debian testing main" >> /etc/apt/sources.list
-echo 'APT::Default-release "stable";' > /etc/apt/apt.conf.d/51stable
+echo 'APT::Default-Release "stable";' > /etc/apt/apt.conf.d/51stable
 apt-get update
 
 apt-get install git-core cmake libmysqlclient-dev \
