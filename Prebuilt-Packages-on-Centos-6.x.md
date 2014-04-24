@@ -7,5 +7,6 @@
     sudo yum install hhvm
 
 
+## Alternatives
 
 There are also some up-to-date packages for HHVM available from http://www.hop5.in/
