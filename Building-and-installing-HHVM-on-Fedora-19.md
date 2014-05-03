@@ -8,6 +8,7 @@ sudo yum install git svn cpp make autoconf automake libtool patch memcached gcc-
 
 ```sh
 mkdir dev
+cd dev
 git clone git://github.com/facebook/hhvm.git
 export CMAKE_PREFIX_PATH=`pwd`
 cd hhvm
