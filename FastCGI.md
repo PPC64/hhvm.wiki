@@ -66,7 +66,7 @@ The default FastCGI configuration from Nginx should work just fine with HHVM-Fas
     fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
     include        fastcgi_params;
 
-If using a TCP socket, replace `unix:/var/run/hhvm/sock` with `127.0.0.1:9000`. 
+If using a TCP socket, replace `unix:/var/run/hhvm/hhvm.sock` with `127.0.0.1:9000`. 
 
 The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
 
