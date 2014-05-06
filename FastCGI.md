@@ -61,7 +61,7 @@ Consult the `FastCGIExternalServer` documentation to see how to use a tcp host i
 The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following directives inside one of your `location` directives:
 
     root /path/to/your/www/root/goes/here;
-    fastcgi_pass   unix:/var/run/hhvm/sock;
+    fastcgi_pass   unix:/var/run/hhvm/hhvm.sock;
     fastcgi_index  index.php;
     fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
     include        fastcgi_params;
