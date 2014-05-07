@@ -1,3 +1,5 @@
+# Distro Building Instructions
+
 * [Amazon Linux 2014.03](Building and installing HHVM on Amazon Linux 2014.03)
 * [CentOS 5](Building and installing HHVM on CentOS 5)
 * [CentOS 6.3](Building and installing HHVM on CentOS 6.3)
@@ -25,5 +27,6 @@
 * [Ubuntu 14.04](Building and installing HHVM on Ubuntu 14.04)
 * [Ubuntu 14.04 (arm64)](Building and installing HHVM on Ubuntu 14.04 (arm64))
 
-Other components
+# Other components
+
 * [Building the Hack Typechecker](Building the Hack Typechecker)
