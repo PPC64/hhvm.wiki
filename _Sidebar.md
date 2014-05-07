@@ -1,11 +1,11 @@
-### Important Links
 * [Compiling](Building and Installing HHVM)
 * [Packages](Prebuilt Packages for HHVM)
 * [How to Report Issues](How to Report Issues)
 * [FAQ](FAQ)
 * [Release Schedule](Release Schedule)
 
-### Other
+***
+
 * [Cherry Pick Requests](Cherry Pick Requests)
 * [Extension API](Extension API)
 * [Extensions](Extensions)
