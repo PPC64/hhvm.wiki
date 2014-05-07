@@ -20,27 +20,7 @@ Prebuilt (64-bit) packages for some distributions are available as shown below (
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
 * [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[6.x|Prebuilt-Packages-on-Centos-6.x]] (unofficial)
 
-## Building HHVM
-
-HHVM is currently under heavy development and at present we only actively test on the Ubuntu distribution.  Building procedures should be fairly similar on other linux distros.
-
-Here are some guides for how to get HHVM up and running on your distro:
-
-* [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]] / [[14.04|Building-and-installing-HHVM-on-Ubuntu-14.04]]
-* [[Mint 15|Building-and-installing-HHVM-on-Mint-15]]
-* [[Debian 6|Building-and-installing-HHVM-on-Debian-6]] / [[7|Building-and-installing-HHVM-on-Debian-7]] / [[8|Building-and-installing-HHVM-on-Debian-8]]
-* [[Fedora 19|Building-and-installing-HHVM-on-Fedora-19]]
-* [[CentOS 6.3|Building-and-installing-HHVM-on-CentOS-6.3]] / [[6.x|Building-and-installing-HHVM-on-CentOS-6.x]]
-* [[Arch | https://aur.archlinux.org/packages/hhvm]]
-* [[Gentoo|Building-and-installing-HHVM-on-Gentoo]]
-* [[Vagrant VM with Ubuntu 12.04|https://github.com/javer/hhvm-vagrant-vm]]
-* [[Amazon Linux 2014.03|Building-and-installing-HHVM-on-Amazon-Linux-2014.03]]
-* [[Others|https://github.com/facebook/hhvm/wiki/_pages]]
-
-Mac OS X and FreeBSD are not officially supported or tested but for those who want to experiment or help out:
-
-* [[Building and installing HHVM on FreeBSD from ports]] (unofficial)
-* [[Building and installing HHVM on OSX 10.8]]  / [[10.9|Building and installing HHVM on OSX 10.9]] (unofficial)
+## [Building HHVM](Building-and-Installing-HHVM)
 
 ## Other things you can do with HHVM
 
