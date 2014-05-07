@@ -1,6 +1,6 @@
 # Distro Building Instructions
 
-## Featured
+## Common
 
 * [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]] / [[14.04|Building-and-installing-HHVM-on-Ubuntu-14.04]]
 * [[Mint 15|Building-and-installing-HHVM-on-Mint-15]]
