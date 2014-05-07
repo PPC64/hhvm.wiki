@@ -1,4 +1,5 @@
-* [Compiling](Building and installing HHVM)
+* [Compiling](Building and Installing HHVM)
+* [Packages](Prebuilt Packages for HHVM)
 * [Cherry Pick Requests](Cherry Pick Requests)
 * [Extension API](Extension API)
 * [Extensions](Extensions)
