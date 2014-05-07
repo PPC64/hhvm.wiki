@@ -29,4 +29,4 @@ https://github.com/facebook/hhvm/issues/766
 
 ## Submit Your Issue
 
-Using the guidelines above, [submit your issue here](https://github.com/facebook/hhvm/issues?labels=zend+incompatibility&state=closed).
+Using the guidelines above, [submit your issue here](https://github.com/facebook/hhvm/issues).
