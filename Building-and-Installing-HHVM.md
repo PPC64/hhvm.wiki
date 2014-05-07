@@ -1,5 +1,9 @@
 # Distro Building Instructions
 
+HHVM is currently under heavy development and at present we only actively test on the Ubuntu and Debian distribution. Building procedures should be fairly similar on other linux distros.
+
+Here are some guides for how to get HHVM up and running on your distro:
+
 ## Common
 
 * [[Ubuntu 12.04|Building-and-installing-HHVM-on-Ubuntu-12.04]] / [[13.10|Building-and-installing-HHVM-on-Ubuntu-13.10]] / [[14.04|Building-and-installing-HHVM-on-Ubuntu-14.04]]
