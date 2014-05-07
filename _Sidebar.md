@@ -10,7 +10,7 @@
 * [Extension API](Extension API)
 * [Extensions](Extensions)
 * [FastCGI](FastCGI)
-* [HHVM other extension share](HHVM other extension share)
+* [HHVM extensions](HHVM other extension share)
 * [Libevent Removal](Libevent Removal)
 * [License](License)
 * [Mirror](Mirror)
