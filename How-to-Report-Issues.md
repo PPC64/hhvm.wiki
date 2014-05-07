@@ -1,4 +1,4 @@
-If you're having problems with HipHop, please [submit an issue](https://github.com/facebook/hhvm/issues?labels=zend+incompatibility&state=closed). Here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
+If you're having problems with HipHop, please [submit an issue](https://github.com/facebook/hhvm/issues). Here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
 
 ## Use the latest build
 
