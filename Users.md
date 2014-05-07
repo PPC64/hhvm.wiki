@@ -1,12 +1,12 @@
 We're trying to keep track of people using HHVM, if you have a site using it feel free to add.
 
-* Facebook
+* [Facebook](http://facebook.com)
 * [Tom Kwok](http://tomkwok.com)
 * Hyves
 * Tuenti
 * [SIAPKu](http://siapku.com)
 * [GREE](http://gree-corp.com)
-* SkyFMS.com
+* [SkyFMS.com](SkyFMS.com)
 * [Miles By Motorcycle](http://miles-by-motorcycle.com/engineeringblog.html)
 * [Escalate.eu](http://escalate.eu/)
 * [Translatewiki.net](https://translatewiki.net/wiki/Thread:Support/HHVM)
