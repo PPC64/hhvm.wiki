@@ -1,14 +1,21 @@
 # Distro Building Instructions
 
+## Modern
+
 * [Amazon Linux 2014.03](Building and installing HHVM on Amazon Linux 2014.03)
-* [CentOS 5](Building and installing HHVM on CentOS 5)
-* [CentOS 6.3](Building and installing HHVM on CentOS 6.3)
 * [CentOS 6.4](Building and installing HHVM on CentOS 6.4)
-* [CentOS 6.x](Building and installing hhvm on centos 6.x)
-* [Debian 6](Building and installing HHVM on Debian 6)
 * [Debian 7](Building and installing HHVM on Debian 7)
 * [Debian 8](Building and installing HHVM on Debian 8)
 * [Fedora 19](Building and installing HHVM on Fedora 19)
+* [Ubuntu 12.04](Building and installing HHVM on Ubuntu 12.04)
+* [Ubuntu 14.04](Building and installing HHVM on Ubuntu 14.04)
+
+## Legacy
+
+* [CentOS 5](Building and installing HHVM on CentOS 5)
+* [CentOS 6.3](Building and installing HHVM on CentOS 6.3)
+* [CentOS 6.x](Building and installing hhvm on centos 6.x)
+* [Debian 6](Building and installing HHVM on Debian 6)
 * [FreeBSD from ports](Building and installing HHVM on FreeBSD from ports)
 * [FreeBSD 8.2](Building and Installing on FreeBSD 8.2)
 * [Gentoo](Building and installing HHVM on Gentoo)
