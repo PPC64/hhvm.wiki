@@ -16,6 +16,6 @@
 * [Package Maintainers](Package Maintainers)
 * [Reporting Crashes](Reporting Crashes)
 * [Running PHP programs](Running PHP programs with HHVM)
-* [Runtime options](Runtime options)
+* [Runtime Options](Runtime options)
 * [Tools](Tools)
 * [Users](Users)
