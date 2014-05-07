@@ -3,13 +3,13 @@
 * [How to Report Issues](How to Report Issues)
 * [FAQ](FAQ)
 * [Release Schedule](Release Schedule)
+* [Supported Extensions](Extensions)
+* [FastCGI](FastCGI)
 
 ***
 
+* [Building Extensions](Extension API)
 * [Cherry Pick Requests](Cherry Pick Requests)
-* [Extension API](Extension API)
-* [Extensions](Extensions)
-* [FastCGI](FastCGI)
 * [Libevent Removal](Libevent Removal)
 * [License](License)
 * [Mirrors](Mirror)
