@@ -57,7 +57,7 @@ source /etc/profile
 ```
 ### Build and install HHVM with all dependencies
 
-_Hint: Having much memory can prevent some errors (RAM + swap >= 8 GiB)_
+_Hint: Having enough memory can prevent some errors (RAM + swap >= 8 GiB)_
 
 ```sh
 sudo emerge hhvm
