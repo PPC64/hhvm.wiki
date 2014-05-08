@@ -54,7 +54,7 @@ Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod
 
 This will make all .php and .hh files go over to the FastCGI server. The `/var/www/fastcgi` folder above needs to exist and be writable by the webserver user.
 
-Consult the `FastCGIExternalServer` documentation to see how to use a tcp host instead of socket if needed.
+If you started `hhvm` with tcp host config (```-vServer.Port=9000```) change the line `FastCGIExternalServer` to  `FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -host <hhvm_host_ip>:9000 -pass-header Authorization -idle-timeout 300`, where `<hhvm_host_ip>` can be 127.0.0.1
 
 ## Making it work with Nginx
 
