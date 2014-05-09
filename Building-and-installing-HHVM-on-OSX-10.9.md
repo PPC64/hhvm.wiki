@@ -93,3 +93,23 @@ cmake . \
     -DLIBMAGICKWAND_LIBRARIES=$(brew --prefix imagemagick)/lib/libMagickWand-6.Q16.dylib
 make -j4
 ```
+
+### Trouble shooting
+
+If you see errors like this
+```
+Linking CXX executable hhvm
+Undefined symbols for architecture x86_64:
+  "boost::match_results<__gnu_cxx::__normal_iterator<char const*, std::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<boost::sub_match<__gnu_cxx::__normal_iterator<char const*, std::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > >::maybe_assign(boost::match_results<__gnu_cxx::__normal_iterator<char const*, std::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<boost::sub_match<__gnu_cxx::__normal_iterator<char const*, std::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > > const&)", referenced from:
+```
+during the `make -j4` try uninstalling and reinstalling Boost.
+
+Unistall Boost
+```
+brew remove boost
+```
+
+Reinstall Boost
+```
+brew install --build-from-source --cc=gcc-4.8 boost
+```
