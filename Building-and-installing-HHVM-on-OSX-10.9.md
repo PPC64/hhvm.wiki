@@ -113,3 +113,8 @@ Reinstall Boost
 ```
 brew install --build-from-source --cc=gcc-4.8 boost
 ```
+
+Then re-run the make
+```
+make -j4
+```
