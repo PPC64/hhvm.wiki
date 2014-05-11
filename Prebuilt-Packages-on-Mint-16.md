@@ -16,3 +16,14 @@ sudo apt-get install hhvm-nightly-dbg
 ```
 
 If this repo is slow for you, choose a different [[Mirror]].
+
+***
+
+If you get the following error when trying to run hhvm:
+```sh
+hhvm: error while loading shared libraries: libboost_program_options.so.1.49.0: cannot open shared object file: No such file or directory
+```
+you may be able to fix it by simply installing the required packages (hhvm package incorrectly installs libboost 1.53):
+```sh
+sudo apt-get install libboost-filesystem1.49.0 libboost-program-options1.49.0 libboost-regex1.49.0 libboost-thread1.49.0
+```
