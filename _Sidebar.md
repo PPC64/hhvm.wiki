@@ -1,6 +1,7 @@
 * [Compiling](Building and Installing HHVM)
 * [Packages](Prebuilt Packages for HHVM)
 * [How to Report Issues](How to Report Issues)
+* [User Manual](http://docs.hhvm.com/)
 * [FAQ](FAQ)
 * [Release Schedule](Release Schedule)
 * [Supported Extensions](Extensions)
