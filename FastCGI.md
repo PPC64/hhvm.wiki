@@ -25,6 +25,8 @@ Note, all the usual options that are accepted by hhvm runtime can be used in Fas
 The recommended way of integrating with Apache is using `mod_proxy` `mod_proxy_fcgi`. Enable the modules, then in your Apache configuration, add a line as so:
 
     ProxyPass / fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/
+    # Or if you used a unix socket
+    # ProxyPass / unix:/var/run/hhvm/sock|fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/
 
 This will route *all* the traffic to the FastCGI server. If you want to route only certain requests (e.g. only those from a subdirectory or ending *.php, you can use `ProxyPassMatch`, e.g.
 
@@ -38,7 +40,9 @@ Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod
 
     <IfModule mod_fastcgi.c>
         Alias /hhvm.fastcgi /var/www/fastcgi/hhvm.fastcgi
-        FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
+        FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -host 127.0.0.1 -pass-header Authorization -idle-timeout 300
+        # Or if you used a unix socket
+        # FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
         <Directory "/var/www/fastcgi">
             <Files "hhvm.fastcgi">
                 Order deny,allow
@@ -54,19 +58,20 @@ Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod
 
 This will make all .php and .hh files go over to the FastCGI server. The `/var/www/fastcgi` folder above needs to exist and be writable by the webserver user.
 
-If you started `hhvm` with tcp host config (```-vServer.Port=9000```) change the line `FastCGIExternalServer` to  `FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -host <hhvm_host_ip>:9000 -pass-header Authorization -idle-timeout 300`, where `<hhvm_host_ip>` can be 127.0.0.1
+If you started `hhvm` as a socket, change the `FastCGIExternalServer` line to
+
 
 ## Making it work with Nginx
 
 The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following directives inside one of your `location` directives:
 
     root /path/to/your/www/root/goes/here;
-    fastcgi_pass   unix:/var/run/hhvm/hhvm.sock;
+    fastcgi_pass   127.0.0.1:9000;
+    # or if you used a unix socket 
+    # fastcgi_pass   unix:/var/run/hhvm/hhvm.sock;
     fastcgi_index  index.php;
     fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
     include        fastcgi_params;
-
-If using a TCP socket, replace `unix:/var/run/hhvm/hhvm.sock` with `127.0.0.1:9000`. 
 
 The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
 
