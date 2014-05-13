@@ -158,3 +158,6 @@
 > * [Bytecode specification](https://github.com/facebook/hhvm/blob/master/hphp/doc/bytecode.specification)
 
 ### I need a feature, but don't know how to implement it? What can I do to get this feature into HHVM?
+>Please [submit an issue](https://github.com/facebook/hhvm/wiki/How-to-Report-Issues). HHVM team or someone
+>else might want to implement it, if the feature is reasonable and the implementation is good enough,
+>it could mostly be merged. 
