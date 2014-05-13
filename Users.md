@@ -12,3 +12,4 @@ We're trying to keep track of people using HHVM, if you have a site using it fee
 * [Translatewiki.net](https://translatewiki.net/wiki/Thread:Support/HHVM)
 * [Hexagram - Native Advertising Exchange](https://hexagram.com/)
 * [etailer Solutions GmbH](http://www.etailer.de)
+* [Baidu Tieba](http://tieba.baidu.com)
