@@ -38,28 +38,32 @@ Consult `mod_proxy_fcgi` docs for more details on how to use `ProxyPass` and `Pr
 
 Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod-fastcgi` and then enable the module. Additionally you need the `actions` module which comes bundled with apache 2.2.
 
-    <IfModule mod_fastcgi.c>
-        Alias /hhvm.fastcgi /var/www/fastcgi/hhvm.fastcgi
-        FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -host 127.0.0.1 -pass-header Authorization -idle-timeout 300
-        # Or if you used a unix socket
-        # FastCGIExternalServer /var/www/fastcgi/hhvm.fastcgi -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
-        <Directory "/var/www/fastcgi">
-            <Files "hhvm.fastcgi">
-                Order deny,allow
-            </Files>
-        </Directory>
-    
-        AddHandler hhvm-hack-extension .hh
-        AddHandler hhvm-php-extension .php
+    a2enmod actions alias
 
-        Action hhvm-hack-extension /hhvm.fastcgi virtual
-        Action hhvm-php-extension /hhvm.fastcgi virtual
+In you virtual host add these lines:
+
+    <IfModule mod_fastcgi.c>
+        <FilesMatch \.php$>
+            SetHandler hhvm-php-extension
+        </FilesMatch>
+
+        <FilesMatch \.hh$>
+            SetHandler hhvm-hack-extension
+        </FilesMatch>
+
+        Alias /hhvm /hhvm
+        Action hhvm-php-extension /hhvm virtual
+        Action hhvm-hack-extension /hhvm virtual
+
+        FastCgiExternalServer /hhvm -host 127.0.0.1:9000 -pass-header Authorization -idle-timeout 300
     </IfModule>
 
-This will make all .php and .hh files go over to the FastCGI server. The `/var/www/fastcgi` folder above needs to exist and be writable by the webserver user.
+This will make all .php and .hh files go over to the FastCGI server.
+**Note:** It won't work without the "Alias /hhvm /hhvm" line!
 
 If you started `hhvm` as a socket, change the `FastCGIExternalServer` line to
 
+    FastCGIExternalServer /hhvm -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
 
 ## Making it work with Nginx
 
