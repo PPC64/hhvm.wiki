@@ -2,7 +2,7 @@ Our release cadence tries for every 8 weeks on Thursdays. The branch for a parti
 
 # Dates
 
-* 3.1.0 May 22nd 2014 - Branch cut May 12th 2014
+* 3.1.0 May 22nd 2014 - Branch cut May 12th 2014 - Delayed. :( There was an issue when the server is warming up we're seeing a lot of crashes. No ETD but we're investigating and don't want to push a buggy release.
 * 3.2.0 July 17th 2014 - Branch cut July 7th 2014
 
 # Previous Releases
