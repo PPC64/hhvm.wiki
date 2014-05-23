@@ -65,6 +65,8 @@ If you started `hhvm` as a socket, change the `FastCGIExternalServer` line to
 
     FastCGIExternalServer /hhvm -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
 
+**Note:** If you get a 404 not found please try adding: `-vServer.FixPathInfo=true`
+
 ## Making it work with Nginx
 
 The default FastCGI configuration from Nginx should work just fine with HHVM-FastCGI. For instance you might want to add the following directives inside one of your `location` directives:
