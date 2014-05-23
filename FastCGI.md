@@ -59,13 +59,35 @@ In you virtual host add these lines:
     </IfModule>
 
 This will make all .php and .hh files go over to the FastCGI server.
+
 **Note:** It won't work without the "Alias /hhvm /hhvm" line!
+
+**Note:** It won't work if "/hhvm" is real directory with real files and you are using mod_rewrite rules
 
 If you started `hhvm` as a socket, change the `FastCGIExternalServer` line to
 
     FastCGIExternalServer /hhvm -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
 
-**Note:** If you get a 404 not found please try adding: `-vServer.FixPathInfo=true`
+**Note:** If you use mod_rewrite or get a 404 not found please try adding: `-vServer.FixPathInfo=true`
+
+**Note:** If you get 403 (Access forbidden) try to enable access to "/hhvm" 
+
+```
+   <Location /hhvm>
+       # here we prevent direct access to this Location url,
+       # env=REDIRECT_STATUS will let us use this "/hhvm" url
+       # only after an internal redirect (by Action upper)
+       Order Deny,Allow
+       Deny from All
+       Allow from env=REDIRECT_STATUS
+   </Location>
+```
+or, if you want to allow urls like /hhvm/example.php
+```
+    <Location "/hhvm">
+    	Allow from all
+    </Location>
+```
 
 ## Making it work with Nginx
 
