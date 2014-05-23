@@ -19,4 +19,4 @@ Prebuilt (64-bit) packages of the latest release are available (mostly built fro
 * [Prebuilt Packages on Ubuntu 12.04](Prebuilt Packages on Ubuntu 12.04)
 * [Prebuilt Packages on Ubuntu 13.04](Prebuilt Packages on Ubuntu 13.04)
 * [Prebuilt Packages on Ubuntu 13.10](Prebuilt Packages on Ubuntu 13.10)
-* [Prebuilt packages on Ubuntu 14.04](Prebuilt packages on Ubuntu 14.04)
+* [Prebuilt Packages on Ubuntu 14.04](Prebuilt Packages on Ubuntu 14.04)
