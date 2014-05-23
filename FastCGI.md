@@ -68,9 +68,9 @@ If you started `hhvm` as a socket, change the `FastCGIExternalServer` line to
 
     FastCGIExternalServer /hhvm -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
 
-**Note:** If you use mod_rewrite or get a 404 not found please try adding: `-vServer.FixPathInfo=true`
+**Note:** If you use a mod_rewrite or get a 404 not found please try adding: `-vServer.FixPathInfo=true`
 
-**Note:** If you get 403 (Access forbidden) try to enable access to "/hhvm" 
+**Note:** If you get a 403 (Access forbidden, "client denied by server configuration: /hhvm" in error.log) try to enable access to "/hhvm" 
 
 ```
    <Location /hhvm>
