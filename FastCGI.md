@@ -103,6 +103,17 @@ The default FastCGI configuration from Nginx should work just fine with HHVM-Fas
 
 The traffic for the surrounding `location` directive will be now routed to the HHVM-FastCGI server.
 
+### Admin Server in Nginx
+
+If you ran with `-vAdminServer.Port=9001` then something like this would work:
+
+```
+location ~ {
+    fastcgi_pass   127.0.0.1:9001;
+    include        fastcgi_params;
+}
+```
+
 ## Architecture
 
 All the I/O is non-blocking. The server uses two types of threads: I/O worker threads and HHVM worker threads:
