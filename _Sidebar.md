@@ -10,8 +10,7 @@
 ***
 
 * [Building Extensions](Extension API)
-* [Cherry Pick Requests](Cherry Pick Requests)
-* [Libevent Removal](Libevent Removal)
+* [Libevent Removal Explanation](Libevent Removal)
 * [License](License)
 * [Mirrors](Mirror)
 * [Package Maintainers](Package Maintainers)
