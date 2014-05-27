@@ -1,460 +1,462 @@
 Here is the raw list of all possible ini settings that can go in your `/etc/hhvm/php.ini` or `/etc/hhvm/server.ini` file. Not all of them are useful, many are redundant, tons are useless (or only useful at Facebook scale) and many others are useful. There is lots of cleanup work to do here, but for now you get a sorted list, sorry.
 
-* hhvm.admin_server.password
-* hhvm.admin_server.passwords
-* hhvm.admin_server.port
-* hhvm.admin_server.thread_count
-* hhvm.allow_hhas
-* hhvm.apache.enable_in_cli
-* hhvm.authoritative_mode
-* hhvm.check_flush_on_user_close
-* hhvm.check_repo_auth_deserialize
-* hhvm.check_return_type_hints
-* hhvm.check_sym_link
-* hhvm.code_coverage_output_file
-* hhvm.debug.clear_input_on_success
-* hhvm.debug.core_dump_email
-* hhvm.debug.core_dump_report
-* hhvm.debug.core_dump_report_directory
-* hhvm.debug.full_backtrace
-* hhvm.debugger.default_sandbox_path
-* hhvm.debugger.disable_ipv6
-* hhvm.debugger.enable_debugger
-* hhvm.debugger.enable_debugger_color
-* hhvm.debugger.enable_debugger_prompt
-* hhvm.debugger.enable_debugger_server
-* hhvm.debugger.enable_debugger_usage_log
-* hhvm.debugger.port
-* hhvm.debugger.rpc.default_auth
-* hhvm.debugger.rpc.default_port
-* hhvm.debugger.rpc.default_timeout
-* hhvm.debugger.rpc.host_domain
-* hhvm.debugger.signal_timeout
-* hhvm.debugger.startup_document
-* hhvm.debug.local_memcache
-* hhvm.debug.memcache_read_only
-* hhvm.debug.native_stack_trace
-* hhvm.debug.profiler_output_dir
-* hhvm.debug.record_input
-* hhvm.debug.server_error_message
-* hhvm.debug.server_stack_trace
-* hhvm.debug.simple_counter.sample_stack_count
-* hhvm.debug.simple_counter.sample_stack_depth
-* hhvm.debug.translate_leak_stack_trace
-* hhvm.debug.translate_source
-* hhvm.disable_some_repo_auth_notices
-* hhvm.dump_ast
-* hhvm.dump_bytecode
-* hhvm.dump_hhas
-* hhvm.dump_ring_buffer_on_crash
-* hhvm.dump_tc
-* hhvm.dump_tcanchors
-* hhvm.dynamic_extension_path
-* hhvm.dynamic_invoke_functions
-* hhvm.enable_alternative
-* hhvm.enable_args_in_backtraces
-* hhvm.enable_asp_tags
-* hhvm.enable_emit_switch
-* hhvm.enable_emitter_stats
-* hhvm.enable_hip_hop_experimental_syntax
-* hhvm.enable_numa
-* hhvm.enable_numa_local
-* hhvm.enable_obj_destruct_call
-* hhvm.enable_short_tags
-* hhvm.enable_xhp
-* hhvm.enable_zend_compat
-* hhvm.error_handling.assert_active
-* hhvm.error_handling.assert_warning
-* hhvm.error_handling.call_user_handler_on_fatals
-* hhvm.error_handling.enable_hip_hop_errors
-* hhvm.error_handling.max_loop_count
-* hhvm.error_handling.max_serialized_string_size
-* hhvm.error_handling.no_infinite_loop_detection
-* hhvm.error_handling.no_infinite_recursion_detection
-* hhvm.error_handling.notice_frequency
-* hhvm.error_handling.throw_bad_type_exceptions
-* hhvm.error_handling.throw_exception_on_bad_method_call
-* hhvm.error_handling.throw_invalid_arguments
-* hhvm.error_handling.throw_missing_arguments
-* hhvm.error_handling.throw_too_many_arguments
-* hhvm.error_handling.warning_frequency
-* hhvm.error_handling.warn_too_many_arguments
-* hhvm.fb303server.enable
-* hhvm.fb303server.pool_threads
-* hhvm.fb303server.port
-* hhvm.fb303server.thread_stack_size_mb
-* hhvm.fb303server.worker_threads
-* hhvm.fiber.thread_count
-* hhvm.force_hh
-* hhvm.gdb_sync_chunks
-* hhvm.hack.lang.disallow_dynamic_var_env_funcs
-* hhvm.hack.lang.ints_overflow_to_ints
-* hhvm.hack.lang.strict_array_fill_keys
-* hhvm.hhbcarena_chunk_size
-* hhvm.hhbcrelax_guards
-* hhvm.hhiralloc_simdregs
-* hhvm.hhiralways_inline_max_cost
-* hhvm.hhirbytecode_control_flow
-* hhvm.hhircse
-* hhvm.hhirdead_code_elim
-* hhvm.hhirdirect_exit
-* hhvm.hhirenable_callee_saved_opt
-* hhvm.hhirenable_coalescing
-* hhvm.hhirenable_gen_time_inlining
-* hhvm.hhirenable_pre_coloring
-* hhvm.hhirextra_opt_pass
-* hhvm.hhirgenerate_asserts
-* hhvm.hhirgen_opts
-* hhvm.hhirinline_frame_opts
-* hhvm.hhirinlining_max_cost
-* hhvm.hhirinlining_max_depth
-* hhvm.hhirinlining_max_return_dec_refs
-* hhvm.hhirjump_opts
-* hhvm.hhirnum_free_regs
-* hhvm.hhirprediction_opts
-* hhvm.hhirrefcount_opts
-* hhvm.hhirrefcount_opts_always_sink
-* hhvm.hhirrelax_guards
-* hhvm.hhirsimplification
-* hhvm.hhirstress_codegen_blocks
-* hhvm.hhirvalidate_ref_count
-* hhvm.hhprof_server.allocation_profile
-* hhvm.hhprof_server.enabled
-* hhvm.hhprof_server.filter.min_alloc_per_req
-* hhvm.hhprof_server.filter.min_bytes_per_req
-* hhvm.hhprof_server.port
-* hhvm.hhprof_server.profile_client_mode
-* hhvm.hhprof_server.threads
-* hhvm.hhprof_server.timeout_seconds
-* hhvm.hot_func_threshold
-* hhvm.http.default_timeout
-* hhvm.http.slow_query_threshold
-* hhvm.initial_named_entity_table_size
-* hhvm.initial_static_string_table_size
-* hhvm.jit
-* hhvm.jit_acold_size
-* hhvm.jit_afrozen_size
-* hhvm.jit_ahot_size
-* hhvm.jit_always_interp_one
-* hhvm.jit_amax_usage
-* hhvm.jit_aprof_size
-* hhvm.jit_asize
-* hhvm.jit_astubs_size
-* hhvm.jit_compare_regions
-* hhvm.jit_disabled_by_hphpd
-* hhvm.jit_dry_runs
-* hhvm.jit_enable_rename_function
-* hhvm.jit_global_data_size
-* hhvm.jit_global_translation_limit
-* hhvm.jit_keep_dbg_files
-* hhvm.jit_max_translations
-* hhvm.jit_no_gdb
-* hhvm.jit_pgo
-* hhvm.jit_pgohot_only
-* hhvm.jit_pgoregion_selector
-* hhvm.jit_pgorelease_vvmin_percent
-* hhvm.jit_pgothreshold
-* hhvm.jit_pgouse_post_conditions
-* hhvm.jit_profile_path
-* hhvm.jit_profile_record
-* hhvm.jit_profile_requests
-* hhvm.jit_pseudomain
-* hhvm.jit_region_selector
-* hhvm.jit_require_write_lease
-* hhvm.jit_stress_lease
-* hhvm.jit_stress_type_pred_percent
-* hhvm.jit_target_cache_size
-* hhvm.jit_trampolines
-* hhvm.jit_trans_counters
-* hhvm.jit_type_prediction
-* hhvm.jit_unlikely_dec_ref_percent
-* hhvm.jit_use_vtune_api
-* hhvm.jit_warmup_requests
-* hhvm.keep_perf_pid_map
-* hhvm.log.access_log_default_format
-* hhvm.log.admin_log.file
-* hhvm.log.admin_log.format
-* hhvm.log.admin_log.sym_link
-* hhvm.log.always_escape_log
-* hhvm.log.always_log_unhandled_exceptions
-* hhvm.log.drop_cache_chunk_size
-* hhvm.log.file
-* hhvm.log.header
-* hhvm.log.header_mangle
-* hhvm.log.injected_stack_trace
-* hhvm.log.max_messages_per_request
-* hhvm.log.native_stack_trace
-* hhvm.log.no_silencer
-* hhvm.log.runtime_error_reporting_level
-* hhvm.log.sym_link
-* hhvm.log.use_cronolog
-* hhvm.log.use_log_file
-* hhvm.log.use_request_log
-* hhvm.log.use_syslog
-* hhvm.machine.cpu
-* hhvm.machine.name
-* hhvm.machine.tier
-* hhvm.mail.force_extra_parameters
-* hhvm.mail.sendmail_path
-* hhvm.map_hot_text_huge
-* hhvm.map_tchuge
-* hhvm.map_tgt_cache_huge
-* hhvm.max_low_mem_huge_pages
-* hhvm.max_user_function_id
-* hhvm.mysql.connect_timeout
-* hhvm.mysql.kill_on_timeout
-* hhvm.mysql.localize
-* hhvm.mysql.max_retry_open_on_fail
-* hhvm.mysql.max_retry_query_on_fail
-* hhvm.mysql.read_only
-* hhvm.mysql.read_timeout
-* hhvm.mysql.slow_query_threshold
-* hhvm.mysql.socket
-* hhvm.mysql.typed_results
-* hhvm.mysql.wait_timeout
-* hhvm.pagelet_server.queue_limit
-* hhvm.pagelet_server.thread_count
-* hhvm.pagelet_server.thread_drop_cache_timeout_seconds
-* hhvm.pagelet_server.thread_drop_stack
-* hhvm.pagelet_server.thread_round_robin
-* hhvm.pcretable_size
-* hhvm.perf_data_map
-* hhvm.perf_pid_map
-* hhvm.php_file.extensions
-* hhvm.pid_file
-* hhvm.preg.backtrace_limit
-* hhvm.preg.error_log
-* hhvm.preg.recursion_limit
-* hhvm.profile_bc
-* hhvm.profile_heap_across_requests
-* hhvm.profile_hwenable
-* hhvm.profile_hwevents
-* hhvm.proxy.origin
-* hhvm.proxy.percentage
-* hhvm.proxy.proxy_patterns
-* hhvm.proxy.proxy_urls
-* hhvm.proxy.retry
-* hhvm.proxy.serve_urls
-* hhvm.random_hot_funcs
-* hhvm.record_code_coverage
-* hhvm.repo.authoritative
-* hhvm.repo.central.path
-* hhvm.repo.commit
-* hhvm.repo.debug_info
-* hhvm.repo.journal
-* hhvm.repo.local.mode
-* hhvm.repo.local.path
-* hhvm.repo.mode
-* hhvm.resource_limit.core_file_size
-* hhvm.resource_limit.core_file_size_override
-* hhvm.resource_limit.drop_cache_cycle
-* hhvm.resource_limit.max_memcache_key_count
-* hhvm.resource_limit.max_rss
-* hhvm.resource_limit.max_rsspolling_cycle
-* hhvm.resource_limit.max_socket
-* hhvm.resource_limit.max_sqlrow_count
-* hhvm.resource_limit.rss
-* hhvm.resource_limit.serialization_size_limit
-* hhvm.resource_limit.socket_default_timeout
-* hhvm.resource_limit.string_offset_limit
-* hhvm.runtime_type_profile
-* hhvm.runtime_type_profile_logging_freq
-* hhvm.sandbox.conf_file
-* hhvm.sandbox.directories_root
-* hhvm.sandbox.fallback
-* hhvm.sandbox.from_common_root
-* hhvm.sandbox.home
-* hhvm.sandbox.logs_root
-* hhvm.sandbox.pattern
-* hhvm.sandbox.sandbox_mode
-* hhvm.sandbox.server_variables
-* hhvm.server.allow_duplicate_cookies
-* hhvm.server.allowed_directories
-* hhvm.server.allowed_exec_cmds
-* hhvm.server.allowed_files
-* hhvm.server.always_populate_raw_post_data
-* hhvm.server.always_use_relative_path
-* hhvm.server.apc.allow_object
-* hhvm.server.apc.completion_keys
-* hhvm.server.apc.concurrent_table_lock_free
-* hhvm.server.apc.enable_apc
-* hhvm.server.apc.enable_apc_serialize
-* hhvm.server.apc.enable_const_load
-* hhvm.server.apc.expire_on_sets
-* hhvm.server.apc.file_storage.advise_out_period
-* hhvm.server.apc.file_storage.chunk_size
-* hhvm.server.apc.file_storage.enable
-* hhvm.server.apc.file_storage.flag_key
-* hhvm.server.apc.file_storage.keep_file_linked
-* hhvm.server.apc.file_storage.max_size
-* hhvm.server.apc.file_storage.prefix
-* hhvm.server.apc.force_const_load_to_apc
-* hhvm.server.apc.inner_uncounted
-* hhvm.server.apc.key_frequency_update_period
-* hhvm.server.apc.key_maturity_threshold
-* hhvm.server.apc.load_thread
-* hhvm.server.apc.maximum_capacity
-* hhvm.server.apc.mem_model_treadmill
-* hhvm.server.apc.no_ttlprefix
-* hhvm.server.apc.prime_library
-* hhvm.server.apc.purge_frequency
-* hhvm.server.apc.purge_rate
-* hhvm.server.apc.table_type
-* hhvm.server.apc.ttllimit
-* hhvm.server.backlog
-* hhvm.server.connection_limit
-* hhvm.server.connection_timeout_seconds
-* hhvm.server.dangling_wait
-* hhvm.server.default_charset_name
-* hhvm.server.default_document
-* hhvm.server.default_server_name_suffix
-* hhvm.server.dns_cache.enable
-* hhvm.server.dns_cache.key_frequency_update_period
-* hhvm.server.dns_cache.key_maturity_threshold
-* hhvm.server.dns_cache.maximum_capacity
-* hhvm.server.dns_cache.ttl
-* hhvm.server.enable_cuf_async
-* hhvm.server.enable_early_flush
-* hhvm.server.enable_keep_alive
-* hhvm.server.enable_magic_quotes_gpc
-* hhvm.server.enable_on_demand_uncompress
-* hhvm.server.enable_output_buffering
-* hhvm.server.enable_ssl
-* hhvm.server.enable_static_content_from_disk
-* hhvm.server.enable_static_content_mmap
-* hhvm.server.error_document404
-* hhvm.server.error_document500
-* hhvm.server.evil_shutdown
-* hhvm.server.exit_on_bind_fail
-* hhvm.server.expires_active
-* hhvm.server.expires_default
-* hhvm.server.expose_hphp
-* hhvm.server.expose_xfbdebug
-* hhvm.server.expose_xfbserver
-* hhvm.server.fatal_error_message
-* hhvm.server.file_cache
-* hhvm.server.file_socket
-* hhvm.server.fix_path_info
-* hhvm.server.font_path
-* hhvm.server.forbidden_as404
-* hhvm.server.forbidden_file_extensions
-* hhvm.server.force_chunked_encoding
-* hhvm.server.force_compression.cookie
-* hhvm.server.force_compression.param
-* hhvm.server.force_compression.url
-* hhvm.server.force_server_name_to_header
-* hhvm.server.graceful_shutdown_wait
-* hhvm.server.gzip_compression_level
-* hhvm.server.harsh_shutdown
-* hhvm.server.high_priority_end_points
-* hhvm.server.host
-* hhvm.server.http_safe_mode
-* hhvm.server.image_memory_max_bytes
-* hhvm.server.implicit_flush
-* hhvm.server.include_search_paths
-* hhvm.server.injected_stack_trace
-* hhvm.server.injected_stack_trace_limit
-* hhvm.server.ip
-* hhvm.server.lib_event_sync_send
-* hhvm.server.light_process_count
-* hhvm.server.light_process_file_prefix
-* hhvm.server.lock_code_memory
-* hhvm.server.max_array_chain
-* hhvm.server.max_post_size
-* hhvm.server.memory_head_room
-* hhvm.server.output_handler
-* hhvm.server.path_debug
-* hhvm.server.port
-* hhvm.server.psp_timeout_seconds
-* hhvm.server.request_body_read_limit
-* hhvm.server.request_init_document
-* hhvm.server.request_init_function
-* hhvm.server.request_memory_max_bytes
-* hhvm.server.request_timeout_seconds
-* hhvm.server.response_queue_count
-* hhvm.server.safe_file_access
-* hhvm.server.shutdown_listen_no_work
-* hhvm.server.shutdown_listen_wait
-* hhvm.server.source_root
-* hhvm.server.sslcertificate_dir
-* hhvm.server.sslcertificate_file
-* hhvm.server.sslcertificate_key_file
-* hhvm.server.sslnext_protocols
-* hhvm.server.sslport
-* hhvm.server.startup_document
-* hhvm.server.stat_cache
-* hhvm.server.takeover_filename
-* hhvm.server.thread_count
-* hhvm.server.thread_documents
-* hhvm.server.thread_drop_cache_timeout_seconds
-* hhvm.server.thread_drop_stack
-* hhvm.server.thread_job_lifo
-* hhvm.server.thread_job_lifoswitch_threshold
-* hhvm.server.thread_job_max_queuing_milli_seconds
-* hhvm.server.thread_loop_documents
-* hhvm.server.thread_round_robin
-* hhvm.server.tlsclient_cipher_spec
-* hhvm.server.tlsdisable_tls1_2
-* hhvm.server.type
-* hhvm.server.unserialization_whitelist_check
-* hhvm.server.unserialization_whitelist_check_warning_only
-* hhvm.server.upload.enable_file_uploads
-* hhvm.server.upload.enable_upload_progress
-* hhvm.server.upload.rfc1867freq
-* hhvm.server.upload.rfc1867name
-* hhvm.server.upload.rfc1867prefix
-* hhvm.server.upload.upload_max_file_size
-* hhvm.server.upload.upload_tmp_dir
-* hhvm.server.use_direct_copy
-* hhvm.server.user
-* hhvm.server.utf8ize_replace
-* hhvm.server_variables
-* hhvm.server.warmup_document
-* hhvm.server.warmup_requests
-* hhvm.server.warmup_throttle_request_count
-* hhvm.server.warn_on_collection_to_array
-* hhvm.server.whitelist_exec
-* hhvm.server.whitelist_exec_warning_only
-* hhvm.server.xfbdebug_sslkey
-* hhvm.simple_xml.empty_namespace_matches_all
-* hhvm.simulate_arm
-* hhvm.spin_on_crash
-* hhvm.static_file.extensions
-* hhvm.static_file.generators
-* hhvm.stats
-* hhvm.stats.apc
-* hhvm.stats.enable_hot_profiler
-* hhvm.stats.max_slot
-* hhvm.stats.memcache
-* hhvm.stats.memcache_key
-* hhvm.stats.memory
-* hhvm.stats.network_io
-* hhvm.stats.profiler_max_trace_buffer
-* hhvm.stats.profiler_trace_buffer
-* hhvm.stats.profiler_trace_expansion
-* hhvm.stats.slot_duration
-* hhvm.stats.sql
-* hhvm.stats.sqltable
-* hhvm.stats.web
-* hhvm.stats.xsl
-* hhvm.stats.xslproxy
-* hhvm.tcnum_huge_cold_mb
-* hhvm.tcnum_huge_hot_mb
-* hhvm.timeouts_use_wall_time
-* hhvm.vminitial_global_table_size
-* hhvm.vmstack_elms
-* hhvm.xbox.default_local_timeout_milli_seconds
-* hhvm.xbox.default_remote_timeout_seconds
-* hhvm.xbox.process_message_func
-* hhvm.xbox.server_info.always_reset
-* hhvm.xbox.server_info.log_info
-* hhvm.xbox.server_info.max_duration
-* hhvm.xbox.server_info.max_queue_length
-* hhvm.xbox.server_info.max_request
-* hhvm.xbox.server_info.port
-* hhvm.xbox.server_info.request_init_document
-* hhvm.xbox.server_info.request_init_function
-* hhvm.xbox.server_info.thread_count
-* hhvm.xbox.server_info.warmup_document
-* hhvm.xenon.force_always_on
-* hhvm.xenon.period
+| INI Setting | Documentation |
+|-------------|---------------|
+| hhvm.admin_server.password |
+| hhvm.admin_server.passwords |
+| hhvm.admin_server.port |
+| hhvm.admin_server.thread_count |
+| hhvm.allow_hhas |
+| hhvm.apache.enable_in_cli |
+| hhvm.authoritative_mode |
+| hhvm.check_flush_on_user_close |
+| hhvm.check_repo_auth_deserialize |
+| hhvm.check_return_type_hints |
+| hhvm.check_sym_link |
+| hhvm.code_coverage_output_file |
+| hhvm.debug.clear_input_on_success |
+| hhvm.debug.core_dump_email |
+| hhvm.debug.core_dump_report |
+| hhvm.debug.core_dump_report_directory |
+| hhvm.debug.full_backtrace |
+| hhvm.debugger.default_sandbox_path |
+| hhvm.debugger.disable_ipv6 |
+| hhvm.debugger.enable_debugger |
+| hhvm.debugger.enable_debugger_color |
+| hhvm.debugger.enable_debugger_prompt |
+| hhvm.debugger.enable_debugger_server |
+| hhvm.debugger.enable_debugger_usage_log |
+| hhvm.debugger.port |
+| hhvm.debugger.rpc.default_auth |
+| hhvm.debugger.rpc.default_port |
+| hhvm.debugger.rpc.default_timeout |
+| hhvm.debugger.rpc.host_domain |
+| hhvm.debugger.signal_timeout |
+| hhvm.debugger.startup_document |
+| hhvm.debug.local_memcache |
+| hhvm.debug.memcache_read_only |
+| hhvm.debug.native_stack_trace |
+| hhvm.debug.profiler_output_dir |
+| hhvm.debug.record_input |
+| hhvm.debug.server_error_message |
+| hhvm.debug.server_stack_trace |
+| hhvm.debug.simple_counter.sample_stack_count |
+| hhvm.debug.simple_counter.sample_stack_depth |
+| hhvm.debug.translate_leak_stack_trace |
+| hhvm.debug.translate_source |
+| hhvm.disable_some_repo_auth_notices |
+| hhvm.dump_ast |
+| hhvm.dump_bytecode |
+| hhvm.dump_hhas |
+| hhvm.dump_ring_buffer_on_crash |
+| hhvm.dump_tc |
+| hhvm.dump_tcanchors |
+| hhvm.dynamic_extension_path |
+| hhvm.dynamic_invoke_functions |
+| hhvm.enable_alternative |
+| hhvm.enable_args_in_backtraces |
+| hhvm.enable_asp_tags |
+| hhvm.enable_emit_switch |
+| hhvm.enable_emitter_stats |
+| hhvm.enable_hip_hop_experimental_syntax |
+| hhvm.enable_numa |
+| hhvm.enable_numa_local |
+| hhvm.enable_obj_destruct_call |
+| hhvm.enable_short_tags |
+| hhvm.enable_xhp |
+| hhvm.enable_zend_compat |
+| hhvm.error_handling.assert_active |
+| hhvm.error_handling.assert_warning |
+| hhvm.error_handling.call_user_handler_on_fatals |
+| hhvm.error_handling.enable_hip_hop_errors |
+| hhvm.error_handling.max_loop_count |
+| hhvm.error_handling.max_serialized_string_size |
+| hhvm.error_handling.no_infinite_loop_detection |
+| hhvm.error_handling.no_infinite_recursion_detection |
+| hhvm.error_handling.notice_frequency |
+| hhvm.error_handling.throw_bad_type_exceptions |
+| hhvm.error_handling.throw_exception_on_bad_method_call |
+| hhvm.error_handling.throw_invalid_arguments |
+| hhvm.error_handling.throw_missing_arguments |
+| hhvm.error_handling.throw_too_many_arguments |
+| hhvm.error_handling.warning_frequency |
+| hhvm.error_handling.warn_too_many_arguments |
+| hhvm.fb303server.enable |
+| hhvm.fb303server.pool_threads |
+| hhvm.fb303server.port |
+| hhvm.fb303server.thread_stack_size_mb |
+| hhvm.fb303server.worker_threads |
+| hhvm.fiber.thread_count |
+| hhvm.force_hh |
+| hhvm.gdb_sync_chunks |
+| hhvm.hack.lang.disallow_dynamic_var_env_funcs |
+| hhvm.hack.lang.ints_overflow_to_ints |
+| hhvm.hack.lang.strict_array_fill_keys |
+| hhvm.hhbcarena_chunk_size |
+| hhvm.hhbcrelax_guards |
+| hhvm.hhiralloc_simdregs |
+| hhvm.hhiralways_inline_max_cost |
+| hhvm.hhirbytecode_control_flow |
+| hhvm.hhircse |
+| hhvm.hhirdead_code_elim |
+| hhvm.hhirdirect_exit |
+| hhvm.hhirenable_callee_saved_opt |
+| hhvm.hhirenable_coalescing |
+| hhvm.hhirenable_gen_time_inlining |
+| hhvm.hhirenable_pre_coloring |
+| hhvm.hhirextra_opt_pass |
+| hhvm.hhirgenerate_asserts |
+| hhvm.hhirgen_opts |
+| hhvm.hhirinline_frame_opts |
+| hhvm.hhirinlining_max_cost |
+| hhvm.hhirinlining_max_depth |
+| hhvm.hhirinlining_max_return_dec_refs |
+| hhvm.hhirjump_opts |
+| hhvm.hhirnum_free_regs |
+| hhvm.hhirprediction_opts |
+| hhvm.hhirrefcount_opts |
+| hhvm.hhirrefcount_opts_always_sink |
+| hhvm.hhirrelax_guards |
+| hhvm.hhirsimplification |
+| hhvm.hhirstress_codegen_blocks |
+| hhvm.hhirvalidate_ref_count |
+| hhvm.hhprof_server.allocation_profile |
+| hhvm.hhprof_server.enabled |
+| hhvm.hhprof_server.filter.min_alloc_per_req |
+| hhvm.hhprof_server.filter.min_bytes_per_req |
+| hhvm.hhprof_server.port |
+| hhvm.hhprof_server.profile_client_mode |
+| hhvm.hhprof_server.threads |
+| hhvm.hhprof_server.timeout_seconds |
+| hhvm.hot_func_threshold |
+| hhvm.http.default_timeout |
+| hhvm.http.slow_query_threshold |
+| hhvm.initial_named_entity_table_size |
+| hhvm.initial_static_string_table_size |
+| hhvm.jit |
+| hhvm.jit_acold_size |
+| hhvm.jit_afrozen_size |
+| hhvm.jit_ahot_size |
+| hhvm.jit_always_interp_one |
+| hhvm.jit_amax_usage |
+| hhvm.jit_aprof_size |
+| hhvm.jit_asize |
+| hhvm.jit_astubs_size |
+| hhvm.jit_compare_regions |
+| hhvm.jit_disabled_by_hphpd |
+| hhvm.jit_dry_runs |
+| hhvm.jit_enable_rename_function |
+| hhvm.jit_global_data_size |
+| hhvm.jit_global_translation_limit |
+| hhvm.jit_keep_dbg_files |
+| hhvm.jit_max_translations |
+| hhvm.jit_no_gdb |
+| hhvm.jit_pgo |
+| hhvm.jit_pgohot_only |
+| hhvm.jit_pgoregion_selector |
+| hhvm.jit_pgorelease_vvmin_percent |
+| hhvm.jit_pgothreshold |
+| hhvm.jit_pgouse_post_conditions |
+| hhvm.jit_profile_path |
+| hhvm.jit_profile_record |
+| hhvm.jit_profile_requests |
+| hhvm.jit_pseudomain |
+| hhvm.jit_region_selector |
+| hhvm.jit_require_write_lease |
+| hhvm.jit_stress_lease |
+| hhvm.jit_stress_type_pred_percent |
+| hhvm.jit_target_cache_size |
+| hhvm.jit_trampolines |
+| hhvm.jit_trans_counters |
+| hhvm.jit_type_prediction |
+| hhvm.jit_unlikely_dec_ref_percent |
+| hhvm.jit_use_vtune_api |
+| hhvm.jit_warmup_requests |
+| hhvm.keep_perf_pid_map |
+| hhvm.log.access_log_default_format |
+| hhvm.log.admin_log.file |
+| hhvm.log.admin_log.format |
+| hhvm.log.admin_log.sym_link |
+| hhvm.log.always_escape_log |
+| hhvm.log.always_log_unhandled_exceptions |
+| hhvm.log.drop_cache_chunk_size |
+| hhvm.log.file |
+| hhvm.log.header |
+| hhvm.log.header_mangle |
+| hhvm.log.injected_stack_trace |
+| hhvm.log.max_messages_per_request |
+| hhvm.log.native_stack_trace |
+| hhvm.log.no_silencer |
+| hhvm.log.runtime_error_reporting_level |
+| hhvm.log.sym_link |
+| hhvm.log.use_cronolog |
+| hhvm.log.use_log_file |
+| hhvm.log.use_request_log |
+| hhvm.log.use_syslog |
+| hhvm.machine.cpu |
+| hhvm.machine.name |
+| hhvm.machine.tier |
+| hhvm.mail.force_extra_parameters |
+| hhvm.mail.sendmail_path |
+| hhvm.map_hot_text_huge |
+| hhvm.map_tchuge |
+| hhvm.map_tgt_cache_huge |
+| hhvm.max_low_mem_huge_pages |
+| hhvm.max_user_function_id |
+| hhvm.mysql.connect_timeout |
+| hhvm.mysql.kill_on_timeout |
+| hhvm.mysql.localize |
+| hhvm.mysql.max_retry_open_on_fail |
+| hhvm.mysql.max_retry_query_on_fail |
+| hhvm.mysql.read_only |
+| hhvm.mysql.read_timeout |
+| hhvm.mysql.slow_query_threshold |
+| hhvm.mysql.socket |
+| hhvm.mysql.typed_results |
+| hhvm.mysql.wait_timeout |
+| hhvm.pagelet_server.queue_limit |
+| hhvm.pagelet_server.thread_count |
+| hhvm.pagelet_server.thread_drop_cache_timeout_seconds |
+| hhvm.pagelet_server.thread_drop_stack |
+| hhvm.pagelet_server.thread_round_robin |
+| hhvm.pcretable_size |
+| hhvm.perf_data_map |
+| hhvm.perf_pid_map |
+| hhvm.php_file.extensions |
+| hhvm.pid_file |
+| hhvm.preg.backtrace_limit |
+| hhvm.preg.error_log |
+| hhvm.preg.recursion_limit |
+| hhvm.profile_bc |
+| hhvm.profile_heap_across_requests |
+| hhvm.profile_hwenable |
+| hhvm.profile_hwevents |
+| hhvm.proxy.origin |
+| hhvm.proxy.percentage |
+| hhvm.proxy.proxy_patterns |
+| hhvm.proxy.proxy_urls |
+| hhvm.proxy.retry |
+| hhvm.proxy.serve_urls |
+| hhvm.random_hot_funcs |
+| hhvm.record_code_coverage |
+| hhvm.repo.authoritative |
+| hhvm.repo.central.path |
+| hhvm.repo.commit |
+| hhvm.repo.debug_info |
+| hhvm.repo.journal |
+| hhvm.repo.local.mode |
+| hhvm.repo.local.path |
+| hhvm.repo.mode |
+| hhvm.resource_limit.core_file_size |
+| hhvm.resource_limit.core_file_size_override |
+| hhvm.resource_limit.drop_cache_cycle |
+| hhvm.resource_limit.max_memcache_key_count |
+| hhvm.resource_limit.max_rss |
+| hhvm.resource_limit.max_rsspolling_cycle |
+| hhvm.resource_limit.max_socket |
+| hhvm.resource_limit.max_sqlrow_count |
+| hhvm.resource_limit.rss |
+| hhvm.resource_limit.serialization_size_limit |
+| hhvm.resource_limit.socket_default_timeout |
+| hhvm.resource_limit.string_offset_limit |
+| hhvm.runtime_type_profile |
+| hhvm.runtime_type_profile_logging_freq |
+| hhvm.sandbox.conf_file |
+| hhvm.sandbox.directories_root |
+| hhvm.sandbox.fallback |
+| hhvm.sandbox.from_common_root |
+| hhvm.sandbox.home |
+| hhvm.sandbox.logs_root |
+| hhvm.sandbox.pattern |
+| hhvm.sandbox.sandbox_mode |
+| hhvm.sandbox.server_variables |
+| hhvm.server.allow_duplicate_cookies |
+| hhvm.server.allowed_directories |
+| hhvm.server.allowed_exec_cmds |
+| hhvm.server.allowed_files |
+| hhvm.server.always_populate_raw_post_data |
+| hhvm.server.always_use_relative_path |
+| hhvm.server.apc.allow_object |
+| hhvm.server.apc.completion_keys |
+| hhvm.server.apc.concurrent_table_lock_free |
+| hhvm.server.apc.enable_apc |
+| hhvm.server.apc.enable_apc_serialize |
+| hhvm.server.apc.enable_const_load |
+| hhvm.server.apc.expire_on_sets |
+| hhvm.server.apc.file_storage.advise_out_period |
+| hhvm.server.apc.file_storage.chunk_size |
+| hhvm.server.apc.file_storage.enable |
+| hhvm.server.apc.file_storage.flag_key |
+| hhvm.server.apc.file_storage.keep_file_linked |
+| hhvm.server.apc.file_storage.max_size |
+| hhvm.server.apc.file_storage.prefix |
+| hhvm.server.apc.force_const_load_to_apc |
+| hhvm.server.apc.inner_uncounted |
+| hhvm.server.apc.key_frequency_update_period |
+| hhvm.server.apc.key_maturity_threshold |
+| hhvm.server.apc.load_thread |
+| hhvm.server.apc.maximum_capacity |
+| hhvm.server.apc.mem_model_treadmill |
+| hhvm.server.apc.no_ttlprefix |
+| hhvm.server.apc.prime_library |
+| hhvm.server.apc.purge_frequency |
+| hhvm.server.apc.purge_rate |
+| hhvm.server.apc.table_type |
+| hhvm.server.apc.ttllimit |
+| hhvm.server.backlog |
+| hhvm.server.connection_limit |
+| hhvm.server.connection_timeout_seconds |
+| hhvm.server.dangling_wait |
+| hhvm.server.default_charset_name |
+| hhvm.server.default_document |
+| hhvm.server.default_server_name_suffix |
+| hhvm.server.dns_cache.enable |
+| hhvm.server.dns_cache.key_frequency_update_period |
+| hhvm.server.dns_cache.key_maturity_threshold |
+| hhvm.server.dns_cache.maximum_capacity |
+| hhvm.server.dns_cache.ttl |
+| hhvm.server.enable_cuf_async |
+| hhvm.server.enable_early_flush |
+| hhvm.server.enable_keep_alive |
+| hhvm.server.enable_magic_quotes_gpc |
+| hhvm.server.enable_on_demand_uncompress |
+| hhvm.server.enable_output_buffering |
+| hhvm.server.enable_ssl |
+| hhvm.server.enable_static_content_from_disk |
+| hhvm.server.enable_static_content_mmap |
+| hhvm.server.error_document404 |
+| hhvm.server.error_document500 |
+| hhvm.server.evil_shutdown |
+| hhvm.server.exit_on_bind_fail |
+| hhvm.server.expires_active |
+| hhvm.server.expires_default |
+| hhvm.server.expose_hphp |
+| hhvm.server.expose_xfbdebug |
+| hhvm.server.expose_xfbserver |
+| hhvm.server.fatal_error_message |
+| hhvm.server.file_cache |
+| hhvm.server.file_socket |
+| hhvm.server.fix_path_info |
+| hhvm.server.font_path |
+| hhvm.server.forbidden_as404 |
+| hhvm.server.forbidden_file_extensions |
+| hhvm.server.force_chunked_encoding |
+| hhvm.server.force_compression.cookie |
+| hhvm.server.force_compression.param |
+| hhvm.server.force_compression.url |
+| hhvm.server.force_server_name_to_header |
+| hhvm.server.graceful_shutdown_wait |
+| hhvm.server.gzip_compression_level |
+| hhvm.server.harsh_shutdown |
+| hhvm.server.high_priority_end_points |
+| hhvm.server.host |
+| hhvm.server.http_safe_mode |
+| hhvm.server.image_memory_max_bytes |
+| hhvm.server.implicit_flush |
+| hhvm.server.include_search_paths |
+| hhvm.server.injected_stack_trace |
+| hhvm.server.injected_stack_trace_limit |
+| hhvm.server.ip |
+| hhvm.server.lib_event_sync_send |
+| hhvm.server.light_process_count |
+| hhvm.server.light_process_file_prefix |
+| hhvm.server.lock_code_memory |
+| hhvm.server.max_array_chain |
+| hhvm.server.max_post_size |
+| hhvm.server.memory_head_room |
+| hhvm.server.output_handler |
+| hhvm.server.path_debug |
+| hhvm.server.port |
+| hhvm.server.psp_timeout_seconds |
+| hhvm.server.request_body_read_limit |
+| hhvm.server.request_init_document |
+| hhvm.server.request_init_function |
+| hhvm.server.request_memory_max_bytes |
+| hhvm.server.request_timeout_seconds |
+| hhvm.server.response_queue_count |
+| hhvm.server.safe_file_access |
+| hhvm.server.shutdown_listen_no_work |
+| hhvm.server.shutdown_listen_wait |
+| hhvm.server.source_root |
+| hhvm.server.sslcertificate_dir |
+| hhvm.server.sslcertificate_file |
+| hhvm.server.sslcertificate_key_file |
+| hhvm.server.sslnext_protocols |
+| hhvm.server.sslport |
+| hhvm.server.startup_document |
+| hhvm.server.stat_cache |
+| hhvm.server.takeover_filename |
+| hhvm.server.thread_count |
+| hhvm.server.thread_documents |
+| hhvm.server.thread_drop_cache_timeout_seconds |
+| hhvm.server.thread_drop_stack |
+| hhvm.server.thread_job_lifo |
+| hhvm.server.thread_job_lifoswitch_threshold |
+| hhvm.server.thread_job_max_queuing_milli_seconds |
+| hhvm.server.thread_loop_documents |
+| hhvm.server.thread_round_robin |
+| hhvm.server.tlsclient_cipher_spec |
+| hhvm.server.tlsdisable_tls1_2 |
+| hhvm.server.type |
+| hhvm.server.unserialization_whitelist_check |
+| hhvm.server.unserialization_whitelist_check_warning_only |
+| hhvm.server.upload.enable_file_uploads |
+| hhvm.server.upload.enable_upload_progress |
+| hhvm.server.upload.rfc1867freq |
+| hhvm.server.upload.rfc1867name |
+| hhvm.server.upload.rfc1867prefix |
+| hhvm.server.upload.upload_max_file_size |
+| hhvm.server.upload.upload_tmp_dir |
+| hhvm.server.use_direct_copy |
+| hhvm.server.user |
+| hhvm.server.utf8ize_replace |
+| hhvm.server_variables |
+| hhvm.server.warmup_document |
+| hhvm.server.warmup_requests |
+| hhvm.server.warmup_throttle_request_count |
+| hhvm.server.warn_on_collection_to_array |
+| hhvm.server.whitelist_exec |
+| hhvm.server.whitelist_exec_warning_only |
+| hhvm.server.xfbdebug_sslkey |
+| hhvm.simple_xml.empty_namespace_matches_all |
+| hhvm.simulate_arm |
+| hhvm.spin_on_crash |
+| hhvm.static_file.extensions |
+| hhvm.static_file.generators |
+| hhvm.stats |
+| hhvm.stats.apc |
+| hhvm.stats.enable_hot_profiler |
+| hhvm.stats.max_slot |
+| hhvm.stats.memcache |
+| hhvm.stats.memcache_key |
+| hhvm.stats.memory |
+| hhvm.stats.network_io |
+| hhvm.stats.profiler_max_trace_buffer |
+| hhvm.stats.profiler_trace_buffer |
+| hhvm.stats.profiler_trace_expansion |
+| hhvm.stats.slot_duration |
+| hhvm.stats.sql |
+| hhvm.stats.sqltable |
+| hhvm.stats.web |
+| hhvm.stats.xsl |
+| hhvm.stats.xslproxy |
+| hhvm.tcnum_huge_cold_mb |
+| hhvm.tcnum_huge_hot_mb |
+| hhvm.timeouts_use_wall_time |
+| hhvm.vminitial_global_table_size |
+| hhvm.vmstack_elms |
+| hhvm.xbox.default_local_timeout_milli_seconds |
+| hhvm.xbox.default_remote_timeout_seconds |
+| hhvm.xbox.process_message_func |
+| hhvm.xbox.server_info.always_reset |
+| hhvm.xbox.server_info.log_info |
+| hhvm.xbox.server_info.max_duration |
+| hhvm.xbox.server_info.max_queue_length |
+| hhvm.xbox.server_info.max_request |
+| hhvm.xbox.server_info.port |
+| hhvm.xbox.server_info.request_init_document |
+| hhvm.xbox.server_info.request_init_function |
+| hhvm.xbox.server_info.thread_count |
+| hhvm.xbox.server_info.warmup_document |
+| hhvm.xenon.force_always_on |
+| hhvm.xenon.period |
