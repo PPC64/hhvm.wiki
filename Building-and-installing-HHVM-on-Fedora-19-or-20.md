@@ -21,7 +21,7 @@ make # Add -jN, with N being numcores+1 to maximize build performance.
 
 If running on a different machine, install runtime dependencies (probably incomplete below):
 ```sh
-sudo yum install glog
+sudo yum install glog boost
 ```
 
 The hhvm executable is `hphp/hhvm/hhvm`.
