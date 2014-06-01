@@ -21,7 +21,7 @@ cd ..
 ```sh
 cd hhvm
 cmake .
-make
+make # Add -jN, with N being numcores+1 to maximize build performance.
 ```
 
 ### Running programs
