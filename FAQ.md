@@ -10,7 +10,7 @@
 
 ### How does Facebook use and run HHVM?
 
-> Facebook's entire desktop site runs on HHVM, both in development and production.
+> Facebook's entire site runs on HHVM (desktop, api and mobile), both in development and production.
 
 ### What platforms is HHVM supported on?
 
