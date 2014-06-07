@@ -13,24 +13,24 @@ sudo apt-get install git-core cmake g++ libmysqlclient-dev \
   libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
 ```
 
-### Upgrading gcc to 4.7
+### Upgrading gcc to 4.8
 
-HHVM requires gcc >= 4.7.0, but Ubuntu 12.04 only ships with 4.6.  To get a more recent version, follow these steps:
+HHVM requires gcc >= 4.8.0, but Ubuntu 12.04 only ships with 4.6.  To get a more recent version, follow these steps:
 
 ```sh
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
-sudo apt-get install gcc-4.7 g++-4.7
+sudo apt-get install gcc-4.8 g++-4.8
 ```
 
-Then make gcc-4.7 the default compiler by updating the alternates db:
+Then make gcc-4.8 the default compiler by updating the alternates db:
 
 ```sh
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 60 \
-                         --slave /usr/bin/g++ g++ /usr/bin/g++-4.7
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 60 \
+                         --slave /usr/bin/g++ g++ /usr/bin/g++-4.8
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 40 \
                          --slave /usr/bin/g++ g++ /usr/bin/g++-4.6
-sudo update-alternatives --set gcc /usr/bin/gcc-4.7
+sudo update-alternatives --set gcc /usr/bin/gcc-4.8
 ```
 
 ### Installing Boost 1.49
