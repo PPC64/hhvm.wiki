@@ -95,9 +95,9 @@ Note: If you're not authenticated as the root user, use `sudo make install` inst
 #### JEMalloc 3.x
 
 ```sh
-wget http://www.canonware.com/download/jemalloc/jemalloc-3.5.1.tar.bz2
-tar xjvf jemalloc-3.5.1.tar.bz2
-cd jemalloc-3.5.1
+wget http://www.canonware.com/download/jemalloc/jemalloc-3.6.0.tar.bz2
+tar xjvf jemalloc-3.6.0.tar.bz2
+cd jemalloc-3.6.0
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install
