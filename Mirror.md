@@ -3,4 +3,4 @@ Our packages are kindly mirrored by volunteers. You can choose a different one i
 Current mirrors:
 * http://dl.hhvm.com/ (US)
 * http://mirror.mephi.ru/hhvm/ (RU)
-* http://sg.hhvm.mirrors.simon.geek.nz (SG)
+* http://sg.hhvm.mirrors.simon.geek.nz/ (SG)
