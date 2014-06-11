@@ -2,11 +2,11 @@ Our release cadence tries for every 8 weeks on Thursdays. The branch for a parti
 
 # Dates
 
-* 3.1.0 May 22nd 2014 - Branch cut May 12th 2014 - Delayed. :( There was an issue when the server is warming up we're seeing a lot of crashes. No ETD but we're investigating and don't want to push a buggy release.
 * 3.2.0 July 17th 2014 - Branch cut July 7th 2014
 
 # Previous Releases
 
+* [3.1.0](http://hhvm.com/blog/5195/hhvm-3-1-0) May 29th 2014
 * [3.0.0](http://hhvm.com/blog/4349/hhvm-3-0-0) March 27th 2014
 * [2.4.0](http://hhvm.com/blog/3287/hhvm-2-4-0) February 1st 2014
 * [2.3.0](http://hhvm.com/blog/2393/hhvm-2-3-0-and-travis-ci) December 13th 2013
