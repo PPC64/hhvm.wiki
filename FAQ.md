@@ -61,7 +61,7 @@
 
 ### When does HHVM release a new version?
 
-> Every 8 weeks.
+> [Every 8 weeks](https://github.com/facebook/hhvm/wiki/Release%20Schedule).
 
 ### How do I configure HHVM? What are my options?
 
