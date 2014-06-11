@@ -53,7 +53,7 @@
 
 ### How do I install HHVM? Where are the binaries?
 
-> On various flavors of Linux, HHVM can be installed [from pre-packaged binaries](https://github.com/facebook/hhvm/wiki#installing-pre-built-packages-for-hhvm) or [built from the HHVM source code](https://github.com/facebook/hhvm/wiki#building-hhvm). The pre-packaged binaries can be behind the source code builds in terms of functionality and bug fixes on the order of weeks.
+> On various flavors of Linux, HHVM can be installed [from pre-packaged binaries](https://github.com/facebook/hhvm/wiki/Prebuilt%20Packages%20for%20HHVM) or [built from the HHVM source code](https://github.com/facebook/hhvm/wiki/Building%20and%20Installing%20HHVM). The pre-packaged binaries can be behind the source code builds in terms of functionality and bug fixes on the order of weeks.
 
 > HHVM on Mac OS X can currently only be [built from the source code](https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-OSX-10.8).
 
