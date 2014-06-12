@@ -93,7 +93,7 @@ cmake . \
     -DLIBMAGICKWAND_LIBRARIES=$(brew --prefix imagemagick)/lib/libMagickWand-6.Q16.dylib \
     -DMYSQL_INCLUDE_DIR=$(brew --prefix mysql-connector-c)/include \
     -DMYSQL_LIB=$(brew --prefix mysql-connector-c)/lib \
-    -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include \
+    -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include/freetype2 \
     -DFREETYPE_LIBRARIES=$(brew --prefix freetype)/lib/libfreetype.dylib
 make -j4
 ```
