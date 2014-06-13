@@ -1,7 +1,7 @@
 ### Packages installation
 
 ```sh
-sudo apt-get install git-core cmake libmysqlclient-dev \
+apt-get install git-core cmake libmysqlclient-dev \
   libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
   libcap-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev \
   autoconf libtool libcurl4-openssl-dev wget memcached \
@@ -15,8 +15,8 @@ sudo apt-get install git-core cmake libmysqlclient-dev \
   libarchive13 cmake-data libacl1 libattr1 \
   g++ cpp gcc make libboost-thread1.54.0 \
   libboost-thread-dev libgd2-xpm-dev \
-  pkg-config  binutils-dev libboost-system1.54-dev \
-  libboost-program-options1.54-dev libboost-filesystem1.54-dev libboost-regex1.54-dev \
+  pkg-config  binutils-dev libboost-system1.55-dev \
+  libboost-program-options1.55-dev libboost-filesystem1.55-dev libboost-regex1.55-dev \
   libmagickwand-dev libiberty-dev libevent-dev libxslt-dev libgoogle-glog-dev \
   automake libldap2-dev
 ```
