@@ -2,6 +2,28 @@
 
 Debian 7 is no longer supported; we require GCC 4.8, which is newer than the included version.
 
+### Workaround
+This approach is not recommended on a production environment because packages from testing might break your system.
+If you need to use Debian 7 for whatever reason, you can add the testing repository to you apt sources.list and pin it to a low priority. You are then able to install packages from testing but packages from the regular repository are preferred (even with a lower version).
+
+`echo "deb http://ftp.de.debian.org/debian jessie main contrib non-free" >> /etc/apt/sources.list`
+
+Then create a file /etc/apt/preferences with the following content:
+
+``` 
+Package: *
+Pin: release n=wheezy
+Pin-Priority: 900
+
+Package: *
+Pin: release n=jessie
+Pin-Priority: 200
+```
+
+Using this configuration you should now be able to install packages from testing like gcc-4.8:
+
+`apt-get update && apt-get install gcc-4.8`
+
 ### Packages installation
 
 ```sh
