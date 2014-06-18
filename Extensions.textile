@@ -11,7 +11,7 @@ h2. Integrated Extensions
 * Image (gd)
 * ImageMagick (Imagick)
 * IMAP
-* Intl (__partially -- e.g., missing @NumberFormatter@ right now__)
+* Intl
 * IPC
 * JSON
 * LDAP
