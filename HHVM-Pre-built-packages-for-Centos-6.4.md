@@ -1,6 +1,6 @@
 **These are community-provided packages not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.4**
 
-**In particular, these pakcages are known to be missing Hack support (no `hh_client` binary) and should not be used if you intend to write Hack code.**
+**In particular, these packages are known to be missing Hack support (no `hh_client` binary) and should not be used if you intend to write Hack code.**
 
 Taken from [nareshv.blogspot.com](http://nareshv.blogspot.com/2013/05/install-hhvm-hiphop-php-on-centos-64-64.html)
 
