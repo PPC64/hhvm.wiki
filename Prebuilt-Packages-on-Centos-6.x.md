@@ -11,4 +11,4 @@
 
 ## Alternatives
 
-There are also some up-to-date packages for HHVM available from http://www.hop5.in/
+There are also some up-to-date packages for HHVM available from http://www.hop5.in/ -- beware, along with being unofficial, unsupported, community-maintained packages, they are **known to be missing Hack support** (no `hh_client` binary) and **should not be used if you intend to write Hack code**.
