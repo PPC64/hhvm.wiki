@@ -32,7 +32,7 @@ Please ensure that your machine has more than 1GB of RAM
 ```sh
 cd hhvm
 cmake .
-make
+make -j [number_of_processor_cores] # eg. make -j 4
 sudo make install
 ```
 
