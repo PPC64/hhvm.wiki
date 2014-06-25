@@ -1,4 +1,4 @@
-**These are community-provided packages, and not supported by the HHVM team**
+** Ubuntu 12.04 is no-longer supported by the HHVM team, as HHVM requires GCC 4.8 **
 
 To install prebuilt packages for Ubuntu 12.04 (amd64):
 
