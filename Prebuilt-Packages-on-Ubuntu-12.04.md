@@ -1,3 +1,5 @@
+**These are community-provided packages not supported by the HHVM team**
+
 To install prebuilt packages for Ubuntu 12.04 (amd64):
 
 ```sh
