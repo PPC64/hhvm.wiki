@@ -17,4 +17,6 @@ sudo apt-get install hhvm-nightly
 sudo apt-get install hhvm-nightly-dbg
 ```
 
+Don't forget to Install Boost 1.49 on Ubuntu 12.04. See [Building and Installing HHVM on Ubuntu 12.04](https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-Ubuntu-12.04#installing-boost-149) for details.
+
 If this repo is slow for you, choose a different [[Mirror]].
