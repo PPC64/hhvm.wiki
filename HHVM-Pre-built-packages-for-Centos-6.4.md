@@ -1,4 +1,4 @@
-**These are community-provided packages not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.4**
+**These are community-provided packages, and not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.4**
 
 **In particular, these packages are known to be missing Hack support (no `hh_client` binary) and should not be used if you intend to write Hack code.**
 
