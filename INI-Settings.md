@@ -311,9 +311,6 @@ Here is the raw list of all possible ini settings that can go in your `/etc/hhvm
 | hhvm.server.default_document | |
 | hhvm.server.default_server_name_suffix | |
 | hhvm.server.dns_cache.enable | |
-| hhvm.server.dns_cache.key_frequency_update_period | |
-| hhvm.server.dns_cache.key_maturity_threshold | |
-| hhvm.server.dns_cache.maximum_capacity | |
 | hhvm.server.dns_cache.ttl | |
 | hhvm.server.enable_cuf_async | |
 | hhvm.server.enable_early_flush | |
