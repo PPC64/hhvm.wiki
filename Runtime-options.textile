@@ -288,9 +288,6 @@ These are experimental LFU settings.
     DnsCache {
       Enable = false
       TTL = 600   # in seconds
-      KeyMaturityThreshold = 20
-      MaximumCapacity = 0
-      KeyFrequencyUpdatePeriod = 1000
     }
 
     # Light process has very little forking cost, because they are pre-forked
@@ -503,7 +500,6 @@ h3. Stats
     Memory = false
     Malloc = false
     APC = false
-    APCKey = false
     SQL = false
 
     XSL = xsl filename
