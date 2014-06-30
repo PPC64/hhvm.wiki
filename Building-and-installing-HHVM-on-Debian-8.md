@@ -13,7 +13,7 @@ apt-get install git-core cmake libmysqlclient-dev \
   libc6 libc-dev-bin libc-bin libgomp1 \
   libstdc++-4.8-dev libstdc++6 cmake \
   libarchive13 cmake-data libacl1 libattr1 \
-  g++ cpp gcc make libboost-thread1.54.0 \
+  g++ cpp gcc make libboost-thread1.55.0 \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config  binutils-dev libboost-system1.55-dev \
   libboost-program-options1.55-dev libboost-filesystem1.55-dev libboost-regex1.55-dev \
