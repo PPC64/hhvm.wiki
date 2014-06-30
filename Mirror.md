@@ -4,4 +4,4 @@ Current mirrors:
 * http://dl.hhvm.com/ (US)
 * http://mirror.mephi.ru/hhvm/ (RU)
 * http://sg.hhvm.mirrors.simon.geek.nz/ (SG)
-* http://mirror.bauerj.eu/ (DE)
+* http://hhvm.bauerj.eu/ (DE)
