@@ -76,7 +76,7 @@
 ### What code does HHVM currently run?
 
 > * **Facebook**: HHVM runs Facebook.com in production. 
-> * **Wordpress**: [hhvm.com](http://hhvm.com), a Wordpress blog, is running on HHVM.
+> * **WordPress**: [hhvm.com](http://hhvm.com), a WordPress blog, is running on HHVM.
 > * **Mediawiki**: Mediawiki installations can run on HHVM.
 
 > Here are some other places HHVM is being used: https://github.com/facebook/hhvm/wiki/Users
