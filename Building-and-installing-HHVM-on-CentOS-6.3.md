@@ -17,7 +17,7 @@ yum install ImageMagick-last* --enablerepo=remi
 Although CentOS doesn't provide libmcrypt, we can borrow from EPEL and get the files we need.
 
 ```sh
-wget http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+rpm -ivh http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
 yum install libmcrypt-devel
 ```
 
