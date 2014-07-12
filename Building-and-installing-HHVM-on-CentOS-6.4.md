@@ -92,7 +92,10 @@ make
 --
 
 ### Used LLVM
-GCC for VPS many memory usage, am using llvm speed-time and memory usage
+
+gcc vps uses excessive amounts of memory when building hhvm,
+llvm can significantly speed up the Assembly and to eliminate the overhead of memory
+
 [Install RHEL + EPEL](http://www.rackspace.com/knowledge_center/article/installing-rhel-epel-repo-on-centos-5x-or-6x)
 
 ```sh
