@@ -18,7 +18,7 @@ hphp/hhvm/hhvm -c config.hdf <additional arguments>
 ```
 
 ## Using RepoAuthoritative mode
-To get some more performance (10% - 25%) out of your scripts, you can use RepoAuthoritative mode. Note that RepoAuthoritative mode does not support eval(), and it is not recommended unless you really need that last additional bit of performance in a production environment.
+To get some more performance (10% - 25%) out of your scripts, you can use RepoAuthoritative mode. Note that RepoAuthoritative mode does not support eval(), and it is not necessary unless you really need that last additional bit of performance in a production environment.
 
 Using RepoAuthoritative mode requires doing a "build" step to produce a bytecode archive in advance. If you have PHP files `file1.php` and `file2.php`, you can build a bytecode archive named `hhvm.hhbc` by executing this command:
 ```
