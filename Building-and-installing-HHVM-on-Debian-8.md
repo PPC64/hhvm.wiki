@@ -11,7 +11,7 @@ apt-get install git-core cmake libmysqlclient-dev \
   libtbb2 libtbb-dev g++-4.8 gcc-4.8 libjemalloc-dev \
   libc6-dev libmpfr4 libgcc1 binutils \
   libc6 libc-dev-bin libc-bin libgomp1 \
-  libstdc++-4.8-dev libstdc++6 cmake \
+  libstdc++-4.8-dev libstdc++6 \
   libarchive13 cmake-data libacl1 libattr1 \
   g++ cpp gcc make libboost-thread1.55.0 \
   libboost-thread-dev libgd2-xpm-dev \
