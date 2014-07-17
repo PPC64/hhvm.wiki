@@ -77,7 +77,7 @@
 
 > * **Facebook**: HHVM runs Facebook.com in production. 
 > * **WordPress**: [hhvm.com](http://hhvm.com), a WordPress blog, is running on HHVM.
-> * **Mediawiki**: Mediawiki installations can run on HHVM.
+> * **MediaWiki**: MediaWiki installations can run on HHVM.
 
 > Here are some other places HHVM is being used: https://github.com/facebook/hhvm/wiki/Users
 
