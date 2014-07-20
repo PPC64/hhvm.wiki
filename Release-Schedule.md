@@ -2,11 +2,11 @@ Our release cadence tries for every 8 weeks on Thursdays. The branch for a parti
 
 # Dates
 
-* 3.2.0 July 17th 2014 - [Branch cut](https://github.com/facebook/hhvm/tree/HHVM-3.2) July 7th 2014.
 * 3.3.0 Sept 11th 2014 - Branch cut Sept 1th 2014.
 
 # Previous Releases
 
+* 3.2.0 July 17th 2014
 * [3.1.0](http://hhvm.com/blog/5195/hhvm-3-1-0) May 29th 2014
 * [3.0.0](http://hhvm.com/blog/4349/hhvm-3-0-0) March 27th 2014
 * [2.4.0](http://hhvm.com/blog/3287/hhvm-2-4-0) February 1st 2014
