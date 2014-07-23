@@ -48,6 +48,7 @@
  (http://www.youtube.com/watch?v=Dwek7dZDFN0)
 > * For a deep dive into the HHVM internals, please see [this QCon 2012 presentation](http://www.infoq.com/presentations/PHP-HHVM-Facebook).
 > * Other information can be found in the references of [our Wikipedia page](http://en.wikipedia.org/wiki/HHVM).
+> * Presentations from the [HACK Dev Days 2014](https://www.youtube.com/playlist?list=PLb0IAmt7-GS2fdbb1vVdP8Z8zx1l2L8YS)
 
 # Users
 
