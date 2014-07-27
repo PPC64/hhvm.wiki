@@ -8,7 +8,6 @@ Prebuilt (64-bit) packages of the latest release are available (mostly built fro
 
 # Older
 
-* [Prebuilt Packages on Centos 6.x](Prebuilt Packages on Centos 6.x)
 * [Prebuilt Packages on Fedora 19](Prebuilt Packages on Fedora 19)
 * [Prebuilt Packages on Fedora 20](Prebuilt Packages on Fedora 20)
 * [Prebuilt Packages on Mint 15](Prebuilt Packages on Mint 15)
