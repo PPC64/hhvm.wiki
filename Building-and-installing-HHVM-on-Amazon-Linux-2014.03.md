@@ -61,7 +61,7 @@ cd ..
 
 ### Intel Thread Building Blocks (tbb) (4.0 or newer)
 
-This build of Amazon Linux only has TBB 2.x available, so we need to compile a newer version from source. Known issues: [#1568](https://github.com/facebook/hhvm/issues/1568).
+This build of Amazon Linux only has TBB 2.x available, so we need to compile a newer version from source. Known issues: [#1568](https://github.com/facebook/hhvm/issues/1568). Building on a t2.micro is quite slow, see issue [#1362](https://github.com/facebook/hhvm/issues/1362). It's suggested that we change our instance to a faster one (for example, a c3.8xlarge) temporarily to build TBB, then back to the t2.micro once completed.
 
 ```sh
 wget https://www.threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20130725oss_src.tgz && \
