@@ -1,7 +1,6 @@
 We're trying to keep track of people using HHVM, if you have a site using it feel free to add.
 
 * [Facebook](http://facebook.com)
-* [Tom Kwok](http://tomkwok.com)
 * Hyves
 * Tuenti
 * [SIAPKu](http://siapku.com)
