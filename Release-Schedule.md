@@ -2,7 +2,7 @@ Our release cadence tries for every 8 weeks on Thursdays. The branch for a parti
 
 # Dates
 
-* 3.3.0 Sept 11th 2014 - Branch cut Sept 1th 2014.
+* 3.3.0 Sept 11th 2014 - Branch cut Sept 1st 2014.
 
 # Previous Releases
 
