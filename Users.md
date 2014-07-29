@@ -12,3 +12,4 @@ We're trying to keep track of people using HHVM, if you have a site using it fee
 * [Hexagram - Native Advertising Exchange](https://hexagram.com/)
 * [etailer Solutions GmbH](http://www.etailer.de)
 * [Baidu](http://www.baidu.com)
+* [Dasteck Chemicals](http://www.dasteck.com/)
