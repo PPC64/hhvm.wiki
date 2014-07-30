@@ -29,3 +29,26 @@ The hhvm executable is `hphp/hhvm/hhvm`.
 ### The Hack language
 
 See <https://github.com/facebook/hhvm/wiki/Building-the-Hack-Typechecker>.
+
+### Fedora Service Daemon 
+To have HHVM start as a system daemon process on Fedora once you have complied HHVM copy the hhvm.service script below to /etc/systemd/system/multi-user.target.wants/hhvm.service.  This will allow you to start HHVM as a daemon by issuing service start and stop commands and enable HHVM to be run on boot.
+
+Please note the that hhvm should be linked to or copied to /usr/bin for this script, a config file needs to exist at /etc/hhvm/hhvm.hdf, and you apache username is expected to match the Fedora default.  This can be changed in the hhvm.service script to match your setup.
+
+### hhvm.service
+```sh
+[Unit]
+Description=HipHop Virtual Machine
+
+[Service]
+ExecStart=/usr/bin/hhvm -m daemon -u apache -c /etc/hhvm/hhvm.hdf
+ExecStop=rm /var/run/hhvm.pid;
+PIDFile=/var/run/hhvm.pid
+
+[Install]
+WantedBy=multi-user.target
+```
+### Enable Fedora HHVM System Daemon on Boot
+```sh
+sudo chkconfig hhvm on
+```
