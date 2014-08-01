@@ -79,10 +79,11 @@
 > * **Facebook**: HHVM runs Facebook.com in production. 
 > * **WordPress**: [hhvm.com](http://hhvm.com), a WordPress blog, is running on HHVM.
 > * **MediaWiki**: MediaWiki installations can run on HHVM.
+> * All the top 20 PHP frameworks. See the [frameworks test page](http://hhvm.com/frameworks/) to see what % of their unit tests we pass. Most frameworks will run perfectly fine even if we don't pass every test, as the tests might be verifying error message matching, etc.
 
 > Here are some other places HHVM is being used: https://github.com/facebook/hhvm/wiki/Users
 
-> The HHVM team is on a [big push towards parity](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code). We are pushing very hard to pass the unit tests for the most popular PHP frameworks. This work will hopefully allow enough new functionality to be implemented, as well as bugs to be fixed, in order to run most of the PHP code out in the wild.
+> The HHVM team is on a [big push towards parity](http://www.hhvm.com/blog/875/wow-hhvm-is-fast-too-bad-it-doesnt-run-my-code).
 
 ### What is known to be broken with HHVM?
 
