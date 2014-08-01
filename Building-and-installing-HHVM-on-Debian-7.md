@@ -1,6 +1,6 @@
 # Outdated #
 
-Debian 7 is no longer supported; we require GCC 4.8, which is newer than the included version.
+Building HHVM on Debian 7 is no longer supported; we require GCC 4.8, which is newer than the included version.
 
 ### Workaround
 This approach is not recommended on a production environment because packages from testing might break your system.
