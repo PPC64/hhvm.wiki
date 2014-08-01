@@ -243,7 +243,7 @@ The exact path to your generated libtbb.so.2 may be slightly different depending
 #### libdwarf
 
 ```sh
-git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf
+git clone http://git.code.sf.net/p/libdwarf/code
 cd libdwarf/libdwarf
 ./configure
 make
@@ -252,6 +252,8 @@ sudo cp libdwarf.h /usr/include/
 sudo cp dwarf.h /usr/include/
 cd ../..
 ```
+
+Note: You may need to check out c6a2ce4cc11ef16c53a19e9fd6c2685f189ac709^ and ensure that elfutils-libelf-devel is installed.
 
 ### Refreshing library cache ###
 
