@@ -40,6 +40,9 @@ Do not deselect any default packages.  In addition you will need to install
 * libonig-devel
 * libintl-devel
 * libcrypt0devel
+* libjpeg-devel
+* libpng-devel
+* libfreetype-devel
 * libsqlite3-devel -> NOTE: do NOT install the 3.8.5 version, it's broken, install the latest 3.8.4 version available
 
 Then accept any dependencies that come along for the ride
