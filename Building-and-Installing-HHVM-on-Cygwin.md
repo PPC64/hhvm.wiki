@@ -50,4 +50,31 @@ Then accept any dependencies that come along for the ride
 
 Each of these will need a patch applied.  Two patches are from Yet Another Cygwin Ports, one is a one line fix, and one allows tbb to build and run on cygwin.
 
+### Building glog
 
+```
+wget https://code.google.com/p/google-glog/downloads/detail?name=glog-0.3.3.tar.gz
+tar -zxvf glog-0.3.3.tar.gz
+wget https://raw.githubusercontent.com/fd00/yacp/495c0be0dc3dc9ba4ba23ee91966e9494e3afb85/glog/glog-0.3.3-1bl2.src.patch
+cd glog-0.3.3
+patch -p2 < ../glog-0.3.3-1bl2.src.patch
+./configure && make && make install
+```
+
+
+### Building libmemcached
+
+```
+wget https://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz
+tar -zxvf libmemcached-1.0.18.tar.gz
+wget https://github.com/fd00/yacp/blob/ca6dc369c2eec5f9a31d2e436b88a759a50c9439/libmemcached/libmemcached-1.0.18-1bl1.src.patch
+cd libmemcached-1.0.18
+patch -p2 < ../libmemcached-1.0.18-1bl1.src.patch
+./configure && make && make install
+```
+
+### Building libdwarf
+```
+wget http://www.prevanders.net/libdwarf-20140805.tar.gz
+tar -zxvf libdwarf-20140805.tar.gz
+```
