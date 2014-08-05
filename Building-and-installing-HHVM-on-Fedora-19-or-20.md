@@ -48,7 +48,11 @@ PIDFile=/var/run/hhvm.pid
 [Install]
 WantedBy=multi-user.target
 ```
-### Enable Fedora HHVM System Daemon on Boot
+### Start HHVM
 ```sh
-sudo chkconfig hhvm on
+sudo systemctl start hhvm
+```
+### Enable HHVM on boot
+```sh
+sudo systemctl enable hhvm
 ```
