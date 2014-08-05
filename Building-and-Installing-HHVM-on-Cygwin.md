@@ -2,6 +2,8 @@
 
 Cygwin builds still use windows APIs.  Only Windows 7 64bit and higher is supported.  For now, HHVM must run inside the cygwin terminal.
 
+The cygwin build does NOT have fastcgi, jemalloc or tcmalloc support right now.  The zend_compat extension also does not currently build.
+
 First you need to install cygwin.  You must install the 64 bit version
 
 `http://cygwin.com/setup-x86_64.exe`
@@ -74,7 +76,15 @@ patch -p2 < ../libmemcached-1.0.18-1bl1.src.patch
 ```
 
 ### Building libdwarf
+
 ```
 wget http://www.prevanders.net/libdwarf-20140805.tar.gz
 tar -zxvf libdwarf-20140805.tar.gz
+cd libdwarf-20140805
+./configure && make
 ```
+
+Libdwarf does NOT have a proper install step, you'll need to copy libdwarf.h and dwarf.h to /usr/local/include/libdwarf and libdwarf.a to /usr/local/lib
+
+
+### Building tbb (thread building blocks)
