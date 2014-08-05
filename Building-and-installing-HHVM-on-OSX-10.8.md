@@ -1,26 +1,7 @@
 Install with Homebrew
 =====================
 
-### Install homebrew
-
-```sh
-ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"
-```
-
-### Tap additional repositories
-
-```sh
-brew tap homebrew/dupes
-brew tap homebrew/versions
-brew tap mcuadros/homebrew-hhvm
-```
-
-### Install master HHVM version
-
-```sh
-brew install hhvm --HEAD
-```
-
+Unfortunately the fully automated Homebrew package is broken at this point. Try the "install by hand" below.
 
 Install by hand
 ===============
