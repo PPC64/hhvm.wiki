@@ -4,12 +4,12 @@ Prebuilt (64-bit) packages of the latest release are available (mostly built fro
 * [[Debian 8 (jessie)|Prebuilt packages on Debian 8]] / [[Debian 7 (wheezy)|Prebuilt packages on Debian 7]]
 * [[Fedora 20|Prebuilt packages on Fedora 20]]
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
-* [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[6.x|Prebuilt-Packages-on-Centos-6.x]] (unofficial)
 
-# Unsuported
+# Unsupported by the HHVM team
 
 * [Prebuilt Packages on Fedora 19](Prebuilt Packages on Fedora 19)
 * [Prebuilt Packages on Fedora 20](Prebuilt Packages on Fedora 20)
 * [Prebuilt Packages on Mint 15](Prebuilt Packages on Mint 15)
 * [Prebuilt Packages on Ubuntu 13.04](Prebuilt Packages on Ubuntu 13.04)
 * [Prebuilt Packages on Ubuntu 13.10](Prebuilt Packages on Ubuntu 13.10)
+* [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[6.x|Prebuilt-Packages-on-Centos-6.x]] (unofficial)
