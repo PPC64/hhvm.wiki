@@ -1,13 +1,19 @@
-**These are community-provided packages not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.4**
+**These are _unofficial_ community-provided packages not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.4**
 
+
+### HHVM 2.x
 ## Install epel and hhvm repository configuration
     sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
     sudo rpm -Uvh http://dheche.fedorapeople.org/hhvm/el6/RPMS/x86_64/hhvm-release-6-1.noarch.rpm
+
     
+### HHVM 3.x
+http://yum.gleez.com/6/x86_64/repoview/hhvm.html
+    sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+    sudo rpm -Uvh http://yum.gleez.com/6/x86_64/gleez-repo-6-0.el6.noarch.rpm
 
-## Install hhvm
+## Then, Install HHVM
     sudo yum install hhvm
-
 
 ## Alternatives
 
