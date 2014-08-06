@@ -47,6 +47,13 @@ Do not deselect any default packages.  In addition you will need to install
 
 Then accept any dependencies that come along for the ride
 
+### Getting hhvm source
+```
+git clone git://github.com/facebook/hhvm.git
+cd hhvm
+git submodule update --init --recursive
+```
+
 ### Next you'll need to build 4 libraries
 1. glog
 1. libdwarf
@@ -92,21 +99,17 @@ Libdwarf does NOT have a proper install step, you'll need to copy libdwarf.h and
 
 
 ### Building tbb (thread building blocks)
+You should build this parallel to your hhvm checkout from above, or change the line applying the patch
+
 ```
 wget http://threadbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20140601oss_src.tgz
 tar -zxvf tbb42_20140601oss_src.tgz
 cd tbb42_20140601oss
+cat ../hhvm/hphp/patches/win32-cygwin-tbb-4.1-20140601oss.patch | patch -p1
 make
 ```
 
 Like libdwarf there is not automatic "install" step.  You'll need to copy the directory from /include/tbb to /usr/local/include/tbb for your include files, and then copy libtbb.dll, libtbbmalloc.dll and libtbbmallocproxy.dll to /usr/local/bin
-
-### Getting hhvm source
-```
-git clone git://github.com/facebook/hhvm.git
-cd hhvm
-git submodule update --init --recursive
-```
 
 ### Building HHVM
 
