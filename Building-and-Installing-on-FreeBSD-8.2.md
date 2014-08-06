@@ -69,7 +69,7 @@ cd ..
 fetch https://github.com/downloads/libevent/libevent/libevent-1.4.14b-stable.tar.gz
 tar -zxf libevent-1.4.14b-stable.tar.gz
 cd libevent-1.4.14b-stable
-patch -p1 &lt; ../hhvm/third-party/libevent-1.4.14.fb-changes.diff
+patch -p1 &lt; ../hhvm/hphp/patches/libevent-1.4.14b.patch
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 make install

@@ -52,7 +52,7 @@ cd ..
 
 cd libevent
 git checkout release-1.4.14b-stable
-cat ../hhvm/hphp/third_party/libevent-1.4.14.fb-changes.diff | patch -p1
+cat ../hhvm/hphp/patches/libevent-1.4.14b.patch | patch -p1
 ./autogen.sh
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
