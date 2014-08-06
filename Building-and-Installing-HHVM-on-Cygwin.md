@@ -100,3 +100,21 @@ make
 ```
 
 Like libdwarf there is not automatic "install" step.  You'll need to copy the directory from /include/tbb to /usr/local/include/tbb for your include files, and then copy libtbb.dll, libtbbmalloc.dll and libtbbmallocproxy.dll to /usr/local/bin
+
+### Getting hhvm source
+```
+git clone git://github.com/facebook/hhvm.git
+cd hhvm
+git submodule update --init --recursive
+```
+
+### Building HHVM
+
+Please ensure that your machine has more than 1GB of RAM
+
+```
+cd hhvm
+cmake .
+make -j [number_of_processor_cores] # eg. make -j 4
+make install
+```
