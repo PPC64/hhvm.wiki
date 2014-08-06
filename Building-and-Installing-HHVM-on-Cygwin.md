@@ -53,7 +53,7 @@ Then accept any dependencies that come along for the ride
 1. libmemcached
 1. tbb (thread building blocks)
 
-Each of these will need a patch applied.  Two patches are from Yet Another Cygwin Ports, one is a one line fix, and one allows tbb to build and run on cygwin.
+Three of these will need a patch applied.  Two patches are from Yet Another Cygwin Ports, and one allows tbb to build and run on cygwin.
 
 ### Building glog
 
@@ -86,6 +86,7 @@ tar -zxvf libdwarf-20140805.tar.gz
 cd libdwarf-20140805
 ./configure && make
 ```
+Ignore any errors you get - libdwarf builds properly even if the other dwarf tools do not, you want the items that build in the libdwarf directory
 
 Libdwarf does NOT have a proper install step, you'll need to copy libdwarf.h and dwarf.h to /usr/local/include/libdwarf and libdwarf.a to /usr/local/lib
 
