@@ -22,7 +22,7 @@ brew tap homebrew/versions
 ```sh
 brew install freetype gettext cmake git libtool mcrypt oniguruma re2c autoconf libelf \
              readline automake mysql-connector-c pcre gd icu4c libmemcached pkg-config \
-             tbb imagemagick mysql-connector-c++ binutils curl homebrew/versions/gcc48 \
+             tbb imagemagick binutils curl homebrew/versions/gcc48 \
              imap-uw libxslt libevent sqlite
 brew install --build-from-source --cc=gcc-4.8 glog boost
 ```
