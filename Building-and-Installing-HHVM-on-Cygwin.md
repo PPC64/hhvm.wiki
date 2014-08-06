@@ -92,3 +92,11 @@ Libdwarf does NOT have a proper install step, you'll need to copy libdwarf.h and
 
 
 ### Building tbb (thread building blocks)
+```
+wget http://threadbuildingblocks.org/sites/default/files/software_releases/source/tbb42_20140601oss_src.tgz
+tar -zxvf tbb42_20140601oss_src.tgz
+cd tbb42_20140601oss
+make
+```
+
+Like libdwarf there is not automatic "install" step.  You'll need to copy the directory from /include/tbb to /usr/local/include/tbb for your include files, and then copy libtbb.dll, libtbbmalloc.dll and libtbbmallocproxy.dll to /usr/local/bin
