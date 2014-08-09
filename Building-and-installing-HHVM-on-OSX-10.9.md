@@ -23,7 +23,7 @@ brew tap homebrew/versions
 brew install freetype gettext cmake git libtool mcrypt oniguruma re2c autoconf libelf \
              readline automake mysql-connector-c pcre gd icu4c libmemcached pkg-config \
              tbb imagemagick binutils curl homebrew/versions/gcc48 \
-             imap-uw libxslt libevent sqlite
+             imap-uw libxslt libevent
 brew install --build-from-source --cc=gcc-4.8 glog boost
 ```
 
@@ -75,9 +75,7 @@ cmake . \
     -DMYSQL_INCLUDE_DIR=$(brew --prefix mysql-connector-c)/include \
     -DMYSQL_LIB=$(brew --prefix mysql-connector-c)/lib \
     -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include/freetype2 \
-    -DFREETYPE_LIBRARIES=$(brew --prefix freetype)/lib/libfreetype.dylib \
-    -DLIBSQLITE3_INCLUDE_DIR=$(brew --prefix sqlite)/include \
-    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib
+    -DFREETYPE_LIBRARIES=$(brew --prefix freetype)/lib/libfreetype.dylib
 make -j4
 ```
 
