@@ -18,6 +18,15 @@ ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"
 brew tap homebrew/versions
 ```
 
+### Downgrade SQLite formula
+
+Because of a current bug in 3.8.5, we need to downgrade to 3.8.4. This bug has been solved in the next release.
+
+```sh
+cd $(brew --prefix)
+git checkout 274d475 /usr/local/Library/Formula/sqlite.rb
+```
+
 ### Install dependencies
 ```sh
 brew install freetype gettext cmake git libtool mcrypt oniguruma re2c     \
