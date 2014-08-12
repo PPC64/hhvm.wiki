@@ -48,13 +48,17 @@ dev-libs/jemalloc stats
 EOF
 ```
 
-### Update gcc to 4.7.0 or newer
+### Update gcc to 4.8.0 or newer
 
 ```sh
-sudo emerge gcc
-sudo gcc-config x86_64-pc-linux-gnu-4.7.0
+sudo cat >>/etc/portage/package.keywords <<EOF
+sys-devel/gcc:4.8 ~amd64
+EOF
+sudo emerge gcc:4.8
+sudo gcc-config x86_64-pc-linux-gnu-4.8.0
 source /etc/profile
 ```
+
 ### Build and install HHVM with all dependencies
 
 _Hint: Having enough memory can prevent some errors (RAM + swap >= 8 GiB)_
