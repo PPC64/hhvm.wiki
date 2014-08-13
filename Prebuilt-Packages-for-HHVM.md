@@ -5,7 +5,7 @@ Prebuilt (64-bit) packages of the latest release are available (mostly built fro
 * [[Fedora 20|Prebuilt packages on Fedora 20]]
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
 
-# Unsupported by the HHVM team
+### Unsupported by the HHVM team
 
 * [Prebuilt Packages on Fedora 19](Prebuilt Packages on Fedora 19)
 * [Prebuilt Packages on Fedora 20](Prebuilt Packages on Fedora 20)
