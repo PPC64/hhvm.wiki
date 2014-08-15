@@ -121,3 +121,11 @@ cmake .
 make -j [number_of_processor_cores] # eg. make -j 4
 make install
 ```
+
+If you want to build a debug version of hhvm (probably very useful on cygwin)
+```
+cd hhvm
+cmake -DCMAKE_BUILD_TYPE=Debug .
+make -j [number_of_processor_cores] # eg. make -j 4
+make install
+```
