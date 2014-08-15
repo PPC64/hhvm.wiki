@@ -16,6 +16,6 @@ Finally, you can now run `hhvm -c <path-to-project>/vendor/ext/extensions.ini <p
 
 1. Make sure your project supports installation via the standard `hphpize` system.
 
-2. Create a composer.json file that lists "hhvm/debian-composer-plugin" as a requirement, see [this example](https://github.com/kmiller68/hhvm-pgsql/blob/master/composer.json). The easiest way to do this is with `hhvm composer init`. Make sure you list the type of the extension as "extension-debian". Then add any Debian packages required by your extension the extras property in the json. The name you use for Distro specific extensions should be the same as the name given by `lsb_release -i --short` and the release name for the any release specific packages should be under the name given by `lsb_release -r --short`.
+2. Create a composer.json file that lists "hhvm/debian-composer-plugin" as a requirement, see [this example](https://github.com/kmiller68/hhvm-pgsql/blob/master/composer.json). The easiest way to do this is with `hhvm composer init`. Make sure you list the type of the extension as "extension". Then add any Debian packages required by your extension the extras property in the json. The name you use for Distro specific extensions should be the same as the name given by `lsb_release -i --short` and the release name for the any release specific packages should be under the name given by `lsb_release -r --short`.
 
 3. Upload your extension on [packagist](https://packagist.org).
