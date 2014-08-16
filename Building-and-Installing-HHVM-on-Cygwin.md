@@ -43,7 +43,7 @@ Do not deselect any default packages.  In addition you will need to install
 * libjpeg-devel
 * libpng-devel
 * libfreetype-devel
-* libsqlite3-devel -> NOTE: do NOT install the 3.8.5 version, it's broken, install the latest 3.8.4 version available
+* libsqlite3-devel -> NOTE: do NOT install the 3.8.x version, it's broken, install the latest 3.7.x version available
 
 Then accept any dependencies that come along for the ride
 
