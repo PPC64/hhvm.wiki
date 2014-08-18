@@ -77,6 +77,8 @@ cmake . \
     -DMYSQL_LIB=$(brew --prefix mysql-connector-c)/lib \
     -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include/freetype2 \
     -DFREETYPE_LIBRARIES=$(brew --prefix freetype)/lib/libfreetype.dylib \
+    -DLIBMEMCACHED_LIBRARY=$(brew --prefix memcached)/lib \
+    -DLIBMEMCACHED_INCLUDE_DIR=$(brew --prefix memcached)/include \
     -DLIBSQLITE3_INCLUDE_DIR=$(brew --prefix sqlite)/include \
     -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib
 make -j4
