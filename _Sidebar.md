@@ -16,6 +16,7 @@
 * [Mirrors](Mirror)
 * [Package Maintainers](Package Maintainers)
 * [Reporting Crashes](Reporting Crashes)
+* [Human Timeouts](Human Timeouts)
 * [Running PHP programs](Running PHP programs with HHVM)
 * [Runtime Options](Runtime options)
 * [Tools](Tools)
