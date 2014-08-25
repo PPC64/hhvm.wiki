@@ -16,6 +16,8 @@ Do not deselect any default packages.  In addition you will need to install
 * g++ (NOT the cygwin-32 version and NOT the mingw version)
 * make
 * cygserver (usually in a base install, but you need to run cygserver-config afterwards - this is necessary for sysv queue support)
+* ocaml
+* pkg-config
 
 ### For building deps
 * wget (under web)
@@ -43,7 +45,10 @@ Do not deselect any default packages.  In addition you will need to install
 * libjpeg-devel
 * libpng-devel
 * libfreetype-devel
-* libsqlite3-devel -> NOTE: do NOT install the 3.8.x version, it's broken, install the latest 3.7.x version available
+* libvpx-devel
+* libgmp-devel
+* libMagick-devel
+* libllvm-devel
 
 Then accept any dependencies that come along for the ride
 
@@ -129,3 +134,9 @@ cmake -DCMAKE_BUILD_TYPE=Debug .
 make -j [number_of_processor_cores] # eg. make -j 4
 make install
 ```
+
+When you configure - some libraries will be marked as not found, this is normal
+LIBINOTIFY
+LIBSQLITE3 (will use bundled)
+DOUBLE_CONVERSION (will use bundled)
+LZ4 (will use bundled)
