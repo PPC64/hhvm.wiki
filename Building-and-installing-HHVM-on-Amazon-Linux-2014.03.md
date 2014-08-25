@@ -84,6 +84,7 @@ cd ..
 ```sh
 git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
 cd libdwarf/libdwarf && \
+git checkout c6a2ce4cc11ef16c53a19e9fd6c2685f189ac709 && \
 ./configure && \
 make && \
 sudo cp libdwarf.a /usr/lib64/ && \
