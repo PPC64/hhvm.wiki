@@ -105,3 +105,5 @@ DynamicExtensions {
   example = /path/to/example.so
 }
 ```
+
+**NOTE**: when trying to load Zend extension, [hhvm.enable_zend_compat](INI Settings) ini setting needs to be enabled.
