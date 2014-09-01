@@ -5,6 +5,7 @@ h2. Integrated Extensions
 * Apache
 * APC
 * APD
+* BCMath
 * cUrl
 * DOM
 * Hash
