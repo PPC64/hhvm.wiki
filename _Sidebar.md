@@ -1,23 +1,23 @@
-* [Compiling](Building and Installing HHVM)
-* [Packages](Prebuilt Packages for HHVM)
-* [How to Report Issues](How to Report Issues)
-* [User Manual](http://docs.hhvm.com/)
-* [FAQ](FAQ)
-* [Release Schedule](Release Schedule)
-* [Supported Extensions](Extensions)
-* [FastCGI](FastCGI)
+* [[Compiling | Building and Installing HHVM]]
+* [[Packages | Prebuilt Packages for HHVM]]
+* [[How to Report Issues | How to Report Issues]]
+* [[User Manual | http://docs.hhvm.com/]]
+* [[FAQ | FAQ]]
+* [[Release Schedule | Release Schedule]]
+* [[Supported Extensions | Extensions]]
+* [[FastCGI | FastCGI]]
 
 ***
 
-* [Building Extensions](Extension API)
-* [INI Settings](INI Settings)
-* [Libevent Removal Explanation](Libevent Removal)
-* [License](License)
-* [Mirrors](Mirror)
-* [Package Maintainers](Package Maintainers)
-* [Reporting Crashes](Reporting Crashes)
-* [Human Timeouts](Human Timeouts)
-* [Running PHP programs](Running PHP programs with HHVM)
-* [Runtime Options](Runtime options)
-* [Tools](Tools)
-* [Users](Users)
+* [[Building Extensions | Extension API]]
+* [[INI Settings | INI Settings]]
+* [[Libevent Removal Explanation | Libevent Removal]]
+* [[License | License]]
+* [[Mirrors | Mirror]]
+* [[Package Maintainers | Package Maintainers]]
+* [[Reporting Crashes | Reporting Crashes]]
+* [[Human Timeouts | Human Timeouts]]
+* [[Running PHP programs | Running PHP programs with HHVM]]
+* [[Runtime Options | Runtime options]]
+* [[Tools | Tools]]
+* [[Users | Users]]
