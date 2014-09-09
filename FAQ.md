@@ -126,11 +126,11 @@
 
 ### Where are ported extensions located in the codebase?
 
-> Depending on whether or the extensions are written in C++ or PHP, ported extensions can be found in [`/hphp/runtime/ext`](https://github.com/facebook/hhvm/tree/master/hphp/runtime/ext) or [`hphp/system/php`](https://github.com/facebook/hhvm/tree/master/hphp/system/php), respectively.
+> Depending on whether the extensions are written in C++ or PHP, ported extensions can be found in [`/hphp/runtime/ext`](https://github.com/facebook/hhvm/tree/master/hphp/runtime/ext) or [`hphp/system/php`](https://github.com/facebook/hhvm/tree/master/hphp/system/php), respectively.
 
 ### What is the process for committing code to HHVM?
 
-> Code is committed to HHVM via [pull requests](https://github.com/facebook/hhvm/pulls). After you provide a pull request, the HHVM team will review the changes and either accept the diff or ask for further updates or clarifications. Once the pull request is accepted, it is pushed and landed into the HHVM source base. 
+> Code is committed to HHVM via [pull requests](https://github.com/facebook/hhvm/pulls). After you provide a pull request, it gets imported into [Phabricator](https://reviews.facebook.net) and the HHVM team will review the changes and either accept the diff or ask for further updates or clarifications. Once the pull request is accepted, it is pushed and landed into the HHVM source base. 
 
 > We are looking to see if it is possible to make this process more direct moving forward.
 
