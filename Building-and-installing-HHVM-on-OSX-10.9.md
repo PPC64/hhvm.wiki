@@ -23,7 +23,8 @@ brew tap homebrew/versions
 brew install freetype gettext cmake git libtool mcrypt oniguruma re2c     \
              autoconf libelf readline automake mysql-connector-c pcre     \
              gd icu4c libmemcached pkg-config tbb imagemagick binutils    \
-             curl imap-uw libxslt libevent sqlite homebrew/versions/gcc48
+             curl imap-uw libxslt libevent sqlite homebrew/versions/gcc48 \
+             openssl
 brew install --build-from-source --cc=gcc-4.8 glog boost
 ```
 
@@ -83,6 +84,9 @@ cmake . \
     -DLIBELF_INCLUDE_DIRS=$(brew --prefix libelf)/include/libelf \
     -DLIBGLOG_LIBRARY=$(brew --prefix glog)/lib/libglog.dylib \
     -DLIBGLOG_INCLUDE_DIR=$(brew --prefix glog)/include \
+    -DOPENSSL_SSL_LIBRARY=$(brew --prefix openssl)/lib/libssl.dylib \
+    -DOPENSSL_INCLUDE_DIR=$(brew --prefix openssl)/include \
+    -DOPENSSL_CRYPTO_LIBRARY=$(brew --prefix openssl)/lib/libcrypto.dylib \
     -DPCRE_LIBRARY=$(brew --prefix pcre)/lib \
     -DPCRE_INCLUDE_DIR=$(brew --prefix pcre)/include \
     -DTBB_INSTALL_DIR=$(brew --prefix tbb) \
