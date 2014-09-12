@@ -2,7 +2,7 @@ Our release cadence tries for every 8 weeks on Thursdays. The branch for a parti
 
 # Dates
 
-* 3.3.0 Sept 12th or 15th 2014 - DELAYED due to issue found while testing - [Branch cut Sept 1st 2014](https://github.com/facebook/hhvm/tree/HHVM-3.3)
+* 3.3.0 Sept 15th 2014 - DELAYED due to crash found while testing - [Branch cut Sept 1st 2014](https://github.com/facebook/hhvm/tree/HHVM-3.3)
 
 # Previous Releases
 
