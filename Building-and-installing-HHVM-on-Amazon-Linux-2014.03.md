@@ -82,7 +82,7 @@ cd ..
 ### libDwarf
 
 ```sh
-git clone git://libdwarf.git.sourceforge.net/gitroot/libdwarf/libdwarf && \
+git clone git://git.code.sf.net/p/libdwarf/code libdwarf && \
 cd libdwarf/libdwarf && \
 git checkout 2346f43f57f0ae768adffa55ea84b281d3aa71da && \
 ./configure && \
