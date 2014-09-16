@@ -15,3 +15,4 @@ We're trying to keep track of people using HHVM, if you have a site using it fee
 * [etailer Solutions GmbH](http://www.etailer.de)
 * [Baidu](http://www.baidu.com)
 * [Dasteck Chemicals](http://www.dasteck.com/)
+* [easyEMPLOYER](http://easyemployer.com)
