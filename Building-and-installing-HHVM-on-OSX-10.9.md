@@ -8,7 +8,8 @@ https://www.macports.org/install.php
 ### Install Depedencies
 
 ```sh
-port install binutils oniguruma5 autoconf automake cmake boost libvpx \
+port install -ns boost configure.compiler=macports-gcc-4.8
+port install binutils oniguruma5 autoconf automake cmake libvpx \
         libelf tbb libevent \
         libxslt gcc48 mysql55-connector-cpp \
         elftoolchain google-glog libzip \
