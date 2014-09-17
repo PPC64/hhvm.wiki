@@ -1,6 +1,8 @@
 Install with MacPorts
 =====================
 
+HHVM does not support clang, so you have to install gcc4.8 and use gcc4.8 to compile boost and pcre packaes.
+
 ### Install MacPorts
 
 https://www.macports.org/install.php
@@ -10,11 +12,12 @@ https://www.macports.org/install.php
 ```sh
 port install gcc48
 port install -ns boost configure.compiler=macports-gcc-4.8
+port install -ns pcre configure.compiler=macports-gcc-4.8
 port install binutils oniguruma5 autoconf automake cmake libvpx \
         libelf tbb libevent \
         libxslt mysql55-connector-cpp \
         elftoolchain google-glog libzip \
-        protobuf-c protobuf-cpp ncurses pcre binutils
+        protobuf-c protobuf-cpp ncurses binutils
 ```
 
 ### Instructions for building HHVM
