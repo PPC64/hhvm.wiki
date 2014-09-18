@@ -1,20 +1,21 @@
 Install with MacPorts
 =====================
 
-HHVM does not support clang, so you have to install gcc4.8 and use gcc4.8 to compile boost and pcre packaes.
+HHVM does not support clang, so you have to install gcc4.8 and use gcc4.8 to compile boost.
+
+Please also make sure you have cmake 3.0.2.
 
 ### Install MacPorts
 
 https://www.macports.org/install.php
 
-### Install Depedencies
+### Install Dependencies
 
 ```sh
 port install gcc48
 port install -ns boost configure.compiler=macports-gcc-4.8
-port install -ns pcre configure.compiler=macports-gcc-4.8
 port install binutils oniguruma5 autoconf automake cmake libvpx \
-        libelf tbb libevent \
+        libelf tbb libevent pcre \
         libxslt mysql55-connector-cpp \
         elftoolchain google-glog libzip \
         protobuf-c protobuf-cpp ncurses binutils
@@ -140,6 +141,41 @@ make -j4
 ```
 
 ### Trouble shooting
+
+
+If you see errors like this
+```
+
+Linking CXX executable hhvm
+duplicate symbol _main in:
+    CMakeFiles/hhvm.dir/main.cpp.o
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCXXCompilerId.cpp.o)
+duplicate symbol _main in:
+    CMakeFiles/hhvm.dir/main.cpp.o
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCCompilerId.c.o)
+duplicate symbol _info_compiler in:
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCXXCompilerId.cpp.o)
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCCompilerId.c.o)
+duplicate symbol _info_platform in:
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCXXCompilerId.cpp.o)
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCCompilerId.c.o)
+duplicate symbol _info_arch in:
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCXXCompilerId.cpp.o)
+    ../runtime/ext/libhphp_runtime_ext.a(CMakeCCompilerId.c.o)
+ld: 5 duplicate symbols for architecture x86_64
+collect2: error: ld returned 1 exit status
+make[2]: *** [hphp/hhvm/hhvm] Error 1
+make[1]: *** [hphp/hhvm/CMakeFiles/hhvm.dir/all] Error 2
+```
+At the end of compilation, you should upgrade your cmake to 3.0.2, and run:
+
+```
+git clean -fx
+cmake .....
+make
+```
+
+
 
 If you see errors like this
 ```
