@@ -1,11 +1,12 @@
-Our release cadence tries for every 8 weeks on Thursdays. The branch for a particular release is cut 10 days prior to that and then rigorously tested. It might be delayed if there are any issues found during testing. Point releases will be done as needed for major bugs.
+Our release cadence tries for every 8 weeks on Fridays. The branch for a particular release is cut 10 days prior to that and then rigorously tested. It might be delayed if there are any issues found during testing. Point releases will be done as needed for major bugs.
 
 # Dates
 
-* 3.3.0 Sept 18th 2014 - DELAYED Probably safe to release but we want a few more days of testing in prod on facebook.com for our LTS - [Branch cut Sept 1st 2014](https://github.com/facebook/hhvm/tree/HHVM-3.3)
+* 3.4.0 November 7th 2014
 
 # Previous Releases
 
+* 3.3.0 September 19th 2014
 * [3.2.0](http://hhvm.com/blog/5609/hhvm-3-2-0) July 17th 2014
 * [3.1.0](http://hhvm.com/blog/5195/hhvm-3-1-0) May 29th 2014
 * [3.0.0](http://hhvm.com/blog/4349/hhvm-3-0-0) March 27th 2014
