@@ -1,8 +1,8 @@
-Our release cadence tries for every 8 weeks on Fridays. The branch for a particular release is cut 10 days prior to that and then rigorously tested. It might be delayed if there are any issues found during testing. Point releases will be done as needed for major bugs.
+Our release cadence tries for every 8 weeks on Fridays. The branch for a particular release is cut on the Monday 11 days prior to that and then rigorously tested. It might be delayed if there are any issues found during testing. Point releases will be done as needed for major bugs.
 
 # Dates
 
-* 3.4.0 November 7th 2014
+* 3.4.0 November 7th 2014 (cut on October 27 2014)
 
 # Previous Releases
 
