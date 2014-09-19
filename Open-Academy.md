@@ -4,7 +4,7 @@
 
 ### Students
 
-*
+* [mgottein - Purdue](/mgottein)
 
 ### Mentors
 
