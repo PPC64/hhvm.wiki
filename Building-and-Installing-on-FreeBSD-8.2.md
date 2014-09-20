@@ -90,6 +90,8 @@ cd ..
 rm -rf curl-7.20.0
 </pre>
 
+If you have troubles compiling curl (conflicting types for 'libssh2_free') follow this path: https://github.com/bagder/curl/commit/5997f54?diff=unified
+
 ## Apply unofficial patches (until official fixes)
 <pre>
 fetch http://cpp.in/dev/hphp-freebsd-20120214.patch
