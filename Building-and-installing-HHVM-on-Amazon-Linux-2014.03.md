@@ -53,7 +53,7 @@ sudo yum -y install \
 cd ~ && \
 git clone git://github.com/facebook/hhvm.git && \
 cd hhvm && \
-git checkout HHVM-3.1.0 && \
+git checkout HHVM-3.3.0 && \
 git submodule update --init --recursive && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
 cd ..
