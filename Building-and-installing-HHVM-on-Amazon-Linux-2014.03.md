@@ -125,6 +125,14 @@ make && \
 sudo make install
 ```
 
+Alternatively compile with Zend Compat layer:
+```sh
+cd hhvm && \
+cmake -DENABLE_ZEND_COMPAT=ON . && \
+make && \
+sudo make install
+```
+
 ----
 
 ## Updating HHVM (Nightly builds/master)
