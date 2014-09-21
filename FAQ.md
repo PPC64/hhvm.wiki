@@ -141,7 +141,7 @@
 > * One `.php` file containing the test ([example](https://github.com/facebook/hhvm/blob/master/hphp/test/quick/traits.php))
 > * One of a `.php.expect`, `.php.expectf`, or `.php.expectregex` file ([example](https://github.com/facebook/hhvm/blob/master/hphp/test/quick/traits.php.expect))
 
-> A test is generally put in the `hphp/test/[quick | slow]` directory and run with the test runner script `hphp/test/run` (e.g., `hphp/test/run/ test/quick` runs all the tests in the quick directory).
+> A test is generally put in the `hphp/test/slow` directory and run with the test runner script `hphp/test/run` (e.g., `hphp/test/run/ test/slow` runs all the tests in the slow directory).
 
 > See the [test readme](https://github.com/facebook/hhvm/blob/master/hphp/test/README.md) for further information.
 
