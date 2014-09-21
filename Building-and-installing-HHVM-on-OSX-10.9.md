@@ -1,8 +1,5 @@
 Install with MacPorts
 =====================
-
-HHVM does not support clang, so you have to install gcc4.8 and use gcc4.8 to compile boost.
-
 Please also make sure you have cmake 3.0.2.
 
 ### Install MacPorts
@@ -12,8 +9,7 @@ https://www.macports.org/install.php
 ### Install Dependencies
 
 ```sh
-port install gcc48
-port install -ns boost configure.compiler=macports-gcc-4.8
+port install boost
 port install binutils oniguruma5 autoconf automake cmake libvpx \
         libelf tbb libevent pcre \
         libxslt mysql55-connector-cpp \
