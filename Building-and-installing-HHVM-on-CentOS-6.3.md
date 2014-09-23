@@ -153,7 +153,7 @@ _(This does not apply to Fedora 19.)_
 ### Getting HipHop source-code
 
 ```sh
-git clone git://github.com/facebook/hhvm.git
+git clone https://github.com/facebook/hhvm.git
 cd hhvm
 export CMAKE_PREFIX_PATH=/usr
 #export CMAKE_PREFIX_PATH=`pwd`/../usr
