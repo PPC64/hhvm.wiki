@@ -24,7 +24,7 @@ wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz
 tar zxvf cmake-2.8.12.tar.gz
 cd cmake-2.8.12
 ./configure
-nano Source/CMakeFiles/ccmake.dir/link.txt # add "-ltinfo" to the end of the only line 
+nano Source/CMakeFiles/cmake.dir/link.txt # add "-ltinfo" to the end of the only line 
 make
 sudo make install
 PATH=/usr/local/cmake/bin:$PATH
