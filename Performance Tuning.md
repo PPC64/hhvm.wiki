@@ -24,7 +24,11 @@ Note: If you get the error message `Unable to find/load systemlib.php`, make sur
 The cache locality of the JITted code is very important, and you want all your important endpoint's code to be located close to each other in memory. The best way to accomplish this is to pick your most important requests (say 5) and cycle through them all serially until you've done them all 12 times. Something like
 
 ```
-for i in `seq 12`; do while read url; do curl "$url"; done < important_urls.txt; done
+for i in `seq 12`; do 
+  while read url; do 
+    curl "$url"
+  done < important_urls.txt
+done
 ```
 
 Do this every time you startup the server before it sees user traffic.
