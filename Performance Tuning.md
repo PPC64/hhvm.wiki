@@ -1,6 +1,6 @@
 This page will be a collection of wisdoms about how to get even more speed out of HHVM if you're willing to put some effort in. The percentages are just empirically what average speedups people have seen.
 
-# Use RepoAuthoritative and WholeProgram mode - 20%
+# Use RepoAuthoritative - 20%
 
 Using RepoAuthoritative mode requires doing a "build" step to produce a bytecode archive in advance. If you have PHP files `file1.php` and `file2.php`, you can build a bytecode archive named `hhvm.hhbc` by executing this command:
 ```
