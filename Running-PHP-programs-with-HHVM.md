@@ -14,7 +14,7 @@ hhvm hello.php
 If you need to change any of HHVM's default settings (which you probably will), you'll want to create a `config.ini` file. See the [[documentation|INI Settings]] for possible options. When you run HHVM, you can point it at your config file like so:
 
 ```
-hphp/hhvm/hhvm -c config.hdf <additional arguments>
+hphp/hhvm/hhvm -c config.ini <additional arguments>
 ```
 
 ## [[Performance Tuning|Performance-Tuning]]
