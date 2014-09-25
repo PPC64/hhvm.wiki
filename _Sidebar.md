@@ -17,6 +17,7 @@
 * [[Package Maintainers | Package Maintainers]]
 * [[Reporting Crashes | Reporting Crashes]]
 * [[Human Timeouts | Human Timeouts]]
+* [[Performance Tuning | Performance Tuning]]
 * [[Running PHP programs | Running PHP programs with HHVM]]
 * [[Runtime Options | Runtime options]]
 * [[Tools | Tools]]
