@@ -4,7 +4,7 @@ CheckList
 - CMake >= 3.0.2
 - Using `ranlib` from `/opt/local/bin/ranlib` or `/usr/bin/ranlib`
 - GCC 4.8
-- Boost compiled with GCC 4.8
+- Boost 1.55+ and is compiled with GCC 4.8
 - JeMalloc compiled with patch.
 - OCaml 3/4 (hack requirement)
 
