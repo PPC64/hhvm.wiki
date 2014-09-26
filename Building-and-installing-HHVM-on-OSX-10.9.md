@@ -16,6 +16,10 @@ Install with MacPorts
 
 https://www.macports.org/install.php
 
+### Install Pre-built Packages
+
+You may download the pre-built packages here: http://packages.corneltek.com/
+
 ### Install Dependencies
 
 ```sh
