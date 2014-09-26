@@ -18,7 +18,11 @@ https://www.macports.org/install.php
 
 ### Install Pre-built Packages
 
-You may download the pre-built packages here: http://packages.corneltek.com/
+You may download the pre-built packages here:
+
+<http://packages.corneltek.com/pkg>
+
+Or add <http://packages.corneltek.com/> to your `archive_sites.conf`
 
 ### Install Dependencies
 
