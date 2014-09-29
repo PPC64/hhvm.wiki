@@ -1,5 +1,3 @@
-We're trying to keep track of people using HHVM, if you have a site using please add yourself.
-
 # [Top 500](http://www.alexa.com/topsites)
 
 * [Facebook](http://facebook.com)
