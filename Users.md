@@ -6,6 +6,8 @@
 
 # Others
 * [Dasteck Chemicals](http://www.dasteck.com/)
+* [easyEMPLOYER](http://easyemployer.com)
+* [etailer Solutions GmbH](http://www.etailer.de)
 * [Escalate.eu](http://escalate.eu/)
 * [GREE](http://gree-corp.com)
 * [Hexagram - Native Advertising Exchange](https://hexagram.com/)
@@ -16,5 +18,3 @@
 * [SkyFMS.com](http://SkyFMS.com)
 * [Translatewiki.net](https://translatewiki.net/wiki/Thread:Support/HHVM)
 * Tuenti
-* [easyEMPLOYER](http://easyemployer.com)
-* [etailer Solutions GmbH](http://www.etailer.de)
