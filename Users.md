@@ -1,8 +1,8 @@
 # [Top 500](http://www.alexa.com/topsites)
 
-* [Facebook](http://facebook.com)
-* [Wikipedia - in testing](http://www.mediawiki.org/wiki/HHVM)
-* [Baidu](http://www.baidu.com)
+* #2 [Facebook](http://facebook.com)
+* #5 [Baidu](http://www.baidu.com)
+* #6 [Wikipedia - in testing](http://www.mediawiki.org/wiki/HHVM)
 
 # Others
 * [Dasteck Chemicals](http://www.dasteck.com/)
