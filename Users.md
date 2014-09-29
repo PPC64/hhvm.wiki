@@ -1,7 +1,7 @@
 # [Top 500](http://www.alexa.com/topsites)
 
 * [Facebook](http://facebook.com)
-* [Wikipedia](http://wikipedia.org)
+* [Wikipedia](https://en.wikipedia.org/wiki/Special:Version)
 * [Baidu](http://www.baidu.com)
 
 # Others
