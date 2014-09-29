@@ -1,7 +1,7 @@
 # [Top 500](http://www.alexa.com/topsites)
 
 * [Facebook](http://facebook.com)
-* [Wikipedia](https://en.wikipedia.org/wiki/Special:Version)
+* [Wikipedia - in testing](http://www.mediawiki.org/wiki/HHVM)
 * [Baidu](http://www.baidu.com)
 
 # Others
