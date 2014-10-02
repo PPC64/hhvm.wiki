@@ -5,6 +5,7 @@
 ### Students
 
 * [mgottein - Purdue](/mgottein)
+* [mbertanha - University of Campinas](/mbertanha)
 
 ### Mentors
 
