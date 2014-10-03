@@ -24,7 +24,7 @@ mkdir $HOME/hhvm-for-arm64
 cd $HOME/hhvm-for-arm64
 
 # HHVM source checkout
-git clone git://github.com/facebook/hhvm.git
+git clone git://github.com/facebook/hhvm.git --depth=1
 (cd hhvm; git submodule update --init --recursive)
 
 # google-glog source checkout
