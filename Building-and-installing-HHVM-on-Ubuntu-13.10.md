@@ -24,7 +24,7 @@ Please ensure that your machine has more than 1GB of RAM
 mkdir dev
 cd dev
 export CMAKE_PREFIX_PATH=`pwd`
-git clone git://github.com/facebook/hhvm.git
+git clone git://github.com/facebook/hhvm.git --depth=1
 cd hhvm
 git submodule update --init --recursive
 cmake .
