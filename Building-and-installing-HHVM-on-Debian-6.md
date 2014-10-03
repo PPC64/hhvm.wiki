@@ -32,7 +32,7 @@ apt-get install git-core cmake libmysqlclient-dev \
 ```sh
 mkdir dev
 cd dev
-git clone git://github.com/facebook/hhvm.git
+git clone git://github.com/facebook/hhvm.git --depth=1
 cd hhvm
 git submodule update --init --recursive
 export CMAKE_PREFIX_PATH=`pwd`/..
@@ -46,7 +46,7 @@ cd ..
 Make sure that your system time is correct, otherwise ./configure will fail.
 
 ```sh
-git clone git://github.com/bagder/curl.git
+git clone git://github.com/bagder/curl.git --depth=1
 cd curl
 ./buildconf
 ./configure --prefix=$CMAKE_PREFIX_PATH
