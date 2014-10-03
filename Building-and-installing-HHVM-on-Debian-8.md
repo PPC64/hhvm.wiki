@@ -27,7 +27,7 @@ apt-get install git-core cmake libmysqlclient-dev \
 ```sh
 mkdir dev
 cd dev
-git clone git://github.com/facebook/hhvm.git
+git clone git://github.com/facebook/hhvm.git --depth=1
 export CMAKE_PREFIX_PATH=`pwd`
 ```
 
