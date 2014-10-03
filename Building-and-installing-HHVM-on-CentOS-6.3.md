@@ -153,7 +153,7 @@ _(This does not apply to Fedora 19.)_
 ### Getting HipHop source-code
 
 ```sh
-git clone https://github.com/facebook/hhvm.git
+git clone https://github.com/facebook/hhvm.git --depth=1
 cd hhvm
 export CMAKE_PREFIX_PATH=/usr
 #export CMAKE_PREFIX_PATH=`pwd`/../usr
@@ -167,7 +167,7 @@ cd ..
 Make sure that your system time is correct, otherwise ./configure will fail.
 
 ```sh
-git clone git://github.com/bagder/curl.git
+git clone git://github.com/bagder/curl.git --depth=1
 cd curl
 ./buildconf
 ./configure --prefix=$CMAKE_PREFIX_PATH
@@ -245,7 +245,7 @@ The exact path to your generated libtbb.so.2 may be slightly different depending
 #### libdwarf
 
 ```sh
-git clone http://git.code.sf.net/p/libdwarf/code
+git clone http://git.code.sf.net/p/libdwarf/code --depth=1
 cd libdwarf/libdwarf
 ./configure
 make
