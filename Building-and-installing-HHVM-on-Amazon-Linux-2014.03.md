@@ -51,7 +51,7 @@ sudo yum -y install \
 
 ```sh
 cd ~ && \
-git clone git://github.com/facebook/hhvm.git --depth=1 && \
+git clone git://github.com/facebook/hhvm.git && \
 cd hhvm && \
 git checkout HHVM-3.3.0 && \
 git submodule update --init --recursive && \
@@ -82,7 +82,7 @@ cd ..
 ### libDwarf
 
 ```sh
-git clone git://git.code.sf.net/p/libdwarf/code libdwarf --depth=1 && \
+git clone git://git.code.sf.net/p/libdwarf/code libdwarf && \
 cd libdwarf/libdwarf && \
 git checkout 2346f43f57f0ae768adffa55ea84b281d3aa71da && \
 ./configure && \
