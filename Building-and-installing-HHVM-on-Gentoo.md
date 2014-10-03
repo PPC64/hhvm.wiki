@@ -9,7 +9,7 @@ sudo emerge dev-vcs/git
 
 ```sh
 sudo mkdir -p /usr/local/portage/javer
-sudo git clone https://github.com/javer/gentoo-overlay.git /usr/local/portage/javer
+sudo git clone https://github.com/javer/gentoo-overlay.git /usr/local/portage/javer --depth=1
 sudo cat >>/etc/portage/make.conf <<EOF
 PORTDIR_OVERLAY="/usr/local/portage/javer \$PORTDIR_OVERLAY"
 EOF
