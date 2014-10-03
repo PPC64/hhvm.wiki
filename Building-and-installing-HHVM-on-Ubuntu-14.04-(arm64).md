@@ -24,14 +24,14 @@ mkdir $HOME/hhvm-for-arm64
 cd $HOME/hhvm-for-arm64
 
 # HHVM source checkout
-git clone git://github.com/facebook/hhvm.git
+git clone git://github.com/facebook/hhvm.git --depth=1
 (cd hhvm; git submodule update --init --recursive)
 
 # google-glog source checkout
 svn checkout http://google-glog.googlecode.com/svn/trunk google-glog
 
 # libevent source checkout
-git clone git://github.com/libevent/libevent.git
+git clone git://github.com/libevent/libevent.git --depth=1
 ```
 
 ### Building all HHVM and google-glog and libevent from source.
