@@ -43,7 +43,7 @@ mkdir libs
 
 ## Get the latest HipHop code
 <pre>
-git clone git://github.com/facebook/hhvm.git
+git clone git://github.com/facebook/hhvm.git --depth=1
 cd hhvm
 git submodule update --init --recursive
 </pre>
