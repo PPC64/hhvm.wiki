@@ -1,4 +1,4 @@
-To install prebuilt packages for Ubuntu 13.10 (amd64):
+To install prebuilt packages for Linux Mint 16 (amd64):
 
 ```sh
 wget -O - http://dl.hhvm.com/conf/hhvm.gpg.key | sudo apt-key add -
