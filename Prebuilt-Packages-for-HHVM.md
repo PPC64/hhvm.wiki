@@ -1,4 +1,4 @@
-Prebuilt (64-bit) packages of the latest release are available (built from [this source](https://github.com/hhvm/packaging/)):
+(64-bit) packages of the latest release are available (from [this source](https://github.com/hhvm/packaging/)):
 
 * [[Ubuntu 10.04 (lucid)|Prebuilt packages on Ubuntu 10.04]] / [[Ubuntu 12.04 (precise)|Prebuilt packages on Ubuntu 12.04]] / [[Ubuntu 13.10 (saucy)|Prebuilt packages on Ubuntu 13.10]] / [[Ubuntu 14.04 (trusty)|Prebuilt packages on Ubuntu 14.04]]
 * [[Debian 8 (jessie)|Prebuilt packages on Debian 8]] / [[Debian 7 (wheezy)|Prebuilt packages on Debian 7]]
