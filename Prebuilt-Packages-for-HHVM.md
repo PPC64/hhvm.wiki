@@ -13,3 +13,4 @@
 * [Prebuilt Packages on Ubuntu 13.04](Prebuilt Packages on Ubuntu 13.04)
 * [Prebuilt Packages on Ubuntu 13.10](Prebuilt Packages on Ubuntu 13.10)
 * [[CentOS 6.4|HHVM Pre built packages for Centos 6.4]] / [[CentOS 6.5|HHVM Pre built packages for Centos 6.5]] / [[6.x|Prebuilt-Packages-on-Centos-6.x]]
+* [Amazon Linux](Amazon Linux)
