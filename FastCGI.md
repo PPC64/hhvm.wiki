@@ -34,6 +34,14 @@ This will route *all* the traffic to the FastCGI server. If you want to route on
 
 Consult `mod_proxy_fcgi` docs for more details on how to use `ProxyPass` and `ProxyPassMatch`.
 
+Also make sure to set up a `DirectoryIndex` in your Apache configuration like this:
+
+    <Directory /path/to/your/www/root/>
+        DirectoryIndex index.php
+    </Directory>
+
+This will try to access `index.php` when you send a request to a directory. 
+
 ### Apache 2.2
 
 Apache 2.2 does not have `mod_proxy_fcgi` so you need to install `libapache2-mod-fastcgi` and then enable the module. Additionally you need the `actions` module which comes bundled with apache 2.2.
