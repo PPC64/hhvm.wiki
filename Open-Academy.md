@@ -10,6 +10,7 @@
 * [afaltz - University of Campinas](/afaltz)
 * [kevinxucs - Purdue](/kevinxucs)
 * [chizhengwang - UIUC](/chizhengwang)
+* [Hamid - UCSD](/hamidre13)
 
 ### Mentors
 
