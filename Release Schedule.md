@@ -16,7 +16,7 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 ## Why?
 
-At Facebook, HHVM is pushed every 2 weeks (as you can see from the [NEWS](https://github.com/facebook/hhvm/blob/master/hphp/NEWS) file), but having everyone in the world update every 2 weeks would lead to too much testing and churn. After asking around this seems to be a good compromise between churn and getting new features. In the future we could switch to every 6 weeks or 10 weeks or any multiple of 2 that the community likes.
+At Facebook, HHVM is pushed every 2 weeks (as you can see from the [NEWS](https://github.com/facebook/hhvm/blob/master/NEWS) file), but having everyone in the world update every 2 weeks would lead to too much testing and churn. After asking around this seems to be a good compromise between churn and getting new features. In the future we could switch to every 6 weeks or 10 weeks or any multiple of 2 that the community likes.
 
 ## Can I have it faster?
 
