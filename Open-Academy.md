@@ -9,6 +9,7 @@
 * [lucastadeu - University of Campinas](/lucastadeu)
 * [afaltz - University of Campinas](/afaltz)
 * [kevinxucs - Purdue](/kevinxucs)
+* [chizhengwang - UIUC](/chizhengwang)
 
 ### Mentors
 
