@@ -7,6 +7,7 @@
 * [mgottein - Purdue](/mgottein)
 * [mbertanha - University of Campinas](/mbertanha)
 * [lucastadeu - University of Campinas](/lucastadeu)
+* [afaltz - University of Campinas](/afaltz)
 
 ### Mentors
 
