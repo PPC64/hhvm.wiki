@@ -11,7 +11,7 @@
 * [afaltz - University of Campinas](/afaltz)
 * [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
 * [chizhengwang - UIUC](/chizhengwang)
-* [Hamid - UCSD](/hamidre13)
+* [Hamid - UCSD](/hamidre13)IRC Handle:hamidre13
 
 ### Mentors
 
