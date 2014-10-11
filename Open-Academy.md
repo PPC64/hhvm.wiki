@@ -4,7 +4,7 @@
 
 ### Students
 
-* [mgottein - Purdue](/mgottein)
+* [mgottein - Purdue](/mgottein) IRC Handle: mgottein
 * [mbertanha - University of Campinas](/mbertanha)
 * [lucastadeu - University of Campinas](/lucastadeu)
 * [afaltz - University of Campinas](/afaltz)
