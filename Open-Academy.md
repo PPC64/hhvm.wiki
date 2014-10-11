@@ -6,7 +6,7 @@
 
 * [mgottein - Purdue](/mgottein) IRC Handle: mgottein
 * [mbertanha - University of Campinas](/mbertanha)
-* [lucastadeu - University of Campinas](/lucastadeu)
+* [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
 * [afaltz - University of Campinas](/afaltz)
 * [kevinxucs - Purdue](/kevinxucs)
 * [chizhengwang - UIUC](/chizhengwang)
