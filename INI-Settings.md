@@ -1,10 +1,99 @@
 Here is the raw list of all possible ini settings that can go in your `/etc/hhvm/php.ini` or `/etc/hhvm/server.ini` file. Not all of them are useful, many are redundant, tons are useless (or only useful at Facebook scale) and many others are useful. There is lots of cleanup work to do here, but for now you get a sorted list, sorry.
 
+## Admin Server
+
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
-| hhvm.admin_server.password | | |
-| hhvm.admin_server.port | | |
-| hhvm.admin_server.thread_count | | |
+| hhvm.admin_server.password | A password required for all requests to the admin server, other than the index. Is passed to the request as the `auth` request var. | _empty string_ |
+| hhvm.admin_server.port | The port the admin server should listen on. If set to 0, the admin server is not started. | 0 |
+| hhvm.admin_server.thread_count | The number of threads the admin server should use. | 1 |
+
+## Debugger
+
+| INI Setting | Documentation | Default |
+|-------------|---------------|---------|
+| hhvm.debugger.default_sandbox_path | | |
+| hhvm.debugger.disable_ipv6 | | |
+| hhvm.debugger.enable_debugger | | |
+| hhvm.debugger.enable_debugger_color | | |
+| hhvm.debugger.enable_debugger_prompt | | |
+| hhvm.debugger.enable_debugger_server | | |
+| hhvm.debugger.enable_debugger_usage_log | | |
+| hhvm.debugger.port | | |
+| hhvm.debugger.rpc.default_auth | | |
+| hhvm.debugger.rpc.default_port | | |
+| hhvm.debugger.rpc.default_timeout | | |
+| hhvm.debugger.rpc.host_domain | | |
+| hhvm.debugger.signal_timeout | | |
+| hhvm.debugger.startup_document | | |
+
+## Feature flags
+
+| INI Setting | Documentation | Default |
+|-------------|---------------|---------|
+| hhvm.enable_alternative | | |
+| hhvm.enable_args_in_backtraces | | |
+| hhvm.enable_asp_tags | | |
+| hhvm.enable_emit_switch | | |
+| hhvm.enable_emitter_stats | | |
+| hhvm.enable_hip_hop_experimental_syntax | | |
+| hhvm.enable_numa | | |
+| hhvm.enable_numa_local | | |
+| hhvm.enable_obj_destruct_call | | |
+| hhvm.enable_short_tags | | |
+| hhvm.enable_xhp | Enable XHP support in PHP files | _False_ |
+| hhvm.enable_zend_compat | Enable the support layer for Zend PHP extensions | _False_ |
+| hhvm.enable_zend_sorting | | |
+| hhvm.force_hh | Treat all PHP files as Hack files | _False_ |
+
+## JIT
+
+| INI Setting | Documentation | Default |
+|-------------|---------------|---------|
+| hhvm.jit | Enables the JIT | _False_ on OSX and Windows, _True_ elsewhere |
+| hhvm.jit_a_cold_size | | |
+| hhvm.jit_a_frozen_size | | |
+| hhvm.jit_a_hot_size | | |
+| hhvm.jit_a_max_usage | | |
+| hhvm.jit_a_prof_size | | |
+| hhvm.jit_a_size | | |
+| hhvm.jit_always_interp_one | | |
+| hhvm.jit_disabled_by_hphpd | | |
+| hhvm.jit_enable_rename_function | | |
+| hhvm.jit_global_data_size | | |
+| hhvm.jit_global_translation_limit | | |
+| hhvm.jit_keep_dbg_files | | |
+| hhvm.jit_llvm | | |
+| hhvm.jit_loops | | |
+| hhvm.jit_max_translations | | |
+| hhvm.jit_no_gdb | | |
+| hhvm.jit_pgo | | |
+| hhvm.jit_pgo_hot_only | | |
+| hhvm.jit_pgo_region_selector | | |
+| hhvm.jit_pgo_release_vv_min_percent | | |
+| hhvm.jit_pgo_threshold | | |
+| hhvm.jit_pgo_use_post_conditions | | |
+| hhvm.jit_profile_interp_requests | | |
+| hhvm.jit_profile_path | | |
+| hhvm.jit_profile_record | | |
+| hhvm.jit_profile_requests | | |
+| hhvm.jit_pseudomain | | |
+| hhvm.jit_region_selector | | |
+| hhvm.jit_relocation_size | | |
+| hhvm.jit_require_write_lease | | |
+| hhvm.jit_stress_lease | | |
+| hhvm.jit_stress_type_pred_percent | | |
+| hhvm.jit_target_cache_size | | |
+| hhvm.jit_timer | | |
+| hhvm.jit_trans_counters | | |
+| hhvm.jit_type_prediction | | |
+| hhvm.jit_unlikely_dec_ref_percent | | |
+| hhvm.jit_use_vtune_api | | |
+
+## Other
+
+| INI Setting | Documentation | Default |
+|-------------|---------------|---------|
 | hhvm.allow_hhas | | |
 | hhvm.authoritative_mode | | |
 | hhvm.bypass_access_check | | |
@@ -29,20 +118,6 @@ Here is the raw list of all possible ini settings that can go in your `/etc/hhvm
 | hhvm.debug.simple_counter.sample_stack_depth | | |
 | hhvm.debug.translate_leak_stack_trace | | |
 | hhvm.debug.translate_source | | |
-| hhvm.debugger.default_sandbox_path | | |
-| hhvm.debugger.disable_ipv6 | | |
-| hhvm.debugger.enable_debugger | | |
-| hhvm.debugger.enable_debugger_color | | |
-| hhvm.debugger.enable_debugger_prompt | | |
-| hhvm.debugger.enable_debugger_server | | |
-| hhvm.debugger.enable_debugger_usage_log | | |
-| hhvm.debugger.port | | |
-| hhvm.debugger.rpc.default_auth | | |
-| hhvm.debugger.rpc.default_port | | |
-| hhvm.debugger.rpc.default_timeout | | |
-| hhvm.debugger.rpc.host_domain | | |
-| hhvm.debugger.signal_timeout | | |
-| hhvm.debugger.startup_document | | |
 | hhvm.disable_some_repo_auth_notices | | |
 | hhvm.dump_ast | | |
 | hhvm.dump_bytecode | | |
@@ -51,19 +126,6 @@ Here is the raw list of all possible ini settings that can go in your `/etc/hhvm
 | hhvm.dump_tc | | |
 | hhvm.dump_tc_anchors | | |
 | hhvm.dynamic_extension_path | | |
-| hhvm.enable_alternative | | |
-| hhvm.enable_args_in_backtraces | | |
-| hhvm.enable_asp_tags | | |
-| hhvm.enable_emit_switch | | |
-| hhvm.enable_emitter_stats | | |
-| hhvm.enable_hip_hop_experimental_syntax | | |
-| hhvm.enable_numa | | |
-| hhvm.enable_numa_local | | |
-| hhvm.enable_obj_destruct_call | | |
-| hhvm.enable_short_tags | | |
-| hhvm.enable_xhp | | |
-| hhvm.enable_zend_compat | | |
-| hhvm.enable_zend_sorting | | |
 | hhvm.error_handling.assert_active | | |
 | hhvm.error_handling.assert_warning | | |
 | hhvm.error_handling.call_user_handler_on_fatals | | |
@@ -75,7 +137,6 @@ Here is the raw list of all possible ini settings that can go in your `/etc/hhvm
 | hhvm.error_handling.throw_exception_on_bad_method_call | | |
 | hhvm.error_handling.warn_too_many_arguments | | |
 | hhvm.error_handling.warning_frequency | | |
-| hhvm.force_hh | | |
 | hhvm.gdb_sync_chunks | | |
 | hhvm.hack.lang.look_for_typechecker | | |
 | hhvm.hack_array_warn_frequency | | |
@@ -119,45 +180,6 @@ Here is the raw list of all possible ini settings that can go in your `/etc/hhvm
 | hhvm.http.slow_query_threshold | | |
 | hhvm.initial_named_entity_table_size | | |
 | hhvm.initial_static_string_table_size | | |
-| hhvm.jit | | |
-| hhvm.jit_a_cold_size | | |
-| hhvm.jit_a_frozen_size | | |
-| hhvm.jit_a_hot_size | | |
-| hhvm.jit_a_max_usage | | |
-| hhvm.jit_a_prof_size | | |
-| hhvm.jit_a_size | | |
-| hhvm.jit_always_interp_one | | |
-| hhvm.jit_disabled_by_hphpd | | |
-| hhvm.jit_enable_rename_function | | |
-| hhvm.jit_global_data_size | | |
-| hhvm.jit_global_translation_limit | | |
-| hhvm.jit_keep_dbg_files | | |
-| hhvm.jit_llvm | | |
-| hhvm.jit_loops | | |
-| hhvm.jit_max_translations | | |
-| hhvm.jit_no_gdb | | |
-| hhvm.jit_pgo | | |
-| hhvm.jit_pgo_hot_only | | |
-| hhvm.jit_pgo_region_selector | | |
-| hhvm.jit_pgo_release_vv_min_percent | | |
-| hhvm.jit_pgo_threshold | | |
-| hhvm.jit_pgo_use_post_conditions | | |
-| hhvm.jit_profile_interp_requests | | |
-| hhvm.jit_profile_path | | |
-| hhvm.jit_profile_record | | |
-| hhvm.jit_profile_requests | | |
-| hhvm.jit_pseudomain | | |
-| hhvm.jit_region_selector | | |
-| hhvm.jit_relocation_size | | |
-| hhvm.jit_require_write_lease | | |
-| hhvm.jit_stress_lease | | |
-| hhvm.jit_stress_type_pred_percent | | |
-| hhvm.jit_target_cache_size | | |
-| hhvm.jit_timer | | |
-| hhvm.jit_trans_counters | | |
-| hhvm.jit_type_prediction | | |
-| hhvm.jit_unlikely_dec_ref_percent | | |
-| hhvm.jit_use_vtune_api | | |
 | hhvm.keep_perf_pid_map | | |
 | hhvm.log.access_log_default_format | | |
 | hhvm.log.admin_log.file | | |
