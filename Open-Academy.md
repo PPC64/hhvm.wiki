@@ -8,7 +8,7 @@
 * [mbertanha - University of Campinas](/mbertanha)
 * [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
 * [afaltz - University of Campinas](/afaltz)
-* [kevinxucs - Purdue](/kevinxucs)
+* [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
 * [chizhengwang - UIUC](/chizhengwang)
 * [Hamid - UCSD](/hamidre13)
 
