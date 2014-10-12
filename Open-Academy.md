@@ -4,7 +4,7 @@
 
 ### Students
 
-* [alicialim - Purdue](/alicialim) IRC Handle:
+* [alicialim - Purdue](/alicialim) IRC Handle: alicialim
 * [mgottein - Purdue](/mgottein) IRC Handle: mgottein
 * [mbertanha - University of Campinas](/mbertanha) IRC Handle: mbertanha
 * [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
