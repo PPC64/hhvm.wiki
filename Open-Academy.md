@@ -10,7 +10,7 @@
 * [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
 * [afaltz - University of Campinas](/afaltz) IRC Handle: hipertales
 * [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
-* [chizhengwang - UIUC](/chizhengwang)
+* [chizhengwang - UIUC](/chizhengwang) IRC Handle: hny
 * [Hamid - UCSD](/hamidre13)IRC Handle:hamidre13
 
 ### Mentors
