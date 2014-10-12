@@ -6,9 +6,9 @@
 
 * [alicialim - Purdue](/alicialim) IRC Handle:
 * [mgottein - Purdue](/mgottein) IRC Handle: mgottein
-* [mbertanha - University of Campinas](/mbertanha)
+* [mbertanha - University of Campinas](/mbertanha) IRC Handle: mbertanha
 * [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
-* [afaltz - University of Campinas](/afaltz)
+* [afaltz - University of Campinas](/afaltz) IRC Handle: hipertales
 * [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
 * [chizhengwang - UIUC](/chizhengwang)
 * [Hamid - UCSD](/hamidre13)IRC Handle:hamidre13
