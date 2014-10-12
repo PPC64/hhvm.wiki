@@ -12,6 +12,7 @@
 * [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
 * [chizhengwang - UIUC](/chizhengwang) IRC Handle: hny
 * [Hamid - UCSD](/hamidre13)IRC Handle:hamidre13
+* [ryancccc - Purdue](/ryancccc) IRC Handle: rendong
 
 ### Mentors
 
