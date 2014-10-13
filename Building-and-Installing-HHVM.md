@@ -23,6 +23,7 @@ Here are some guides for how to get HHVM up and running on your distro:
 * [CentOS 5](Building and installing HHVM on CentOS 5)
 * [CentOS 6.3](Building and installing HHVM on CentOS 6.3)
 * [CentOS 6.x](Building and installing hhvm on centos 6.x)
+* [CentOS 7.x](Building and installing hhvm on CentOS 7.x)
 * [Debian 6](Building and installing HHVM on Debian 6)
 * [Debian 7](Building and installing HHVM on Debian 7)
 * [Debian 8](Building and installing HHVM on Debian 8)
