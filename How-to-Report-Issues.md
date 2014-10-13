@@ -1,4 +1,4 @@
-If you're having problems with HipHop, please [submit an issue](https://github.com/facebook/hhvm/issues). Here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
+If you're having problems with HHVM, please [submit an issue](https://github.com/facebook/hhvm/issues). Here is a small guide to help you submit a bug report that can easily and quickly get dealt with.
 
 ## Use the latest build
 
@@ -21,7 +21,8 @@ your linux distro and version, the source of what you are running, any stack tra
 
 ## Make your test case small
 
-Please don't say "While running this million lines of code, HipHop dies after a few hours". If you can make a php file that is < 10 lines which shows the issue that is a **MUCH** higher chance we can easily fix it. 
+Please don't say "While running this million lines of code, HHVM dies after a few hours". If you can make a php file that is < 10 lines which shows the issue that is a **MUCH** higher chance we can easily fix it. 
+Also provide an example on http://3v4l.org if possible.
 
 ## Good Examples
 
