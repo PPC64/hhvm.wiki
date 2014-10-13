@@ -33,7 +33,7 @@
 
     ## use newer ImageMagick from remi
     wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm 
-    sudo rpm -Uvh remi-release-7*.rpm
+    rpm -Uvh remi-release-7*.rpm
     ## remove the obsolete ImageMagick version
     yum remove ImageMagick
     yum install ImageMagick-last* --enablerepo=remi
