@@ -28,7 +28,7 @@
 
 For easy pasting in IRC:
 ```
-alicialim mgottein mbertanha ltt hipertales kevinxu hny hamidre13 rendong
+alicialim hamidre13 hipertales hny kevinxu ltt mbertanha mgottein rendong
 ```
 
 ### Mentors
