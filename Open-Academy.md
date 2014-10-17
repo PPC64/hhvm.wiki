@@ -1,6 +1,16 @@
-# Current Projects
+# Weekly Status
 
-* ptarjan: [#1](https://github.com/facebook/hhvm/issues/1)
+# Oct 17 - Oct 24
+
+* alicialim
+* mgottein
+* mbertanha
+* ltt - https://github.com/facebook/hhvm/issues/3812 https://github.com/facebook/hhvm/issues/3828
+* hipertales - https://github.com/facebook/hhvm/issues/3940
+* kevinxu
+* hny
+* hamidre13
+* rendong
 
 ### Students
 
