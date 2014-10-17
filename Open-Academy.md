@@ -9,7 +9,7 @@
 * hipertales - https://github.com/facebook/hhvm/issues/3940
 * kevinxu
 * hny
-* hamidre13
+* hamidre13 - https://github.com/facebook/hhvm/issues/3981
 * rendong
 
 ### Students
