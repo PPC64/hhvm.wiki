@@ -3,29 +3,27 @@
 ### Oct 17 - Oct 24
 
 * alicialim - Not present
+* hamidre13 - [#3981](https://github.com/facebook/hhvm/issues/3981)
+* hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
+* hny - Not present
+* kevinxu - [#3687](https://github.com/facebook/hhvm/issues/3687)
+* ltt - [#3812](https://github.com/facebook/hhvm/issues/3812) [#3828](https://github.com/facebook/hhvm/issues/3828)
 * mgottein - Not present
 * mbertanha - [#3890](https://github.com/facebook/hhvm/issues/3890)
-* ltt - [#3812](https://github.com/facebook/hhvm/issues/3812) [#3828](https://github.com/facebook/hhvm/issues/3828)
-* hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
-* kevinxu - [#3687](https://github.com/facebook/hhvm/issues/3687)
-* hny - Not present
-* hamidre13 - [#3981](https://github.com/facebook/hhvm/issues/3981)
-* rendong
-
-***
+* rendong - Not present
 
 ## Contact Information
 
 ### Students
 
-* [alicialim - Purdue](/alicialim) IRC Handle: alicialim
-* [mgottein - Purdue](/mgottein) IRC Handle: mgottein
-* [mbertanha - University of Campinas](/mbertanha) IRC Handle: mbertanha
-* [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
 * [afaltz - University of Campinas](/afaltz) IRC Handle: hipertales
-* [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
+* [alicialim - Purdue](/alicialim) IRC Handle: alicialim
 * [chizhengwang - UIUC](/chizhengwang) IRC Handle: hny
-* [Hamid - UCSD](/hamidre13) IRC Handle: hamidre13
+* [hamid - UCSD](/hamidre13) IRC Handle: hamidre13
+* [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
+* [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
+* [mbertanha - University of Campinas](/mbertanha) IRC Handle: mbertanha
+* [mgottein - Purdue](/mgottein) IRC Handle: mgottein
 * [ryancccc - Purdue](/ryancccc) IRC Handle: rendong
 
 For easy pasting in IRC:
