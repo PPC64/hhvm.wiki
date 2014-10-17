@@ -11,8 +11,13 @@
 * [afaltz - University of Campinas](/afaltz) IRC Handle: hipertales
 * [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
 * [chizhengwang - UIUC](/chizhengwang) IRC Handle: hny
-* [Hamid - UCSD](/hamidre13)IRC Handle:hamidre13
+* [Hamid - UCSD](/hamidre13)IRC Handle: hamidre13
 * [ryancccc - Purdue](/ryancccc) IRC Handle: rendong
+
+For easy pasting in IRC:
+```
+alicialim mgottein mbertanha ltt hipertales kevinxu hny hamidre13 rendong
+```
 
 ### Mentors
 
