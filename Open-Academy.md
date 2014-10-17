@@ -4,12 +4,12 @@
 
 * alicialim
 * mgottein
-* mbertanha
-* ltt - https://github.com/facebook/hhvm/issues/3812 https://github.com/facebook/hhvm/issues/3828
-* hipertales - https://github.com/facebook/hhvm/issues/3940
-* kevinxu - https://github.com/facebook/hhvm/issues/3687
+* mbertanha - [#3890](https://github.com/facebook/hhvm/issues/3890)
+* ltt - [#3812](https://github.com/facebook/hhvm/issues/3812) [#3828](https://github.com/facebook/hhvm/issues/3828)
+* hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
+* kevinxu - [#3687](https://github.com/facebook/hhvm/issues/3687)
 * hny
-* hamidre13 - https://github.com/facebook/hhvm/issues/3981
+* hamidre13 - [#3981](https://github.com/facebook/hhvm/issues/3981)
 * rendong
 
 ### Students
