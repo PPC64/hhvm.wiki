@@ -2,13 +2,13 @@
 
 ### Oct 17 - Oct 24
 
-* alicialim - Not present
+* alicialim - figuring out gdb and hphpd
 * hamidre13 - [#3981](https://github.com/facebook/hhvm/issues/3981)
 * hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
 * hny - "I extracted the regular match function out and I am trying to debug it.."
 * kevinxu - [#3687](https://github.com/facebook/hhvm/issues/3687)
 * ltt - [#3812](https://github.com/facebook/hhvm/issues/3812) [#3828](https://github.com/facebook/hhvm/issues/3828)
-* mgottein - Not present
+* mgottein - working on breaking at interpreter opcodes
 * mbertanha - [#3890](https://github.com/facebook/hhvm/issues/3890)
 * rendong - mockery - "The reflection class extension need to be tweaked a little bit in order to make the test case pass"
 
