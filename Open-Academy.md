@@ -7,7 +7,7 @@
 * mbertanha
 * ltt - https://github.com/facebook/hhvm/issues/3812 https://github.com/facebook/hhvm/issues/3828
 * hipertales - https://github.com/facebook/hhvm/issues/3940
-* kevinxu
+* kevinxu - https://github.com/facebook/hhvm/issues/3687
 * hny
 * hamidre13 - https://github.com/facebook/hhvm/issues/3981
 * rendong
