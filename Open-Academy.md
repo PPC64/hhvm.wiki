@@ -5,7 +5,7 @@
 * alicialim - Not present
 * hamidre13 - [#3981](https://github.com/facebook/hhvm/issues/3981)
 * hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
-* hny - Not present
+* hny - "I extracted the regular match function out and I am trying to debug it.."
 * kevinxu - [#3687](https://github.com/facebook/hhvm/issues/3687)
 * ltt - [#3812](https://github.com/facebook/hhvm/issues/3812) [#3828](https://github.com/facebook/hhvm/issues/3828)
 * mgottein - Not present
