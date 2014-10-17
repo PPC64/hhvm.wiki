@@ -1,6 +1,6 @@
-# Weekly Status
+## Weekly Status
 
-# Oct 17 - Oct 24
+### Oct 17 - Oct 24
 
 * alicialim - Not present
 * mgottein - Not present
@@ -11,6 +11,10 @@
 * hny - Not present
 * hamidre13 - [#3981](https://github.com/facebook/hhvm/issues/3981)
 * rendong
+
+***
+
+## Contact Information
 
 ### Students
 
@@ -36,3 +40,5 @@ alicialim mgottein mbertanha ltt hipertales kevinxu hny hamidre13 rendong
 * [paulbiss - Facebook](/paulbiss)
 * [ptarjan - Facebook](/ptarjan)
 * [sgolemon - Facebook](/sgolemon)
+
+Use `hhvm-help: ` to get our attention.
