@@ -10,7 +10,7 @@
 * ltt - [#3812](https://github.com/facebook/hhvm/issues/3812) [#3828](https://github.com/facebook/hhvm/issues/3828)
 * mgottein - Not present
 * mbertanha - [#3890](https://github.com/facebook/hhvm/issues/3890)
-* rendong - Not present
+* rendong - mockery - "The reflection class extension need to be tweaked a little bit in order to make the test case pass"
 
 ## Contact Information
 
