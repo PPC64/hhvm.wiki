@@ -6,7 +6,7 @@
 * hamidre13 - 
 * hipertales - 
 * hny - still debugging `preg_match_impl`
-* kevinxu - sent PR for chown #4027. working on fixing vfsstream's is_file test case.
+* kevinxu - sent PR #4027 for chown, waiting for review. working on fixing vfsstream's is_file test case.
 * ltt -
 * mgottein -
 * mbertanha -
