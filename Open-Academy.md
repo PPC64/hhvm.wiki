@@ -5,12 +5,12 @@
 * alicialim - 
 * hamidre13 - 
 * hipertales - 
-* hny - 
+* hny - still debugging `preg_match_impl`
 * kevinxu -
 * ltt -
 * mgottein -
 * mbertanha -
-* rendong -
+* rendong - mockery 100%, will make PR later. Will fix ReflectionClass this week.
 
 ### Oct 17
 
