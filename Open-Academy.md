@@ -6,7 +6,7 @@
 * hamidre13 - 
 * hipertales - 
 * hny - still debugging `preg_match_impl`
-* kevinxu - sent PR #4027 for chown, waiting for review. working on fixing vfsstream's is_file test case.
+* kevinxu - [#4027]((https://github.com/facebook/hhvm/issues/4027) done. Working on fixing vfsstream's is_file test case.
 * ltt -
 * mgottein -
 * mbertanha -
