@@ -3,7 +3,7 @@
 ### Oct 24
 
 * alicialim - 
-* hamidre13 - 
+* hamidre13 - Working on the strtolower function and figuring out the HPHP::string
 * hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
 * hny - still debugging `preg_match_impl`
 * kevinxu - [#4027](https://github.com/facebook/hhvm/issues/4027) done. Working on fixing vfsstream's is_file test case.
