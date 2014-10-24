@@ -1,6 +1,18 @@
 ## Weekly Status
 
-### Oct 17 - Oct 24
+### Oct 24
+
+* alicialim - 
+* hamidre13 - 
+* hipertales - 
+* hny - 
+* kevinxu -
+* ltt -
+* mgottein -
+* mbertanha -
+* rendong -
+
+### Oct 17
 
 * alicialim - figuring out gdb and hphpd
 * hamidre13 - [#3981](https://github.com/facebook/hhvm/issues/3981)
