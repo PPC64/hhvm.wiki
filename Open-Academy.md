@@ -7,7 +7,7 @@
 * hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
 * hny - still debugging `preg_match_impl`
 * kevinxu - [#4027](https://github.com/facebook/hhvm/issues/4027) done. Working on fixing vfsstream's is_file test case.
-* ltt -
+* ltt - Working on fixing tests that broke when the ReflectionParameter::getDefaultValueConstantName return value changed.
 * mgottein -
 * mbertanha - [#3890](https://github.com/facebook/hhvm/issues/3890)
 * rendong - mockery 100%, will make PR later. Will fix ReflectionClass this week.
