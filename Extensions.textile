@@ -8,6 +8,7 @@ h2. Integrated Extensions
 * BCMath
 * cUrl
 * DOM
+* GMP
 * Hash
 * Image (gd)
 * ImageMagick (Imagick)
