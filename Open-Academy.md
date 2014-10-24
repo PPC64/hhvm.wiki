@@ -2,7 +2,7 @@
 
 ### Oct 24
 
-* alicialim - 
+* alicialim - Learnt to use gdb with hhvm. Currently working on fixing Server.php's code
 * hamidre13 - Working on the strtolower function and figuring out the HPHP::string
 * hipertales - [#3940](https://github.com/facebook/hhvm/issues/3940)
 * hny - still debugging `preg_match_impl`
