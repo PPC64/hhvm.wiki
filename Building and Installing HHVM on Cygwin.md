@@ -42,7 +42,7 @@ Do not deselect any default packages.  In addition you will need to install
 * libelf-devel
 * libonig-devel
 * libintl-devel
-* libcrypt0devel
+* libcrypt-devel
 * libjpeg-devel
 * libpng-devel
 * libfreetype-devel
