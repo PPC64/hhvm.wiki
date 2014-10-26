@@ -8,7 +8,7 @@
 * hny - still debugging `preg_match_impl`
 * kevinxu - [#4027](https://github.com/facebook/hhvm/issues/4027) done. Working on fixing vfsstream's is_file test case.
 * ltt - Working on fixing tests that broke when the ReflectionParameter::getDefaultValueConstantName return value changed.
-* mgottein - Working on fixing tests with paris related to PDO::bindParam and allegedly null parameters. Hopefully I'll get a PR out this weekend
+* mgottein - [Pull Request #4064](https://github.com/facebook/hhvm/pull/4064)
 * mbertanha - [#3890](https://github.com/facebook/hhvm/issues/3890)
 * rendong - mockery 100%, will make PR later. Will fix ReflectionClass this week.
 
