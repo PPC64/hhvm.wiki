@@ -2,7 +2,7 @@
 
 ### Oct 31
 
-* alicialim - 
+* alicialim - Found out that the first fail test case is caused by guzzle4's code. Moved on to work on the fourth test case this week and hope to submit a PR by this weekend if possible. Would continue to work on solving the bug for StreamAdapter function.
 * hamidre13 - 
 * hipertales -
 * hny -
