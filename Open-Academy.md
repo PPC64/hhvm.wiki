@@ -5,7 +5,7 @@
 * alicialim - Found out that the first fail test case is caused by guzzle4's code. Moved on to work on the fourth test case this week and hope to submit a PR by this weekend if possible. Would continue to work on solving the bug for StreamAdapter function.
 * hamidre13 - 
 * hipertales -
-* hny -
+* hny -  Step into the implementation of preg_match function. I will be work on Symfony next week.
 * kevinxu - [#4099](https://github.com/facebook/hhvm/issues/4099), [#4096](https://github.com/facebook/hhvm/issues/4096), [#4094](https://github.com/facebook/hhvm/issues/4094) done. Plan to working on flock() issue next week.
 * ltt - [Pull request #3959](https://github.com/facebook/hhvm/pull/3959): method `ReflectionParameter::getDefaultValueText` is deprecated in PHP 5 (see [here](http://php.net/manual/en/class.reflectionparameter.php)). Some of the tests that broke with said
 pull request call this method (and they broke because of how `ReflectionParameter::getDefaultValueConstantName` work now). Should these tests be changed? Or the away `ReflectionParameter::getDefaultValueConstantName` work?
