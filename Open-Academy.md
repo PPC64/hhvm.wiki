@@ -10,7 +10,7 @@
 * ltt - [Pull request #3959](https://github.com/facebook/hhvm/pull/3959): method `ReflectionParameter::getDefaultValueText` is deprecated in PHP 5 (see [here](http://php.net/manual/en/class.reflectionparameter.php)). Some of the tests that broke with said
 pull request call this method (and they broke because of how `ReflectionParameter::getDefaultValueConstantName` work now). Should these tests be changed? Or the away `ReflectionParameter::getDefaultValueConstantName` work?
 * mgottein -
-* mbertanha -
+* mbertanha - I couldn't solve #3890. Studying some older PRs code and working on Joomla framework.
 * rendong - [PR#4112](https://github.com/facebook/hhvm/issues/4112). Look for other frameworks to work on. Also stick on github issues related to ReflectionClass.
 
 ### Oct 24
