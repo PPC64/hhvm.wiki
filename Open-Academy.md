@@ -3,7 +3,7 @@
 ### Oct 31
 
 * alicialim - Found out that the first fail test case is caused by guzzle4's code. Moved on to work on the fourth test case this week and hope to submit a PR by this weekend if possible. Would continue to work on solving the bug for StreamAdapter function.
-* hamidre13 - 
+* hamidre13 - Working on [#4007] could not figure it out so, this week I will work on [#3963](https://github.com/facebook/hhvm/issues/3963)
 * hipertales -
 * hny -  Step into the implementation of preg_match function. I will be work on Symfony next week.
 * kevinxu - [#4099](https://github.com/facebook/hhvm/issues/4099), [#4096](https://github.com/facebook/hhvm/issues/4096), [#4094](https://github.com/facebook/hhvm/issues/4094) done. Plan to working on flock() issue next week.
