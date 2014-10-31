@@ -11,7 +11,7 @@
 pull request call this method (and they broke because of how `ReflectionParameter::getDefaultValueConstantName` work now). Should these tests be changed? Or the away `ReflectionParameter::getDefaultValueConstantName` work?
 * mgottein -
 * mbertanha -
-* rendong -
+* rendong - PR #4112. Look for other frameworks to work on. Also stick on github issues related to ReflectionClass.
 
 ### Oct 24
 
