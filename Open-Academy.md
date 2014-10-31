@@ -1,5 +1,18 @@
 ## Weekly Status
 
+### Oct 31
+
+* alicialim - 
+* hamidre13 - 
+* hipertales -
+* hny -
+* kevinxu -
+* ltt - [Pull request #3959](https://github.com/facebook/hhvm/pull/3959): method `ReflectionParameter::getDefaultValueText` is deprecated in PHP 5 (see [here](http://php.net/manual/en/class.reflectionparameter.php)). Some of the tests that broke with said
+pull request call this method (and they broke because of how `ReflectionParameter::getDefaultValueConstantName` work now). Should these tests be changed? Or the away `ReflectionParameter::getDefaultValueConstantName` work?
+* mgottein -
+* mbertanha -
+* rendong -
+
 ### Oct 24
 
 * alicialim - Learnt to use gdb with hhvm. Currently working on fixing Server.php's code
