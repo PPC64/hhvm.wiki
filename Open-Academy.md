@@ -2,7 +2,7 @@
 
 ### Oct 31
 
-* alicialim - Found out that the first fail test case is caused by guzzle4's code. Moved on to work on the fourth test case this week and hope to submit a PR by this weekend if possible. Would continue to work on solving the bug for StreamAdapter function.
+* alicialim - Found out that the first fail test case is caused by guzzle4's code. Moved on to work on the fourth test case this week and hope to submit a PR by this weekend if possible. Would continue to work on solving the bug where new Client is created and StreamAdapter() passes in new MessageFactory() that's returning null and failing the test.
 * hamidre13 - Working on [#4007] could not figure it out so, this week I will work on [#3963](https://github.com/facebook/hhvm/issues/3963)
 * hipertales - #3940 closed. Working now on migrating the VM to my PC to work faster. Next week I will work on #3878 and I will travel to Los Angeles (Tuesday), so I will not be on the next meeting!
 * hny -  Step into the implementation of preg_match function. I will be work on Symfony next week.
