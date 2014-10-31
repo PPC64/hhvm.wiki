@@ -7,9 +7,7 @@
 * hipertales - #3940 closed. Working now on migrating the VM to my PC to work faster. Next week I will work on #3878 and I will travel to Los Angeles (Tuesday), so I will not be on the next meeting!
 * hny -  Step into the implementation of preg_match function. I will be work on Symfony next week.
 * kevinxu - [#4099](https://github.com/facebook/hhvm/issues/4099), [#4096](https://github.com/facebook/hhvm/issues/4096), [#4094](https://github.com/facebook/hhvm/issues/4094) done. Plan to working on flock() issue next week.
-* ltt - [Pull request #3959](https://github.com/facebook/hhvm/pull/3959): method `ReflectionParameter::getDefaultValueText` is deprecated in PHP 5 (see [here (http://php.net/manual/en/class.reflectionparameter.php)). Some of the tests that broke with said pull request call this method (and they broke because of how `ReflectionParameter::getDefaultValueConstantName` work now). Should these tests be changed? Or the away `ReflectionParameter::getDefaultValueConstantName` work?
-
-Will resolve these issues ASAP and start working on the fastroute framework.
+* ltt - [Pull request #3959](https://github.com/facebook/hhvm/pull/3959): method `ReflectionParameter::getDefaultValueText` is deprecated in PHP 5 (see [here (http://php.net/manual/en/class.reflectionparameter.php)). Some of the tests that broke with said pull request call this method (and they broke because of how `ReflectionParameter::getDefaultValueConstantName` work now). Should these tests be changed? Or the away `ReflectionParameter::getDefaultValueConstantName` work? Will resolve these issues ASAP and start working on the fastroute framework.
 * mgottein - ptarjan helped me write [commit 4480](https://github.com/facebook/hhvm/commit/4480e840cd4055b1dc7d78a7ce3bbdd7af3a0666) and get it merged with master. I plan on working on php-myadmin next week
 * mbertanha - I couldn't solve #3890. Studying some older PRs code and working on Joomla framework.
 * rendong - [PR#4112](https://github.com/facebook/hhvm/issues/4112). Look for other frameworks to work on. Also stick on github issues related to ReflectionClass.
