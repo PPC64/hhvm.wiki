@@ -6,7 +6,7 @@
 * hamidre13 - 
 * hipertales -
 * hny -
-* kevinxu - #4099, #4096, #4094. Working on flock() issue.
+* kevinxu - [#4099], [#4096], [#4094] done. Working on flock() issue.
 * ltt - [Pull request #3959](https://github.com/facebook/hhvm/pull/3959): method `ReflectionParameter::getDefaultValueText` is deprecated in PHP 5 (see [here](http://php.net/manual/en/class.reflectionparameter.php)). Some of the tests that broke with said
 pull request call this method (and they broke because of how `ReflectionParameter::getDefaultValueConstantName` work now). Should these tests be changed? Or the away `ReflectionParameter::getDefaultValueConstantName` work?
 * mgottein -
