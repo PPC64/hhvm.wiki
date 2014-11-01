@@ -127,6 +127,7 @@ brew tap mcuadros/homebrew-hhvm
 ### Install master HHVM version
 
 ```sh
+brew update
 brew install hhvm --HEAD
 ```
 
