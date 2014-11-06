@@ -15,7 +15,6 @@ h3. Logging
     AlwaysLogUnhandledExceptions = true
     RuntimeErrorReportingLevel = 8191
     Header = false
-    InjectedStackTrace = true
     NativeStackTrace = true
     MaxMessagesPerRequest = -1
 </pre>
@@ -25,11 +24,11 @@ h3. Logging
 
 These settings control different logging levels. NoSilencer means even when silencer operator @ is used, still output errors. Unhandled exceptions are PHP fatal errors, and AlwaysLogUnhandledExceptions will make sure they get logged even if a user's error handler is installed for them. We also provided RuntimeErrorReportingLevel for compatibility with PHP.
 
-- Header, InjectedStackTrace, NativeStackTrace
+- Header, NativeStackTrace
 
 These settings control log line formats. Header includes timestamp, process id, thread id, request id (counted from 1 since server starts), message id (counted from 1 since request started) and extra header text from command line option (see util/logger.cpp for implementation).
 
-There are two kinds of stacktraces: (1) C++ stacktrace, which is hex-encoded and printed on every line of logging right after header. These stacktraces can be translated into human readable frames by running with "-m translate". (2) PHP stacktrace from code injection. Generated C++ code injects stacktrace preparation code into every frame of functions and methods. InjectedStackTrace can turn on this PHP stacktrace, which sometimes is cleaner than the C++ stacktrace, which can be turned on and off by NativeStackTrace.
+There are two kinds of stacktraces: (1) C++ stacktrace, which is hex-encoded and printed on every line of logging right after header. These stacktraces can be translated into human readable frames by running "-m translate" with the compiled program. (2) PHP stacktrace from code injection. Generated C++ code injects stacktrace preparation code into every frame of functions and methods.
 
 - MaxMessagesPerRequest
 
@@ -516,7 +515,6 @@ h3. Debug Settings
 <pre>
 <code>  Debug {
     FullBacktrace = false
-    ServerStackTrace = false
     ServerErrorMessage = false
     TranslateSource = false
 
