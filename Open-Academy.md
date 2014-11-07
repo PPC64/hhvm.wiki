@@ -2,7 +2,7 @@
 
 ### Nov 7
 
-*alicialim - Worked on the 4th fail test case and couldn't find out why functions StreamAdapter() and MessageFactory() are returning null. Would move on to work on issue #3780 instead this week.
+* alicialim - Worked on the 4th fail test case and couldn't find out why functions StreamAdapter() and MessageFactory() are returning null. Would move on to work on issue #3780 instead this week.
 
 ### Oct 31
 
