@@ -3,6 +3,7 @@
 ### Nov 7
 
 * alicialim - Worked on the 4th fail test case and couldn't find out why functions StreamAdapter() and MessageFactory() are returning null. Would move on to work on issue #3780 instead this week.
+* kevinxu - [#4149](https://github.com/facebook/hhvm/issues/4149), [#4145](https://github.com/facebook/hhvm/issues/4149). Plan to work on remaining test cases of vfsstream.
 
 ### Oct 31
 
