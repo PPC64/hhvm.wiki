@@ -1,5 +1,9 @@
 ## Weekly Status
 
+### Nov 7
+
+*alicialim - Worked on the 4th fail test case and couldn't find out why functions StreamAdapter() and MessageFactory() are returning null. Would move on to work on issue #3780 instead this week.
+
 ### Oct 31
 
 * alicialim - Found out that the first fail test case is caused by guzzle4's code. Moved on to work on the fourth test case this week and hope to submit a PR by this weekend if possible. Would continue to work on solving the bug where new Client is created and StreamAdapter() passes in new MessageFactory() that's returning null and failing the test.
