@@ -1,5 +1,9 @@
 **These are _unofficial_ community-provided packages not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-CentOS-6.4**
 
+**Similar Pages:**
+- [[Prebuilt Packages on Centos 6.4]],
+- [[Prebuilt Packages on Centos 6.5]].
+
 ## First, Install epel and hhvm repository configuration
 
 ### HHVM 2.x  (_old version_)
