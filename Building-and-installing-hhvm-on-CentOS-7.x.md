@@ -9,16 +9,16 @@ rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-7.rpm # ImageMagi
 Then get some development tools:
 ```Bash
 # Use bash brace extension here or the list would be really frightening
-yum install gcc gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel\
-{sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,libdwarf}-devel\
-{ibedit,lz4,unixODBC,curl,expat,mariadb,ImageMagick}-devel\
+yum install gcc gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
+{sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,libdwarf}-devel \
+{ibedit,lz4,unixODBC,curl,expat,mariadb,ImageMagick}-devel \
 lib{xslt,event,yaml,vpx,gmp,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel
 # Not really sure about what we are doing.
 yum remove ImageMagick
 yum install ImageMagick-last* --enablerepo=remi # Newer one
 ```
 
-### Glog
+### Google Glog
 ```Bash
 cd /tmp
 wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz &&
@@ -43,6 +43,12 @@ cd hhvm
 ## Then build it!
 ```Bash
 ./configure
+cmake  -D LIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
+-D LIBODBC_INCLUDE_DIRS="/usr/lib64" -D LIBODBC_LIBRARIES="/usr/lib64" \
+-D LIBVPX_INCLUDE_DIRS="/usr/lib64" -D LIBXSLT_INCLUDE_DIR="/usr/lib64" \
+-D LIBXSLT_LIBRARIES="/usr/lib64/libxslt.so" \
+-D LIBMAGICKWAND_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so" \
+-D LIBMAGICKCORE_LIBRARIES="/usr/lib64/libMagickCore-6.Q16.so" .
 make -j4
 # Test..
 ./hphp/hhvm/hhvm --version
