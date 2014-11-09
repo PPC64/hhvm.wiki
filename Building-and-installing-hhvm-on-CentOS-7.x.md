@@ -6,7 +6,7 @@ rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-2.noarch
 rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-7.rpm # ImageMagick
 ```
 
-Then get some development tools:
+Then get some development packages:
 ```Bash
 # Use bash brace extension here or the list would be really frightening
 yum install gcc gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
