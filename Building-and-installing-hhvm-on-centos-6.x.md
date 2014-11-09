@@ -1,3 +1,7 @@
+We are using the older source (2.x) package from the repository here. You can just add the repository, and do some regular `rpm install hhvm` since there is no significant difference.
+
+This page is somehow outdated, since the version from that repository is only 2.3.0. Read [[Prebuilt Packages on Centos 6.x]] and try to grab the source package from some other repositories.
+
 ### Additional Repository Config Installation
 As CentOS doesn't provide some library/packages and some package provided by CentOS are too old, we can use the EPEL and HHVM Repository for CentOS/RHEL.
 
