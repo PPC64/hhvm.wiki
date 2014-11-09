@@ -1,5 +1,7 @@
 **These are _unofficial_ community-provided packages not supported by the HHVM team; for instructions on building from source, see https://github.com/facebook/hhvm/wiki/Building-and-installing-hhvm-on-centos-6.x**
 
+[[Prebuilt Packages on Centos 6.x]] may provide better information. See Also [[Prebuilt Packages on Centos 6.4]].
+
 ## First, Install epel repository configuration
     
     sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
