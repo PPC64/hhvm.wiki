@@ -43,7 +43,8 @@ cd hhvm
 ## Then build it!
 ```Bash
 ./configure
-cmake  -D LIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
+# As you can see, we seem to be using the version we got from remi:
+cmake -D LIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
 -D LIBODBC_INCLUDE_DIRS="/usr/lib64" -D LIBODBC_LIBRARIES="/usr/lib64" \
 -D LIBVPX_INCLUDE_DIRS="/usr/lib64" -D LIBXSLT_INCLUDE_DIR="/usr/lib64" \
 -D LIBXSLT_LIBRARIES="/usr/lib64/libxslt.so" \
