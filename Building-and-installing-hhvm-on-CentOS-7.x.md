@@ -50,7 +50,7 @@ cmake -D LIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
 -D LIBXSLT_LIBRARIES="/usr/lib64/libxslt.so" \
 -D LIBMAGICKWAND_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so" \
 -D LIBMAGICKCORE_LIBRARIES="/usr/lib64/libMagickCore-6.Q16.so" .
-make -j4
+make -j$(($(nproc)+1)) # make with CORE_COUNT+1 threads, that would be fast.
 # Test..
 ./hphp/hhvm/hhvm --version
 ```
