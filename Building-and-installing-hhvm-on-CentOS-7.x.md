@@ -1,4 +1,6 @@
 ## Prepare
+We are not using sudo here because it makes the columns so long. Do it yourself or just be root here, for a short while.
+
 First of all, you need something from epel and remi:
 
 ```sh
@@ -18,12 +20,13 @@ yum remove ImageMagick
 yum install ImageMagick-last* --enablerepo=remi # Newer one
 ```
 If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of cource you can install both.) `clang` uses less memory and time to build hhvm.
+
 ### Google Glog
 ```Bash
 cd /tmp
 wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz &&
 tar xvzf glog-0.3.3.tar.gz && cd glog-0.3.3 &&
-./configure && make && make install
+./configure && make && sudo make install
 ```
 
 ### Onig
@@ -31,7 +34,7 @@ tar xvzf glog-0.3.3.tar.gz && cd glog-0.3.3 &&
 cd /tmp
 wget http://www.geocities.jp/kosako3/oniguruma/archive/onig-5.9.5.tar.gz &&
 tar xvzf onig-5.9.5.tar.gz && cd onig-5.9.5 &&
-./configure && make && make install
+./configure && make && sudo make install
 ```
 
 ## Grab the Source
@@ -50,6 +53,8 @@ cmake -DLIB{XSLT,ODBC}_LIBRARIES="/usr/lib64" \
 make -j$(($(nproc)+1)) # make with CORE_COUNT+1 threads, that would be fast.
 # Test..
 ./hphp/hhvm/hhvm --version
+# Install it..
+sudo make install
 ```
 
 If you are using clang, add these to the cmake options:
