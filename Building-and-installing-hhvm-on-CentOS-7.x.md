@@ -9,15 +9,15 @@ rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-7.rpm # ImageMagi
 Then get some development packages:
 ```Bash
 # Use bash brace extension here or the list would be really frightening
-yum install gcc gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
+yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
 {sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,libdwarf}-devel \
 {ibedit,lz4,unixODBC,curl,expat,mariadb,ImageMagick}-devel \
 lib{xslt,event,yaml,vpx,gmp,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel
-# Not really sure about what we are doing.
+# Not really sure about what we are doing, don't do this if you don't want to
 yum remove ImageMagick
 yum install ImageMagick-last* --enablerepo=remi # Newer one
 ```
-
+If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of cource you can install both.) `clang` uses less memory and time to build hhvm.
 ### Google Glog
 ```Bash
 cd /tmp
@@ -42,14 +42,18 @@ cd hhvm
 ```
 ## Then build it!
 ```Bash
-./configure
-# As you can see, we seem to be using the version we got from remi:
-cmake -D LIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
--D LIBODBC_INCLUDE_DIRS="/usr/lib64" -D LIBODBC_LIBRARIES="/usr/lib64" \
--D LIBVPX_INCLUDE_DIRS="/usr/lib64" -D LIBXSLT_INCLUDE_DIR="/usr/lib64" \
--D LIBXSLT_LIBRARIES="/usr/lib64/libxslt.so" \
--D LIBMAGICKWAND_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so" \
--D LIBMAGICKCORE_LIBRARIES="/usr/lib64/libMagickCore-6.Q16.so" .
+# ./configure # That is a cmake wrapper, ignore it.
+cmake \
+# If you are using clang, uncomment these:
+# -DCMAKE_CXX_COMPILER=/usr/bin/clang++ \
+# -DCMAKE_{,ASM}C_COMPILER=/usr/bin/clang \
+# As you can see, we are using the version we got from remi:
+# But do we really need these? Comment this if you want to.
+-DLIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
+-DLIBMAGICK{CORE,WAND}_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so"
+# Include?!
+-DLIB{VPX,ODBC,XSLT}_INCLUDE_DIRS="/usr/lib64" \
+-DLIB{XSLT,ODBC}_LIBRARIES="/usr/lib64" .
 make -j$(($(nproc)+1)) # make with CORE_COUNT+1 threads, that would be fast.
 # Test..
 ./hphp/hhvm/hhvm --version
