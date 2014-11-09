@@ -50,7 +50,7 @@ cmake \
 # As you can see, we are using the version we got from remi:
 # But do we really need these? Comment this if you want to.
 -DLIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
--DLIBMAGICK{CORE,WAND}_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so"
+-DLIBMAGICK{CORE,WAND}_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so" \
 # Include?! We need someone to test this. Maybe we don't need to force lib64.
 -DLIB{VPX,ODBC,XSLT}_INCLUDE_DIRS="/usr/lib64" \
 -DLIB{XSLT,ODBC}_LIBRARIES="/usr/lib64" .
