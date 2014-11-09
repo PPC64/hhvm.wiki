@@ -44,20 +44,23 @@ cd hhvm
 ```Bash
 # ./configure # That is a cmake wrapper, ignore it.
 cmake \
-# If you are using clang, uncomment these:
-# -DCMAKE_CXX_COMPILER=/usr/bin/clang++ \
-# -DCMAKE_{C,ASM}_COMPILER=/usr/bin/clang \
-# As you can see, we are using the version we got from remi:
-# But do we really need these? Comment this if you want to.
 -DLIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
 -DLIBMAGICK{CORE,WAND}_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so" \
-# Include?! We need someone to test this. Maybe we don't need to force lib64.
 -DLIB{VPX,ODBC,XSLT}_INCLUDE_DIRS="/usr/lib64" \
 -DLIB{XSLT,ODBC}_LIBRARIES="/usr/lib64" .
 make -j$(($(nproc)+1)) # make with CORE_COUNT+1 threads, that would be fast.
 # Test..
 ./hphp/hhvm/hhvm --version
 ```
+
+If you are using clang, add these to the cmake options:
+```Bash
+-DCMAKE_CXX_COMPILER=/usr/bin/clang++ -DCMAKE_{C,ASM}_COMPILER=/usr/bin/clang
+```
+
+As you can see, we are using the version we got from remi. Comment those ImageMagick stuffs if you did nothing with the remi repo. 
+
+The `LIB{VPX,ODBC,XSLT}_INCLUDE_DIRS` define looks suspicious. We need someone to test this — maybe we don't need to force lib64.
 
 ## Add HHVM to services
 Add these to `/etc/systemd/system/hhvm.service`:
