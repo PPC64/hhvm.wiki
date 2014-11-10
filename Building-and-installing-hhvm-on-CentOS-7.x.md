@@ -13,8 +13,8 @@ Then get some development packages:
 # Use bash brace extension here or the list would be really frightening
 yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
 {sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,libdwarf}-devel \
-{ibedit,lz4,unixODBC,curl,expat,mariadb,ImageMagick}-devel \
-lib{xslt,event,yaml,vpx,gmp,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel
+{libedit,gmp,lz4,unixODBC,curl,expat,mariadb,ImageMagick}-devel \
+lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel
 # Not really sure about what we are doing, don't do this if you don't want to
 yum remove ImageMagick
 yum install ImageMagick-last* --enablerepo=remi # Newer one
