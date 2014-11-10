@@ -3,7 +3,7 @@
 ### Nov 7
 
 * alicialim - Worked on the 4th fail test case and couldn't find out why functions StreamAdapter() and MessageFactory() are returning null. Would move on to workhttps on issue #3780 instead this week.
-* hamidre13 - Worked on 3963, realized that php, empty function should be handled totally different,this week I will try to modify the empty function(Pr proposed with help of danslo).Also working on #4156 done. Working on #4155
+* hamidre13 - Worked on 3963, realized that php, empty function should be handled totally different,this week I will try to modify the empty function(Pr proposed with help of danslo).Also working on #4156. Working on #4155
 * hny - Investigated the testProcessEventSubscribersWithPriorities test case for Symfony. Later on I found that the test case made wrong summation to the sort function. Plan to work on #4175 next week.
 * kevinxu - [#4149](https://github.com/facebook/hhvm/issues/4149), [#4145](https://github.com/facebook/hhvm/issues/4145). Plan to work on remaining test cases of vfsstream.
 * mgottein - [#4132](https://github.com/facebook/hhvm/pull/4132) fixed hhvm build due to macro from c library conflicting with std file lib. Will pull request w/ phpmyadmin related issues soon
