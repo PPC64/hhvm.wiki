@@ -2,7 +2,7 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 # Dates
 
-* 3.4.0 November 7th 2014 (cut on October 27 2014)
+* [3.4.0](https://github.com/facebook/hhvm/tree/HHVM-3.4) November 7th 2014 - DELAYED memory corruption issue we're tracking down. Should be a few more days.
 
 # Previous Releases
 
