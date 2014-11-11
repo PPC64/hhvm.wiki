@@ -6,6 +6,11 @@
 * hamidre13 - Worked on 3963, realized that php, empty function should be handled totally different,this week I will try to modify the empty function(Pr proposed with help of danslo).Also working on #4156. Working on #4155
 * hny - Investigated the testProcessEventSubscribersWithPriorities test case for Symfony. Later on I found that the test case made wrong summation to the sort function. Plan to work on #4175 next week.
 * kevinxu - [#4149](https://github.com/facebook/hhvm/issues/4149), [#4145](https://github.com/facebook/hhvm/issues/4145). Plan to work on remaining test cases of vfsstream.
+* mbertanha - I could not participate on the week meeting because I was traveling. I am now working on the joomla framework, got a problem running the tests, asked help on #hhvm-dev and didn't get an answer, trying to figure it out what's happening. The error is:
+bertanha@ubuntu:~/dev/hhvm/hphp/test/frameworks$ hhvm run.php joomla
+Warning: No such file or directory in /home/bertanha/dev/hhvm/hphp/test/frameworks/run.php on line 368
+Downloading PHPUnit in order to run tests. There may be an output delay while the download begins.
+....ERROR: Could not install PHPUnit. Script stopping
 * mgottein - [#4132](https://github.com/facebook/hhvm/pull/4132) fixed hhvm build due to macro from c library conflicting with std file lib. Will pull request w/ phpmyadmin related issues soon
 
 ### Oct 31
