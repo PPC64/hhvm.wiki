@@ -1,4 +1,4 @@
-This process was tested against HHVM 3.0.1. Build with an `m1.small` instance at the smallest.
+This process was tested against HHVM 3.3. Build with an `m1.small` instance at the smallest.
 
 ----
 
@@ -53,7 +53,7 @@ sudo yum -y install \
 cd ~ && \
 git clone git://github.com/facebook/hhvm.git && \
 cd hhvm && \
-git checkout HHVM-3.3.0 && \
+git checkout HHVM-3.3 && \
 git submodule update --init --recursive && \
 export CMAKE_PREFIX_PATH=`pwd`/.. && \
 cd ..
