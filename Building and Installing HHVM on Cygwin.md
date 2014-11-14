@@ -50,6 +50,7 @@ Do not deselect any default packages.  In addition you will need to install
 * libgmp-devel
 * libMagick-devel
 * libllvm-devel
+* libmysqld-devel
 
 Then accept any dependencies that come along for the ride
 
@@ -115,7 +116,7 @@ tar -zxvf tbb42_20140601oss_src.tgz
 cd tbb42_20140601oss
 cat ../hhvm/hphp/patches/win32-cygwin-tbb-4.2-20140601oss.patch | patch -p1
 make
-cp include/tbb /usr/local/include/tbb -R && cd ..
+cp include/tbb /usr/local/include/tbb -R
 cd build/cygwin_intel64_gcc_cc4.8.3_newlib_release && cp libtbb.dll libtbbmalloc.dll libtbbmallocproxy.dll /usr/local/bin && cd ../../
 cd ..
 ```
