@@ -8,6 +8,7 @@
 * hny - Finished #4175. I will work on kohana framework next week.
 * kevinxu - [#4238](https://github.com/facebook/hhvm/issues/4238), [#4237](https://github.com/facebook/hhvm/issues/4237). Plan to work the last failed test with vfsstream, which is related with stream_select() function.
 * ltt - Got acquainted with Hackificator so I can work on [#3160](https://github.com/facebook/hhvm/issues/3710). Will continue work on said issue next week.
+* mbertanha - Fixed PHPUnit problem, it seems to be an slow internet issue. Running joomla framework tests, I found an issue with MemCache, working on this.
 
 ### Nov 7
 
