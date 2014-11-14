@@ -9,6 +9,7 @@
 * kevinxu - [#4238](https://github.com/facebook/hhvm/issues/4238), [#4237](https://github.com/facebook/hhvm/issues/4237). Plan to work the last failed test with vfsstream, which is related with stream_select() function.
 * ltt - Got acquainted with Hackificator so I can work on [#3160](https://github.com/facebook/hhvm/issues/3710). Will continue work on said issue next week.
 * mbertanha - Fixed PHPUnit problem, it seems to be a slow internet issue. Running joomla framework tests, I found an issue with MemCache, working on this.
+* rendong - Investigated [PR#4112](https://github.com/facebook/hhvm/issues/4112), thought it's difficult to do another way around. Need some help on it. Also checked out issue #3883. Next week: Probably start to work on issue #3883 in order to make contribution as quick as I can.
 
 ### Nov 7
 
