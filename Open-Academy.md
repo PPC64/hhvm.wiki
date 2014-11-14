@@ -4,7 +4,7 @@
 
 * hipertales - Came back from Los Angeles yesterday, so I couldn't progress on any issues yet. Will work on #3883 and finally on Drupal this week.
 * alicialim - Worked on issue #3780. Managed to reproduce the display_error and now digging into the ini_get() functions in HHVM to see where the problem is. Trying to use GDB to step through each of the functions to see how it works and where it messed up. Would continue to work on it this week.
-* hamidre13 - Fix 3963 with th ehelp of danslo,Fix (https://github.com/facebook/hhvm/issues/4156) #4156. Working on #4155. Also trying to fix framework test up and running to work on my framework
+* hamidre13 - Fix 3963 with th ehelp of danslo,Fix [#4156](https://github.com/facebook/hhvm/issues/4156). Working on #4155. Also trying to fix framework test up and running to work on my framework
 * kevinxu - [#4238](https://github.com/facebook/hhvm/issues/4238), [#4237](https://github.com/facebook/hhvm/issues/4237). Plan to work the last failed test with vfsstream, which is related with stream_select() function.
 * ltt - Got acquainted with Hackificator so I can work on [#3160](https://github.com/facebook/hhvm/issues/3710). Will continue work on said issue next week.
 
