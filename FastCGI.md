@@ -26,7 +26,7 @@ The recommended way of integrating with Apache is using `mod_proxy` `mod_proxy_f
 
     ProxyPass / fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/
     # Or if you used a unix socket
-    # ProxyPass / unix:/var/run/hhvm/sock|fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/
+    # ProxyPass / unix://var/run/hhvm/sock|fcgi://127.0.0.1:9000/path/to/your/www/root/goes/here/
 
 This will route *all* the traffic to the FastCGI server. If you want to route only certain requests (e.g. only those from a subdirectory or ending *.php, you can use `ProxyPassMatch`, e.g.
 
