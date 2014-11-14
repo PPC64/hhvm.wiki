@@ -4,6 +4,7 @@
 
 * hipertales - Came back from Los Angeles yesterday, so I couldn't progress on any issues yet. Will work on #3883 and finally on Drupal this week.
 * alicialim - Worked on issue #3780. Managed to reproduce the display_error and now digging into the ini_get() functions in HHVM to see where the problem is. Trying to use GDB to step through each of the functions to see how it works and where it messed up. Would continue to work on it this week.
+* ltt - Got acquainted with Hackificator so I can work on [#3160](https://github.com/facebook/hhvm/issues/3710). Will continue work on said issue next week.
 
 ### Nov 7
 
