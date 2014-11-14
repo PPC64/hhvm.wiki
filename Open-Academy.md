@@ -1,7 +1,7 @@
 ## Weekly Status
 
 ### Nov 14
-
+* mgottein -  [#4239](https://github.com/facebook/hhvm/pull/4239) fixes issue where compiled regexps fail due to lack of native stack space. May switch frameworks our pick an issue to work on next - vast majority of phpmyadmin test issues appear to be related to the tests themselves  not hhvm 
 * hipertales - Came back from Los Angeles yesterday, so I couldn't progress on any issues yet. Will work on #3883 and finally on Drupal this week.
 * alicialim - Worked on issue #3780. Managed to reproduce the display_error and now digging into the ini_get() functions in HHVM to see where the problem is. Trying to use GDB to step through each of the functions to see how it works and where it messed up. Would continue to work on it this week.
 * hamidre13 - Fix 3963 with th ehelp of danslo,Fix [#4156](https://github.com/facebook/hhvm/issues/4156). Working on #4155. Also trying to fix framework test up and running to work on my framework
