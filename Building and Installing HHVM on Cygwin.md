@@ -13,7 +13,7 @@ Do not deselect any default packages.  In addition you will need to install
 ### Binaries
 * git
 * cmake
-* g++ (NOT the cygwin-32 version and NOT the mingw version)
+* g++ (gcc-g++, NOT the cygwin-32 version and NOT the mingw version)
 * make
 * cygserver (usually in a base install, but you need to run cygserver-config afterwards - this is necessary for sysv queue support)
 * ocaml
@@ -100,11 +100,10 @@ wget http://www.prevanders.net/libdwarf-20140805.tar.gz
 tar -zxvf libdwarf-20140805.tar.gz
 cd dwarf-20140805
 ./configure && make
+cd libdwarf && mkdir /usr/local/include/libdwarf && cp libdwarf.h dwarf.h /usr/local/include/libdwarf && cp libdwarf.a /usr/local/lib && cd ..
 cd ..
 ```
 Ignore any errors you get - libdwarf builds properly even if the other dwarf tools do not, you want the items that build in the libdwarf directory
-
-Libdwarf does NOT have a proper install step, you'll need to copy libdwarf.h and dwarf.h to /usr/local/include/libdwarf and libdwarf.a to /usr/local/lib
 
 
 ### Building tbb (thread building blocks)
@@ -116,10 +115,10 @@ tar -zxvf tbb42_20140601oss_src.tgz
 cd tbb42_20140601oss
 cat ../hhvm/hphp/patches/win32-cygwin-tbb-4.2-20140601oss.patch | patch -p1
 make
+cp include/tbb /usr/local/include/tbb -R && cd ..
+cd build/cygwin_intel64_gcc_cc4.8.3_newlib_release && cp libtbb.dll libtbbmalloc.dll libtbbmallocproxy.dll /usr/local/bin && cd ../../
 cd ..
 ```
-
-Like libdwarf there is not automatic "install" step.  You'll need to copy the directory from /include/tbb to /usr/local/include/tbb for your include files, and then copy libtbb.dll, libtbbmalloc.dll and libtbbmallocproxy.dll to /usr/local/bin
 
 ### Building HHVM
 
