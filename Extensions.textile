@@ -18,7 +18,7 @@ h2. Integrated Extensions
 * JSON
 * LDAP
 * Mailparse
-* MB
+* mbstring
 * MCrypt
 * Memcache
 * Memcached
