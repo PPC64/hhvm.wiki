@@ -18,7 +18,7 @@ apt-get install git-core cmake libmysqlclient-dev \
   pkg-config  binutils-dev libboost-system1.55-dev \
   libboost-program-options1.55-dev libboost-filesystem1.55-dev libboost-regex1.55-dev \
   libmagickwand-dev libiberty-dev libevent-dev libxslt-dev libgoogle-glog-dev \
-  automake libldap2-dev
+  automake libldap2-dev libkrb5-dev
 ```
 <!-- what about ocaml-native-compilers ? All other instructions have it listed. -->
 
