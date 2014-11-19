@@ -6,7 +6,7 @@ echo deb http://dl.hhvm.com/ubuntu trusty main | sudo tee /etc/apt/sources.list.
 sudo apt-get update
 cd /tmp  && wget http://security.ubuntu.com/ubuntu/pool/main/libm/libmemcached/libmemcached10_1.0.8-1ubuntu2_amd64.deb
 sudo dpkg -i libmemcached10_1.0.8-1ubuntu2_amd64.deb && rm libmemcached10_1.0.8-1ubuntu2_amd64.deb
-sudo apt-get install libgnutls26
+sudo apt-get install -y libgnutls26
 wget http://mirrors.kernel.org/ubuntu/pool/main/r/rtmpdump/librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb && sudo dpkg -i librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb && rm librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb
 sudo apt-get install hhvm
 ```
