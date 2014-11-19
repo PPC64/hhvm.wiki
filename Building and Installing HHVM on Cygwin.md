@@ -72,7 +72,7 @@ Three of these will need a patch applied.  Two patches are from Yet Another Cygw
 ### Building glog
 
 ```
-wget https://code.google.com/p/google-glog/downloads/detail?name=glog-0.3.3.tar.gz
+wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz
 tar -zxvf glog-0.3.3.tar.gz
 wget https://raw.githubusercontent.com/fd00/yacp/495c0be0dc3dc9ba4ba23ee91966e9494e3afb85/glog/glog-0.3.3-1bl2.src.patch
 cd glog-0.3.3
