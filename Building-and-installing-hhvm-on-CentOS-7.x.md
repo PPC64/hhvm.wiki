@@ -14,7 +14,9 @@ Then get some development packages:
 yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
 {sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,libdwarf}-devel \
 {libedit,gmp,lz4,unixODBC,curl,expat,mariadb,ImageMagick}-devel \
-lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel
+lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
+libmemcached-devel mysql-devel pcre-devel libevent-devel libcurl-devel \
+libxml2-devel libxslt-devel expat-devel libicu-devel 
 # Not really sure about what we are doing, don't do this if you don't want to
 yum remove ImageMagick
 yum install ImageMagick-last* --enablerepo=remi # Newer one
