@@ -5,6 +5,7 @@
 * #6 [Wikipedia - in testing](http://www.mediawiki.org/wiki/HHVM)
 
 # Others
+* [Box](http://tech.blog.box.com/2014/11/box-on-hhvm/)
 * [Dasteck Chemicals](http://www.dasteck.com/)
 * [easyEMPLOYER](http://easyemployer.com)
 * [etailer Solutions GmbH](http://www.etailer.de)
@@ -18,3 +19,4 @@
 * [SkyFMS.com](http://SkyFMS.com)
 * [Translatewiki.net](https://translatewiki.net/wiki/Thread:Support/HHVM)
 * Tuenti
+* [WP Engine](http://wpengine.com/2014/11/19/hhvm-project-mercury/)
