@@ -2,38 +2,84 @@ HHVM supports several core PHP extensions, with more being developed. Some are i
 
 h2. Integrated Extensions
 
-* Apache
-* APC
-* APD
-* BCMath
-* cUrl
-* DOM
-* GMP
-* Hash
-* Image (gd)
-* ImageMagick (Imagick)
-* IMAP
-* Intl
-* IPC
-* JSON
-* LDAP
-* Mailparse
+Calling the @get_loaded_extensions()@ function from @HHVM/3.4.0-dev+2014.10.08@ has the following result:
+
+* apache
+* apc
+* array
+* asio
+* bcmath
+* bz2
+* ctype
+* curl
+* date
+* debugger
+* dom
+* enum
+* exif
+* fb
+* fileinfo
+* filter
+* gd
+* gmp
+* hash
+* hh
+* hhvm.debugger
+* hhvm.ini
+* hotprofiler
+* iconv
+* idn
+* imagick
+* imap
+* intl
+* json
+* ldap
+* libxml
+* mail
+* mailparse
 * mbstring
-* MCrypt
-* Memcache
-* Memcached
-* MySQL
+* mcrypt
+* memcache
+* memcached
+* mysql
+* mysqli
+* objprof
+* openssl
+* pcntl
+* pcre
 * PDO
-* PHAR
-* POSIX
-* PReg
+* pdo_mysql
+* pdo_sqlite
+* phar
+* posix
+* readline
+* redis
+* reflection
+* server
+* session
 * SimpleXML
-* SOAP
+* soap
+* sockets
 * SPL
-* SQLite3
-* XML
-* XSL
-* ZLib
+* sqlite3
+* standard
+* sysvmsg
+* sysvsem
+* sysvshm
+* thread
+* thrift_protocol
+* tokenizer
+* url
+* wddx
+* xdebug-not-done
+* xenon
+* xhprof
+* xml
+* xmlreader
+* xmlwriter
+* xsl
+* zip
+* zli
 
 h2. Externally-provided Extensions
 
