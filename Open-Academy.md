@@ -6,6 +6,7 @@
 * mbertanha - Found out that [#3890](https://github.com/facebook/hhvm/issues/3890) is closed. I had some problems with my computer this week and had to update ubuntu from 12.04 to 14.04, hhvm is running smoothly now. Joomla framework passes in 99.31% of tests, files joomla.expect and joomla.out are the same, checking joomla.errors and joomla.fatals to understand what is going on with the 0.69% remaining.
 * alicialim - Fixed the issue #3780 and would be submitting a pull request. The fix still needs to be improved as right now there is memory leak with a FILE created but never closed. I'm not sure where should I close the file but would work on that after discussing with the mentors. The file is used to "suppress" the output when display_errors is disabled. Would be working on a new issue #3637 this week.
 *hamidre13 - Fix [#2517](https://github.com/facebook/hhvm/pull/4291) , working on the rest of cakephp3  test cases.
+* kevinxu - Worked on fixing pull requests from last week. Continue investigating how to correctly fix the issues with stream_select() function.
 
 ### Nov 14
 * mgottein -  [#4239](https://github.com/facebook/hhvm/pull/4239) fixes issue where compiled regexps fail due to lack of native stack space. May switch frameworks our pick an issue to work on next - vast majority of phpmyadmin test issues appear to be related to the tests themselves  not hhvm 
