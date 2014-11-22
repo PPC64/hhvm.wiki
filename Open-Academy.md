@@ -8,6 +8,7 @@
 * alicialim - Fixed the issue #3780 and would be submitting a pull request. The fix still needs to be improved as right now there is memory leak with a FILE created but never closed. I'm not sure where should I close the file but would work on that after discussing with the mentors. The file is used to "suppress" the output when display_errors is disabled. Would be working on a new issue #3637 this week.
 * hamidre13 - Fix [#2517](https://github.com/facebook/hhvm/pull/4291) , working on the rest of cakephp3  test cases.
 * kevinxu - Worked on fixing pull requests from last week. Continue investigating how to correctly fix the issues with stream_select() function.
+* rendong - Working on issue 3883. Implemented all the date/time functions. Continue to add test cases to it next week.
 
 ### Nov 14
 * mgottein -  [#4239](https://github.com/facebook/hhvm/pull/4239) fixes issue where compiled regexps fail due to lack of native stack space. May switch frameworks our pick an issue to work on next - vast majority of phpmyadmin test issues appear to be related to the tests themselves  not hhvm 
