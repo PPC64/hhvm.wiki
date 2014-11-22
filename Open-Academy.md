@@ -1,9 +1,7 @@
 ## Weekly Status
 
 ### Nov 21
-* mgottein - worked in improving caching for pcre but clashed with [D29091](https://reviews.facebook.net/D29091) so I'm figuring out what to do next 
-
-Working on [#4141](https://github.com/facebook/hhvm/issues/4141)
+* mgottein - worked in improving caching for pcre but clashed with [D29091](https://reviews.facebook.net/D29091) so I'm figuring out what to do next. I decided to work on [#4141](https://github.com/facebook/hhvm/issues/4141)
 * hny - Worked on #4304 this week. Will keep working on Kohana framework next week.
 * hipertales - Spent more than five hours today trying to figure out why usort differs from HHVM and PHP when null is passed as a parameter. PHP defines the final result of usort as "undefined" when elements are equal, so I don't know if this is really an issue (since it's the only test that is failing on Drupal). I also had a look at #3883, but it's not really well defined what it should be done. Can someone edit it to be more specific? For the next week, I'm planning on continue working on #3883 (if I can), otherwise I will probably tackle with Drupal a bit more.
 * mbertanha - Found out that [#3890](https://github.com/facebook/hhvm/issues/3890) is closed. I had some problems with my computer this week and had to update ubuntu from 12.04 to 14.04, hhvm is running smoothly now. Joomla framework passes in 99.31% of tests, files joomla.expect and joomla.out are the same, checking joomla.errors and joomla.fatals to understand what is going on with the 0.69% remaining.
