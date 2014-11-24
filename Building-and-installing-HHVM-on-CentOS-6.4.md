@@ -1,4 +1,4 @@
-WORK IN PROGRESS, consider reading [[Building-and-installing-hhvm-on-centos-6.x]].
+WORK IN PROGRESS
 
 ### Packages installation
 
