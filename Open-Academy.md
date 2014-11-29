@@ -1,7 +1,7 @@
 ## Weekly Status
 
 ### Nov 28
-* mgottein - worked on [implementing Phar::running()](https://github.com/mgottein/hhvm/compare/phar_running) not sure how to approach jit quite yet. I spoke with Paul and he made some suggestions. I'm waiting to hear back about [my PR addressing mysql syntax errors](https://reviews.facebook.net/D29409) from Fred, but I believe it will be rejected. Phar::running pr [#4353](https://github.com/facebook/hhvm/pull/4353)
+* mgottein - worked on [implementing Phar::running()](https://github.com/mgottein/hhvm/compare/phar_running) not sure how to approach jit quite yet. I spoke with Paul and he made some suggestions. I'm waiting to hear back about [my PR addressing mysql syntax errors](https://reviews.facebook.net/D29409) from Fred, but I believe it will be rejected . it ended up being rejected.  Phar::running pr [#4353](https://github.com/facebook/hhvm/pull/4353)
 * alicialim - worked on writing tests for issue #3780 and making corrections to the code that was reviewed. Would continue to work on #3637 once I'm done with issue #3780.
 
 ### Nov 21
