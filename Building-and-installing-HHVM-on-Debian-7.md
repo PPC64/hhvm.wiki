@@ -8,7 +8,7 @@ If you need to use Debian 7 for whatever reason, you can add the testing reposit
 
 `echo "deb http://ftp.de.debian.org/debian jessie main contrib non-free" >> /etc/apt/sources.list`
 
-Then create a file /etc/apt/preferences with the following content:
+Then create a file `/etc/apt/preferences` with the following content:
 
 ``` 
 Package: *
@@ -20,9 +20,11 @@ Pin: release n=jessie
 Pin-Priority: 200
 ```
 
-Using this configuration you should now be able to install packages from testing like gcc-4.8:
+Using this configuration you should now be able to install packages from testing like gcc-4.9:
 
-`apt-get update && apt-get install gcc-4.8`
+`apt-get update && apt-get install g++-4.9`
+
+You may need to use `aptitude` to install the new version of `g++` and select its second suggestion, since `apt` will be reluctant to install packages from `jessie` (per the preferences file above).
 
 ### Packages installation
 
@@ -34,7 +36,7 @@ sudo apt-get install git-core automake cmake libmysqlclient-dev \
   libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev libunwind7-dev subversion \
-  libtbb2 libtbb-dev g++-4.7 gcc-4.7 libjemalloc-dev \
+  libtbb2 libtbb-dev libjemalloc-dev \
   libc6-dev libmpfr4 libgcc1 binutils \
   libc6 libc-dev-bin libc-bin libgomp1 \
   libstdc++6-4.7-dev libstdc++6 cmake \
