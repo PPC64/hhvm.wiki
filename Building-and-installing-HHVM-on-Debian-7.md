@@ -45,7 +45,7 @@ sudo apt-get install git-core automake cmake libmysqlclient-dev \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config libdwarf-dev binutils-dev libboost-system1.49-dev \
   libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
-  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
+  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev libiberty-dev
 ```
 
 You're also going to have to do some `aptitude` fighting here about `libcurl4-openssl-dev` -- if you tell `aptitude` to install that, a few resolutions down the line will be one that removes and downgrades a few packages but that will keep the new gcc installed.
