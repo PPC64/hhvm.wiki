@@ -1,6 +1,6 @@
 64-bit packages of the latest release are available (from [this source](https://github.com/hhvm/packaging/)):
 
-* [[Ubuntu 10.04 (lucid)|Prebuilt packages on Ubuntu 10.04]] / [[Ubuntu 12.04 (precise)|Prebuilt packages on Ubuntu 12.04]] / [[Ubuntu 13.10 (saucy)|Prebuilt packages on Ubuntu 13.10]] / [[Ubuntu 14.04 (trusty)|Prebuilt packages on Ubuntu 14.04]] / [[Ubuntu 14.10 (utopic)|Prebuilt packages on Ubuntu 14.10]]
+* [[Ubuntu 10.04 (lucid)|Prebuilt packages on Ubuntu 10.04]] / [[Ubuntu 12.04 (precise)|Prebuilt packages on Ubuntu 12.04]] / [[Ubuntu 14.04 (trusty)|Prebuilt packages on Ubuntu 14.04]] / [[Ubuntu 14.10 (utopic)|Prebuilt packages on Ubuntu 14.10]]
 * [[Debian 8 (jessie)|Prebuilt packages on Debian 8]] / [[Debian 7 (wheezy)|Prebuilt packages on Debian 7]]
 * [[Fedora 20|Prebuilt packages on Fedora 20]]
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
