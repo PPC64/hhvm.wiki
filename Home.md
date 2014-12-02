@@ -6,13 +6,14 @@ For general discussion and the latest news about HHVM, check out [hhvm.com](http
 
 If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a [github issue](https://github.com/facebook/hhvm/issues). We are also happy to review and take [code contributions](https://github.com/facebook/hhvm/pulls).
 
+### [Installing Packages for HHVM](Prebuilt Packages for HHVM)
+
+### [Building HHVM](Building-and-Installing-HHVM)
+### [IDE Plugins](https://github.com/facebook/hhvm/tree/master/hphp/hack/editor-plugins)
+
 ## Why HHVM
 
 One of the explicit design goals of HHVM was the ability to continue writing complex logic directly within PHP. Companies with large PHP codebases will generally rewrite their complex functionality directly as PHP extensions in either C or C++. Doing so ends up reducing the number of people who are able to work on the company's entire codebase. By keeping this logic in PHP, Facebook is able to move fast and maintain a high number of engineers who are able to work across the entire codebase.
-
-## [Installing Packages for HHVM](Prebuilt Packages for HHVM)
-
-## [Building HHVM](Building-and-Installing-HHVM)
 
 ## Other things you can do with HHVM
 
