@@ -50,6 +50,10 @@ sudo apt-get install git-core automake cmake libmysqlclient-dev \
 
 You're also going to have to do some `aptitude` fighting here about `libcurl4-openssl-dev` -- if you tell `aptitude` to install that, a few resolutions down the line will be one that removes and downgrades a few packages but that will keep the new gcc installed.
 
+### Fix up boost
+
+Edit `/usr/include/boost/thread/xtime.hpp`, change line 23 to define a constant named `TIME_UTC_` instead of `TIME_UTC` ([see this thread](https://bbs.archlinux.org/viewtopic.php?pid=1126374)).
+
 ### Getting HipHop source-code
 
 ```sh
