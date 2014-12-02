@@ -39,7 +39,7 @@ sudo apt-get install git-core automake cmake libmysqlclient-dev \
   libtbb2 libtbb-dev libjemalloc-dev \
   libc6-dev libmpfr4 libgcc1 binutils \
   libc6 libc-dev-bin libc-bin libgomp1 \
-  libstdc++6-4.7-dev libstdc++6 cmake \
+  libstdc++-4.9-dev libstdc++6 cmake \
   libarchive12 cmake-data libacl1 libattr1 \
   g++ cpp gcc make libboost-thread1.49.0 \
   libboost-thread-dev libgd2-xpm-dev \
@@ -47,6 +47,8 @@ sudo apt-get install git-core automake cmake libmysqlclient-dev \
   libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
   libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
 ```
+
+You're also going to have to do some `aptitude` fighting here about `libcurl4-openssl-dev` -- if you tell `aptitude` to install that, a few resolutions down the line will be one that removes and downgrades a few packages but that will keep the new gcc installed.
 
 ### Getting HipHop source-code
 
