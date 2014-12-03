@@ -1,3 +1,5 @@
+**Warning**: wheezy is old and out of date. Installing like this from the HHVM repo **will upgrade your system's libc, libstdc++** and a few other packages **to ones pulled from jessie**. This will probably work, but can lead to some strange effects -- using a newer and better-supported OS (such as jessie, or an Ubuntu LTS) is strongly recommended.
+
 To install prebuilt packages for Debian 7 (amd64):
 
 ```sh
