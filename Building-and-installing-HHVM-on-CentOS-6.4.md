@@ -19,7 +19,7 @@ cd ..
 
 ```sh
 wget http://www.cmake.org/files/v3.0/cmake-3.0.2.tar.gz
-tar zxvf cmake-3.0.2.tar.gz
+tar xzvf cmake-3.0.2.tar.gz
 cd cmake-3.0.2
 ./configure
 nano Source/CMakeFiles/cmake.dir/link.txt # add "-ltinfo" to the end of the only line 
@@ -33,7 +33,7 @@ cd ..
 
 ```sh
 wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.gz/download -O boost_1_55_0.tar.gz
-tar xvzf boost_1_55_0.tar.gz
+tar xzvf boost_1_55_0.tar.gz
 cd boost_1_55_0
 ./bootstrap.sh --prefix=$CMAKE_PREFIX_PATH --libdir=$CMAKE_PREFIX_PATH/lib
 ./b2 --layout=system install
@@ -45,7 +45,7 @@ cd ..
 
 ```sh
 wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz
-tar zxvf glog-0.3.3.tar.gz
+tar xzvf glog-0.3.3.tar.gz
 
 svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog
 cd google-glog
@@ -58,7 +58,7 @@ cd ..
 #### libmemcached
 ```sh
 wget http://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz
-tar -xzvf libmemcached-1.0.18.tar.gz
+tar xzvf libmemcached-1.0.18.tar.gz
 cd libmemcached-1.0.18
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
@@ -78,12 +78,25 @@ make install
 cd ..
 ```
 
+#### sqlite 3.7.15.2
+
+```sh
+wget http://ftp.osuosl.org/pub/blfs/conglomeration/sqlite/sqlite-autoconf-3071502.tar.gz
+tar xzvf sqlite-autoconf-3071502.tar.gz
+cd sqlite-autoconf-3071502
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+make install
+cd ..
+```
+
 ### Building HipHop
 
 ```sh
 cd hhvm
 git submodule update --init --recursive
 cmake .
+sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
 make
 ```
 
