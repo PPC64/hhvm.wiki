@@ -1,3 +1,7 @@
+* [[Getting Started | Getting Started]]
+
+***
+
 * [[Compiling | Building and Installing HHVM]]
 * [[Packages | Prebuilt Packages for HHVM]]
 * [[How to Report Issues | How to Report Issues]]
