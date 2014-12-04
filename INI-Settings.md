@@ -1,5 +1,7 @@
 Here is the raw list of all possible ini settings that can go in your `/etc/hhvm/php.ini` or `/etc/hhvm/server.ini` file. Not all of them are useful, many are redundant, tons are useless (or only useful at Facebook scale) and many others are useful. There is lots of cleanup work to do here, but for now you get a sorted list, sorry.
 
+This list is just the HHVM-specific options. Many standard PHP options are also supported by HHVM, meaning the same thing that they do to PHP5. So your favorite option may just work out of the box with the same name.
+
 ## Admin Server
 
 | INI Setting | Documentation | Default |
