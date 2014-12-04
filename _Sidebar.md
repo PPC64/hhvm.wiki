@@ -19,5 +19,4 @@
 * [[Performance Tuning | Performance Tuning]]
 * [[Running PHP programs | Running PHP programs with HHVM]]
 * [[Runtime Options | Runtime options]]
-* [[Tools | Tools]]
 * [[Users | Users]]
