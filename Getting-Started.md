@@ -8,16 +8,37 @@ The pieces you need to run code with HHVM are:
 - A webserver such as nginx
 - Some code to actually run
 
-When a user makes a request for a PHP script on your server, nginx will terminate the HTTP request, see that it's referring to a PHP script, and then make a fastcgi request to HHVM. HHVM will process the request and send a response to nginx, which will then send the response to the original client.
+When a user makes a request for a PHP script on your server, nginx will terminate the HTTP request, see that it's referring to a PHP script, and then make a fastcgi request to HHVM. HHVM will process the request and send a response to nginx, which will then send the response to the original client. The "shape" of this process mirrors how php-fpm configurations work (except with HHVM instead of PHP5 on the back end of course), if you're familiar with that.
 
-For this process, the most recent Ubuntu LTS and the most recent Ubuntu stable release are likely to be the best supported and easiest to get working.
+For this setup, the most recent Ubuntu LTS and the most recent Ubuntu stable release are likely to be the best supported and easiest to get working.
 
 # Install nginx
 
-Running `sudo apt-get install nginx` will get a working-enough nginx install on your system. At this point, you should be able to load [http://localhost/](http://localhost/) and get a page that says "nginx is running" or something to that effect.
+Running `sudo apt-get install nginx` will get a working-enough nginx install on your system. At this point, you should be able to load [http://localhost/](http://localhost/) and get a page that says "Welcome to nginx!"
 
 # Install HHVM
 
 Refer to [our directions on installing a prebuilt package](https://github.com/facebook/hhvm/wiki/Prebuilt%20Packages%20for%20HHVM). You can build from source if you really want, but doing that doesn't include nice things like our init script or automatic updates via `apt-get`, and so isn't recommended until you get a basic install working and have a better feel for what you're doing.
 
-# Configure HHVM
+This will start up HHVM now, but it won't be configured to start at next boot. `sudo update-rc.d hhvm defaults` will set that up.
+
+# Configure nginx to talk to HHVM
+
+Now, nginx and HHVM are both running, but they don't know how to talk to each other. The important part here is that **nginx** is what needs to be configured to know where your PHP files are and how to forward them to HHVM to execute. The relevant bit of nginx config lives at `/etc/nginx/sites-available/default` -- by default, it's looking in `/usr/share/nginx/html` for files to serve, but it doesn't know what to do with PHP.
+
+Our included script `sudo /usr/share/hhvm/install_fastcgi.sh` will configure nginx correctly for stock installs. Refer to the [full FastCGI documentation](https://github.com/facebook/hhvm/wiki/FastCGI) for all the details for more advanced settings and information. The important part is that it adds `include hhvm.conf` near the top of of the nginx config mentioned above -- this will direct nginx to take any file that ends in `.hh` or `.php` and send it to HHVM via fastcgi.
+
+To test that everything is working, write this hello world script to `/usr/share/nginx/html/hello.php`:
+
+```php
+<?php
+echo "hi test\n";
+```
+
+and then load [http://localhost/hello.php](http://localhost/hello.php) and verify you see "hi test".
+
+Note that by default `/usr/share/nginx/html` is only writable by root; use `chown` to set permissions as appropriate, or point `/etc/nginx/sites-available/default` at a different root, or [refer to the nginx documentation](http://nginx.org/en/docs/) to do something more fancy. Basically at this point you know things are working, so you can start from a known-good state as you start customizing your configuration, so it's easy to know if things break later which change broke it.
+
+# The Hack language
+
+The above will allow you to run Hack code as well; the only extra step is to make sure you are [running the `hh_client` typechecker](http://docs.hhvm.com/manual/en/install.hack.bootstrapping.php) otherwise you'll be missing out on a lot of your type errors in your Hack code!
