@@ -6,8 +6,8 @@ For general discussion and the latest news about HHVM, check out [hhvm.com](http
 
 If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a [github issue](https://github.com/facebook/hhvm/issues). We are also happy to review and take [code contributions](https://github.com/facebook/hhvm/pulls).
 
+### [Getting Started](Getting-Started)
 ### [Installing Packages for HHVM](Prebuilt Packages for HHVM)
-
 ### [Building HHVM](Building-and-Installing-HHVM)
 ### [IDE Plugins](https://github.com/facebook/hhvm/tree/master/hphp/hack/editor-plugins)
 
