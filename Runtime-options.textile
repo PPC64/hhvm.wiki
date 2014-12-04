@@ -1,4 +1,4 @@
-These are options you put in @/etc/hhvm/config.hdf@. **We are in the process of killing the `.hdf` file in favor of a standard `php.ini`** -- [see here for INI settings](https://github.com/facebook/hhvm/wiki/INI-Settings). This should be considered largely **deprecated**, though the conversion to INI isn't quite complete, and there are a handful of niche things you can still only do in hdf.
+These are options you put in @/etc/hhvm/config.hdf@. **We are in the process of killing the @.hdf@ file in favor of a standard @php.ini@** -- "see here for INI settings":https://github.com/facebook/hhvm/wiki/INI-Settings. This should be considered largely **deprecated**, though the conversion to INI isn't quite complete, and there are a handful of niche things you can still only do in hdf.
 
 h2. Configurable Options
 
