@@ -1,4 +1,4 @@
-This is intended to be a quick high-level overview of how to get started from scratch with HHVM, and not full documentation for any of the individual pieces mentioned. Refer to the rest of this wiki and docs.hhvm.com for full information on HHVM, and the documentation pages for other tools for their full details.
+This is intended to be a quick high-level overview of how to get started from scratch with HHVM on Linux, and not full documentation for any of the individual pieces mentioned. Refer to the rest of this wiki and [the HHVM docs installation guide](http://docs.hhvm.com/manual/en/install.php) for full information on HHVM, and the documentation pages for other tools (such as nginx) for their full details.
 
 # Overview
 
@@ -10,7 +10,7 @@ The pieces you need to run code with HHVM are:
 
 When a user makes a request for a PHP script on your server, nginx will terminate the HTTP request, see that it's referring to a PHP script, and then make a fastcgi request to HHVM. HHVM will process the request and send a response to nginx, which will then send the response to the original client. The "shape" of this process mirrors how php-fpm configurations work (except with HHVM instead of PHP5 on the back end of course), if you're familiar with that.
 
-For this setup, the most recent Ubuntu LTS and the most recent Ubuntu stable release are likely to be the best supported and easiest to get working.
+For this setup, although Debian, Ubuntu, and Mint are all supported with official packages, the most recent Ubuntu LTS and the most recent Ubuntu stable release are likely to be the *best* supported and easiest to get working.
 
 # Install nginx
 
@@ -20,7 +20,9 @@ Running `sudo apt-get install nginx` will get a working-enough nginx install on 
 
 Refer to [our directions on installing a prebuilt package](https://github.com/facebook/hhvm/wiki/Prebuilt%20Packages%20for%20HHVM). You can build from source if you really want, but doing that doesn't include nice things like our init script or automatic updates via `apt-get`, and so isn't recommended until you get a basic install working and have a better feel for what you're doing.
 
-This will start up HHVM now, but it won't be configured to start at next boot. `sudo update-rc.d hhvm defaults` will set that up.
+Each of the individual pages lists several packages you could install; `sudo apt-get install hhvm` is almost certainly the one you want. (The others are for bleeding-edge nightly releases, or for debugging HHVM itself.)
+
+Installing HHVM will start it up now, but it won't be configured to start at next boot. `sudo update-rc.d hhvm defaults` will set that up.
 
 # Configure nginx to talk to HHVM
 
