@@ -56,7 +56,7 @@ PHP Type | C++ Parameter Type | C++ Return Type | Comment
 `float` | `double` | `double` | Double precision floating point
 `string` | `const String&` | `String` | HHVM String, similar to std::string
 `array` | `const Array&` | `Array` | HHVM Array, similar to std::map/std::vector
-`resource` | `const Resource&` | `Resource` | Resource data type (e.g. file stream, db hangle, etc...)
+`resource` | `const Resource&` | `Resource` | Resource data type (e.g. file stream, db handle, etc...)
 `object` | `const Object&` | `Object` | Object data type
 `mixed` | `const Variant&` | `Variant` | Able to represent any data type
 
