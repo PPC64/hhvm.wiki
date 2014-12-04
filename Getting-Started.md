@@ -41,6 +41,12 @@ and then load [http://localhost/hello.php](http://localhost/hello.php) and verif
 
 Note that by default `/usr/share/nginx/html` is only writable by root; use `chown` to set permissions as appropriate, or point `/etc/nginx/sites-available/default` at a different root, or [refer to the nginx documentation](http://nginx.org/en/docs/) to do something more fancy. Basically at this point you know things are working, so you can start from a known-good state as you start customizing your configuration, so it's easy to know if things break later which change broke it.
 
+# Configure HHVM
+
+The out-of-the-box HHVM configuration won't need tweaking by most new users. If you want to take a look, it's at `/etc/hhvm/php.ini` and `/etc/hhvm/server.ini`.
+
+The only really interesting option for new users is in `server.ini`, the `hhvm.log.file` option, to control where your error logs go. By default it's set to `/var/log/hhvm/error.log`.
+
 # The Hack language
 
 The above will allow you to run Hack code as well; the only extra step is to make sure you are [running the `hh_client` typechecker](http://docs.hhvm.com/manual/en/install.hack.bootstrapping.php) otherwise you'll be missing out on a lot of your type errors in your Hack code!
