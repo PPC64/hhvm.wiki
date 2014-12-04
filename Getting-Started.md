@@ -43,9 +43,9 @@ Note that by default `/usr/share/nginx/html` is only writable by root; use `chow
 
 # Configure HHVM
 
-The out-of-the-box HHVM configuration won't need tweaking by most new users. If you want to take a look, it's at `/etc/hhvm/php.ini` and `/etc/hhvm/server.ini`.
+The out-of-the-box HHVM configuration won't need tweaking by most new users. Notably, the fancy JIT that gives HHVM its speed is on by default. If you want to take a look at the configuration, it's at `/etc/hhvm/php.ini` and `/etc/hhvm/server.ini`.
 
-The only really interesting option for new users is in `server.ini`, the `hhvm.log.file` option, to control where your error logs go. By default it's set to `/var/log/hhvm/error.log`.
+The only really interesting option for new users is in `server.ini`, the `hhvm.log.file` option, to control where your error logs go if the server hits a fatal error or similar. By default it's set to `/var/log/hhvm/error.log`.
 
 # The Hack language
 
