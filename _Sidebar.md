@@ -11,7 +11,6 @@
 
 * [[Building Extensions | Extension API]]
 * [[INI Settings | INI Settings]]
-* [[Libevent Removal Explanation | Libevent Removal]]
 * [[License | License]]
 * [[Mirrors | Mirror]]
 * [[Package Maintainers | Package Maintainers]]
