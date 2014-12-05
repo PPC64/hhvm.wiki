@@ -5,7 +5,7 @@
 * hny - Worked on test case for Kohana. Debugging the unset function. Will continue to work on this next week.
 * ltt - Got a working fix for #3812 and sent the PR. Will soon send the PR for #3160. Unfortunately the time of the meetings remains prohibitive for me, since I have a class at 9PM (Brazilian time) on fridays.
 * kevinxu - Working on refactoring stream_metadata(), sent a PR [#4388](https://github.com/facebook/hhvm/pull/4388), and will think about what should I do about it according to the initial review. Will working on getting [#4320](https://github.com/facebook/hhvm/pull/4320) merged.
-* hamidre13- (https://github.com/facebook/hhvm/pull/4375)[4361],(https://github.com/facebook/hhvm/pull/4382)[4380], also working on (https://github.com/facebook/hhvm/issues/4344)[4344]
+*hamidre13- [4361](https://github.com/facebook/hhvm/pull/4375),[4380](https://github.com/facebook/hhvm/pull/4382), also working on [4344](https://github.com/facebook/hhvm/issues/4344)
 
 ### Nov 28
 * mgottein - worked on [implementing Phar::running()](https://github.com/mgottein/hhvm/compare/phar_running) not sure how to approach jit quite yet. I spoke with Paul and he made some suggestions. I'm waiting to hear back about [my PR addressing mysql syntax errors](https://reviews.facebook.net/D29409) from Fred, but I believe it will be rejected . it ended up being rejected.  Phar::running pr [#4353](https://github.com/facebook/hhvm/pull/4353)
