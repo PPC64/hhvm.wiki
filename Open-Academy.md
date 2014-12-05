@@ -14,6 +14,7 @@ implicate in a lot tests breaking. Will work on sending a new PR targeting only 
 * alicialim - worked on writing tests for issue #3780 and making corrections to the code that was reviewed. Would continue to work on #3637 once I'm done with issue #3780.
 * rendong - Finished mocking time/date functions in Isolation.php in [Issue 3883](https://github.com/facebook/hhvm/issues/3883). Made pull request [#4384](https://github.com/facebook/hhvm/pull/4384). Next: Fixed flakey test cases broken by mocking time functions. Also add test cases to Isolation.php
 * kevinxu - Worked on PR [#4327](https://github.com/facebook/hhvm/pull/4327), which revert a change that causes guzzle's framework test to fail. Also sent a PR [#4320](https://github.com/facebook/hhvm/pull/4320), which implements casting UserFile to file descriptor.
+* hny - Fall break.
 
 ### Nov 21
 * mgottein - worked in improving caching for pcre but clashed with [D29091](https://reviews.facebook.net/D29091) so I'm figuring out what to do next. I decided to work on [#4141](https://github.com/facebook/hhvm/issues/4141) Created Pull request [#4312](https://github.com/facebook/hhvm/pull/4312)
