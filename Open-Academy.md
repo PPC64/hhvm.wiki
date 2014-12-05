@@ -5,7 +5,6 @@
 * hny - Worked on test case for Kohana. Debugging the unset function. Will continue to work on this next week.
 * ltt - Got a working fix for #3812 and sent the PR. Will soon send the PR for #3160. Unfortunately the time of the meetings remains prohibitive for me, since I have a class at 9PM (Brazilian time) on fridays.
 * kevinxu - Working on refactoring stream_metadata(), sent a PR [#4388](https://github.com/facebook/hhvm/pull/4388), and will think about what should I do about it according to the initial review. Will working on getting [#4320](https://github.com/facebook/hhvm/pull/4320) merged.
-
 * hamidre13- [4361](https://github.com/facebook/hhvm/pull/4375),[4380](https://github.com/facebook/hhvm/pull/4382), also working on [4344](https://github.com/facebook/hhvm/issues/4344)
 
 ### Nov 28
