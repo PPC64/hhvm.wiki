@@ -1,7 +1,13 @@
 ## Weekly Status
 
+### Dec 05
+
+*ltt - Got a working fix for #3812 and sent the PR. Will soon send the PR for #3160. Unfortunately the time of the meetings remains prohibitive for me, since I have a class at 9PM (Brazilian time) on fridays.
+
 ### Nov 28
 * mgottein - worked on [implementing Phar::running()](https://github.com/mgottein/hhvm/compare/phar_running) not sure how to approach jit quite yet. I spoke with Paul and he made some suggestions. I'm waiting to hear back about [my PR addressing mysql syntax errors](https://reviews.facebook.net/D29409) from Fred, but I believe it will be rejected . it ended up being rejected.  Phar::running pr [#4353](https://github.com/facebook/hhvm/pull/4353)
+* ltt - Canceled PR #4006 'cause correction of returned values of getDefaultValueConstantName method would
+implicate in a lot tests breaking. Will work on sending a new PR targeting only issue #3812
 * alicialim - worked on writing tests for issue #3780 and making corrections to the code that was reviewed. Would continue to work on #3637 once I'm done with issue #3780.
 * rendong - Finished mocking time/date functions in Isolation.php in [Issue 3883](https://github.com/facebook/hhvm/issues/3883). Made pull request [#4384](https://github.com/facebook/hhvm/pull/4384). Next: Fixed flakey test cases broken by mocking time functions. Also add test cases to Isolation.php
 
@@ -9,6 +15,7 @@
 * mgottein - worked in improving caching for pcre but clashed with [D29091](https://reviews.facebook.net/D29091) so I'm figuring out what to do next. I decided to work on [#4141](https://github.com/facebook/hhvm/issues/4141) Created Pull request [#4312](https://github.com/facebook/hhvm/pull/4312)
 * hny - Worked on #4304 this week. Will keep working on Kohana framework next week.
 * hipertales - Spent more than five hours today trying to figure out why usort differs from HHVM and PHP when null is passed as a parameter. PHP defines the final result of usort as "undefined" when elements are equal, so I don't know if this is really an issue (since it's the only test that is failing on Drupal). I also had a look at #3883, but it's not really well defined what it should be done. Can someone edit it to be more specific? For the next week, I'm planning on continue working on #3883 (if I can), otherwise I will probably tackle with Drupal a bit more.
+* ltt - Still working on #3160. Could not attend to the meeting due to the new schedule (9PM).
 * mbertanha - Found out that [#3890](https://github.com/facebook/hhvm/issues/3890) is closed. I had some problems with my computer this week and had to update ubuntu from 12.04 to 14.04, hhvm is running smoothly now. Joomla framework passes in 99.31% of tests, files joomla.expect and joomla.out are the same, checking joomla.errors and joomla.fatals to understand what is going on with the 0.69% remaining.
 * alicialim - Fixed the issue #3780 and would be submitting a pull request. The fix still needs to be improved as right now there is memory leak with a FILE created but never closed. I'm not sure where should I close the file but would work on that after discussing with the mentors. The file is used to "suppress" the output when display_errors is disabled. Would be working on a new issue #3637 this week.
 * hamidre13 - Fix [#2517](https://github.com/facebook/hhvm/pull/4291) , working on the rest of cakephp3  test cases.
