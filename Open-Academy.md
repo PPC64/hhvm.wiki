@@ -2,7 +2,7 @@
 
 ### Dec 05
 
-*ltt - Got a working fix for #3812 and sent the PR. Will soon send the PR for #3160. Unfortunately the time of the meetings remains prohibitive for me, since I have a class at 9PM (Brazilian time) on fridays.
+* ltt - Got a working fix for #3812 and sent the PR. Will soon send the PR for #3160. Unfortunately the time of the meetings remains prohibitive for me, since I have a class at 9PM (Brazilian time) on fridays.
 
 ### Nov 28
 * mgottein - worked on [implementing Phar::running()](https://github.com/mgottein/hhvm/compare/phar_running) not sure how to approach jit quite yet. I spoke with Paul and he made some suggestions. I'm waiting to hear back about [my PR addressing mysql syntax errors](https://reviews.facebook.net/D29409) from Fred, but I believe it will be rejected . it ended up being rejected.  Phar::running pr [#4353](https://github.com/facebook/hhvm/pull/4353)
