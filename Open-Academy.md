@@ -14,7 +14,7 @@
 * ltt - Canceled PR #4006 'cause correction of returned values of getDefaultValueConstantName method would
 implicate in a lot tests breaking. Will work on sending a new PR targeting only issue #3812
 * alicialim - worked on writing tests for issue #3780 and making corrections to the code that was reviewed. Would continue to work on #3637 once I'm done with issue #3780.
-* rendong - fall break
+* rendong - Worked on [issue 3883](https://github.com/facebook/hhvm/issues/3883)
 * kevinxu - Worked on PR [#4327](https://github.com/facebook/hhvm/pull/4327), which revert a change that causes guzzle's framework test to fail. Also sent a PR [#4320](https://github.com/facebook/hhvm/pull/4320), which implements casting UserFile to file descriptor.
 * hny - Fall break.
 
