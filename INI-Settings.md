@@ -48,17 +48,22 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 | hhvm.enable_zend_sorting | | |
 | hhvm.force_hh | Treat all PHP files as Hack files | _False_ |
 
-## JIT
+## JIT Translation Cache Size
+
+| INI Setting | Documentation | Default |
+|-------------|---------------|---------|
+| hhvm.jit_a_size | Size in bytes of main translation cache | 60 MB |
+| hhvm.jit_a_cold_size | Size of cold code cache (Recommended: 0.5x hhvm.jit_a_size) | 24 MB |
+| hhvm.jit_a_frozen_size | Size of extremely cold code cache (Recommended: 1x hhvm.jit_a_size) | 40 MB |
+| hhvm.jit_a_hot_size | Size of hot code cache (Enabled only in RepoAuthoritative mode) | 0 |
+| hhvm.jit_a_prof_size | Size of profiling code cache (Recommended: 1x hhvm.jit_a_size) | 64 MB |
+| hhvm.jit_a_max_usage | Maximum amount of code to generate (Recommended: 1x hhvm.jit_a_size)| 60 MB |
+
+## JIT Settings
 
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
 | hhvm.jit | Enables the JIT | _False_ on OSX and Windows, _True_ elsewhere |
-| hhvm.jit_a_cold_size | | |
-| hhvm.jit_a_frozen_size | | |
-| hhvm.jit_a_hot_size | | |
-| hhvm.jit_a_max_usage | | |
-| hhvm.jit_a_prof_size | | |
-| hhvm.jit_a_size | | |
 | hhvm.jit_always_interp_one | | |
 | hhvm.jit_disabled_by_hphpd | | |
 | hhvm.jit_enable_rename_function | | |
