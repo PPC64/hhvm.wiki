@@ -52,12 +52,12 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
-| hhvm.jit_a_size | Size in bytes of main translation cache | 60 MB |
-| hhvm.jit_a_cold_size | Size of cold code cache (Recommended: 0.5x hhvm.jit_a_size) | 24 MB |
-| hhvm.jit_a_frozen_size | Size of extremely cold code cache (Recommended: 1x hhvm.jit_a_size) | 40 MB |
+| hhvm.jit_a_size | Size in bytes of main translation cache | 62914560 (60 MB) |
+| hhvm.jit_a_cold_size | Size of cold code cache (Recommended: 0.5x hhvm.jit_a_size) | 25165824 (24 MB) |
+| hhvm.jit_a_frozen_size | Size of extremely cold code cache (Recommended: 1x hhvm.jit_a_size) | 41943040 (40 MB)|
 | hhvm.jit_a_hot_size | Size of hot code cache (Enabled only in RepoAuthoritative mode) | 0 |
-| hhvm.jit_a_prof_size | Size of profiling code cache (Recommended: 1x hhvm.jit_a_size) | 64 MB |
-| hhvm.jit_a_max_usage | Maximum amount of code to generate (Recommended: 1x hhvm.jit_a_size)| 60 MB |
+| hhvm.jit_a_prof_size | Size of profiling code cache (Recommended: 1x hhvm.jit_a_size) | 67108864 (64 MB) |
+| hhvm.jit_a_max_usage | Maximum amount of code to generate (Recommended: 1x hhvm.jit_a_size)| 62914560 (60 MB) |
 
 ## JIT Settings
 
