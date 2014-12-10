@@ -43,21 +43,23 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 | hhvm.enable_numa_local | | |
 | hhvm.enable_obj_destruct_call | | |
 | hhvm.enable_short_tags | | |
-| hhvm.enable_xhp | Enable XHP support in PHP files | _False_ |
-| hhvm.enable_zend_compat | Enable the support layer for Zend PHP extensions | _False_ |
+| hhvm.enable_xhp | Enable XHP support in PHP files. (XHP is always enabled in Hack files.) | _False_ |
+| hhvm.enable_zend_compat | Enable the support layer for Zend PHP extensions. | _False_ |
 | hhvm.enable_zend_sorting | | |
-| hhvm.force_hh | Treat all PHP files as Hack files | _False_ |
+| hhvm.force_hh | Treat all code as Hack, even if it starts with `<?php`. | _False_ |
 
 ## JIT Translation Cache Size
 
+The translation cache stores the JIT'd code. It's split into several sections depending on how often the code is (or is expected to be) executed.
+
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
-| hhvm.jit_a_size | Size in bytes of main translation cache | 62914560 (60 MB) |
-| hhvm.jit_a_cold_size | Size of cold code cache (Recommended: 0.5x hhvm.jit_a_size) | 25165824 (24 MB) |
-| hhvm.jit_a_frozen_size | Size of extremely cold code cache (Recommended: 1x hhvm.jit_a_size) | 41943040 (40 MB)|
-| hhvm.jit_a_hot_size | Size of hot code cache (Enabled only in RepoAuthoritative mode) | 0 |
-| hhvm.jit_a_prof_size | Size of profiling code cache (Recommended: 1x hhvm.jit_a_size) | 67108864 (64 MB) |
-| hhvm.jit_a_max_usage | Maximum amount of code to generate (Recommended: 1x hhvm.jit_a_size)| 62914560 (60 MB) |
+| hhvm.jit_a_size | Size in bytes of main translation cache. | 62914560 (60 MB) |
+| hhvm.jit_a_cold_size | Size of cold code cache. Code that is unlikely to be executed is deemed cold. (Recommended: 0.5x hhvm.jit_a_size) | 25165824 (24 MB) |
+| hhvm.jit_a_frozen_size | Size of extremely cold code cache. Code that is almost never executed, or executed once and then freed up, is deemed frozen. (Recommended: 1x hhvm.jit_a_size) | 41943040 (40 MB)|
+| hhvm.jit_a_hot_size | Size of hot code cache. (Enabled only in RepoAuthoritative mode) | 0 |
+| hhvm.jit_a_prof_size | Size of profiling code cache. (Recommended: 1x hhvm.jit_a_size) | 67108864 (64 MB) |
+| hhvm.jit_a_max_usage | Maximum amount of code to generate. (Recommended: 1x hhvm.jit_a_size)| 62914560 (60 MB) |
 
 ## JIT Settings
 
