@@ -2,7 +2,7 @@
 
 * #2 [Facebook](http://facebook.com)
 * #5 [Baidu](http://www.baidu.com)
-* #6 [Wikipedia - in testing](http://www.mediawiki.org/wiki/HHVM)
+* #6 [Wikipedia](http://www.mediawiki.org/wiki/HHVM)
 
 # Others
 * [Box](http://tech.blog.box.com/2014/11/box-on-hhvm/)
