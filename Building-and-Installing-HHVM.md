@@ -15,6 +15,7 @@ Here are some guides for how to get HHVM up and running on your distro:
 * [[Gentoo|Building-and-installing-HHVM-on-Gentoo]]
 * [[Vagrant VM with Ubuntu 12.04|https://github.com/javer/hhvm-vagrant-vm]]
 * [[Amazon Linux 2014.03|Building-and-installing-HHVM-on-Amazon-Linux-2014.03]]
+* [[Red Hat Enterprise Linux 7|Building-and-installing-HHVM-on-RHEL-7]]
 
 ## Other
 
