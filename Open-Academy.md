@@ -54,6 +54,7 @@ Warning: No such file or directory in /home/bertanha/dev/hhvm/hphp/test/framewor
 Downloading PHPUnit in order to run tests. There may be an output delay while the download begins.
 ....ERROR: Could not install PHPUnit. Script stopping
 * mgottein - [#4132](https://github.com/facebook/hhvm/pull/4132) fixed hhvm build due to macro from c library conflicting with std file lib. Will pull request w/ phpmyadmin related issues soon
+* rendong - [PR#4112](https://github.com/facebook/hhvm/issues/4112) got rejected. Made revise on it.
 
 ### Oct 31
 
