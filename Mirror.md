@@ -5,3 +5,4 @@ Current mirrors:
 * http://mirror.mephi.ru/hhvm/ (RU)
 * http://sg.hhvm.mirrors.simon.geek.nz/ (SG)
 * http://hhvm.bauerj.eu/ (DE)
+* http://mirrors.hypo.cn/hhvm/ (CN)
