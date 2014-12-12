@@ -4,7 +4,7 @@ We are not using sudo here because it makes the columns so long. Do it yourself 
 First of all, you need something from epel and remi:
 
 ```sh
-rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-2.noarch.rpm
+rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
 rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-7.rpm # ImageMagick
 ```
 
