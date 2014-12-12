@@ -71,12 +71,13 @@ make && make install PREFIX=/usr/local
 
 ```sh
 cd /opt
-git clone git://github.com/facebook/hhvm.git
+git clone git://github.com/facebook/hhvm.git --depth=1
 export CMAKE_PREFIX_PATH=`pwd`
 cd hhvm
 git submodule update --init --recursive
 cmake .
 make # Add -jN, with N being numcores+1 to maximize build performance.
+make install
 ```
 
 ## RHEL Service Daemon
