@@ -1,5 +1,8 @@
 ## Weekly Status
 
+### Dec 12
+* mbertanha - Couldn't attend last meeting due to personal problems. I am still have lots of problems to be able to send a PR, will try to meet with Alexandre (hipertales) and Lucas (llt) to see if we can figure out the problem with joomla framework and also work on their issues.
+
 ### Dec 05
 * mgottein - Adjusted PR [#4353](https://github.com/facebook/hhvm/pull/4353) and tried to figure out why RuntimeOption::EvalJit isn't set correctly. Working on 2 more issues [#4313](https://github.com/facebook/hhvm/issues/4313) and [#4263](https://github.com/facebook/hhvm/issues/4263) and hope to land another pr this weekend
 * alicialim - Worked on corrections suggested by Paul in the code and wrote tests for the old fix for issue #3780. Changed direction and approach halfway through the week and worked on a better new fix for the same issue after speaking to Paul. I'm adding a setter function in logger.cpp and applying some changes to the code in Logger::log() to modify the conditions for error printing. Have yet to run and write tests for the code, but would be expecting an update to the PR some time this weekend.
