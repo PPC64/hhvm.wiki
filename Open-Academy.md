@@ -2,6 +2,7 @@
 
 ### Dec 12
 * mbertanha - Couldn't attend last meeting due to personal problems. I am still have lots of problems to be able to send a PR, will try to meet with Alexandre (hipertales) and Lucas (llt) to see if we can figure out the problem with joomla framework and also work on their issues.
+* hamidre13-Since this is my finales week, I could not do a lot but I figure out [4344](https://github.com/facebook/hhvm/issues/4344) and I,ll send a PR in a bit.
 
 ### Dec 05
 * mgottein - Adjusted PR [#4353](https://github.com/facebook/hhvm/pull/4353) and tried to figure out why RuntimeOption::EvalJit isn't set correctly. Working on 2 more issues [#4313](https://github.com/facebook/hhvm/issues/4313) and [#4263](https://github.com/facebook/hhvm/issues/4263) and hope to land another pr this weekend
