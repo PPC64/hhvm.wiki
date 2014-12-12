@@ -103,7 +103,7 @@ Downloading PHPUnit in order to run tests. There may be an output delay while th
 * [afaltz - University of Campinas](/afaltz) IRC Handle: hipertales
 * [alicialim - Purdue](/alicialim) IRC Handle: alicialim
 * [chizhengwang - UIUC](/chizhengwang) IRC Handle: hny
-* [hamid - UCSD](/hamidre13) IRC Handle: hamidre13
+* [hamidre13 - UCSD](/hamidre13) IRC Handle: hamidre13
 * [kevinxucs - Purdue](/kevinxucs) IRC Handle: kevinxu
 * [lucastadeu - University of Campinas](/lucastadeu) IRC Handle: ltt
 * [mbertanha - University of Campinas](/mbertanha) IRC Handle: mbertanha
