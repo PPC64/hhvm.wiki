@@ -12,13 +12,12 @@ Then get some development packages:
 ```Bash
 # Use bash brace extension here or the list would be really frightening
 yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
-{sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,libdwarf}-devel \
-{libedit,gmp,lz4,unixODBC,curl,expat,mariadb,ImageMagick}-devel \
+{sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,gmp,lz4,pcre}-devel \
 lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
-libmemcached-devel mysql-devel pcre-devel libevent-devel libcurl-devel \
-libxml2-devel libxslt-devel expat-devel libicu-devel 
-# Not really sure about what we are doing, don't do this if you don't want to
-yum remove ImageMagick
+{unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel
+
+# Previous author's unsure why ImageMagick from remi is required
+yum remove ImageMagick # If it's already installed
 yum install ImageMagick-last* --enablerepo=remi # Newer one
 ```
 If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of cource you can install both.) `clang` uses less memory and time to build hhvm.
