@@ -15,7 +15,7 @@ brew install freetype gettext cmake git libtool mcrypt oniguruma re2c  \
              autoconf libelf readline automake mysql-connector-c pcre  \
              gd icu4c libmemcached pkg-config tbb imagemagick binutils \
              curl imap-uw libxslt libevent sqlite openssl glog boost   \
-             coreutils
+             coreutils openldap
 ```
 
 Install some packages that are not (yet) part of homebrew:
@@ -88,6 +88,8 @@ cmake . \
     -DPCRE_INCLUDE_DIR=$(brew --prefix pcre)/include \
     -DTBB_INSTALL_DIR=$(brew --prefix tbb) \
     -DLIBSQLITE3_INCLUDE_DIR=$(brew --prefix sqlite)/include \
-    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib
+    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib \
+    -DLDAP_INCLUDE_DIR=$(brew --prefix openldap)/include \
+    -DLDAP_LIBRARIES=$(brew --prefix openldap)/lib/libldap.dylib
 make -j4 hhvm
 ```
