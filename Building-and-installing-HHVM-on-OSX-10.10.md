@@ -7,7 +7,8 @@
 brew install freetype gettext cmake git libtool mcrypt oniguruma re2c  \
              autoconf libelf readline automake mysql-connector-c pcre  \
              gd icu4c libmemcached pkg-config tbb imagemagick binutils \
-             curl imap-uw libxslt libevent sqlite openssl glog boost
+             curl imap-uw libxslt libevent sqlite openssl glog boost   \
+             coreutils
 ```
 
 Install some packages that are not (yet) part of homebrew:
