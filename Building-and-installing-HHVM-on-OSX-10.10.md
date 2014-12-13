@@ -18,3 +18,62 @@ brew install \
   https://gist.githubusercontent.com/sgolemon/8fdc7e2afcd73a960b9c/raw/1211e21151ed3443dbc027e5383fb49e9eb1ab91/jemallocfb.rb \
   https://gist.githubusercontent.com/danslo/7bfa0b8a33271ce0089d/raw/72dbc13c0608ac558520441e194f64630e97e213/binutilsfb.rb
 ```
+
+### Get HHVM
+
+```sh
+git clone --recursive git://github.com/facebook/hhvm.git
+```
+
+### Build HHVM
+
+```sh
+cd hhvm
+cmake . \
+    -DCMAKE_CXX_COMPILER=/usr/bin/clang++ \
+    -DCMAKE_C_COMPILER=/usr/bin/clang \
+    -DCMAKE_ASM_COMPILER=/usr/bin/clang \
+    -DLIBIBERTY_LIB=$(brew --prefix binutilsfb)/lib/x86_64/libiberty.a \
+    -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
+    -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
+    -DLIBEVENT_LIB=$(brew --prefix libevent)/lib/libevent.dylib \
+    -DLIBEVENT_INCLUDE_DIR=$(brew --prefix libevent)/include \
+    -DICU_INCLUDE_DIR=$(brew --prefix icu4c)/include \
+    -DICU_LIBRARY=$(brew --prefix icu4c)/lib/libicuuc.dylib \
+    -DICU_I18N_LIBRARY=$(brew --prefix icu4c)/lib/libicui18n.dylib \
+    -DICU_DATA_LIBRARY=$(brew --prefix icu4c)/lib/libicudata.dylib \
+    -DREADLINE_INCLUDE_DIR=$(brew --prefix readline)/include \
+    -DREADLINE_LIBRARY=$(brew --prefix readline)/lib/libreadline.dylib \
+    -DCURL_INCLUDE_DIR=$(brew --prefix curl)/include \
+    -DCURL_LIBRARY=$(brew --prefix curl)/lib/libcurl.dylib \
+    -DBOOST_INCLUDEDIR=$(brew --prefix boost)/include \
+    -DBOOST_LIBRARYDIR=$(brew --prefix boost)/lib \
+    -DBoost_USE_STATIC_LIBS=ON \
+    -DJEMALLOC_INCLUDE_DIR=$(brew --prefix jemallocfb)/include \
+    -DJEMALLOC_LIB=$(brew --prefix jemallocfb)/lib/libjemalloc.dylib \
+    -DLIBINTL_LIBRARIES=$(brew --prefix gettext)/lib/libintl.dylib \
+    -DLIBINTL_INCLUDE_DIR=$(brew --prefix gettext)/include \
+    -DLIBDWARF_LIBRARIES=$(brew --prefix libdwarf)/lib/libdwarf.3.dylib \
+    -DLIBDWARF_INCLUDE_DIRS=$(brew --prefix libdwarf)/include \
+    -DLIBMAGICKWAND_INCLUDE_DIRS=$(brew --prefix imagemagick)/include/ImageMagick-6 \
+    -DLIBMAGICKWAND_LIBRARIES=$(brew --prefix imagemagick)/lib/libMagickWand-6.Q16.dylib \
+    -DMYSQL_INCLUDE_DIR=$(brew --prefix mysql-connector-c)/include \
+    -DMYSQL_LIB=$(brew --prefix mysql-connector-c)/lib \
+    -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include/freetype2 \
+    -DFREETYPE_LIBRARIES=$(brew --prefix freetype)/lib/libfreetype.dylib \
+    -DLIBMEMCACHED_LIBRARY=$(brew --prefix libmemcached)/lib \
+    -DLIBMEMCACHED_INCLUDE_DIR=$(brew --prefix libmemcached)/include \
+    -DLIBELF_LIBRARIES=$(brew --prefix libelf)/lib/libelf.a \
+    -DLIBELF_INCLUDE_DIRS=$(brew --prefix libelf)/include/libelf \
+    -DLIBGLOG_LIBRARY=$(brew --prefix glog)/lib/libglog.dylib \
+    -DLIBGLOG_INCLUDE_DIR=$(brew --prefix glog)/include \
+    -DOPENSSL_SSL_LIBRARY=$(brew --prefix openssl)/lib/libssl.dylib \
+    -DOPENSSL_INCLUDE_DIR=$(brew --prefix openssl)/include \
+    -DOPENSSL_CRYPTO_LIBRARY=$(brew --prefix openssl)/lib/libcrypto.dylib \
+    -DPCRE_LIBRARY=$(brew --prefix pcre)/lib \
+    -DPCRE_INCLUDE_DIR=$(brew --prefix pcre)/include \
+    -DTBB_INSTALL_DIR=$(brew --prefix tbb) \
+    -DLIBSQLITE3_INCLUDE_DIR=$(brew --prefix sqlite)/include \
+    -DLIBSQLITE3_LIBRARY=$(brew --prefix sqlite)/lib/libsqlite3.0.dylib
+make -j4 hhvm
+```
