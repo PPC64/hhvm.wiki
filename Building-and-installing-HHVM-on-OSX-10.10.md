@@ -2,7 +2,14 @@
 
 ## Install by hand
 
+### Tap additional repositories
+
+```sh
+brew tap homebrew/versions
+```
+
 ### Install dependencies
+
 ```sh
 brew install freetype gettext cmake git libtool mcrypt oniguruma re2c  \
              autoconf libelf readline automake mysql-connector-c pcre  \
@@ -23,7 +30,7 @@ brew install \
 Get a more recent copy of clang because the one that ships with OSX doesn't support thread_local.
 
 ```sh
-brew install llvm --HEAD --with-clang
+brew install llvm35
 ```
 
 ### Get HHVM
