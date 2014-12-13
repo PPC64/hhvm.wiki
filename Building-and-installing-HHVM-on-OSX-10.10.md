@@ -30,7 +30,7 @@ brew install \
 Get a more recent copy of clang because the one that ships with OSX doesn't support thread_local.
 
 ```sh
-brew install llvm35
+brew install llvm35 --with-clang
 ```
 
 ### Get HHVM
@@ -44,9 +44,9 @@ git clone --recursive git://github.com/facebook/hhvm.git
 ```sh
 cd hhvm
 cmake . \
-    -DCMAKE_CXX_COMPILER=$(brew --prefix llvm)/bin/clang++ \
-    -DCMAKE_C_COMPILER=$(brew --prefix llvm)/bin/clang \
-    -DCMAKE_ASM_COMPILER=$(brew --prefix llvm)/bin/clang \
+    -DCMAKE_CXX_COMPILER=$(brew --prefix llvm35)/bin/clang++ \
+    -DCMAKE_C_COMPILER=$(brew --prefix llvm35)/bin/clang \
+    -DCMAKE_ASM_COMPILER=$(brew --prefix llvm35)/bin/clang \
     -DLIBIBERTY_LIB=$(brew --prefix binutilsfb)/lib/x86_64/libiberty.a \
     -DCMAKE_INCLUDE_PATH="/usr/local/include:/usr/include" \
     -DCMAKE_LIBRARY_PATH="/usr/local/lib:/usr/lib" \
