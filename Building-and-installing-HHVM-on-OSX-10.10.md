@@ -30,7 +30,7 @@ brew install \
 Get a more recent copy of clang because the one that ships with OSX doesn't support thread_local.
 
 ```sh
-brew install llvm35 --with-clang --all-targets --with-libcxx
+brew install llvm35 --with-clang --rtti --with-libcxx
 ```
 
 ### Get HHVM
