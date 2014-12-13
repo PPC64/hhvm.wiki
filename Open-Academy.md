@@ -1,6 +1,7 @@
 ## Weekly Status
 
 ### Dec 12
+* mgottein - kept working on my other phar issues. Got feedback about my Phar::running pr and hope to fix it and eventually get a merge
 * mbertanha - Couldn't attend last meeting due to personal problems. I am still have lots of problems to be able to send a PR, will try to meet with Alexandre (hipertales) and Lucas (llt) to see if we can figure out the problem with joomla framework and also work on their issues.
 * hamidre13-Since this is my finales week, I could not do a lot but I figure out [4344](https://github.com/facebook/hhvm/issues/4344) and I,ll send a PR in a bit.
 * kevinxu - Finished pull request [#4401](https://github.com/facebook/hhvm/pull/4401). Updated vfsstream's version to v1.4.0 with two extra PRs for vfsstream to fix some issues in their test case. vfsstream should be back to 100% soon.
