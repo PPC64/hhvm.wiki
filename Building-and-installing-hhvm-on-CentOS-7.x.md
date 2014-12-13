@@ -47,11 +47,11 @@ cd hhvm
 ## Then build it!
 ```Bash
 # ./configure # That is a cmake wrapper, ignore it.
-cmake -DLIB{XSLT,ODBC}_LIBRARIES="/usr/lib64" \
--DLIB{VPX,ODBC,XSLT}_INCLUDE_DIRS="/usr/lib64" \
+cmake \
 -DLIBMAGICKWAND_INCLUDE_DIRS="/usr/include/ImageMagick-6" \
--DLIBMAGICK{CORE,WAND}_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so" .
-make -j$(($(nproc)+1)) # make with CORE_COUNT+1 threads, that would be fast.
+-DLIBMAGICKCORE_LIBRARIES="/usr/lib64/libMagickCore-6.Q16.so" \
+-DLIBMAGICKWAND_LIBRARIES="/usr/lib64/libMagickWand-6.Q16.so" .
+make -j$(($(nproc)+1)) # make with CORE_COUNT+1 threads, that would be fast. You may run out of RAM
 # Test..
 ./hphp/hhvm/hhvm --version
 # Install it..
@@ -64,12 +64,7 @@ If you are using clang, add these to the cmake options:
 ```
 
 ### HELP NEEDED in this chapter
-We need someone to make sure all those cmake defines are necessary and more importantly, correct.
-
-As you can see, we are using the version we got from remi. Comment those ImageMagick stuffs if you did nothing with the remi repo. 
-
-The `LIB{VPX,ODBC,XSLT}_INCLUDE_DIRS` define looks suspicious. We need someone to test this — maybe we don't need to force lib64.
-
+This hasn't been tested with clang, and there was no note left to say why ImageMagick-last is needed
 
 ## Add HHVM to services
 Add these to `/etc/systemd/system/hhvm.service`:
