@@ -15,5 +15,6 @@ Install some packages that are not (yet) part of homebrew:
 ```sh
 brew install \
   https://gist.github.com/slbmeh/9059260/raw/1cbf0f6f5639b4a066395bedb702cdd6bd895d15/libdwarf.rb \
-  https://gist.github.com/sgolemon/8fdc7e2afcd73a960b9c/raw/1211e21151ed3443dbc027e5383fb49e9eb1ab91/jemallocfb.rb
+  https://gist.github.com/sgolemon/8fdc7e2afcd73a960b9c/raw/1211e21151ed3443dbc027e5383fb49e9eb1ab91/jemallocfb.rb \
+  https://raw.githubusercontent.com/mcuadros/homebrew-hhvm/master/Formula/binutilsfb.rb
 ```
