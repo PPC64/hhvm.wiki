@@ -20,6 +20,12 @@ brew install \
   https://gist.githubusercontent.com/danslo/7bfa0b8a33271ce0089d/raw/72dbc13c0608ac558520441e194f64630e97e213/binutilsfb.rb
 ```
 
+Get a more recent copy of clang.
+
+```sh
+brew install llvm --with-clang
+```
+
 ### Get HHVM
 
 ```sh
