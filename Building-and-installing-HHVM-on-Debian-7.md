@@ -24,8 +24,6 @@ sudo apt-get install git-core automake cmake gawk libmysqlclient-dev \
   libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
 ```
 
-You're also going to have to do some `aptitude` fighting here about `libcurl4-openssl-dev` -- if you tell `aptitude` to install that, a few resolutions down the line will be one that removes and downgrades a few packages but that will keep the new gcc installed.
-
 ### Build gcc
 
 HHVM requires gcc 4.8 at least, and wheezy only has 4.7. The easiest thing to do is to build a new version and install into `/usr/local`.
