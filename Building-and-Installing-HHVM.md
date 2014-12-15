@@ -11,7 +11,7 @@ Here are some guides for how to get HHVM up and running on your distro:
 * [[Debian 7|Building-and-installing-HHVM-on-Debian-7]] / [[8|Building-and-installing-HHVM-on-Debian-8]]
 * [[Fedora 19 or 20|Building-and-installing-HHVM-on-Fedora-19-or-20]]
 * [[Centos 6.3|Building-and-installing-HHVM-on-CentOS-6.3]] / [[6.4|Building and installing HHVM on CentOS 6.4]] / [[7.x|Building and installing hhvm on CentOS 7.x]]
-* [[Arch | https://aur.archlinux.org/packages/hhvm]]
+* [[Arch | https://www.archlinux.org/packages/community/x86_64/hhvm/]]
 * [[Gentoo|Building-and-installing-HHVM-on-Gentoo]]
 * [[Vagrant VM with Ubuntu 12.04|https://github.com/javer/hhvm-vagrant-vm]]
 * [[Amazon Linux 2014.03|Building-and-installing-HHVM-on-Amazon-Linux-2014.03]]
