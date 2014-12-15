@@ -1,30 +1,6 @@
 # Outdated #
 
-Building HHVM on Debian 7 is no longer supported; we require GCC 4.8, which is newer than the included version.
-
-### Workaround
-This approach is not recommended on a production environment because packages from testing might break your system.
-If you need to use Debian 7 for whatever reason, you can add the testing repository to you apt sources.list and pin it to a low priority. You are then able to install packages from testing but packages from the regular repository are preferred (even with a lower version).
-
-`echo "deb http://ftp.de.debian.org/debian jessie main contrib non-free" >> /etc/apt/sources.list`
-
-Then create a file `/etc/apt/preferences` with the following content:
-
-``` 
-Package: *
-Pin: release n=wheezy
-Pin-Priority: 900
-
-Package: *
-Pin: release n=jessie
-Pin-Priority: 200
-```
-
-Using this configuration you should now be able to install packages from testing like gcc-4.9:
-
-`apt-get update && apt-get install g++-4.9`
-
-You may need to use `aptitude` to install the new version of `g++` and select its second suggestion, since `apt` will be reluctant to install packages from `jessie` (per the preferences file above).
+Building HHVM on Debian 7 is no longer supported; we require GCC 4.8, which is newer than the included version. You'll need to build gcc yourself, see below.
 
 ### Packages installation
 
@@ -39,20 +15,31 @@ sudo apt-get install git-core automake cmake gawk libmysqlclient-dev \
   libtbb2 libtbb-dev libjemalloc-dev \
   libc6-dev libmpfr4 libgcc1 binutils \
   libc6 libc-dev-bin libc-bin libgomp1 \
-  libstdc++-4.9-dev libstdc++6 cmake \
+  libstdc++6 cmake \
   libarchive12 cmake-data libacl1 libattr1 \
   g++ cpp gcc make libboost-thread1.49.0 \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config libdwarf-dev binutils-dev libboost-system1.49-dev \
   libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
-  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev libiberty-dev
+  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
 ```
 
 You're also going to have to do some `aptitude` fighting here about `libcurl4-openssl-dev` -- if you tell `aptitude` to install that, a few resolutions down the line will be one that removes and downgrades a few packages but that will keep the new gcc installed.
 
-### Fix up boost
+### Build gcc
 
-Edit `/usr/include/boost/thread/xtime.hpp`, change line 23 to define a constant named `TIME_UTC_` instead of `TIME_UTC` ([see this thread](https://bbs.archlinux.org/viewtopic.php?pid=1126374)).
+HHVM requires gcc 4.8 at least, and wheezy only has 4.7. The easiest thing to do is to build a new version and install into `/usr/local`.
+
+```
+sudo apt-get install libgmp-dev libmpfr-dev libmpc-dev
+wget http://www.netgull.com/gcc/releases/gcc-4.9.2/gcc-4.9.2.tar.gz
+tar xvf gcc-4.9.2.tar.gz
+mkdir gcc-build
+cd gcc-build
+../gcc-4.9.2/configure --enable-languages=c,c++ --disable-multilib
+make
+sudo make install
+```
 
 ### Getting HipHop source-code
 
