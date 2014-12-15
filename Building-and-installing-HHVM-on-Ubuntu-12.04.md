@@ -3,7 +3,7 @@
 Using sudo or as root user: (you may have to run `sudo apt-get update` first)
 
 ```sh
-sudo apt-get install git-core cmake g++ libmysqlclient-dev \
+sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
   libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev \
   autoconf automake libtool libcurl4-openssl-dev \
