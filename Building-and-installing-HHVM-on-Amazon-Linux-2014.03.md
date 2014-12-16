@@ -47,7 +47,7 @@ sudo yum -y install \
 ;
 ```
 
-CMake 3 is required for HHVM 3.4+ and isn't available in current Amazon Linux AMIs. You'll need to build CMake manually; see http://www.cmake.org/install/ for more inforamtion.
+CMake 3 is required for HHVM 3.4+ and isn't available in current Amazon Linux AMIs. You'll need to build CMake manually; see http://www.cmake.org/install/ for more information.
 
 ### Checkout HHVM and submodules
 
