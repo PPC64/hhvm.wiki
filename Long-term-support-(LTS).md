@@ -1,0 +1,18 @@
+# Overview
+
+HHVM releases and maintains stable releases every 8 weeks. The current stable release receives security fixes and other minor bugfixes in occasional point releases. Once a new stable release is out, the previous stable release will stop receiving updates, *unless* it was a long-term support (LTS) release. Every 3 stable releases (every 24 weeks) is an LTS release. There will be two LTS releases at a time, with a newer LTS release superseding the oldest one, i.e., LTS releases will be supported for 48 weeks.
+
+[Read our announcement post](http://hhvm.com/blog/6083/hhvm-long-term-support) for more background and details.
+
+# LTS Releases
+
+See also [our full release schedule](https://github.com/facebook/hhvm/wiki/Release%20Schedule).
+
+LTS Version | Release Date | End of Support
+------------|--------------|---------------
+3.3 | 11 Sep 2014 | 13 Aug 2015
+3.6 | 26 Feb 2015 (estimated) | 28 Jan 2016
+
+# Obtaining LTS releases
+
+TODO
