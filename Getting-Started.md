@@ -50,3 +50,7 @@ The only really interesting option for new users is in `server.ini`, the `hhvm.l
 # The Hack language
 
 The above will allow you to run Hack code as well; the only extra step is to make sure you are [running the `hh_client` typechecker](http://docs.hhvm.com/manual/en/install.hack.bootstrapping.php) otherwise you'll be missing out on a lot of your type errors in your Hack code!
+
+# Learning PHP and Hack
+
+Actually learning to program in PHP or Hack is beyond the scope of this documentation. [PHP's documentation](http://docs.php.net/manual/en/getting-started.php) contains an introduction to PHP, and there are numerous tutorials online. [Hack has an online interactive tutorial](http://hacklang.org/tutorial/).
