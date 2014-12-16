@@ -23,3 +23,7 @@ At Facebook, HHVM is pushed every 2 weeks (as you can see from the [NEWS](https:
 ## Can I have it faster?
 
 Sure, you can run `hhvm-nightly` from the same repo. That is rebuilt every night from master.
+
+## What about long-term support?
+
+See [our page on LTS releases](https://github.com/facebook/hhvm/wiki/Long-term-support-%28LTS%29).
