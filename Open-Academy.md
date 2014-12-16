@@ -6,6 +6,7 @@
 * hamidre13-Since this is my finales week, I could not do a lot but I figure out [4344](https://github.com/facebook/hhvm/issues/4344) and I,ll send a PR in a bit.
 * kevinxu - Finished pull request [#4401](https://github.com/facebook/hhvm/pull/4401). Updated vfsstream's version to v1.4.0 with two extra PRs for vfsstream to fix some issues in their test case. vfsstream should be back to 100% soon.
 * rendong - Wrapped up and finished pull request [#4384](https://github.com/facebook/hhvm/pull/4384)
+* hny - #4459
 
 ### Dec 05
 * mgottein - Adjusted PR [#4353](https://github.com/facebook/hhvm/pull/4353) and tried to figure out why RuntimeOption::EvalJit isn't set correctly. Working on 2 more issues [#4313](https://github.com/facebook/hhvm/issues/4313) and [#4263](https://github.com/facebook/hhvm/issues/4263) and hope to land another pr this weekend
