@@ -53,4 +53,4 @@ The above will allow you to run Hack code as well; the only extra step is to mak
 
 # Learning PHP and Hack
 
-Actually learning to program in PHP or Hack is beyond the scope of this documentation. [PHP's documentation](http://docs.php.net/manual/en/getting-started.php) contains an introduction to PHP, and there are numerous tutorials online. [Hack has an online interactive tutorial](http://hacklang.org/tutorial/).
+Actually learning to program in PHP or Hack is beyond the scope of this documentation. [PHP's documentation](http://docs.hhvm.com/manual/en/getting-started.php) contains an introduction to PHP, and there are numerous tutorials online. [Hack has an online interactive tutorial](http://hacklang.org/tutorial/).
