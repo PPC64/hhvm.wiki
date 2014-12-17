@@ -15,4 +15,12 @@ LTS Version | Release Date | End of Support
 
 # Obtaining LTS releases
 
-TODO
+The [normal installation instructions](https://github.com/facebook/hhvm/wiki/Prebuilt%20Packages%20for%20HHVM) will get you all stable releases of HHVM. To stick with a particular LTS release, append `-lts-` and then the LTS version to the distribution in the `deb` line. For example, the following `deb` line in `/etc/apt/sources.list` will get all stable updates on Ubuntu 14.04 "trusty":
+
+    deb http://dl.hhvm.com/ubuntu trusty main
+
+In order to get only LTS updates in the 3.3 series, change that to:
+
+    deb http://dl.hhvm.com/ubuntu trusty-lts-3.3 main
+
+Keep in mind that these extra "distributions" will only exist for LTS releases; other stable releases are immediately superseded by the next stable release.
