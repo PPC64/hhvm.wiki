@@ -67,7 +67,7 @@ If you are using clang, add these to the cmake options:
 This hasn't been tested with clang, and there was no note left to say why ImageMagick-last is needed
 
 ## Add HHVM to services
-Add these to `/etc/systemd/system/hhvm.service`:
+Add these to `/usr/lib/systemd/system/hhvm.service`:
 ```ini
 [Unit]
 Description=HHVM HipHop Virtual Machine (FCGI)
