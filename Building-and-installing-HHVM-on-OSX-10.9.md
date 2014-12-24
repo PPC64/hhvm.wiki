@@ -206,7 +206,7 @@ cmake . \
     -DMYSQL_LIB=$(brew --prefix mysql-connector-c)/lib \
     -DFREETYPE_INCLUDE_DIRS=$(brew --prefix freetype)/include/freetype2 \
     -DFREETYPE_LIBRARIES=$(brew --prefix freetype)/lib/libfreetype.dylib \
-    -DLIBMEMCACHED_LIBRARY=$(brew --prefix libmemcached)/lib \
+    -DLIBMEMCACHED_LIBRARY=$(brew --prefix libmemcached)/lib/libmemcached.dylib \
     -DLIBMEMCACHED_INCLUDE_DIR=$(brew --prefix libmemcached)/include \
     -DLIBELF_LIBRARIES=$(brew --prefix libelf)/lib/libelf.a \
     -DLIBELF_INCLUDE_DIRS=$(brew --prefix libelf)/include/libelf \
