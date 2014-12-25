@@ -1,3 +1,5 @@
+You may wish to refer to [our directions on installing a prebuilt package on Ubuntu 14.04](https://github.com/facebook/hhvm/wiki/Prebuilt-packages-on-Ubuntu-14.04). The following installation sequence does not include nice things like our init script or automatic updates via `apt-get`, and so isn't recommended until you get a basic install working and have a better feel for what you're doing.
+
 ### Packages Installation
 
 > **Please Note:** You must be running a 64-bit OS to compile & install HHVM.
