@@ -1,4 +1,4 @@
-This is intended to be a quick high-level overview of how to get started from scratch with HHVM on Linux, and not full documentation for any of the individual pieces mentioned. Refer to the rest of this wiki and [the HHVM docs installation guide](http://docs.hhvm.com/manual/en/install.php) for full information on HHVM, and the documentation pages for other tools (such as nginx) for their full details.
+This is intended to be a quick high-level overview of how to get started from scratch with HHVM on Linux, and not full documentation for any of the individual pieces mentioned. Refer to the rest of this wiki and [the HHVM docs installation guide](http://docs.hhvm.com/manual/en/install-intro.install.php) for full information on HHVM, and the documentation pages for other tools (such as nginx) for their full details.
 
 # Overview
 
