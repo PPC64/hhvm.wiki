@@ -14,7 +14,7 @@ For this setup, although Debian, Ubuntu, and Mint are all supported with officia
 
 # Install nginx
 
-Running `sudo apt-get install nginx` will get a working-enough nginx install on your system. After that, you can start it with `sudo nginx`. At this point, you should be able to load [http://localhost/](http://localhost/) and get a page that says "Welcome to nginx!".
+Running `sudo apt-get install nginx` will get a working-enough nginx install on your system. At this point, you should be able to load [http://localhost/](http://localhost/) and get a page that says "Welcome to nginx!"
 
 # Install HHVM
 
