@@ -18,7 +18,12 @@ Do not deselect any default packages.  In addition you will need to install
 
 To install the dependencies we suggest using [Apt-Cyg](https://github.com/transcode-open/apt-cyg#quick-start). However you can use them one by one in the GUI if you prefer.
 ```
-apt-cyg install gcc-g++ cmake make ocaml pkg-config automake1.11 automake1.13 patch wget libboost-devel libiconv-devel libpcre-devel libevent-devel libcurl-devel libxml2-devel libxslt-devel libexpat-devel libmcrypt-devel libbz2-devel openldap-devel libreadline-devel libedit-devel libelf-devel libonig-devel libintl-devel libcrypt-devel libjpeg-devel libpng-devel libfreetype-devel libvpx-devel libgmp-devel libMagick-devel libllvm-devel libmysqld-devel
+apt-cyg install gcc-g++ cmake make ocaml pkg-config automake1.11 automake1.13 \
+patch wget libboost-devel libiconv-devel libpcre-devel libevent-devel libcurl-devel \
+libxml2-devel libxslt-devel libexpat-devel libmcrypt-devel libbz2-devel openldap-devel \
+libreadline-devel libedit-devel libelf-devel libonig-devel libintl-devel libcrypt-devel \
+libjpeg-devel libpng-devel libfreetype-devel libvpx-devel libgmp-devel libMagick-devel \
+libllvm-devel libmysqld-devel
 ```
 
 
