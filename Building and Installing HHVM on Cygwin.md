@@ -26,33 +26,16 @@ Do not deselect any default packages.  In addition you will need to install
 * automake-1.13 (the version is important for making hhvm)
 
 ### Dependencies
-* libboost-devel
-* libiconv-devel
-* libpcre-devel
-* libevent-devel
-* libcurl-devel
-* libxml2-devel
-* libxslt-devel
-* libexpat-devel
-* libmcrypt-devel
-* libbz2-devel
-* openldap-devel
-* libreadline-devel
-* libedit-devel
-* libelf-devel
-* libonig-devel
-* libintl-devel
-* libcrypt-devel
-* libjpeg-devel
-* libpng-devel
-* libfreetype-devel
-* libvpx-devel
-* libgmp-devel
-* libMagick-devel
-* libllvm-devel
-* libmysqld-devel
 
-Then accept any dependencies that come along for the ride
+To install the dependencies we suggest using [Apt-Cyg](https://github.com/transcode-open/apt-cyg#quick-start). However you can use them one by one in the GUI if you prefer.
+```
+apt-cyg install libboost-devel libiconv-devel libpcre-devel libevent-devel libcurl-devel libxml2-devel \
+libxslt-devel libexpat-devel libmcrypt-devel libbz2-devel openldap-devel libreadline-devel libedit-devel \
+libelf-devel libonig-devel libintl-devel libcrypt-devel libjpeg-devel libpng-devel libfreetype-devel \
+libvpx-devel libgmp-devel libMagick-devel libllvm-devel libmysqld-devel
+```
+
+
 
 ### Getting hhvm source
 ```
