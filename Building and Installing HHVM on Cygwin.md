@@ -12,27 +12,13 @@ Do not deselect any default packages.  In addition you will need to install
 
 ### Binaries
 * git
-* cmake
-* g++ (gcc-g++, NOT the cygwin-32 version and NOT the mingw version)
-* make
 * cygserver (usually in a base install, but you need to run cygserver-config afterwards - this is necessary for sysv queue support)
-* ocaml
-* pkg-config
-
-### For building deps
-* wget (under web)
-* patch
-* automake-1.11 (the version is important)
-* automake-1.13 (the version is important for making hhvm)
 
 ### Dependencies
 
 To install the dependencies we suggest using [Apt-Cyg](https://github.com/transcode-open/apt-cyg#quick-start). However you can use them one by one in the GUI if you prefer.
 ```
-apt-cyg install libboost-devel libiconv-devel libpcre-devel libevent-devel libcurl-devel libxml2-devel \
-libxslt-devel libexpat-devel libmcrypt-devel libbz2-devel openldap-devel libreadline-devel libedit-devel \
-libelf-devel libonig-devel libintl-devel libcrypt-devel libjpeg-devel libpng-devel libfreetype-devel \
-libvpx-devel libgmp-devel libMagick-devel libllvm-devel libmysqld-devel
+apt-cyg install gcc-g++ cmake make ocaml pkg-config automake1.11 automake1.13 patch wget libboost-devel libiconv-devel libpcre-devel libevent-devel libcurl-devel libxml2-devel libxslt-devel libexpat-devel libmcrypt-devel libbz2-devel openldap-devel libreadline-devel libedit-devel libelf-devel libonig-devel libintl-devel libcrypt-devel libjpeg-devel libpng-devel libfreetype-devel libvpx-devel libgmp-devel libMagick-devel libllvm-devel libmysqld-devel
 ```
 
 
