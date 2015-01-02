@@ -1,7 +1,5 @@
 # Cygwin Build
 
-__Note__: The Cygwin build of HHVM lacks some features and functions. `dirname` for example.
-
 __Note__: You must have the 64Bit version of Cygwin to be able to build HHVM.
 
 __Note__: `make -j 4` command throughout the guide assumes that you have 4 CPU cores in your computer, if that's not the case. Please replace 4 with the number of CPU Cores in your Computer.
