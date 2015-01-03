@@ -40,13 +40,14 @@ git submodule update --init --recursive
 wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz
 tar -zxvf glog-0.3.3.tar.gz
 cd glog-0.3.3
-wget -q -O - https://raw.githubusercontent.com/fd00/yacp/495c0be0dc3dc9ba4ba23ee91966e9494e3afb85/glog/glog-0.3.3-1bl2.src.patch | patch -2
+wget -q -O - https://raw.githubusercontent.com/fd00/yacp/495c0be0dc3dc9ba4ba23ee91966e9494e3afb85/glog/glog-0.3.3-1bl2.src.patch | patch -p2
 ./configure --prefix=/usr && make -j 4 && make install
 cd ..
 ```
 
 
 ### Building libmemcached
+Don't forget to edit the number of cores
 
 ```
 wget https://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz
