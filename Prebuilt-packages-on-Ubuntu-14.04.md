@@ -1,8 +1,8 @@
 To install prebuilt packages for Ubuntu 14.04 (amd64):
 
 ```sh
-wget -O - http://dl.hhvm.com/conf/hhvm.gpg.key | sudo apt-key add -
-echo deb http://dl.hhvm.com/ubuntu trusty main | sudo tee /etc/apt/sources.list.d/hhvm.list
+sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0x5a16e7281be7a449
+sudo add-apt-repository 'deb http://dl.hhvm.com/ubuntu trusty main'
 sudo apt-get update
 sudo apt-get install hhvm
 ```
