@@ -10,7 +10,7 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev subversion python-software-properties \
-  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev
+  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev gawk
 ```
 
 ### Upgrading gcc to 4.8
