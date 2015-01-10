@@ -14,8 +14,7 @@ sudo apt-get install git-core cmake g++ libboost-dev libmysqlclient-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libelf-dev libdwarf-dev libboost-regex-dev libcurl4-openssl-dev \
   libgoogle-glog-dev libjemalloc-dev libunwind8-dev libmagickwand-dev libxslt1-dev \
-  ocaml-native-compilers libevent-dev \
-  automake
+  ocaml-native-compilers libevent-dev automake gawk
 ```
 
 ### Getting HipHop source-code
