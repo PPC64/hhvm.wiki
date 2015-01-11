@@ -1,7 +1,7 @@
 Prebuilt Packages are currently not supported for Ubuntu 14.10, but by following this tutorial, You can install Ubuntu 14.04's Packages on Ubuntu 14.10.
 
 ```sh
-wget -O - http://dl.hhvm.com/conf/hhvm.gpg.key | sudo apt-key add -
+sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0x5a16e7281be7a449
 echo deb http://dl.hhvm.com/ubuntu trusty main | sudo tee /etc/apt/sources.list.d/hhvm.list
 sudo apt-get update
 cd /tmp  && wget http://security.ubuntu.com/ubuntu/pool/main/libm/libmemcached/libmemcached10_1.0.8-1ubuntu2_amd64.deb
