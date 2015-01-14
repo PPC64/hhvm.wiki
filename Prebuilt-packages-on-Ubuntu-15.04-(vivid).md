@@ -1,3 +1,5 @@
+**This information is provided by the community - installing these packages on 15.04 is not supported by the HHVM team**
+
 Prebuilt Packages are currently not supported for Ubuntu 15.04, but by following this tutorial, You can install Ubuntu 14.10's Packages on Ubuntu 15.04.
 
 ```sh
