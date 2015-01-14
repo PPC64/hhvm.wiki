@@ -1,13 +1,12 @@
-Prebuilt Packages are currently not supported for Ubuntu 14.10, but by following this tutorial, You can install Ubuntu 14.04's Packages on Ubuntu 14.10.
+To install prebuilt packages for Ubuntu 14.10:
 
 ```sh
+# installs add-apt-repository
+sudo apt-get install software-properties-common
+
 sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0x5a16e7281be7a449
-echo deb http://dl.hhvm.com/ubuntu trusty main | sudo tee /etc/apt/sources.list.d/hhvm.list
+sudo add-apt-repository 'deb http://dl.hhvm.com/ubuntu utopic main'
 sudo apt-get update
-cd /tmp  && wget http://security.ubuntu.com/ubuntu/pool/main/libm/libmemcached/libmemcached10_1.0.8-1ubuntu2_amd64.deb
-sudo dpkg -i libmemcached10_1.0.8-1ubuntu2_amd64.deb && rm libmemcached10_1.0.8-1ubuntu2_amd64.deb
-sudo apt-get install -y libgnutls26
-wget http://mirrors.kernel.org/ubuntu/pool/main/r/rtmpdump/librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb && sudo dpkg -i librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb && rm librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb
 sudo apt-get install hhvm
 ```
 ```sh
@@ -19,4 +18,15 @@ sudo apt-get install hhvm-nightly
 sudo apt-get install hhvm-nightly-dbg
 ```
 
+```sh
+# If you got a libgmp.so.10 error
+sudo apt-get install libgmp-dev
+# If you got a libmemcachedutil.so.2 error
+sudo apt-get install libmemcached-dev
+```
+
 If this repo is slow for you, choose a different [[Mirror]].
+
+----
+See also:
+ * [repositories for LTS releases](../Long-term-support-%28LTS%29)
