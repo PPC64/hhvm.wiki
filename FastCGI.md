@@ -74,7 +74,7 @@ This will make all .php and .hh files go over to the FastCGI server.
 
 If you started `hhvm` as a socket, change the `FastCGIExternalServer` line to
 
-    FastCGIExternalServer /hhvm -socket /var/run/hhvm/socket -pass-header Authorization -idle-timeout 300
+    FastCGIExternalServer /hhvm -socket /var/run/hhvm/sock -pass-header Authorization -idle-timeout 300
 
 **Note:** If you use mod_rewrite or get a 404 not found please try adding: `-vServer.FixPathInfo=true`
 
@@ -104,7 +104,7 @@ The default FastCGI configuration from Nginx should work just fine with HHVM-Fas
     root /path/to/your/www/root/goes/here;
     fastcgi_pass   127.0.0.1:9000;
     # or if you used a unix socket 
-    # fastcgi_pass   unix:/var/run/hhvm/hhvm.sock;
+    # fastcgi_pass   unix:/var/run/hhvm/sock;
     fastcgi_index  index.php;
     fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
     include        fastcgi_params;
