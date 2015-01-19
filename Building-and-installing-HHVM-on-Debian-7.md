@@ -69,7 +69,7 @@ cd ..
 ```sh
 cd hhvm
 cmake .
-export LD_LIBRARY_PATH=/usr/local/lib64/
+(optional) export LD_LIBRARY_PATH=/usr/local/lib64/
 make
 ```
 
