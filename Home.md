@@ -9,7 +9,7 @@ If you would like to report a bug or are having difficulty using HHVM, find us i
 ### [Getting Started](Getting-Started)
 ### [Installing Packages for HHVM](Prebuilt Packages for HHVM)
 ### [Building HHVM](Building-and-Installing-HHVM)
-### [IDE Plugins](https://github.com/facebook/hhvm/tree/master/hphp/hack/editor-plugins)
+### [IDE Plugins](Hack Editor Plugins)
 
 ## Why HHVM
 
