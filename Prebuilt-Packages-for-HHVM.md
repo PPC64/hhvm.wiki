@@ -13,3 +13,4 @@
 * [Prebuilt Packages on Ubuntu 13.10](Prebuilt Packages on Ubuntu 13.10)
 * [[Prebuilt Packages on Centos 6.x]] / [[6.4|Prebuilt-packages-on-Centos-6.4]] / [[6.5|Prebuilt-packages-on-Centos-6.5]]
 * [Amazon Linux](Amazon Linux)
+* [Prebuilt Packages on Arch Linux](Prebuilt Packages on Arch Linux)
