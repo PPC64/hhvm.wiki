@@ -29,4 +29,4 @@ If this repo is slow for you, choose a different [[Mirror]].
 
 ----
 See also:
- * [repositories for LTS releases](../Long-term-support-%28LTS%29)
+ * [repositories for LTS releases](Long-term-support-%28LTS%29)
