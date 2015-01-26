@@ -246,6 +246,9 @@ The exact path to your generated libtbb.so.2 may be slightly different depending
 
 ```sh
 git clone http://git.code.sf.net/p/libdwarf/code --depth=1
+```for centos 6.3 
+wget 'http://www.prevanders.net/libdwarf-20140413.tar.gz' 
+
 cd libdwarf/libdwarf
 ./configure
 make
