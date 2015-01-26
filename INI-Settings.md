@@ -352,7 +352,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.server.startup_document | | |
 | hhvm.server.stat_cache | | |
 | hhvm.server.takeover_filename | | |
-| hhvm.server.thread_count | | |
+| hhvm.server.thread_count | Number of worker threads serving web requests | 2 * number of CPUs |
 | hhvm.server.thread_drop_cache_timeout_seconds | | |
 | hhvm.server.thread_drop_stack | | |
 | hhvm.server.thread_job_lifo_switch_threshold | | |
