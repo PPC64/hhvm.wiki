@@ -14,29 +14,14 @@ Then get some development packages:
 yum install cpp gcc-c++ cmake git psmisc {binutils,boost,jemalloc}-devel \
 {sqlite,tbb,bzip2,openldap,readline,elfutils-libelf,gmp,lz4,pcre}-devel \
 lib{xslt,event,yaml,vpx,png,zip,icu,mcrypt,memcached,cap,dwarf}-devel \
-{unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel
+{unixODBC,expat,mariadb}-devel lib{edit,curl,xml2,xslt}-devel \
+glog-devel oniguruma-devel inotify-tools-devel ocaml
 
-# Previous author's unsure why ImageMagick from remi is required
+# HHVM won't build without ImageMagick from remi failing after hphp_runtime_static
 yum remove ImageMagick # If it's already installed
 yum install ImageMagick-last* --enablerepo=remi # Newer one
 ```
 If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of cource you can install both.) `clang` uses less memory and time to build hhvm.
-
-### Google Glog
-```Bash
-cd /tmp
-wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz &&
-tar xvzf glog-0.3.3.tar.gz && cd glog-0.3.3 &&
-./configure && make && sudo make install
-```
-
-### Onig
-```Bash
-cd /tmp
-wget http://www.geocities.jp/kosako3/oniguruma/archive/onig-5.9.5.tar.gz &&
-tar xvzf onig-5.9.5.tar.gz && cd onig-5.9.5 &&
-./configure && make && sudo make install
-```
 
 ## Grab the Source
 ```Bash
@@ -64,7 +49,7 @@ If you are using clang, add these to the cmake options:
 ```
 
 ### HELP NEEDED in this chapter
-This hasn't been tested with clang, and there was no note left to say why ImageMagick-last is needed
+This hasn't been tested with clang
 
 ## Add HHVM to services
 Add these to `/usr/lib/systemd/system/hhvm.service`:
