@@ -1,3 +1,5 @@
+**BSD IS NOT SUPPORTED BY THE HHVM TEAM - DO NOT EXPECT THIS TO WORK**. These instructions are provided by the community, and your success may vary.
+
 # Building and Installing on FreeBSD 8.2
 This walkthrough was tested with 64-bit 8.1, 8.2 and 9.0, but generally any FreeBSD with gcc46 should do.
 
