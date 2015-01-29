@@ -1,3 +1,5 @@
+# This ebuild is community-maintained and unsupported by the HHVM team. It may be outdated or broken.
+
 ### Update repositories and install git
 
 ```sh
