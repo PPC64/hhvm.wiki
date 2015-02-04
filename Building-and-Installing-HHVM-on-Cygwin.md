@@ -81,7 +81,7 @@ cd tbb42_20140601oss
 wget -q -O - https://gist.github.com/steelbrain/ab15d4bd8ea84250a41e/raw/3593ba1ac939b581df5fa4062d094dee45260e82/TBB_Cygwin.patch | patch -p1
 make
 cp include/tbb /usr/include/tbb -R
-cd build/cygwin_intel64_gcc_cc4.8.3_newlib_release && cp libtbb.dll libtbbmalloc.dll libtbbmallocproxy.dll /usr/bin && cd ../../
+cd build/cygwin_intel64_gcc_cc4.8.3_newlib_release && cp libtbb.dll libtbbmalloc.dll libtbbmallocproxy.dll /usr/bin && cp libtbb.dll.a libtbbmalloc.dll.a libtbbmallocproxy.lib.a /usr/lib && cd ../../
 cd ..
 ```
 
