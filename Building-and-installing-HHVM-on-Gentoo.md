@@ -10,18 +10,17 @@ sudo emerge dev-vcs/git
 ### Download and include portage overlay
 
 ```sh
-sudo mkdir -p /usr/local/portage/javer
-sudo git clone https://github.com/javer/gentoo-overlay.git /usr/local/portage/javer --depth=1
+sudo mkdir -p /usr/local/portage/hhvm
+sudo git clone https://github.com/reanimus/hhvm-overlay.git /usr/local/portage/hhvm --depth=1
 sudo cat >>/etc/portage/make.conf <<EOF
-PORTDIR_OVERLAY="/usr/local/portage/javer \$PORTDIR_OVERLAY"
+PORTDIR_OVERLAY="/usr/local/portage/hhvm \$PORTDIR_OVERLAY"
 EOF
 ```
 or
 
 ```sh
-sudo wget -q -O /etc/layman/overlays/javer.xml https://raw.github.com/javer/gentoo-overlay/master/overlay.xml
 sudo layman -S
-sudo layman -a javer
+sudo layman -a hhvm
 ```
 
 ### Add necessary keywords
