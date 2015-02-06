@@ -4,7 +4,7 @@ Phabricator is a software development collaboration tool and includes features s
 
 When you submit a pull request to HHVM, you will notice a comment from [facebook-github-bot](https://github.com/facebook-github-bot) appear shortly after, with a link to a newly-created Phabricator review:
 
-**fb-gh-bot.png**
+![fb-gh-bot](https://cloud.githubusercontent.com/assets/496145/6087482/e9b265bc-ae43-11e4-83b0-b11dbbd3998e.png)
 
 ## Registering on Phabricator
 
