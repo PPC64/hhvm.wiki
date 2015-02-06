@@ -19,7 +19,7 @@ glog-devel oniguruma-devel inotify-tools-devel ocaml
 
 # HHVM won't build without ImageMagick from remi failing after hphp_runtime_static
 yum remove ImageMagick # If it's already installed
-yum install ImageMagick-last* --enablerepo=remi # Newer one
+yum install ImageMagick-last\* --enablerepo=remi # Newer one
 ```
 If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of cource you can install both.) `clang` uses less memory and time to build hhvm.
 
