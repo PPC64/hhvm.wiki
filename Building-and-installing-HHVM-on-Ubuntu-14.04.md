@@ -60,6 +60,8 @@ If you want to run the regression tests, you will first need to install some loc
   sudo locale-gen de_DE
   sudo locale-gen fr_FR
   sudo locale-gen fa_IR
+  sudo locale-gen zh_CN.utf8
+  sudo locale-gen zh_CN
 ```
 
 There are 2 families of regression tests. There are about 5000 tests in all. All tests should pass. It takes about 100 CPU minutes to run them all, but the test runner will run them in parallel, using 1 thread per core:
