@@ -2,14 +2,11 @@ HHVM is an open-source virtual machine designed for executing programs written i
 
 HHVM is used by Facebook to serve billions of web requests per day. To date, HHVM (and its predecessor HPHPc before it) has realized over a 9x increase in web request throughput and over a 5x reduction in memory consumption for Facebook compared with the Zend PHP 5.2 engine + APC.
 
+#### [Getting Started](Getting-Started) | [Installing Packages for HHVM](Prebuilt Packages for HHVM) | [Building HHVM](Building-and-Installing-HHVM) | [IDE Plugins](Hack Editor Plugins)
+
 For general discussion and the latest news about HHVM, check out [hhvm.com](http://hhvm.com/) and our [Facebook page](http://www.facebook.com/hphp).
 
 If you would like to report a bug or are having difficulty using HHVM, find us in the #hhvm chat room on freenode or open a [github issue](https://github.com/facebook/hhvm/issues). We are also happy to review and take [code contributions](https://github.com/facebook/hhvm/pulls).
-
-### [Getting Started](Getting-Started)
-### [Installing Packages for HHVM](Prebuilt Packages for HHVM)
-### [Building HHVM](Building-and-Installing-HHVM)
-### [IDE Plugins](Hack Editor Plugins)
 
 ## Why HHVM
 
