@@ -73,12 +73,6 @@ make install
 cd ..
 ```
 
-Note: If you're building a version of cURL older than 7.28.0 (for whatever reason), you'll need to apply the patch in third-party to update it prior to the make step.
-
-```sh
-cat ../hhvm/third-party/libcurl-7.22.1.fb-changes.diff | patch -p1
-```
-
 #### Google glog
 
 ```sh
