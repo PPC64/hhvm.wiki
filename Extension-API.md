@@ -14,7 +14,7 @@ To add your own function or class to _SystemLib_, place the implementation under
 
 Sometimes PHP just isn't enough and you need to duck into C++, perhaps to call a library function.  For this, HHVM provides HNI (HHVM-Native Interface).  An example of HNI can be seen in [hphp/runtime/ext/fileinfo/](http://github.com/facebook/hhvm/tree/master/hphp/runtime/ext/fileinfo/) which makes up the fileinfo extension.  Right away, you'll notice functions in ext_fileinfo.php with no implementation body, prefixed by `<<__Native>>`.
 
-```
+```php
 <<__Native>>
 function finfo_buffer(resource $finfo,
                       ?string $string = NULL,
@@ -24,7 +24,7 @@ function finfo_buffer(resource $finfo,
 
 These are HNI stubs.  The `<<__Native>>` attribute tells the compiler that rather than looking for a block of PHP code to be compiled, it should look for a symbol being exported by the C++ runtime named "finfo_buffer".  Inside ext_fileinfo.cpp, we see the function being registered within `moduleInit()` as `HHVM_FE(finfo_buffer);`.  We also see the mini-systemlib being loaded with `loadSystemlib();`.
 
-```
+```php
 class fileinfoExtension : public Extension {
  public:
   fileinfoExtension() : Extension("fileinfo") {}
@@ -39,7 +39,7 @@ class fileinfoExtension : public Extension {
 
 This, in turn, points at the actual implementation further up in the file:
 
-```
+```cpp
 static String HHVM_FUNCTION(finfo_buffer, const Resource& finfo,
                                           const Variant& string,
                                           int64_t options,
@@ -68,7 +68,7 @@ To pass an arg by reference, declare it in the PHP file as `mixed` type with an 
 
 In addition to built-in extensions, third-party developers may create an externally buildable DSO as is demonstrated by the [hhvm/example](http://github.com/hhvm/example) extension.  Here, you'll find a standalone mini-systemlib called `example.php` which performs the same introduction-to-the-compiler job as we saw in hash.php above.  The matching implementations can, as expected, be found in `example.cpp`.  The magic comes from `config.cmake` which instructs the build system on which files to build for which purpose.
 
-```
+```cmake
 HHVM_EXTENSION(example example.cpp)
 HHVM_SYSTEMLIB(example example.php)
 ```
@@ -78,7 +78,7 @@ First, we define the extension binary we're building with `HHVM_EXTENSION(${exte
 Next, we select the PHP implementation to embed in this DSO as a mini-systemlib.  Unlike the CPP sources, only one file may be embedded as a systemlib.  If you want to split your project up into multiple systemlib sources, you'll need to compost them before compilation yourself.
 
 Since this file is CMake, we can also link in other libraries with normal CMake commands such as the following:
-```
+```cmake
 find_package(LibFoo REQUIRED)
 include_directories(${LIBFOO_INCLUDE_DIR})
 
@@ -106,4 +106,4 @@ DynamicExtensions {
 }
 ```
 
-**NOTE**: when trying to load Zend extension, [hhvm.enable_zend_compat](INI Settings) ini setting needs to be enabled.
+**NOTE**: when trying to load Zend extension, [`hhvm.enable_zend_compat`](INI Settings) ini setting needs to be enabled.
