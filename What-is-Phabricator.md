@@ -29,7 +29,7 @@ If all the reviewers for a change are happy your revision will become "Accepted"
 
 ![accepted-revision](https://cloud.githubusercontent.com/assets/496145/6145803/b2492f64-b1dd-11e4-8555-99c232e68d81.png)
 
-Once that happens, the HHVM team will merge the change and it will "land" in GitHub.
+Once that happens, the @hhvm-bot team will automatically land the change into GitHub. You should _not_ click the "Land to GitHub" button.
 
 ### If the reviewer asks for changes
 
