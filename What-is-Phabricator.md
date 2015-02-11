@@ -25,7 +25,11 @@ If your change is not covered by unit tests, this field should:
 
 ## Getting a change accepted
 
-_Need to write this section..._
+If all the reviewers for a change are happy your revision will become "Accepted":
+
+![accepted-revision](https://cloud.githubusercontent.com/assets/496145/6145803/b2492f64-b1dd-11e4-8555-99c232e68d81.png)
+
+Once that happens, the HHVM team will merge the change and it will "land" in GitHub.
 
 ### If the reviewer asks for changes
 
@@ -33,8 +37,16 @@ _Need to write this section..._
 
 ### Adding reviewers
 
-_Need to write this section..._
+The review team will add any appropriate reviewers to the change. Unless you know specifically someone who should be reviewing the code, it is safe to leave this to the HHVM team.
 
 ### How the test runs work
 
 _Need to write this section..._
+
+### Phabricator keeps telling me I updated this revision?
+
+If you keep seeing additions to the review such as this:
+
+![revision](https://cloud.githubusercontent.com/assets/496145/6145831/efed430a-b1dd-11e4-92d4-5324f2fe695a.png)
+
+but you are sure you did not change anything, this is probably normal, and likely due to the master branch updating so Phabricator will re-base the changes on the latest revisions. It is safe to ignore these (unless you did actually create a new diff). An example of this happening can also be seen [here](https://reviews.facebook.net/D30039).
