@@ -34,10 +34,10 @@ To test that everything is working, write this hello world script to `/usr/share
 
 ```php
 <?php
-echo "hi test\n";
+echo "hello world\n";
 ```
 
-and then load [http://localhost/hello.php](http://localhost/hello.php) and verify you see "hi test".
+and then load [http://localhost/hello.php](http://localhost/hello.php) and verify you see "hello world".
 
 Note that by default `/usr/share/nginx/html` is only writable by root; use `chown` to set permissions as appropriate, or point `/etc/nginx/sites-available/default` at a different root, or [refer to the nginx documentation](http://nginx.org/en/docs/) to do something more fancy. Basically at this point you know things are working, so you can start from a known-good state as you start customizing your configuration, so it's easy to know if things break later which change broke it.
 
