@@ -25,6 +25,11 @@ sudo apt-get install libgmp-dev
 sudo apt-get install libmemcached-dev
 ```
 
+```sh
+# If you get a GPG error updating package list
+wget http://dl.hhvm.com/conf/hhvm.gpg.key
+sudo apt-key add hhvm.gpg.key
+
 If this repo is slow for you, choose a different [[Mirror]].
 
 ----
