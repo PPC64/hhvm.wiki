@@ -2,7 +2,7 @@
 
 HHVM release 3.5.0 introduced a new header file `hphp/runtime/version.h` which contains a number of useful defines for determining what version of HHVM a particular extension is building against.  Unfortunately, we (Okay, I -- @sgolemon) forgot to add it to the list of installed header files. What this means is that if you're using our prebuilt packages for HHVM-3.5.0, and you try to compile a 3rd-party extension, you'll get an error message about `hphp/runtime/version.h` not being found.
 
-**Note: This does not effect you if you are not using 3rd-party extensions.  If you're only using bundled features from HHVM, you may ignore this article.**
+**Note: This does not affect you if you are not using 3rd-party extensions.  If you're only using bundled features from HHVM, you may ignore this article.**
 
 ### Fixing it
 
