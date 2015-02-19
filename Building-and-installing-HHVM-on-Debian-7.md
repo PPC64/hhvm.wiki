@@ -68,7 +68,7 @@ cd ..
 
 ```sh
 cd hhvm
-cmake .
+cmake -DENABLE_MCROUTER=Off .
 (optional) export LD_LIBRARY_PATH=/usr/local/lib64/
 make
 ```
