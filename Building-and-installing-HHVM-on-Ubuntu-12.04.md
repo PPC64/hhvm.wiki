@@ -102,7 +102,7 @@ cd ..
 Please ensure that your machine has more than 1GB of RAM
 ```sh
 cd hhvm
-cmake .
+cmake -DENABLE_MCROUTER=false .
 make
 ```
 
