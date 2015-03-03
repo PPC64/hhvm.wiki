@@ -3,6 +3,7 @@
 * #2 [Facebook](http://facebook.com)
 * #5 [Baidu](http://www.baidu.com)
 * #7 [Wikipedia](http://www.mediawiki.org/wiki/HHVM)
+* #136 [Etsy](https://speakerdeck.com/jazzdan/hhvm-at-etsy)
 
 # Others
 * [Box](http://tech.blog.box.com/2014/11/box-on-hhvm/)
