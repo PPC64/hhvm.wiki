@@ -20,7 +20,7 @@
 * [SkyFMS.com](http://SkyFMS.com)
 * [Translatewiki.net](https://translatewiki.net/wiki/Thread:Support/HHVM)
 * [Thinking and Computing](http://thinkingandcomputing.com/2014/10/23/hhvm-nginx-on-digitalocean-comprehensive-guide/)
-* Tuenti
+* [Tuenti] (http://www.tuenti.com/)
 * [WP Engine](http://wpengine.com/2014/11/19/hhvm-project-mercury/)
 * [ROJOE](https://www.rojoe.com/)
 * [Coleman Furniture](http://colemanfurniture.com/)
