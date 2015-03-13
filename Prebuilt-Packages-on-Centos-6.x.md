@@ -7,7 +7,7 @@
     sudo rpm -Uvh http://yum.gleez.com/6/x86_64/gleez-repo-6-0.el6.noarch.rpm
 
 ## Then, Install HHVM
-    sudo yum install hhvm
+    sudo yum install --nogpgcheck hhvm
 
 ## Alternatives
 
