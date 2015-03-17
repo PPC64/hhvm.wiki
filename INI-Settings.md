@@ -386,7 +386,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.source_root | | |
 | hhvm.spin_on_crash | | |
 | hhvm.stack_args | | |
-| hhvm.stats | | |
+| hhvm.stats.enable | | |
 | hhvm.stats.apc | | |
 | hhvm.stats.enable_hot_profiler | | |
 | hhvm.stats.max_slot | | |
