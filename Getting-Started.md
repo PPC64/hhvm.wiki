@@ -10,7 +10,7 @@ The pieces you need to run code with HHVM are:
 
 When a user makes a request for a PHP script on your server, nginx will terminate the HTTP request, see that it's referring to a PHP script, and then make a fastcgi request to HHVM. HHVM will process the request and send a response to nginx, which will then send the response to the original client. The "shape" of this process mirrors how php-fpm configurations work (except with HHVM instead of PHP5 on the back end of course), if you're familiar with that.
 
-For this setup, although Debian, Ubuntu, and Mint are all supported with official packages, the most recent Ubuntu LTS and the most recent Ubuntu stable release are likely to be the *best* supported and easiest to get working.
+For this setup, although Debian, Ubuntu, and Mint are all supported with official packages, the most recent Ubuntu LTS and the most recent Ubuntu stable release are likely to be the *best* supported and easiest to get working. Furthermore, although any webserver, such as Apache or nginx, is supported, for simplicity this overview will talk only about nginx (since its configuration is dramatically simpler for our purposes). Again, feel free to read the full docs to figure out how to get Apache working.
 
 # Install nginx
 
