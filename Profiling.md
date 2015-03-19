@@ -1,4 +1,6 @@
-HHVM has several options for profiling your PHP (and Hack!) code and figuring out where it's spending its time. You may want to also look into [tuning HHVM itself](https://github.com/facebook/hhvm/wiki/Performance-Tuning).
+HHVM has several options for profiling your PHP (and Hack!) code and figuring out where it's spending its time and optimizing it.
+
+You may want to also look into [tuning HHVM itself](https://github.com/facebook/hhvm/wiki/Performance-Tuning).
 
 # XHProf / Hotprofiler
 
