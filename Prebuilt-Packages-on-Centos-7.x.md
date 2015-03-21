@@ -4,7 +4,7 @@
     Open up an issue over at https://github.com/no1youknowz/hhvm-repo.
 
 ### Current Release
-    The current release of hhvm is 3.6.0 and all extensions have been compiled against that.
+The current release of hhvm is 3.6.0 and all extensions have been compiled against that.
 
 ### Install EPEL REPO
     sudo rpm -Uvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
