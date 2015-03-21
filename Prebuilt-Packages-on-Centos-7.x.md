@@ -31,3 +31,5 @@ Here are the 3rd party extensions that are available for hhvm.  All dependencies
     sudo yum install hhvm-ext-uv (coming-soon)
     sudo yum install hhvm-ext-zeromq
 
+## Enabling Extensions
+All the extensions will give you a message post install, giving you instructions on how to enable it.
