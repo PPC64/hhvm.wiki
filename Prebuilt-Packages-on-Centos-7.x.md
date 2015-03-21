@@ -25,7 +25,7 @@ Here are the 3rd party extensions that are available for hhvm.  All dependencies
 
     sudo yum install hhvm-ext-dbase
     sudo yum install hhvm-ext-geoip
-    sudo yum install hhvm-ext-mongofill
+    sudo yum install hhvm-ext-mongofill (coming-soon)
     sudo yum install hhvm-ext-msgpack
     sudo yum install hhvm-ext-pgsql
     sudo yum install hhvm-ext-shape
