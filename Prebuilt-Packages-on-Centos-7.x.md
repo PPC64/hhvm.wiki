@@ -35,4 +35,15 @@ Here are the 3rd party extensions that are available for hhvm.  All dependencies
     sudo yum install hhvm-ext-zeromq
 
 ## Enabling Extensions
-All the extensions will give you a message post install, giving you instructions on how to enable it.
+Add these lines per extension.
+
+    hhvm.dynamic_extensions[dbase] = dbase.so
+    hhvm.dynamic_extensions[geoip] = geoip.so
+    hhvm.dynamic_extensions[mongo] = mongo.so
+    hhvm.dynamic_extensions[msgpack] = msgpack.so
+    hhvm.dynamic_extensions[pgsql] = pgsql.so
+    hhvm.dynamic_extensions[shp] = shp.so
+    hhvm.dynamic_extensions[ssdeep] = ssdeep.so
+    hhvm.dynamic_extensions[uuid] = uuid.so
+    hhvm.dynamic_extensions[uv] = uv.so
+    hhvm.dynamic_extensions[zmq] = zmq.so
