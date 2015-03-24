@@ -12,7 +12,6 @@
 * [[FastCGI | FastCGI]]
 
 ***
-ddd
 * [[Building Extensions | Extension API]]
 * [[INI Settings | INI Settings]]
 * [[License | License]]
