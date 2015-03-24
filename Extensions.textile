@@ -92,7 +92,6 @@ h2. Externally-provided Extensions
 * "ssdeep":https://github.com/treffynnon/hhvm-ssdeep
 * "uuid":https://github.com/vipsoft/hhvm-ext-uuid
 * "uv":https://github.com/chobie/hhvm-uv
-* "zeromq":https://github.com/no1youknowz/zmq-extension-for-hhvm
 
 h2. Writing your own extensions
 
