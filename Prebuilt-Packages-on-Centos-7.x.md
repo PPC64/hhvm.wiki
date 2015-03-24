@@ -32,7 +32,7 @@ Here are the 3rd party extensions that are available for hhvm.  All dependencies
     sudo yum install hhvm-ext-ssdeep
     sudo yum install hhvm-ext-uuid
     sudo yum install hhvm-ext-uv (coming-soon)
-    sudo yum install hhvm-ext-zeromq
+    sudo yum install hhvm-ext-zeromq (kinda works - you're on your own)
 
 ## Enabling Extensions
 Add these lines per extension.
