@@ -122,7 +122,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.debug.native_stack_trace | | |
 | hhvm.debug.profiler_output_dir | | |
 | hhvm.debug.record_input | | |
-| hhvm.debug.server_error_message | | |
+| hhvm.debug.server_error_message | corresponds to "display_errors" in PHP | |
 | hhvm.debug.simple_counter.sample_stack_count | | |
 | hhvm.debug.simple_counter.sample_stack_depth | | |
 | hhvm.debug.translate_leak_stack_trace | | |
@@ -204,7 +204,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.log.max_messages_per_request | | |
 | hhvm.log.native_stack_trace | | |
 | hhvm.log.no_silencer | | |
-| hhvm.log.runtime_error_reporting_level | | |
+| hhvm.log.runtime_error_reporting_level | (numeric) corresponds to "error_reporting" in PHP | 8191 = E_ALL |
 | hhvm.log.sym_link | | |
 | hhvm.log.use_cronolog | | |
 | hhvm.log.use_log_file | | |
