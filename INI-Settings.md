@@ -122,7 +122,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.debug.native_stack_trace | | |
 | hhvm.debug.profiler_output_dir | | |
 | hhvm.debug.record_input | | |
-| hhvm.debug.server_error_message | corresponds to "display_errors" in PHP | |
+| hhvm.debug.server_error_message | send the error message to the output stream - corresponds to "display_errors" in PHP | |
 | hhvm.debug.simple_counter.sample_stack_count | | |
 | hhvm.debug.simple_counter.sample_stack_depth | | |
 | hhvm.debug.translate_leak_stack_trace | | |
@@ -195,7 +195,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.log.admin_log.format | | |
 | hhvm.log.admin_log.sym_link | | |
 | hhvm.log.always_escape_log | | |
-| hhvm.log.always_log_unhandled_exceptions | | |
+| hhvm.log.always_log_unhandled_exceptions | Unhandled exceptions are PHP fatal errors, and AlwaysLogUnhandledExceptions will make sure they get logged even if a user’s error handler is installed for them. | true |
 | hhvm.log.drop_cache_chunk_size | | |
 | hhvm.log.file | | |
 | hhvm.log.header | | |
