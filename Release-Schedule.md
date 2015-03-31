@@ -2,10 +2,13 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 # Dates
 
-* 3.6.0 -- February 27th 2015 (cut on February 16th 2015)
+* 3.7.0 -- April 24th 2015 (cut on April 13th 2015)
+* 3.8.0 -- June 19th 2015 (cut on June 8th 2015)
+* 3.9.0 -- August 14th 2015 (cut on August 3 2015)
 
 # Previous Releases
 
+* [3.6.0](http://hhvm.com/blog/8849/hhvm-3-6-0) March 11 2015
 * [3.5.0](https://github.com/facebook/hhvm/tree/HHVM-3.5.0) January 16 2015
 * [3.4.0](http://hhvm.com/blog/6899/hhvm-3-4-0) November 14th 2014
 * [3.3.0](http://hhvm.com/blog/6239/hhvm-3-3-0) September 19th 2014
