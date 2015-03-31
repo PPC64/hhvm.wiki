@@ -4,23 +4,27 @@
 
 * [[Compiling | Building and Installing HHVM]]
 * [[Packages | Prebuilt Packages for HHVM]]
-* [[How to Report Issues | How to Report Issues]]
-* [[User Manual | http://docs.hhvm.com/]]
-* [[FAQ | FAQ]]
+* [[Mirrors | Mirror]]
 * [[Release Schedule | Release Schedule]]
-* [[Supported Extensions | Extensions]]
-* [[FastCGI | FastCGI]]
 
 ***
-* [[Building Extensions | Extension API]]
-* [[INI Settings | INI Settings]]
-* [[License | License]]
-* [[Mirrors | Mirror]]
-* [[Package Maintainers | Package Maintainers]]
+
+* [[How to Report Issues | How to Report Issues]]
 * [[Reporting Crashes | Reporting Crashes]]
 * [[Human Timeouts | Human Timeouts]]
+
+***
+
+* [[User Manual | http://docs.hhvm.com/]]
+* [[Production Users | Users]]
+* [[Supported Extensions | Extensions]]
+* [[FastCGI | FastCGI]]
+* [[FAQ | FAQ]]
+* [[License | License]]
+
+***
+
+* [[INI Settings | INI Settings]]
 * [[Performance Tuning | Performance Tuning]]
 * [[Profiling | Profiling]]
-* [[Running PHP programs | Running PHP programs with HHVM]]
-* [[Runtime Options | Runtime options]]
-* [[Users | Users]]
+* [[Building Extensions | Extension API]]
