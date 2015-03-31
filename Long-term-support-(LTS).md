@@ -11,7 +11,8 @@ See also [our full release schedule](https://github.com/facebook/hhvm/wiki/Relea
 LTS Version | Release Date | End of Support
 ------------|--------------|---------------
 3.3 | 19 Sep 2014 | 13 Aug 2015
-3.6 | 26 Feb 2015 (estimated) | 28 Jan 2016
+3.6 | 11 March 2015 | 28 Jan 2016
+3.9 | 14 Aug 2015 | 15 July 2016
 
 # Obtaining LTS releases
 
