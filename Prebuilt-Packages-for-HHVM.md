@@ -14,3 +14,4 @@
 * [[Prebuilt Packages on Centos 7.x]]
 * [Amazon Linux](Amazon Linux)
 * [Prebuilt Packages on Arch Linux](Prebuilt Packages on Arch Linux)
+* [Ulyaoth Repository](Prebuilt Ulyaoth Repository)
