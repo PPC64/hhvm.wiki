@@ -23,7 +23,7 @@ Note: If you get the error message `Unable to find/load systemlib.php`, make sur
 
 # Warm up your server - 10%
 
-The cache locality of the JITted code is very important, and you want all your important endpoint's code to be located close to each other in memory. The best way to accomplish this is to pick your most important requests (say 5) and cycle through them all serially until you've done them all 12 times. Something like
+The cache locality of the JITted code is very important, and you want all your important endpoints code to be located close to each other in memory. The best way to accomplish this is to pick your most important requests (say 5) and cycle through them all serially until you've done them all 12 times. Something like
 
 ```
 for i in `seq 12`; do 
