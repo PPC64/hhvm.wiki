@@ -18,7 +18,7 @@ apt-get install git-core cmake gawk libmysqlclient-dev \
   pkg-config libboost-system1.55-dev libboost-context1.55-dev \
   libboost-program-options1.55-dev libboost-filesystem1.55-dev libboost-regex1.55-dev \
   libmagickwand-dev libiberty-dev libevent-dev libxslt-dev libgoogle-glog-dev \
-  automake libldap2-dev libkrb5-dev libyaml-dev ocaml-native-compilers
+  automake libldap2-dev libkrb5-dev libyaml-dev gperf ocaml-native-compilers
 ```
 
 ### Getting HipHop source-code
