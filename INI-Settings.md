@@ -46,7 +46,7 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 | hhvm.enable_xhp | Enable XHP support in PHP files. (XHP is always enabled in Hack files.) | _False_ |
 | hhvm.enable_zend_compat | Enable the support layer for Zend PHP extensions. | _False_ |
 | hhvm.enable_zend_sorting | | |
-| hhvm.force_hh | Treat all code as Hack, even if it starts with `<?php`. | _False_ |
+| hhvm.force_hh | Treat all code as Hack, even if it starts with `<?php`. This is a sort of "master option" -- several other behavioral options have their defaults to be whatever this option is set to. See below. | _False_ |
 
 ## JIT Translation Cache Size
 
@@ -103,7 +103,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 
 | INI Setting | Documentation | Default |
 |-------------|---------------|---------|
-| hhvm.allow_hhas | | |
+| hhvm.allow_hhas | Allow executing "hhas" files -- code written directly in HHBC. Directly writing HHBC can easily crash HHVM, and is rarely a useful thing to do anyways. | _False_ |
 | hhvm.authoritative_mode | | |
 | hhvm.bypass_access_check | | |
 | hhvm.check_flush_on_user_close | | |
@@ -129,8 +129,8 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.debug.translate_source | | |
 | hhvm.disable_some_repo_auth_notices | | |
 | hhvm.dump_ast | | |
-| hhvm.dump_bytecode | | |
-| hhvm.dump_hhas | | |
+| hhvm.dump_bytecode | Before executing a PHP file, dump out its HHBC along with some interesting metadata, then continue executing the file. Useful only for debugging. | _False_ |
+| hhvm.dump_hhas | Instead of executing a PHP file, dump out an hhas file and exit. Useful for debugging, or if you need to directly write some hhas and need an easy way to get started. | _False_ |
 | hhvm.dump_ring_buffer_on_crash | | |
 | hhvm.dump_tc | | |
 | hhvm.dump_tc_anchors | | |
@@ -147,7 +147,8 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.error_handling.warn_too_many_arguments | | |
 | hhvm.error_handling.warning_frequency | | |
 | hhvm.gdb_sync_chunks | | |
-| hhvm.hack.lang.look_for_typechecker | | |
+| hhvm.hack.lang.ints_overflow_to_ints | Don't check if integer arithmetic might overflow, just use asm intrinsics and do whatever the underlying processor would do, most likely a twos-complement wraparound. If unset, then check for integer overflow, and promote up to a float if so. (Skipping the check is considerably faster.) | Value of hhvm.force_hh |
+| hhvm.hack.lang.look_for_typechecker | Make sure that Hack code is under a directory with a `.hhconfig` file, and error otherwise. | Inverse of value of hhvm.force_hh |
 | hhvm.hack_array_warn_frequency | | |
 | hhvm.hh_prof_server.allocation_profile | | |
 | hhvm.hh_prof_server.enabled | | |
