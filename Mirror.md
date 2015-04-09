@@ -2,6 +2,7 @@ Our packages are kindly mirrored by volunteers. You can choose a different one i
 
 Current mirrors:
 * http://dl.hhvm.com/ (US)
+* http://mirror.yourwebhoster.eu/hhvm/ (NL)
 * http://mirror.mephi.ru/hhvm/ (RU)
 * http://hhvm.bauerj.eu/ (DE)
 * http://mirrors.hypo.cn/hhvm/ (CN)
