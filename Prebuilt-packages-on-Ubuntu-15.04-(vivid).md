@@ -8,7 +8,9 @@ echo deb http://dl.hhvm.com/ubuntu utopic main | sudo tee /etc/apt/sources.list.
 sudo apt-get update
 cd /tmp  && wget http://security.ubuntu.com/ubuntu/pool/main/libm/libmemcached/libmemcached10_1.0.8-1ubuntu2_amd64.deb
 sudo dpkg -i libmemcached10_1.0.8-1ubuntu2_amd64.deb && rm libmemcached10_1.0.8-1ubuntu2_amd64.deb
-sudo apt-get install -y libgnutls26
+wget http://mirrors.kernel.org/ubuntu/pool/main/libt/libtasn1-3/libtasn1-3_2.10-1ubuntu1.3_amd64.deb http://mirrors.kernel.org/ubuntu/pool/main/g/gnutls26/libgnutls26_2.12.14-5ubuntu3.9_amd64.deb &&
+sudo dpkg -i libtasn1-3_2.10-1ubuntu1.3_amd64.deb libgnutls26_2.12.14-5ubuntu3.9_amd64.deb && rm libtasn1-3_2.10-1ubuntu1.3_amd64.deb libgnutls26_2.12.14-5ubuntu3.9_amd64.deb
+
 wget http://mirrors.kernel.org/ubuntu/pool/main/r/rtmpdump/librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb && sudo dpkg -i librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb && rm librtmp0_2.4+20121230.gitdf6c518-1_amd64.deb
 wget http://mirrors.kernel.org/ubuntu/pool/main/b/boost1.54/libboost-regex1.54.0_1.54.0-4ubuntu3_amd64.deb && sudo dpkg -i libboost-regex1.54.0_1.54.0-4ubuntu3_amd64.deb && rm libboost-regex1.54.0_1.54.0-4ubuntu3_amd64.deb
 wget http://mirrors.kernel.org/ubuntu/pool/main/i/imagemagick/libmagickcore5_6.7.7.10-6ubuntu3_amd64.deb && sudo dpkg -i libmagickcore5_6.7.7.10-6ubuntu3_amd64.deb && rm libmagickcore5_6.7.7.10-6ubuntu3_amd64.deb
