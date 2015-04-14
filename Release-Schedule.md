@@ -3,7 +3,7 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 # Dates
 
 * 3.7.0 -- April 24th 2015 (cut on April 13th 2015)
-* 3.8.0 -- June 19th 2015 (cut on June 8th 2015)
+* 3.8.0 -- June 19th 2015 (cut on June 8th 2015) *(this is right after a Facebook HHVM performance lockdown, and so is likely to be delayed slightly)*
 * 3.9.0 -- August 14th 2015 (cut on August 3 2015)
 
 # Previous Releases
