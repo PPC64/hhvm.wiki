@@ -137,7 +137,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.dynamic_extension_path | | |
 | hhvm.error_handling.assert_active | | |
 | hhvm.error_handling.assert_warning | | |
-| hhvm.error_handling.call_user_handler_on_fatals | | |
+| hhvm.error_handling.call_user_handler_on_fatals | Call a callback installed via `set_error_handler` when a fatal error occurs. | _False_ |
 | hhvm.error_handling.enable_hip_hop_errors | | |
 | hhvm.error_handling.max_loop_count | | |
 | hhvm.error_handling.max_serialized_string_size | | |
