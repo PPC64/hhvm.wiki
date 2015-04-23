@@ -10,7 +10,7 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev subversion python-software-properties \
-  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev gawk \
+  libmagickwand-dev libxslt1-dev libevent-dev gawk \
   libyaml-dev gperf
 ```
 
@@ -44,6 +44,19 @@ sudo apt-get update
 sudo apt-get install libboost1.49-dev libboost-regex1.49-dev \
   libboost-system1.49-dev libboost-program-options1.49-dev \
   libboost-filesystem1.49-dev libboost-thread1.49-dev
+```
+
+### Build ocaml
+
+Hack support requires at least OCaml 4.01, so we need to build a newer version than 3.12 which ships with the OS.
+
+```
+wget http://caml.inria.fr/pub/distrib/ocaml-4.02/ocaml-4.02.1.tar.gz
+tar xvf ocaml-4.02.1.tar.gz
+cd ocaml-4.02.1
+./configure
+make world.opt
+sudo make install
 ```
 
 ### Getting HipHop source-code
