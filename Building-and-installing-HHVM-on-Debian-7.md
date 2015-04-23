@@ -21,7 +21,7 @@ sudo apt-get install git-core automake cmake gawk libmysqlclient-dev \
   libboost-thread-dev libgd2-xpm-dev \
   pkg-config libdwarf-dev binutils-dev libboost-system1.49-dev \
   libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
-  libmagickwand-dev libxslt1-dev ocaml-native-compilers libevent-dev libyaml-dev gperf
+  libmagickwand-dev libxslt1-dev libevent-dev libyaml-dev gperf
 ```
 
 ### Build gcc
@@ -36,6 +36,19 @@ mkdir gcc-build
 cd gcc-build
 ../gcc-4.9.2/configure --enable-languages=c,c++ --disable-multilib
 make
+sudo make install
+```
+
+### Build ocaml
+
+Hack support requires at least OCaml 4.01, so we need to build a newer version than 3.12 which ships with the OS.
+
+```
+wget http://caml.inria.fr/pub/distrib/ocaml-4.02/ocaml-4.02.1.tar.gz
+tar xvf ocaml-4.02.1.tar.gz
+cd ocaml-4.02.1
+./configure
+make world.opt
 sudo make install
 ```
 
