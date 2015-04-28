@@ -33,7 +33,7 @@ cd ..
 Please ensure that your machine has more than 1GB of RAM. Expect a long compilation time if you are compiling on a virtual machine with one virtual core.
 ```sh
 cd hhvm
-cmake .
+cmake -DMYSQL_UNIX_SOCK_ADDR=/var/run/mysqld/mysqld.sock .
 make -j [number_of_processor_cores] # eg. make -j 4
 sudo make install
 ```
