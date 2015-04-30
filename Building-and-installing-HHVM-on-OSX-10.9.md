@@ -27,7 +27,7 @@ Or add <http://packages.corneltek.com/> to your `archive_sites.conf`
 ### Install Dependencies
 
 ```sh
-port install boost configure.compiler=macports-gcc-4.8
+port install -vsn boost configure.compiler=macports-gcc-4.8
 port install binutils oniguruma5 autoconf automake cmake libvpx \
         libelf tbb libevent pcre \
         libxslt mysql55-connector-cpp \
