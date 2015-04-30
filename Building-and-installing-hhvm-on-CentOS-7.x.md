@@ -18,6 +18,14 @@ glog-devel oniguruma-devel ocaml gperf enca libjpeg-turbo-devel make
 ```
 If you decided to use `clang` instead of `gcc/g++` stuffs, replace `gcc-c++` with `clang-devel` (of cource you can install both.) `clang` uses less memory and time to build hhvm.
 
+CentOS 7.x uses mariadb as the default mysql compatible package, not oracle's MySQL product. 
+
+If you are using MariaDB, you will need to install and start it in order for cmake to find the socket file.
+```Bash
+yum install mariadb-devel -y
+service mariadb start
+````
+
 ## Grab the Source
 ```Bash
 cd /tmp
