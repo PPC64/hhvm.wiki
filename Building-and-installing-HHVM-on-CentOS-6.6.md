@@ -41,3 +41,30 @@ sudo mkdir isl && sudo tar -jxvf isl-current.tar.bz2  -C /tmp/gcc-current/isl --
 cd /tmp/gcc-current && sudo wget http://bastoul.net/cloog/pages/download/cloog-0.18.2.tar.gz -O cloog-current.tar.gz && \
 sudo mkdir cloog && sudo tar -zxvf cloog-current.tar.gz  -C /tmp/gcc-current/cloog --strip-components=1
 ````
+
+<kbd>4</kbd> Compile GCC
+
+````
+sudo mkdir /tmp/gcc-build && cd /tmp/gcc-build
+sudo ../gcc-current/configure --enable-languages=c,c++,fortran --enable-multilib --prefix=/usr/local/gcc
+sudo make
+sudo make install
+````
+
+<kbd>5</kbd> Move Old GCC and Replace With New Version
+
+````
+sudo mv /usr/bin/gcc  /usr/bin/gcc_old
+sudo mv /usr/bin/g++  /usr/bin/g++_old
+sudo mv /usr/bin/c++ /usr/bin/c++_old
+
+sudo ln -s -f /usr/local/gcc/bin/gcc  /usr/bin/gcc
+sudo ln -s -f /usr/local/gcc/bin/g++  /usr/bin/g++
+sudo ln -s -f /usr/local/gcc/bin/c++ /usr/bin/c++
+sudo ln -s -f /usr/local/gcc/bin/gfortran /usr/bin/gfortran
+sudo ln -s -f /usr/local/gcc/bin/gcov /usr/bin/gcov
+
+sudo cp /usr/local/gcc/lib64/libstdc++.so.6.0.20 /usr/lib64/.
+sudo mv /usr/lib64/libstdc++.so.6 /usr/lib64/libstdc++.so.6.bak
+sudo ln -s -f /usr/lib64/libstdc++.so.6.0.20 /usr/lib64/libstdc++.so.6
+````
