@@ -57,10 +57,12 @@ sudo make install
 sudo mv /usr/bin/gcc  /usr/bin/gcc_old
 sudo mv /usr/bin/g++  /usr/bin/g++_old
 sudo mv /usr/bin/c++ /usr/bin/c++_old
+sudo mv /usr/bin/cpp /usr/bin/cpp_old
 
 sudo ln -s -f /usr/local/gcc/bin/gcc  /usr/bin/gcc
 sudo ln -s -f /usr/local/gcc/bin/g++  /usr/bin/g++
 sudo ln -s -f /usr/local/gcc/bin/c++ /usr/bin/c++
+sudo ln -s -f /usr/local/gcc/bin/cpp /usr/bin/cpp
 sudo ln -s -f /usr/local/gcc/bin/gfortran /usr/bin/gfortran
 sudo ln -s -f /usr/local/gcc/bin/gcov /usr/bin/gcov
 
