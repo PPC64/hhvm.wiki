@@ -17,10 +17,8 @@ sudo apt-get install git-core automake cmake gawk libmysqlclient-dev \
   libc6 libc-dev-bin libc-bin libgomp1 \
   libstdc++6 cmake \
   libarchive12 cmake-data libacl1 libattr1 \
-  g++ cpp gcc make libboost-thread1.49.0 \
-  libboost-thread-dev libgd2-xpm-dev \
-  pkg-config libdwarf-dev binutils-dev libboost-system1.49-dev \
-  libboost-program-options1.49-dev libboost-filesystem1.49-dev libboost-regex1.49-dev \
+  g++ cpp gcc make libgd2-xpm-dev \
+  pkg-config libdwarf-dev binutils-dev \
   libmagickwand-dev libxslt1-dev libevent-dev libyaml-dev gperf
 ```
 
@@ -77,11 +75,24 @@ make install
 cd ..
 ```
 
+#### Boost
+
+As of HHVM 3.8, we require a newer version of boost (1.50) than wheezy has (1.49).
+
+```sh
+wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.bz2/download -O boost_1_55_0.tar.bz2
+tar xvf boost_1_55_0.tar.bz2
+cd boost_1_55_0/
+./bootstrap.sh --without-libraries=python --prefix=$CMAKE_PREFIX_PATH
+./b2 variant=release threading=multi link=static --layout=tagged
+./b2 variant=release threading=multi link=static --layout=tagged install
+```
+
 ### Building HipHop
 
 ```sh
 cd hhvm
-cmake -DENABLE_MCROUTER=Off .
+cmake .
 (optional) export LD_LIBRARY_PATH=/usr/local/lib64/
 make
 ```
