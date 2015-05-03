@@ -1,4 +1,4 @@
-#### HHVM 3.3, based on Hop5 specs.
+#### HHVM 3.6, based on Hop5 specs.
 ```
 cd /etc/yum/repos.d
 wget http://www.hop5.in/yum/el6/hop5.repo
