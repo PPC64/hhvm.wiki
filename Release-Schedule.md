@@ -7,7 +7,7 @@ Our release cadence tries for every 8 weeks on Fridays. The branch for a particu
 
 # Previous Releases
 
-* [3.7.0](https://github.com/facebook/hhvm/tree/HHVM-3.7.0) April 27 2015
+* [3.7.0](http://hhvm.com/blog/9059/hhvm-3-7-0) April 27 2015
 * [3.6.0](http://hhvm.com/blog/8849/hhvm-3-6-0) March 11 2015
 * [3.5.0](http://hhvm.com/blog/7637/hhvm-3-5-0) January 16 2015
 * [3.4.0](http://hhvm.com/blog/6899/hhvm-3-4-0) November 14th 2014
