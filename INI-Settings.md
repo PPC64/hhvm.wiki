@@ -45,7 +45,7 @@ This list is just the HHVM-specific options. Many standard PHP options are also 
 | hhvm.enable_short_tags | | |
 | hhvm.enable_xhp | Enable XHP support in PHP files. (XHP is always enabled in Hack files.) | _False_ |
 | hhvm.enable_zend_compat | Enable the support layer for Zend PHP extensions. | _False_ |
-| hhvm.enable_zend_sorting | | |
+| hhvm.enable_zend_sorting | Enable the support for Zend PHP alike sort stability | _False_ |
 | hhvm.force_hh | Treat all code as Hack, even if it starts with `<?php`. This is a sort of "master option" -- several other behavioral options have their defaults to be whatever this option is set to. See below. | _False_ |
 
 ## JIT Translation Cache Size
