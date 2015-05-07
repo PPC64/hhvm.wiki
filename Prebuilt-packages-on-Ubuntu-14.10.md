@@ -18,13 +18,6 @@ sudo apt-get install hhvm-nightly
 sudo apt-get install hhvm-nightly-dbg
 ```
 
-```sh
-# If you got a libgmp.so.10 error
-sudo apt-get install libgmp-dev
-# If you got a libmemcachedutil.so.2 error
-sudo apt-get install libmemcached-dev
-```
-
 If this repo is slow for you, choose a different [[Mirror]].
 
 ----
