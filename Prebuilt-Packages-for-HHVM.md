@@ -7,7 +7,7 @@
 
 ### Distributions with a supported LTS
 
-These distributions were previously supported, and are still receiving updates to supported LTS releases. However, they are not getting the newest stable releases, and will be unsupported once all LTS releases have ended support.
+These distributions were previously supported, and are still receiving updates to supported [[LTS releases|Long term support (LTS)]]. However, they are not getting the newest stable releases, and will be unsupported once all LTS releases have ended support.
 
 * [[Ubuntu 10.04 (lucid)|Prebuilt packages on Ubuntu 10.04]] / [[Ubuntu 12.04 (precise)|Prebuilt packages on Ubuntu 12.04]]
 * [[Mint 16 (petra)|Prebuilt packages on Mint 16]]
