@@ -30,7 +30,7 @@ Now, nginx and HHVM are both running, but they don't know how to talk to each ot
 
 Our included script `sudo /usr/share/hhvm/install_fastcgi.sh` will configure nginx correctly for stock installs. Refer to the [full FastCGI documentation](https://github.com/facebook/hhvm/wiki/FastCGI) for all the details for more advanced settings and information. The important part is that it adds `include hhvm.conf` near the top of of the nginx config mentioned above -- this will direct nginx to take any file that ends in `.hh` or `.php` and send it to HHVM via fastcgi.
 
-To test that everything is working, write this hello world script to `/usr/share/nginx/html/hello.php`:
+To test that everything is working, write this hello world script to `hello.php` in whichever directory nginx looks for its web files -- depending on OS, this may be `/usr/share/nginx/html/hello.php` or `/var/www/html/hello.php` or somewhere else:
 
 ```php
 <?php
