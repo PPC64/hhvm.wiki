@@ -1,3 +1,5 @@
+### Support for 10.04 ended with the HHVM 3.3 LTS. Nightly builds are no longer available, nor are versions newer than 3.3.
+
 To install prebuilt packages for Ubuntu 10.04 (amd64):
 
 ```sh
@@ -7,14 +9,6 @@ echo deb http://dl.hhvm.com/ubuntu lucid main | sudo tee /etc/apt/sources.list.d
 sudo apt-get update
 sudo apt-get install gcc-4.8 g++-4.8 gcc-4.8-base
 sudo apt-get install hhvm
-```
-```sh
-# If you are getting segfaults
-sudo apt-get install hhvm-dbg
-# Living on the edge (rebuilt everyday, unstable)
-sudo apt-get install hhvm-nightly
-# Segfaults in the nightly
-sudo apt-get install hhvm-nightly-dbg
 ```
 
 If this repo is slow for you, choose a different [[Mirror]].
