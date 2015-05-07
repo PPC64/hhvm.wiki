@@ -1,4 +1,4 @@
-### Support for 10.04 ended with the HHVM 3.6 LTS. Nightly builds are no longer available, nor are versions newer than 3.6.
+### Support for 12.04 ended with the HHVM 3.6 LTS. Nightly builds are no longer available, nor are versions newer than 3.6.
 
 To install prebuilt packages for Ubuntu 12.04 (amd64):
 
