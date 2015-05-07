@@ -1,3 +1,5 @@
+### Support for Mint ended with the HHVM 3.6 LTS. Nightly builds are no longer available, nor are versions newer than 3.6.
+
 To install prebuilt packages for Linux Mint 16 (amd64):
 
 ```sh
@@ -9,10 +11,6 @@ sudo apt-get install hhvm
 ```sh
 # If you are getting segfaults
 sudo apt-get install hhvm-dbg
-# Living on the edge (rebuilt everyday, unstable)
-sudo apt-get install hhvm-nightly
-# Segfaults in the nightly
-sudo apt-get install hhvm-nightly-dbg
 ```
 
 If this repo is slow for you, choose a different [[Mirror]].
