@@ -1,3 +1,5 @@
+### Support for 10.04 ended with the HHVM 3.6 LTS. Nightly builds are no longer available, nor are versions newer than 3.6.
+
 To install prebuilt packages for Ubuntu 12.04 (amd64):
 
 ```sh
@@ -11,10 +13,6 @@ sudo apt-get install hhvm
 ```sh
 # If you are getting segfaults
 sudo apt-get install hhvm-dbg
-# Living on the edge (rebuilt everyday, unstable)
-sudo apt-get install hhvm-nightly
-# Segfaults in the nightly
-sudo apt-get install hhvm-nightly-dbg
 ```
 
 Don't forget to Install Boost 1.49 on Ubuntu 12.04. See [Building and Installing HHVM on Ubuntu 12.04](https://github.com/facebook/hhvm/wiki/Building-and-installing-HHVM-on-Ubuntu-12.04#installing-boost-149) for details.
