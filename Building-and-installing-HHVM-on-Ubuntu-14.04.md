@@ -16,7 +16,7 @@ sudo apt-get install autoconf automake binutils-dev build-essential cmake g++ ga
   libonig-dev libpcre3-dev libreadline-dev libtbb-dev libtool libxml2-dev zlib1g-dev \
   libevent-dev libmagickwand-dev libinotifytools0-dev libiconv-hook-dev libedit-dev \
   libiberty-dev libxslt1-dev ocaml-native-compilers libsqlite3-dev libyaml-dev libgmp3-dev \
-  php5 php5-dbg php5-common php5-mysql php5-mcrypt gperf libkrb5-dev
+  gperf libkrb5-dev
 ```
 
 ### Downloading the HHVM source-code
