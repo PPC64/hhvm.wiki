@@ -286,8 +286,8 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.server.default_charset_name | | |
 | hhvm.server.default_document | | |
 | hhvm.server.default_server_name_suffix | | |
-| hhvm.server.dns_cache.enable | | |
-| hhvm.server.dns_cache.ttl | | |
+| hhvm.server.dns_cache.enable | Whether HHVM should cache DNS lookups. | _False_ |
+| hhvm.server.dns_cache.ttl | TTL for DNS cache entries. | 600 |
 | hhvm.server.enable_cuf_async | | |
 | hhvm.server.enable_early_flush | | |
 | hhvm.server.enable_keep_alive | | |
