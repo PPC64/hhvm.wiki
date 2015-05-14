@@ -99,11 +99,10 @@ example$ make
 ** Built target example
 ```
 
-The extension may now be loaded by adding the following to your `config.hdf`:
+The extension may now be loaded by adding the following to your .ini file:
 ```
-DynamicExtensions {
-  example = /path/to/example.so
-}
+hhvm.dynamic_extension_path = /path/to/foo
+hhvm.dynamic_extensions[foo] = foo.so
 ```
 
 **NOTE**: when trying to load Zend extension, [`hhvm.enable_zend_compat`](INI Settings) ini setting needs to be enabled.
