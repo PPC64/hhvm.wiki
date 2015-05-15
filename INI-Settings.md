@@ -222,6 +222,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.max_low_mem_huge_pages | | |
 | hhvm.max_user_function_id | | |
 | hhvm.mysql.typed_results | | |
+| hhvm.mysql.slow_query_threshold | | |
 | hhvm.never_save_config | | |
 | hhvm.num_single_jit_requests | | |
 | hhvm.pagelet_server.queue_limit | | |
