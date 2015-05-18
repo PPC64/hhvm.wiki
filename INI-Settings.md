@@ -233,7 +233,6 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.pcre_table_size | | |
 | hhvm.perf_data_map | | |
 | hhvm.perf_pid_map | | |
-| hhvm.pid_file | | |
 | hhvm.preg.backtrace_limit | | |
 | hhvm.preg.error_log | | |
 | hhvm.preg.recursion_limit | | |
@@ -430,3 +429,4 @@ The translation cache stores the JIT'd code. It's split into several sections de
   gather potentially large amounts of data and is mostly useful for small script debugging. | _False_ |
 | hhvm.xenon.period | Configure Xenon to gather PHP and async stacks every this many seconds. | _0.0_ |
 | hhvm.zend_executable | | |
+| pid | PID file path | |
