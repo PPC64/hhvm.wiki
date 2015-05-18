@@ -17,7 +17,7 @@ libxml2-devel expat-devel libicu-devel bzip2-devel openldap-devel \
 libedit-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel \
 libcurl-devel libmemcached-devel tbb-devel libdwarf-devel \
 ImageMagick-devel libxslt-devel ocaml libevent-devel libyaml-devel \
-readline-devel libzip-devel sqlite-devel gmp-devel
+readline-devel libzip-devel sqlite-devel gmp-devel gperf
 ```
 
 Some of the packages are not found in RHEL repositories, so you need to install them from sources yourself.
