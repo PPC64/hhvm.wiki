@@ -116,7 +116,7 @@ mkdir cmake-current && \
     cd cmake-current
 
 # Install CMake
-./configure --prefix --prefix=$CMAKE_PREFIX_PATH
+./configure --prefix=$CMAKE_PREFIX_PATH
 sed -i '1 s/$/-ltinfo/' Source/CMakeFiles/cmake.dir/link.txt
 make
 sudo make install
