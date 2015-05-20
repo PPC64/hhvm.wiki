@@ -98,7 +98,7 @@ sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake w
 
 ````
 cd /usr/local
-git clone git://github.com/facebook/hhvm.git --depth=1
+sudo git clone git://github.com/facebook/hhvm.git --depth=1
 cd hhvm
 export CMAKE_PREFIX_PATH=`pwd`/..
 ````
