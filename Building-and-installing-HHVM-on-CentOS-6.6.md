@@ -4,7 +4,7 @@
 
 Here is the plan for the things that need to be done:
 
-1. [Install GCC Version 4.9.2](##1. Install GCC Version 4.9.2)
+1. [Install GCC Version 4.9.2](## 1. Install GCC Version 4.9.2)
 2. [Install Dependencies](##2. Install Dependencies)
 3. [Get HHVM](##3. Get HHVM)
 4. [Install CMake](##4. Install CMake (v3.0.2))
