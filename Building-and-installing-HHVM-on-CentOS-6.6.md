@@ -7,7 +7,8 @@ Here is the plan for the things that need to be done:
 1. [Install GCC Version 4.9.2](#1-install-gcc-version-492)
 2. [Install Dependencies](#2-install-dependencies)
 3. [Get HHVM](#3-get-hhvm)
-4. [Install CMake](#4-install-cmake (v3.0.2))
+4. [Install CMake](#4-install-cmake-version-302)
+5. [Install Boost](#5-install-cmake-version-302)
 
 ## 1. Install GCC Version 4.9.2
 
@@ -120,7 +121,7 @@ export PATH=/usr/local/cmake/bin:$PATH
 sed -i '/export PATH/i PATH=$PATH:/usr/local/cmake/bin' ~/.bash_profile
 ````
 
-## 5. Install Boost (v1.58.0)
+## 5. Install Boost Version 1.58.0
 
 ````
 # Get Boost
