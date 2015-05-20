@@ -431,7 +431,7 @@ sudo find . -maxdepth 1 -type f -exec mv {} man1/ \;
 sed -i '/export MANPATH/i MANPATH=$MANPATH:/usr/local/hhvm/hphp/hack/man' ~/.bash_profile
 ````
 
-Don't forget to source your .bash_profile
+Source your `.bash_profile` (or whatever startup file your shell is using)
 ````
 source ~/.bash_profile
 ````
