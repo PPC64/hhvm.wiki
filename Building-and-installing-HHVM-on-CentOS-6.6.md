@@ -418,3 +418,22 @@ HipHop VM 3.8.0-dev (rel)
 | Libdwarf | /// | From Source | HHVM | [Main Doc](http://wiki.dwarfstd.org/index.php?title=Libdwarf_And_Dwarfdump)|
 | OCaml    | 4.01.0 | From Source | HHVM | [Main Doc](https://ocaml.org/) / [INSTALL](http://caml.inria.fr/distrib/ocaml-4.01/notes/INSTALL)|
 | Image Magick    | /// | From Source | HHVM | [Main Doc](https://www.imagemagick.org) |
+
+## Appendix C. Install HHVM & Hack man pages
+
+````
+cd /usr/local/hhvm/hphp/doc/man && sudo mkdir man1
+sudo find . -maxdepth 1 -type f -exec mv {} man1/ \;
+sed -i '/export MANPATH/i MANPATH=$MANPATH:/usr/local/hhvm/hphp/doc/man' ~/.bash_profile
+
+cd /usr/local/hhvm/hphp/hack/man && sudo mkdir man1
+sudo find . -maxdepth 1 -type f -exec mv {} man1/ \;
+sed -i '/export MANPATH/i MANPATH=$MANPATH:/usr/local/hhvm/hphp/hack/man' ~/.bash_profile
+````
+
+Don't forget to source your .bash_profile
+````
+source ~/.bash_profile
+man hhvm
+man hh-server
+````
