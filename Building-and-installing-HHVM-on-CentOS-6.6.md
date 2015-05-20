@@ -16,7 +16,7 @@
 14. [Install Image Magick]()
 15. [Install HipHop]()
 
-Appendix A. [List of Dependencies](#appedix-a-list-of-dependencies)
+Appendix A. [List of Dependencies](#appendix-a-list-of-dependencies)
 
 ## 1. Install GCC Version 4.9.2
 
@@ -326,5 +326,8 @@ sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir
 make
 ````
 
-
 ## Appendix A. List of Dependencies
+
+| Dependency        | Version           | Quick Description |Installation Type  |  Link             |
+| ----------------- |:-----------------:| -----------------:|------------------:|------------------:|
+| GCC      | 4.9.2 | GNU Compiler Collection | The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Java, Ada, and Go, as well as libraries for these languages (libstdc++, libgcj,...). | From Source | https://gcc.gnu.org/ |
