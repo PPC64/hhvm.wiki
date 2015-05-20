@@ -9,7 +9,7 @@
 5. [Install Boost](#5-install-boost-version-1580)
 6. [Install Google Glog](#6-install-google-glog-version-033)
 7. [Install Libmemcached](#7-install-libmemcached-version-1018)
-8. [Install JEMalloc]()
+8. [Install JEMalloc](#8-install-jemalloc-version-351)
 
 ## 1. Install GCC Version 4.9.2
 
@@ -199,4 +199,3 @@ mkdir jemalloc-current && tar -xjvf jemalloc-current.tar.gz  -C /tmp/jemalloc-cu
 make
 sudo make install
 ````
-
