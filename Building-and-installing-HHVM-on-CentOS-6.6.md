@@ -15,6 +15,8 @@
 11. [Install TBB]()
 12. [Install Libdwarf]()
 13. [Install OCaml]()
+14. [Install Image Magick]()
+15. [Install HipHop]()
 
 
 ## 1. Install GCC Version 4.9.2
@@ -230,7 +232,7 @@ sudo service mysqld start
 sudo chkconfig mysqld on
 ````
 
-## 11. TBB (Threading Building Blocks)
+## 11. Install TBB (Threading Building Blocks)
 
 ````
 # Get TBB
@@ -254,7 +256,7 @@ sudo cp build/linux_intel64_gcc_cc4.9.2_libc2.12_kernel2.6.32_release/libtbb.so.
 sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so
 ````
 
-## 12. Libdwarf
+## 12. Install Libdwarf
 
 ````
 # Get Libdwarf
@@ -274,7 +276,7 @@ sudo cp libdwarf/libdwarf.h /usr/include/
 sudo cp libdwarf/dwarf.h /usr/include/
 ````
 
-## 13. OCaml
+## 13. Install OCaml
 
 ````
 # Get Ocaml
@@ -294,4 +296,33 @@ sudo make clean
 # Would be great to avoid that...
 sudo ln -s /usr/local/bin/ocamlbuild /usr/bin/ocamlbuild
 sudo ln -s /usr/local/bin/ocamlopt /usr/bin/ocamlopt
+````
+
+## 14. Install Image Magick
+
+````
+# Get [Image Magick](http://www.imagemagick.org/)
+cd /tmp && \
+    wget http://www.imagemagick.org/download/ImageMagick.tar.gz -O ImageMagick-current.tar.gz
+
+mkdir ImageMagick-current && tar -zxvf ImageMagick-current.tar.gz  -C /tmp/ImageMagick-current --strip-components=1 > /dev/null 2>&1 && \
+    cd ImageMagick-current
+
+sudo mkdir -p /usr/local/imageMagick
+./configure --prefix=/usr/local/imageMagick/
+make
+sudo make install
+````
+
+## 15. Install HipHop
+
+````
+cd /usr/local/hhvm
+
+# For list of submodules, cat /tmp/dev/hhvm/.gitmodules
+# which leads to https://github.com/hhvm/hhvm-third-party
+git submodule update --init --recursive
+cmake .
+sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
+make
 ````
