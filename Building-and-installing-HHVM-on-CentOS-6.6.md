@@ -2,8 +2,6 @@
 
 ## Plan
 
-Here is the plan for the things that need to be done:
-
 1. [Install GCC Version 4.9.2](#1-install-gcc-version-492)
 2. [Install Dependencies](#2-install-dependencies)
 3. [Get HHVM](#3-get-hhvm)
