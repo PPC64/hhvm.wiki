@@ -188,7 +188,7 @@ mkdir libmemcached-current && tar -zxvf libmemcached-current.tar.gz  -C /tmp/lib
 # Install Libmemcached
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
-make install
+sudo make install
 ````
 
 ## 8. Install JEMalloc Version 3.5.1
@@ -390,3 +390,7 @@ make
 | ncurses-devel    | /// | RPM | HHVM | /// |
 | python-devel    | /// | RPM | HHVM | /// |
 | gperf    | /// | RPM | HHVM | /// |
+| CMake    | 3.0.2 | From Source | HHVM | [Main Doc](http://cmake.org/) |
+| Boost    | 1.58.0 | From Source | HHVM | [Main Doc](http://www.boost.org/) |
+| Google Glog    | 0.3.3 | From Source | HHVM | [Main Doc](https://code.google.com/p/google-glog/) |
+| Libmemcached    | 1.0.18 | From Source | HHVM | [Main Doc](libmemcached.org/) |
