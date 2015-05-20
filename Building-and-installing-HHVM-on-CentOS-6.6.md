@@ -89,17 +89,52 @@ export CMAKE_PREFIX_PATH=`pwd`/..
 ## 4. Install CMake (v3.0.2)
 
 ````
-# Download CMake
+# Get CMake
 cd /tmp && \
     wget http://www.cmake.org/files/v3.0/cmake-3.0.2.tar.gz -O cmake-current.tar.gz
+
 # Untar CMake
 mkdir cmake-current && \
     tar -zxvf cmake-current.tar.gz  -C /tmp/cmake-current --strip-components=1 && \
     cd cmake-current
+
 # Install CMake
-./configure
+./configure --prefix --prefix=$CMAKE_PREFIX_PATH
 sed -i '1 s/$/-ltinfo/' Source/CMakeFiles/cmake.dir/link.txt
 make
-make install
+sudo make install
+
+# Add CMake to path
+export PATH=/usr/local/cmake/bin:$PATH
+
+# (Optional) Add CMake Path for following sessions (using Bash in this case)
+sed -i '/export PATH/i PATH=$PATH:/usr/local/cmake/bin' ~/.bash_profile
 ````
 
+## 5. Install Boost (v1.58.0)
+
+````
+# Get Boost
+cd /tmp && \
+    wget http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.gz/download -O boost-current.tar.gz
+
+# Untar Boost
+mkdir boost-current && tar -zxvf boost-current.tar.gz  -C /tmp/boost-current --strip-components=1  && \
+    cd boost-current
+
+# Install Boost
+sudo ./bootstrap.sh --prefix=/usr/local/boost
+sudo ./b2 --layout=system install
+
+# Insert bin path before last line in .bash_profile
+echo "---> (1 of 4) Adding boost path to '/home/vagrant/.bash_profile'"
+sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/include' /home/vagrant/.bash_profile
+sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/lib' /home/vagrant/.bash_profile
+
+# Export PATH for current session
+echo "---> (2 of 4) Exporting cmake Path for current session"
+export PATH=/usr/local/boost/include:$PATH
+export PATH=/usr/local/boost/lib:$PATH
+
+
+````
