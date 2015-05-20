@@ -394,3 +394,4 @@ make
 | Boost    | 1.58.0 | From Source | HHVM | [Main Doc](http://www.boost.org/) |
 | Google Glog    | 0.3.3 | From Source | HHVM | [Main Doc](https://code.google.com/p/google-glog/) |
 | Libmemcached    | 1.0.18 | From Source | HHVM | [Main Doc](libmemcached.org/) |
+| JEMalloc    | 3.5.1 | From Source | HHVM | [Main Doc](http://www.canonware.com/jemalloc/) |
