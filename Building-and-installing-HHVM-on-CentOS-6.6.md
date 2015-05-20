@@ -8,7 +8,7 @@ Here is the plan for the things that need to be done:
 2. [Install Dependencies](#2-install-dependencies)
 3. [Get HHVM](#3-get-hhvm)
 4. [Install CMake](#4-install-cmake-version-302)
-5. [Install Boost](#5-install-cmake-version-302)
+5. [Install Boost](#5-install-boost-version-1580)
 
 ## 1. Install GCC Version 4.9.2
 
