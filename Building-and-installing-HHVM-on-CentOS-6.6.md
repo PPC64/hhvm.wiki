@@ -435,7 +435,7 @@ Source your `.bash_profile` (or whatever startup file your shell is using)
 ````
 source ~/.bash_profile
 ````
-You can now look access your man pages normally
+You can now look up hhvm & other commands in your man pages normally
 ````
 man hhvm
 man hh-server
