@@ -1,6 +1,6 @@
 # Important: Work in Progress - Check back later.
 
-## 0. Plan
+## Plan
 
 Here is the plan for the things that need to be done:
 
