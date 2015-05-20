@@ -335,6 +335,15 @@ export PATH=/usr/local/hhvm/hphp/hhvm:$PATH
 sed -i '/export PATH/i PATH=$PATH:/usr/local/hhvm/hphp/hhvm' ~/.bash_profile
 ````
 
+To make sure HHVM is installed and correctly in the path, run from terminal:
+
+```
+$ which hhvm
+/usr/local/hhvm/hphp/hhvm/hhvm
+$ hhvm --version
+HipHop VM 3.8.0-dev (rel)
+````
+
 ## Appendix A. List of Dependencies for GCC
 
 | Dependency        | Version         | Installation Type  |  Needed For  |  Links        |
