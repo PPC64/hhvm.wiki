@@ -112,7 +112,7 @@ sed -i '1 s/$/-ltinfo/' Source/CMakeFiles/cmake.dir/link.txt
 make
 sudo make install
 
-# Add CMake to path
+# Export CMake Path for current session
 export PATH=/usr/local/cmake/bin:$PATH
 
 # (Optional) Add CMake Path for following sessions (using Bash in this case)
@@ -134,15 +134,13 @@ mkdir boost-current && tar -zxvf boost-current.tar.gz  -C /tmp/boost-current --s
 sudo ./bootstrap.sh --prefix=/usr/local/boost
 sudo ./b2 --layout=system install
 
-# Insert bin path before last line in .bash_profile
-echo "---> (1 of 4) Adding boost path to '/home/vagrant/.bash_profile'"
-sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/include' /home/vagrant/.bash_profile
-sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/lib' /home/vagrant/.bash_profile
-
-# Export PATH for current session
-echo "---> (2 of 4) Exporting cmake Path for current session"
+# Export Boost PATH for current session
 export PATH=/usr/local/boost/include:$PATH
 export PATH=/usr/local/boost/lib:$PATH
 
-
+# (Optional) Add Boost Path for following sessions (using Bash in this case)
+sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/include' ~/.bash_profile
+sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/lib' ~/.bash_profile
 ````
+
+
