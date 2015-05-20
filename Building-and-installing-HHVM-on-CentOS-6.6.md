@@ -1,5 +1,3 @@
-# Important: Work in Progress - Check back later.
-
 ## Plan
 
 1. [Install GCC Version 4.9.2](#1-install-gcc-version-492)
