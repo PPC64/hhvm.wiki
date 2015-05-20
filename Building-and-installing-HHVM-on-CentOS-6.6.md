@@ -327,6 +327,12 @@ sudo git submodule update --init --recursive
 sudo cmake .
 sudo sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
 sudo make
+
+# Export HHVM Path for current session
+export PATH=/usr/local/hhvm/hphp/hhvm:$PATH
+
+# (Optional) Add HHVM Path for following sessions (using Bash in this case)
+sed -i '/export PATH/i PATH=$PATH:/usr/local/hhvm/hphp/hhvm' /home/vagrant/.bash_profile
 ````
 
 ## Appendix A. List of Dependencies for GCC
