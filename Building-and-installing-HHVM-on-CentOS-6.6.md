@@ -322,7 +322,7 @@ cd /usr/local/hhvm
 
 # For list of submodules, cat /tmp/dev/hhvm/.gitmodules
 # which leads to https://github.com/hhvm/hhvm-third-party
-git submodule update --init --recursive
+sudo git submodule update --init --recursive
 cmake .
 sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
 make
