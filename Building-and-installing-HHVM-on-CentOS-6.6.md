@@ -199,3 +199,73 @@ mkdir jemalloc-current && tar -xjvf jemalloc-current.tar.gz  -C /tmp/jemalloc-cu
 make
 sudo make install
 ````
+
+## 9. Install SQLite
+
+````
+# Get SQLite
+cd /tmp && \
+    wget http://ftp.osuosl.org/pub/blfs/conglomeration/sqlite/sqlite-autoconf-3071502.tar.gz -O sqlite-current.tar.gz
+
+# Untar SQLite
+mkdir sqlite-current && tar -zxvf sqlite-current.tar.gz  -C /tmp/sqlite-current --strip-components=1 && \
+    cd sqlite-current
+
+# Install SQLite
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+sudo make install
+````
+
+## 9. MySQL
+
+````
+sudo service mysqld start
+sudo chkconfig mysqld on
+````
+
+## 10. TBB (Threading Building Blocks)
+
+````
+# Get TBB
+cd /tmp && \
+    wget http://threadingbuildingblocks.org/sites/default/files/software_releases/source/tbb40_20120613oss_src.tgz -O tbb-current.tar.gz
+
+# Untar TBB
+mkdir tbb-current && tar -zxvf tbb-current.tar.gz  -C /tmp/tbb-current --strip-components=1 && \
+    cd tbb-current
+
+# Install TBB
+make
+
+sudo mkdir -p /usr/include/serial
+sudo cp -a include/serial/* /usr/include/serial/
+
+sudo mkdir -p /usr/include/tbb
+sudo cp -a include/tbb/* /usr/include/tbb/
+
+sudo cp build/linux_intel64_gcc_cc4.9.2_libc2.12_kernel2.6.32_release/libtbb.so.2 /usr/lib64/
+sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so
+````
+
+## 11. Libdwarf
+
+````
+# Get Libdwarf
+cd /tmp && \
+    wget http://www.prevanders.net/libdwarf-20140413.tar.gz -O libdwarf-current.tar.gz
+
+# Untar Libdwarf
+mkdir libdwarf-current && tar -zxvf libdwarf-current.tar.gz  -C /tmp/libdwarf-current --strip-components=1 && \
+    cd libdwarf-current
+
+# Install Libdwarf
+./configure
+make
+
+sudo cp libdwarf/libdwarf.a /usr/lib64/
+sudo cp libdwarf/libdwarf.h /usr/include/
+sudo cp libdwarf/dwarf.h /usr/include/
+````
+
+
