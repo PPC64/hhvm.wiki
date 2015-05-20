@@ -395,3 +395,8 @@ make
 | Google Glog    | 0.3.3 | From Source | HHVM | [Main Doc](https://code.google.com/p/google-glog/) |
 | Libmemcached    | 1.0.18 | From Source | HHVM | [Main Doc](libmemcached.org/) |
 | JEMalloc    | 3.5.1 | From Source | HHVM | [Main Doc](http://www.canonware.com/jemalloc/) |
+| SQLite    | /// | From Source | HHVM | [Main Doc](https://www.sqlite.org/) |
+| TBB (Threading Building Blocks) | /// | From Source | HHVM | [Main Doc](https://www.threadingbuildingblocks.org/)|
+| Libdwarf | /// | From Source | HHVM | [Main Doc](http://wiki.dwarfstd.org/index.php?title=Libdwarf_And_Dwarfdump)|
+| OCaml    | 4.01.0 | From Source | HHVM | [Main Doc](https://ocaml.org/) |
+| Image Magick    | /// | From Source | HHVM | [Main Doc](https://www.imagemagick.org) |
