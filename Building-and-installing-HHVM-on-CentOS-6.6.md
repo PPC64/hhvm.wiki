@@ -322,7 +322,7 @@ sudo make install
 ````
 cd /usr/local/hhvm
 
-# For list of submodules, cat /tmp/dev/hhvm/.gitmodules
+# For list of submodules, cat /usr/local/hhvm/.gitmodules
 # which leads to https://github.com/hhvm/hhvm-third-party
 sudo git submodule update --init --recursive
 sudo cmake .
