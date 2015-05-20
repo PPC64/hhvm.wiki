@@ -95,7 +95,7 @@ cd hhvm
 export CMAKE_PREFIX_PATH=`pwd`/..
 ````
 
-## 4. Install CMake (v3.0.2)
+## 4. Install CMake Version 3.0.2
 
 ````
 # Get CMake
