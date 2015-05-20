@@ -70,3 +70,36 @@ sudo cp /usr/local/gcc/lib64/libstdc++.so.6.0.20 /usr/lib64/.
 sudo mv /usr/lib64/libstdc++.so.6 /usr/lib64/libstdc++.so.6.bak
 sudo ln -s -f /usr/lib64/libstdc++.so.6.0.20 /usr/lib64/libstdc++.so.6
 ````
+
+## 2. Install Dependencies
+
+````
+sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf
+````
+
+## 3. Get HHVM
+
+````
+cd /usr/local
+git clone git://github.com/facebook/hhvm.git --depth=1
+cd hhvm
+export CMAKE_PREFIX_PATH=`pwd`/..
+````
+
+## 4. Install CMake (v3.0.2)
+
+````
+# Download CMake
+cd /tmp && \
+    wget http://www.cmake.org/files/v3.0/cmake-3.0.2.tar.gz -O cmake-current.tar.gz
+# Untar CMake
+mkdir cmake-current && \
+    tar -zxvf cmake-current.tar.gz  -C /tmp/cmake-current --strip-components=1 && \
+    cd cmake-current
+# Install CMake
+./configure
+sed -i '1 s/$/-ltinfo/' Source/CMakeFiles/cmake.dir/link.txt
+make
+make install
+````
+
