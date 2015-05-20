@@ -328,6 +328,6 @@ make
 
 ## Appendix A. List of Dependencies
 
-| Dependency        | Version           | Quick Description |Installation Type  |  Link             |
-| ----------------- |:-----------------:| -----------------:|------------------:|------------------:|
-| GCC      | 4.9.2 | GNU Compiler Collection | The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Java, Ada, and Go, as well as libraries for these languages (libstdc++, libgcj,...). | From Source | https://gcc.gnu.org/ |
+| Dependency        | Version         | Quick Description | Installation Type  |  Link        |
+| ----------------- |:---------------:| :----------------:|:------------------:|:------------:|
+| GCC      | 4.9.2 | The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Java, Ada, and Go, as well as libraries for these languages (libstdc++, libgcj,...). | From Source | https://gcc.gnu.org/ |
