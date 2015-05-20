@@ -9,7 +9,7 @@ Here is the plan for the things that need to be done:
 3. [Get HHVM](##3. Get HHVM)
 4. [Install CMake](##4. Install CMake (v3.0.2))
 
-##1. Install GCC Version 4.9.2
+## 1. Install GCC Version 4.9.2
 
 The version of GCC which comes with CentOS is too old.
 
