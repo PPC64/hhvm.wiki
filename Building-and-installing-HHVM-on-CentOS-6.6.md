@@ -8,13 +8,13 @@
 6. [Install Google Glog](#6-install-google-glog-version-033)
 7. [Install Libmemcached](#7-install-libmemcached-version-1018)
 8. [Install JEMalloc](#8-install-jemalloc-version-351)
-9. [Install SQLite]()
-10. [MySQL]()
-11. [Install TBB]()
-12. [Install Libdwarf]()
-13. [Install OCaml]()
-14. [Install Image Magick]()
-15. [Install HipHop]()
+9. [Install SQLite](#9-install-sqlite)
+10. [MySQL](#10-mysql)
+11. [Install TBB](#11-install-tbb-threading-building-blocks)
+12. [Install Libdwarf](#12-install-libdwarf)
+13. [Install OCaml](#13-install-ocaml)
+14. [Install Image Magick](#14-install-image-magick)
+15. [Install HipHop](#15-install-hiphop)
 
 Appendix A. [List of Dependencies for GCC](#appendix-a-list-of-dependencies-for-gcc)  
 Appendix B. [List of Dependencies for HHVM](#appendix-b-list-of-dependencies-for-hhvm)
@@ -271,10 +271,9 @@ mkdir libdwarf-current && tar -zxvf libdwarf-current.tar.gz  -C /tmp/libdwarf-cu
 ./configure --prefix=$CMAKE_PREFIX_PATH
 make
 
-# Have not run the following yet
-#sudo cp libdwarf/libdwarf.a /usr/lib64/
-#sudo cp libdwarf/libdwarf.h /usr/include/
-#sudo cp libdwarf/dwarf.h /usr/include/
+sudo cp libdwarf/libdwarf.a /usr/lib64/
+sudo cp libdwarf/libdwarf.h /usr/include/
+sudo cp libdwarf/dwarf.h /usr/include/
 ````
 
 ## 13. Install OCaml
@@ -323,9 +322,9 @@ cd /usr/local/hhvm
 # For list of submodules, cat /tmp/dev/hhvm/.gitmodules
 # which leads to https://github.com/hhvm/hhvm-third-party
 sudo git submodule update --init --recursive
-cmake .
-sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
-make
+sudo cmake .
+sudo sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
+sudo make
 ````
 
 ## Appendix A. List of Dependencies for GCC
