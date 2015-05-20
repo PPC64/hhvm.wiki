@@ -228,7 +228,9 @@ sudo make install
 ## 10. MySQL
 
 ````
+# Start MySQL
 sudo service mysqld start
+# Start MySQL automatically on system startup
 sudo chkconfig mysqld on
 ````
 
