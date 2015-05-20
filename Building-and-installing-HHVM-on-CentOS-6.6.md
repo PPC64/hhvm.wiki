@@ -328,6 +328,7 @@ make
 
 ## Appendix A. List of Dependencies
 
-| Dependency        | Version         | Installation Type  |  Needed For  |  Link        |
-| ----------------- |:---------------:| :-----------------:|:------------:|:------------:|
+| Dependency        | Version         | Installation Type  |  Needed For  |  Links        |
+| ----------------- |:---------------:| :-----------------:|:------------:|:-------------:|
+
 | GCC (GNU Compiler Collection)    | 4.9.2 | From Source | HHVM | https://gcc.gnu.org/ |
