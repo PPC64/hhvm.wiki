@@ -13,7 +13,7 @@
 
 ## 1. Install GCC Version 4.9.2
 
-The version of GCC which comes with CentOS is too old.
+We need to install a newer version of GCC as the version which comes with CentOS is too old.
 
 <kbd>1</kbd> Install Tools & Packages necessary for building GCC
 
