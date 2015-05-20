@@ -8,7 +8,7 @@
 4. [Install CMake](#4-install-cmake-version-302)
 5. [Install Boost](#5-install-boost-version-1580)
 6. [Install Google Glog](#6-install-google-glog-version-033)
-7. [Install Libmemcached]()
+7. [Install Libmemcached](#7-install-libmemcached-version-1018)
 8. [Install JEMalloc]()
 
 ## 1. Install GCC Version 4.9.2
