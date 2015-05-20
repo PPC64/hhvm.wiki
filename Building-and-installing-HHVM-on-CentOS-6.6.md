@@ -8,6 +8,8 @@
 4. [Install CMake](#4-install-cmake-version-302)
 5. [Install Boost](#5-install-boost-version-1580)
 6. [Install Google Glog](#6-install-google-glog-version-033)
+7. [Install Libmemcached]()
+8. [Install JEMalloc]()
 
 ## 1. Install GCC Version 4.9.2
 
@@ -163,3 +165,38 @@ svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog  && \
 make
 sudo make install
 ````
+
+## 7. Install Libmemcached Version 1.0.18
+
+````
+# Get Libmemcached
+cd /tmp && \
+    wget http://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz -O libmemcached-current.tar.gz
+
+# Untar Libmemcached
+mkdir libmemcached-current && tar -zxvf libmemcached-current.tar.gz  -C /tmp/libmemcached-current --strip-components=1 && \
+    cd libmemcached-current
+
+# Install Libmemcached
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+make install
+````
+
+## 8. Install JEMalloc Version 3.5.1
+
+````
+# Get JEMalloc
+cd /tmp && \
+    wget http://www.canonware.com/download/jemalloc/jemalloc-3.5.1.tar.bz2 -O jemalloc-current.tar.gz
+
+# Untar JEMalloc
+mkdir jemalloc-current && tar -xjvf jemalloc-current.tar.gz  -C /tmp/jemalloc-current --strip-components=1 && \
+    cd jemalloc-current
+
+# Install JEMalloc
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+sudo make install
+````
+
