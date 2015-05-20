@@ -18,6 +18,7 @@
 
 Appendix A. [List of Dependencies for GCC](#appendix-a-list-of-dependencies-for-gcc)  
 Appendix B. [List of Dependencies for HHVM](#appendix-b-list-of-dependencies-for-hhvm)
+Appendix C. [Install HHVM & Hack Man Pages](#appendix-c-install-man-pages)
 
 ## 1. Install GCC Version 4.9.2
 
