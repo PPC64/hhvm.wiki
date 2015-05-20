@@ -4,10 +4,10 @@
 
 Here is the plan for the things that need to be done:
 
-1. [Install GCC Version 4.9.2](#1. Install GCC Version 4.9.2)
-2. [Install Dependencies](#2. Install Dependencies)
-3. [Get HHVM](#3. Get HHVM)
-4. [Install CMake](#4. Install CMake (v3.0.2))
+1. [Install GCC Version 4.9.2](##1. Install GCC Version 4.9.2)
+2. [Install Dependencies](##2. Install Dependencies)
+3. [Get HHVM](##3. Get HHVM)
+4. [Install CMake](##4. Install CMake (v3.0.2))
 
 ##1. Install GCC Version 4.9.2
 
@@ -80,13 +80,13 @@ sudo mv /usr/lib64/libstdc++.so.6 /usr/lib64/libstdc++.so.6.bak
 sudo ln -s -f /usr/lib64/libstdc++.so.6.0.20 /usr/lib64/libstdc++.so.6
 ````
 
-#2. Install Dependencies
+##2. Install Dependencies
 
 ````
 sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf
 ````
 
-#3. Get HHVM
+##3. Get HHVM
 
 ````
 cd /usr/local
@@ -95,7 +95,7 @@ cd hhvm
 export CMAKE_PREFIX_PATH=`pwd`/..
 ````
 
-#4. Install CMake (v3.0.2)
+##4. Install CMake (v3.0.2)
 
 ````
 # Get CMake
@@ -120,7 +120,7 @@ export PATH=/usr/local/cmake/bin:$PATH
 sed -i '/export PATH/i PATH=$PATH:/usr/local/cmake/bin' ~/.bash_profile
 ````
 
-## 5. Install Boost (v1.58.0)
+##5. Install Boost (v1.58.0)
 
 ````
 # Get Boost
