@@ -16,6 +16,7 @@
 14. [Install Image Magick]()
 15. [Install HipHop]()
 
+Appendix A. [List of Dependencies](#appedix-a-list-of-dependencies)
 
 ## 1. Install GCC Version 4.9.2
 
@@ -324,3 +325,6 @@ cmake .
 sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir/link.txt
 make
 ````
+
+
+## Appendix A. List of Dependencies
