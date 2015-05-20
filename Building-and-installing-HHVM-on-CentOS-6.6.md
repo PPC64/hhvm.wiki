@@ -13,7 +13,9 @@
 9. [Install SQLite]()
 10. [MySQL]()
 11. [Install TBB]()
-11. [Install Libdwarf]()
+12. [Install Libdwarf]()
+13. [Install OCaml]()
+
 
 ## 1. Install GCC Version 4.9.2
 
@@ -272,3 +274,24 @@ sudo cp libdwarf/libdwarf.h /usr/include/
 sudo cp libdwarf/dwarf.h /usr/include/
 ````
 
+## 13. OCaml
+
+````
+# Get Ocaml
+cd /tmp && \
+    wget http://caml.inria.fr/pub/distrib/ocaml-4.01/ocaml-4.01.0.tar.gz -O ocaml-current.tar.gz
+
+# Untar OCaml
+mkdir ocaml-current && tar -zxvf ocaml-current.tar.gz  -C /tmp/ocaml-current --strip-components=1 && \
+    cd ocaml-current
+
+# Install OCaml
+./configure
+sudo make world.opt
+sudo make install
+sudo make clean
+
+# Would be great to avoid that...
+sudo ln -s /usr/local/bin/ocamlbuild /usr/bin/ocamlbuild
+sudo ln -s /usr/local/bin/ocamlopt /usr/bin/ocamlopt
+````
