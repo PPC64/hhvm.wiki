@@ -143,4 +143,20 @@ sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/include' ~/.bash_profile
 sed -i '/export PATH/i PATH=$PATH:/usr/local/boost/lib' ~/.bash_profile
 ````
 
+## 6. Install Google Glog Version 0.3.3
 
+# Get Google Glog
+cd /tmp && \
+    wget https://google-glog.googlecode.com/files/glog-0.3.3.tar.gz -O glog-current.tar.gz
+
+# Untar Google Glog
+mkdir glog-current && tar -zxvf glog-current.tar.gz  -C /tmp/glog-current --strip-components=1 && \
+    cd glog-current
+
+svn checkout http://google-glog.googlecode.com/svn/trunk/ google-glog  && \
+    cd google-glog
+
+# Install Google Glog
+./configure --prefix=$CMAKE_PREFIX_PATH
+make
+sudo make install
