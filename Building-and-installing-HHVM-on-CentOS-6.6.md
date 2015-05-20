@@ -10,6 +10,10 @@
 6. [Install Google Glog](#6-install-google-glog-version-033)
 7. [Install Libmemcached](#7-install-libmemcached-version-1018)
 8. [Install JEMalloc](#8-install-jemalloc-version-351)
+9. [Install SQLite]()
+10. [MySQL]()
+11. [Install TBB]()
+11. [Install Libdwarf]()
 
 ## 1. Install GCC Version 4.9.2
 
@@ -217,14 +221,14 @@ make
 sudo make install
 ````
 
-## 9. MySQL
+## 10. MySQL
 
 ````
 sudo service mysqld start
 sudo chkconfig mysqld on
 ````
 
-## 10. TBB (Threading Building Blocks)
+## 11. TBB (Threading Building Blocks)
 
 ````
 # Get TBB
@@ -248,7 +252,7 @@ sudo cp build/linux_intel64_gcc_cc4.9.2_libc2.12_kernel2.6.32_release/libtbb.so.
 sudo ln -s /usr/lib64/libtbb.so.2 /usr/lib64/libtbb.so
 ````
 
-## 11. Libdwarf
+## 12. Libdwarf
 
 ````
 # Get Libdwarf
@@ -267,5 +271,4 @@ sudo cp libdwarf/libdwarf.a /usr/lib64/
 sudo cp libdwarf/libdwarf.h /usr/include/
 sudo cp libdwarf/dwarf.h /usr/include/
 ````
-
 
