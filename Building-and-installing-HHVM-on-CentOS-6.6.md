@@ -268,12 +268,13 @@ mkdir libdwarf-current && tar -zxvf libdwarf-current.tar.gz  -C /tmp/libdwarf-cu
     cd libdwarf-current
 
 # Install Libdwarf
-./configure
+./configure --prefix=$CMAKE_PREFIX_PATH
 make
 
-sudo cp libdwarf/libdwarf.a /usr/lib64/
-sudo cp libdwarf/libdwarf.h /usr/include/
-sudo cp libdwarf/dwarf.h /usr/include/
+# Have not run the following yet
+#sudo cp libdwarf/libdwarf.a /usr/lib64/
+#sudo cp libdwarf/libdwarf.h /usr/include/
+#sudo cp libdwarf/dwarf.h /usr/include/
 ````
 
 ## 13. Install OCaml
@@ -287,7 +288,7 @@ cd /tmp && \
 mkdir ocaml-current && tar -zxvf ocaml-current.tar.gz  -C /tmp/ocaml-current --strip-components=1 && \
     cd ocaml-current
 
-# Install OCaml
+# Install OCaml (will install in /usr/local)
 ./configure
 sudo make world.opt
 sudo make install
@@ -398,5 +399,5 @@ make
 | SQLite    | /// | From Source | HHVM | [Main Doc](https://www.sqlite.org/) |
 | TBB (Threading Building Blocks) | /// | From Source | HHVM | [Main Doc](https://www.threadingbuildingblocks.org/)|
 | Libdwarf | /// | From Source | HHVM | [Main Doc](http://wiki.dwarfstd.org/index.php?title=Libdwarf_And_Dwarfdump)|
-| OCaml    | 4.01.0 | From Source | HHVM | [Main Doc](https://ocaml.org/) |
+| OCaml    | 4.01.0 | From Source | HHVM | [Main Doc](https://ocaml.org/) [INSTALL](http://caml.inria.fr/distrib/ocaml-4.01/notes/INSTALL)|
 | Image Magick    | /// | From Source | HHVM | [Main Doc](https://www.imagemagick.org) |
