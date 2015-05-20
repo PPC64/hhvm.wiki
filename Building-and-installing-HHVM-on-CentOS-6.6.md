@@ -100,7 +100,7 @@ sudo yum install -y -q git svn autoconf automake libtool patch memcached cmake w
 cd /usr/local
 sudo git clone git://github.com/facebook/hhvm.git --depth=1
 cd hhvm
-export CMAKE_PREFIX_PATH=`pwd`/..
+export CMAKE_PREFIX_PATH=/usr/local
 ````
 
 ## 4. Install CMake Version 3.0.2
