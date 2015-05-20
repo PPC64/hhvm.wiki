@@ -326,8 +326,34 @@ sed -i -e 's/$/..\/..\/..\/lib\/libmemcached.so/g' hphp/hhvm/CMakeFiles/hhvm.dir
 make
 ````
 
-## Appendix A. List of Dependencies
+## Appendix A. List of Dependencies for GCC
+
+| Dependency        | Version         | Installation Type  |  Needed For  |  Links        |
+| ----------------- |:---------------:| :-----------------:|:------------:|:-------------:|
+| gcc-c++    | /// | RPM | GCC | /// |
+| libgcc    | /// | RPM | GCC | /// |
+| glibc-devel    | /// | RPM | GCC | /// |
+| libgcc.i686    | /// | RPM | GCC | /// |
+| glibc-devel.i686    | /// | RPM | GCC | /// |
+| binutils    | /// | RPM | GCC | /// |
+| gzip    | /// | RPM | GCC | /// |
+| bzip2    | /// | RPM | GCC | /// |
+| make    | /// | RPM | GCC | /// |
+| tar    | /// | RPM | GCC | /// |
+| perl    | /// | RPM | GCC | /// |
+| zip    | /// | RPM | GCC | /// |
+| unzip    | /// | RPM | GCC | /// |
+| GMP    | 6.0.0 | From Source | GCC | [GMP Doc](https://gmplib.org) |
+| MPFR    | 3.1.2 | From Source | GCC | [MPFR Doc](http://www.mpfr.org) |
+| MPC    | 1.0.3 | From Source | GCC | [MPC Doc](http://www.multiprecision.org/mpc) |
+| ISL    | 0.12.2 | From Source | GCC | [ISL Doc](http://isl.gforge.inria.fr/) |
+| CLOOG    | 0.18.2 | From Source | GCC | [CLOOG Doc](http://www.cloog.org/)|
+
+
+
+## Appendix B. List of Dependencies for HHVM
 
 | Dependency        | Version         | Installation Type  |  Needed For  |  Links        |
 | ----------------- |:---------------:| :-----------------:|:------------:|:-------------:|
 | GCC (GNU Compiler Collection)    | 4.9.2 | From Source | HHVM | [Main Doc](https://gcc.gnu.org/) / [Manuals](https://gcc.gnu.org/onlinedocs/4.9.2/) / [Prerequesites](https://gcc.gnu.org/install/prerequisites.html) |
+
