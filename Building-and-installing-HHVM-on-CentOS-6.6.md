@@ -16,7 +16,7 @@
 14. [Install Image Magick]()
 15. [Install HipHop]()
 
-Appendix A. [List of Dependencies for GCC](#appendix-a-list-of-dependencies-for-gcc)
+Appendix A. [List of Dependencies for GCC](#appendix-a-list-of-dependencies-for-gcc)  
 Appendix B. [List of Dependencies for HHVM](#appendix-b-list-of-dependencies-for-hhvm)
 
 ## 1. Install GCC Version 4.9.2
