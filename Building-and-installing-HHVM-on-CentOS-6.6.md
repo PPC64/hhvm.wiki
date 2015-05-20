@@ -357,5 +357,23 @@ make
 | Dependency        | Version         | Installation Type  |  Needed For  |  Links        |
 | ----------------- |:---------------:| :-----------------:|:------------:|:-------------:|
 | GCC (GNU Compiler Collection)    | 4.9.2 | From Source | HHVM | [Main Doc](https://gcc.gnu.org/) / [Manuals](https://gcc.gnu.org/onlinedocs/4.9.2/) / [Prerequesites](https://gcc.gnu.org/install/prerequisites.html) |
+| git    | /// | RPM | HHVM | /// |
+| svn    | /// | RPM | HHVM | /// |
+| autoconf    | /// | RPM | HHVM | /// |
+| automake    | /// | RPM | HHVM | /// |
+| libtool    | /// | RPM | HHVM | /// |
+| patch    | /// | RPM | HHVM | /// |
+| memcached    | /// | RPM | HHVM | /// |
+| cmake    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
+| wget    | /// | RPM | HHVM | /// |
 
-git svn autoconf automake libtool patch memcached cmake wget mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf
+mysql-devel mysql-server pcre-devel gd-devel libxml2-devel expat-devel libicu-devel bzip2-devel oniguruma-devel openldap-devel readline-devel libc-client-devel libcap-devel binutils-devel pam-devel elfutils-libelf-devel libxslt-devel libevent-devel libcurl-devel libmcrypt-devel tbb-devel ncurses-devel python-devel gperf
