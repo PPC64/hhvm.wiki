@@ -59,7 +59,7 @@ Add these to `/usr/lib/systemd/system/hhvm.service`:
 Description=HHVM HipHop Virtual Machine (FCGI)
  
 [Service]
-ExecStart=/usr/local/bin/hhvm --config /etc/hhvm/server.hdf --user nobody --mode daemon -vServer.Type=fastcgi -vServer.Port=9000
+ExecStart=/usr/local/bin/hhvm --config /etc/hhvm/server.ini --user nobody --mode daemon -vServer.Type=fastcgi -vServer.Port=9000
  
 [Install]
 WantedBy=multi-user.target
