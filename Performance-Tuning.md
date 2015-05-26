@@ -64,4 +64,4 @@ done
 
 Do this every time you startup the server before it sees user traffic.
 
-TODO: HHVM has a "warmup requests" feature which can do this more effectively, and automatically. We should document it.
+TODO: HHVM has a "warmup requests" feature which can do this more effectively, and automatically. We should document it. [This issue](https://github.com/facebook/hhvm/issues/5312#issuecomment-105287618) has some information on how one person did it.
