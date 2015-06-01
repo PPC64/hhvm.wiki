@@ -276,7 +276,7 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.sandbox.sandbox_mode | | |
 | hhvm.script_mode | | |
 | hhvm.server.allow_duplicate_cookies | | |
-| hhvm.server.allowed_exec_cmds | | |
+| hhvm.server.allowed_exec_cmds | Only effective if `hhvm.server.whitelist_exec` is true. | |
 | hhvm.server.always_populate_raw_post_data | | |
 | hhvm.server.always_use_relative_path | | |
 | hhvm.server.backlog | | |
