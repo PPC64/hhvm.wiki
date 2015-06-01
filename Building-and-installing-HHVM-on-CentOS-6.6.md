@@ -386,7 +386,7 @@ HipHop VM 3.8.0-dev (rel)
 | wget    | /// | RPM | HHVM | /// |
 | mysql-devel    | /// | RPM | HHVM | /// |
 | mysql-server    | /// | RPM | HHVM | /// |
-| pcre-devel    | /// | RPM | HHVM | /// |
+| pcre-devel    | 8.20 | RPM | HHVM | /// |
 | gd-devel    | /// | RPM | HHVM | /// |
 | libxml2-devel    | /// | RPM | HHVM | /// |
 | expat-devel    | /// | RPM | HHVM | /// |
