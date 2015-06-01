@@ -1,6 +1,6 @@
 # Disclaimer
 
-HHVM is a modern piece of software while Centos 6.6 is ancient. The RPMs created using the instructions on this page **will** update the base system packages, creating a **[Chimera](http://en.wikipedia.org/wiki/Chimera_%28genetics%29)**. This may break existing software running on your server. For best results, make sure that you have nothing else running on your servers other than HHVM, post installation. Also use this opportunity to plan upgrades to Centos 7/SCL 7/RHEL 7.
+HHVM is a modern piece of software while Centos 6.6 is ancient. The RPMs created using the instructions on this page **will update the _base system packages_**, creating a **[Chimera](http://en.wikipedia.org/wiki/Chimera_%28genetics%29)**. This may break existing software running on your server. For best results, make sure that you have nothing else running on your servers other than HHVM, post installation. Also use this opportunity to plan upgrades to Centos 7/SCL 7/RHEL 7.
 
 **You Have Been Warned**
 
