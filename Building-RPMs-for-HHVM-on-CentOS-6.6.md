@@ -16,8 +16,8 @@ HHVM is a modern piece of software while Centos 6.6 is ancient. The RPMs created
 
 ## Build and Install Library Pre-requisites
 We will get the pre-requisite source packages from multiple sources including Centos 7 sources, Fedora sources, epel sources and PLD Linux sources. Rebuild using `rpmbuild --rebuild $SRPM`, and install using `yum localinstall $RPMS`
-* [glog-0.3.3-1.src.rpm](http://ftp.heanet.ie/mirrors/disk1/pld-linux/dists/3.0/2014/PLD/SRPMS/RPMS/glog-0.3.3-1.src.rpm) (or it's [update](ftp://ftp.tpnet.pl/dn5/d23/pld-linux.org/dists/3.0/PLD/SRPMS/RPMS/glog-0.3.4-1.src.rpm)
-* [double-conversion-1.1.5-1.el6.lzd.src.rpm](http://ftp.heanet.ie/mirrors/disk1/pld-linux/dists/3.0/2014/PLD/SRPMS/RPMS/double-conversion-1.1.5-1.src.rpm) (or it's [update](ftp://ftp.tpnet.pl/dn5/d23/pld-linux.org/dists/3.0/PLD/SRPMS/RPMS/double-conversion-1.1.5-2.src.rpm)
+* [glog-0.3.3-1.src.rpm](http://ftp.heanet.ie/mirrors/disk1/pld-linux/dists/3.0/2014/PLD/SRPMS/RPMS/glog-0.3.3-1.src.rpm) (or it's [update](ftp://ftp.tpnet.pl/dn5/d23/pld-linux.org/dists/3.0/PLD/SRPMS/RPMS/glog-0.3.4-1.src.rpm) )
+* [double-conversion-1.1.5-1.el6.lzd.src.rpm](http://ftp.heanet.ie/mirrors/disk1/pld-linux/dists/3.0/2014/PLD/SRPMS/RPMS/double-conversion-1.1.5-1.src.rpm) (or it's [update](ftp://ftp.tpnet.pl/dn5/d23/pld-linux.org/dists/3.0/PLD/SRPMS/RPMS/double-conversion-1.1.5-2.src.rpm) )
 * [boost-1.53.0-18.el7.src.rpm](http://vault.centos.org/7.0.1406/os/Source/SPackages/boost-1.53.0-18.el7.src.rpm)
 * [libmemcached-1.0.16-3.el7.src.rpm](http://vault.centos.org/7.0.1406/os/Source/SPackages/libmemcached-1.0.16-3.el7.src.rpm)
 * [tbb-4.1-5.20130314.el7.src.rpm](http://vault.centos.org/7.0.1406/os/Source/SPackages/tbb-4.1-5.20130314.el7.src.rpm)
