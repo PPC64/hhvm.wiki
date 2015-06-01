@@ -99,6 +99,14 @@ The translation cache stores the JIT'd code. It's split into several sections de
 | hhvm.jit_unlikely_dec_ref_percent | | |
 | hhvm.jit_use_vtune_api | | |
 
+## APC Settings
+
+| INI Setting | Documentation | Default |
+|-------------|---------------|---------|
+| hhvm.server.apc.expire_on_sets | Enables item purging on expiration | _False_ |
+| hhvm.server.apc.purge_frequency | Expired items will be purged every this many APC sets | 4096 |
+| hhvm.server.apc.purge_rate | Evict at most this many items on each purge. No limit if -1. | -1 |
+
 ## Other
 
 | INI Setting | Documentation | Default |
