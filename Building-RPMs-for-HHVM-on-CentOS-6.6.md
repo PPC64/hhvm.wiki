@@ -9,6 +9,8 @@ HHVM is a modern piece of software while Centos 6.6 is ancient. The RPMs created
 * Build and install library pre-requisites
 * Build HHVM source RPM
 * Build HHVM RPM
+* Install and Enjoy
+* **Optional** - Next steps
 
 ## Install Pre-requisites:
 * [RH Devtoolset 2 or higher ](http://superuser.com/questions/381160/how-to-install-gcc-4-7-x-4-8-x-on-centos) (`yum install devtoolset-2-toolchain`)
@@ -38,3 +40,6 @@ We will get the pre-requisite source packages from multiple sources including Ce
 
 ## Install and enjoy
 * `yum localinstall $HHVM_RPM`
+
+## Next Steps
+* Use `mockchain` from the [Fedora Mock](fedorahosted.org/mock/) package to build all these in a clean environment.
