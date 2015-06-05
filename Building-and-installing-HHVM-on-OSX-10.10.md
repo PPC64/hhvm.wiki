@@ -1,6 +1,8 @@
 # Important: Work in Progress - Check back later.
 
-## Install by hand
+The information here is for posterity and experimentation purposes. This is almost certainly not going to build right now, so don't get your hopes up.
+
+## Homebrew: Install by hand
 
 ### Tap additional repositories
 
@@ -92,4 +94,32 @@ cmake . \
     -DLDAP_INCLUDE_DIR=$(brew --prefix openldap)/include \
     -DLDAP_LIBRARIES=$(brew --prefix openldap)/lib/libldap.dylib
 make -j4 hhvm
+```
+
+## Macports: Install by Hand
+
+### Dependencies
+
+```sh
+sudo port -v install autoconf automake binutils bison boost clang-3.6 cmake elftoolchain gawk google-glog jemalloc libelf libjpeg-turbo libmcrypt libmemcached libpng md5sha1sum ocaml oniguruma5 readline tbb
+```
+
+### Clone HHVM
+
+```sh
+git clone https://github.com/facebook/hhvm.git
+cd hhvm
+git submodule update --init --recursive
+```
+
+### Build
+
+```sh
+cmake -DMYSQL_UNIX_SOCK_ADDR=/dev/null -DCMAKE_C_COMPILER=clang-mp-3.6 -DCMAKE_CXX_COMPILER=clang++-mp-3.6 -DCMAKE_ASM_COMPILER=clang-mp-3.6 -DCMAKE_C_FLAGS="-isystem/opt/local/include" -DCMAKE_CXX_FLAGS="-isystem/opt/local/include" -DLIBDWARF_LIBRARIES=/opt/local/lib/elftoolchain/libdwarf.3.dylib -DLIBDWARF_INCLUDE_DIRS=/opt/local/include/elftoolchain/ -DENABLE_MCROUTER=Off
+```
+
+### Run
+
+```sh
+DYLD_FALLBACK_LIBRARY_PATH=/opt/local/lib ./hphp/hhvm/hhvm --version
 ```
