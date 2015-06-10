@@ -34,7 +34,7 @@ To test that everything is working, write this hello world script to `hello.php`
 
 ```php
 <?php
-echo "hello world\n";
+echo "Hello world!\n";
 ```
 
 and then load [http://localhost/hello.php](http://localhost/hello.php) and verify you see "hello world".
