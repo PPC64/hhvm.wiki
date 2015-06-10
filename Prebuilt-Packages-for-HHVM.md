@@ -14,8 +14,6 @@ These distributions were previously supported, and are still receiving updates t
 
 ### Unsupported by the HHVM team
 
-* [Prebuilt Packages on Fedora 19](Prebuilt Packages on Fedora 19)
-* [Prebuilt Packages on Fedora 20](Prebuilt Packages on Fedora 20)
 * [Prebuilt Packages on Mint 15](Prebuilt Packages on Mint 15)
 * [Prebuilt Packages on Ubuntu 13.04](Prebuilt Packages on Ubuntu 13.04)
 * [Prebuilt Packages on Ubuntu 13.10](Prebuilt Packages on Ubuntu 13.10)
