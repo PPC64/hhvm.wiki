@@ -7,3 +7,9 @@ echo 'includepkgs=glog,tbb' >> hop5.repo
 wget http://yum.sexydev.com/sexydev-amazon.repo
 yum install hhvm
 ```
+
+notice:
+In the latest versions of the HHVM fastlz package is prerequisite. Enable epel.repo and run before:
+```
+yum install fastlz
+```
