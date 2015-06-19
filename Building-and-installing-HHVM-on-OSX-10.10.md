@@ -115,7 +115,11 @@ git submodule update --init --recursive
 ### Build
 
 ```sh
-cmake -DMYSQL_UNIX_SOCK_ADDR=/dev/null -DCMAKE_C_COMPILER=clang-mp-3.6 -DCMAKE_CXX_COMPILER=clang++-mp-3.6 -DCMAKE_ASM_COMPILER=clang-mp-3.6 -DCMAKE_C_FLAGS="-isystem/opt/local/include" -DCMAKE_CXX_FLAGS="-isystem/opt/local/include" -DLIBDWARF_LIBRARIES=/opt/local/lib/elftoolchain/libdwarf.3.dylib -DLIBDWARF_INCLUDE_DIRS=/opt/local/include/elftoolchain/ -DENABLE_MCROUTER=Off
+cmake -DENABLE_MCROUTER=OFF -DMYSQL_UNIX_SOCK_ADDR=/dev/null \
+ -DCMAKE_C_COMPILER=clang-mp-3.6 -DCMAKE_CXX_COMPILER=clang++-mp-3.6 -DCMAKE_ASM_COMPILER=clang-mp-3.6 \
+ -DCMAKE_C_FLAGS="-isystem/opt/local/include" -DCMAKE_CXX_FLAGS="-isystem/opt/local/include" \
+ -DLIBDWARF_LIBRARIES="/opt/local/lib/elftoolchain/libdwarf.3.dylib" \
+ -DLIBDWARF_INCLUDE_DIRS="/opt/local/include/elftoolchain/"
 ```
 
 ### Run
