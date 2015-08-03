@@ -1,6 +1,6 @@
 Task List:
 
-[https://github.com/PPC64/hhvm/labels/task] (Task list)
+[Task list] (https://github.com/PPC64/hhvm/labels/task)
 
 ppc64 porting wiki page
 
