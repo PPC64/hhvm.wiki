@@ -16,4 +16,4 @@ To create a new task, follow these instructions:
 
 - If applicable, define the branch which development is taking place:
 
-    `Branch: issue_2_dwarf`
+    `Branch: dwarf`
