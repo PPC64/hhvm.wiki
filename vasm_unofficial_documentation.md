@@ -9,13 +9,11 @@ Like mentioned in [this link](http://hhvm.com/blog/6323/the-journey-of-a-thousan
 appropriate  registers  and issuing type/size-specific cpu instructions, 
 this form stops slightly  short and focuses on the job at hand with arguments 
 and addresses being relegated to “virtual” registers and instructions. 
-
 For example, Vasm code to test the result value of a previous expression, 
 and jump on a non-zero value might look like the following:
 
-`v << cmp{ inst->src(0), 0 };
-
- v << jcc{ CC_E, {inst->next()} };`
+`v << cmp{ inst->src(0), 0 };`
+`v << jcc{ CC_E, {inst->next()} };`
     
 We don’t need to care, at this point, what register inst->src(0) refers to 
 (e.g. rax, ebx, ch, dl, rdi, esi, etc…), only that it is the same register 
