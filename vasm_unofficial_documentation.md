@@ -14,6 +14,7 @@ For example, Vasm code to test the result value of a previous expression,
 and jump on a non-zero value might look like the following:
 
 `v << cmp{ inst->src(0), 0 };
+
  v << jcc{ CC_E, {inst->next()} };`
     
 We don’t need to care, at this point, what register inst->src(0) refers to 
