@@ -104,10 +104,12 @@ ways:
     that need to do a fixup without making at least one other C++ call, but
     for the current use case this is fine.
 
-## VASM Intrinsic Instructions
+## 2. VASM Intrinsic Instructions
 
 -------------------------------------------------------------------------------
-Call Fast Stub
+
+### Call Fast Stub
+
 -------------------------------------------------------------------------------
 
 callfaststub { TCA target; Fixup fix; RegSet args; };
@@ -118,7 +120,9 @@ there's a Fixup operand) but it will save any required registers before
 doing so.
 
 -------------------------------------------------------------------------------
-Copy
+
+### Copy
+
 -------------------------------------------------------------------------------
 
 copy { Vreg s, d; };
@@ -132,7 +136,9 @@ meaning operand order doesn't matter when a PhysReg appears as both
 a src and dst.
 
 -------------------------------------------------------------------------------
-Debug Trap
+
+### Debug Trap
+
 -------------------------------------------------------------------------------
 
 debugtrap {};
@@ -141,7 +147,9 @@ Causes any attached debugger to trap. Process may abort if no debugger is
 attached.
 
 -------------------------------------------------------------------------------
-Fallthrough
+
+### Fallthrough
+
 -------------------------------------------------------------------------------
 
 fallthru {};
@@ -150,7 +158,9 @@ No-op, used for marking the end of a block that is intentionally going to
 fall-through.  Only for use with Vauto.
 
 -------------------------------------------------------------------------------
-Load Intrinsics Instructions
+
+### Load Intrinsics Instructions
+
 -------------------------------------------------------------------------------
 
 ldimmb { Immed s; Vreg d; };
@@ -168,7 +178,9 @@ load { Vptr s; Vreg d; };
 load a s value pointed by Vptr to d register.
 
 ------------------------------------------------------------------------------
-MC Generator Call
+
+### MC Generator Call
+
 -------------------------------------------------------------------------------
 
 mccall { CodeAddress target; RegSet args; };
@@ -202,13 +214,17 @@ store { Vreg s; Vptr d; };
 syncpoint { Fixup fix; };
 
 ------------------------------------------------------------------------------
-Unwind
+
+### Unwind
+
 ------------------------------------------------------------------------------
 unwind { Vlabel targets[2]; };
 Loop unwind/unrolling optimization (???)
 
 ------------------------------------------------------------------------------
-Virtual Call
+
+### Virtual Call
+
 ------------------------------------------------------------------------------
 vcall { CppCall call; VcallArgsId args; Vtuple d;
                Fixup fixup; DestType destType; bool nothrow; };
@@ -218,14 +234,18 @@ information about a C++ helper call needed for lowering to different target
 architectures.
 
 -----------------------------------------------------------------------------
-Virtual Invoke
+
+### Virtual Invoke
+
 -----------------------------------------------------------------------------
 
 vinvoke { CppCall call; VcallArgsId args; Vtuple d; Vlabel targets[2];
                  Fixup fixup; DestType destType; bool smashable; };
 
 -----------------------------------------------------------------------------
-Virtual Call Stub
+
+### Virtual Call Stub
+
 -----------------------------------------------------------------------------
 
 vcallstub { TCA target; RegSet args; Vtuple extraArgs;
@@ -243,7 +263,9 @@ landingpad { bool fromPHPCall; };
 countbytecode { Vreg base; VregSF sf; };
 
 -----------------------------------------------------------------------------
-Copy rVmSp into d.
+
+### Copy rVmSp into d.
+
 -----------------------------------------------------------------------------
 
 defvmsp { Vreg d; };
@@ -252,9 +274,13 @@ Used when reentering translated code after an ABI boundary, such as the
 beginning of a tracelet or right after a bindcall.
 
 -----------------------------------------------------------------------------
-Copy s into rVmSp.
+
+### Copy s into rVmSp.
+
 -----------------------------------------------------------------------------
-Sync Virtual Stack
+
+### Sync Virtual Stack
+
 -----------------------------------------------------------------------------
 syncvmsp { Vreg s; };
 
@@ -277,7 +303,9 @@ shl { Vreg s0, s1, d; VregSF sf; };
 absdbl { Vreg s, d; };
 
 -----------------------------------------------------------------------------
-Virtual Ret Instruction
+
+### Virtual Ret Instruction
+
 -----------------------------------------------------------------------------
 
 vretm { Vptr retAddr; Vptr prevFp; Vreg d; RegSet args; };
@@ -289,14 +317,15 @@ vretm: Pushes retAddr, loads prevFp into d, and executes a ret instruction.
 vret: Pushes retAddr and executes a ret instruction.
 
 -----------------------------------------------------------------------------
-Leave TC
+
+### Leave TC
+
 ----------------------------------------------------------------------------
 leavetc { RegSet args; };
 
 Execute a ret instruction directly, returning to enterTCHelper.
 
-
-3. X64 Vasm instructions
+## 3. X64 Vasm instructions
 
 This vasm opcodes are used as architecture independent. Some instructions 
 like leap are architecture dependend because use RIP relative register which
@@ -307,7 +336,9 @@ Unix-like systems and uses source before destine and, a suffix indicates the
 size of the operand. Operand order for binary operations are defined bellow:
 
 op s0 s1 d  => d = s1 op s0
+
 op imm s1 d => d = s1 op imm
+
 cmp s0 s1   => s1 cmp s0 
 
 The values of vasm instruction field can be:
@@ -319,10 +350,12 @@ op s0, d
 
 Where op is the operation.
 
-3.1 Logical Instructions
+## 3.1 Logical Instructions
 
 ------------------------------------------------------------------------------
-Compare Instructions
+
+### Compare Instructions
+
 ------------------------------------------------------------------------------
 
 Compares s1 to s0 with result in sf (Flag register)
@@ -356,7 +389,9 @@ cmpsd { ComparisonPred pred; VregDbl s0, s1, d; };
 cqo {};
 
 ------------------------------------------------------------------------------
-Logical Compare
+
+### Logical Compare
+
 ------------------------------------------------------------------------------
 
 Computes the bit-wise logical AND of first operand (source 1 operand) 
@@ -384,7 +419,9 @@ testqm { Vreg64 s0; Vptr s1; VregSF sf; };
 testqim { Immed s0; Vptr s1; VregSF sf; };
 
 ------------------------------------------------------------------------------
-XOR Instructions
+
+### XOR Instructions
+
 ------------------------------------------------------------------------------
 xorb { Vreg8 s0, s1, d; VregSF sf; };
 
@@ -395,8 +432,11 @@ xorl { Vreg32 s0, s1, d; VregSF sf; };
 xorq { Vreg64 s0, s1, d; VregSF sf; };
 
 xorqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+
 ------------------------------------------------------------------------------
-And Instructions
+
+### And Instructions
+
 ------------------------------------------------------------------------------
 andb  { Vreg8 s0, s1, d; VregSF sf; };
 
@@ -411,14 +451,20 @@ andli { Immed s0; Vreg32 s1, d; VregSF sf; };
 andq  { Vreg64 s0, s1, d; VregSF sf; };
 
 andqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+
 ------------------------------------------------------------------------------
-Not Instructions
+
+### Not Instructions
+
 ------------------------------------------------------------------------------
 not { Vreg64 s, d; };
 
 notb { Vreg8 s, d; };
+
 ------------------------------------------------------------------------------
-Or Instructions
+
+### Or Instructions
+
 ------------------------------------------------------------------------------
 orwim { Immed s0; Vptr m; VregSF sf; };
 
@@ -429,13 +475,17 @@ orqi { Immed s0; Vreg64 s1, d; VregSF sf; };
 orqim { Immed s0; Vptr m; VregSF sf; };
 
 -------------------------------------------------------------------------------
-Negate Instruction
+
+### Negate Instruction
+
 ------------------------------------------------------------------------------
 
 neg { Vreg64 s, d; VregSF sf; };
 
 ------------------------------------------------------------------------------
-Shift Instructions
+
+### Shift Instructions
+
 ------------------------------------------------------------------------------
 shifts are att-style: s1<<{s0|ecx} => d,sf
 
@@ -459,10 +509,13 @@ shrqi { Immed s0; Vreg64 s1, d; VregSF sf; };
 
 ------------------------------------------------------------------------------
 
-Arithmetic Instructions
+## 3.2 Arithmetic Instructions
 
 ------------------------------------------------------------------------------
-Add instructions
+
+### Add instructions
+
+------------------------------------------------------------------------------
 
 Add computes the sum of two signed (s0 and s1) values 
 and put the result in d. VregSF is the signal flag. 
@@ -485,7 +538,9 @@ if (i.m.seg == Vptr::FS) a->fs();
 Where fs() function return the prefix for segment register.
 
 ------------------------------------------------------------------------------
-Subtraction
+
+### Subtraction
+
 -------------------------------------------------------------------------------
 
 subbi { Immed s0; Vreg8 s1, d; VregSF sf; };
@@ -501,7 +556,9 @@ subqi { Immed s0; Vreg64 s1, d; VregSF sf; };
 subsd { VregDbl s0, s1, d; };
 
 ------------------------------------------------------------------------------
-Decrement instructions
+
+### Decrement instructions
+
 ------------------------------------------------------------------------------
 
 Subtracts 1 from the destination operand, while preserving the state of the 
@@ -517,7 +574,9 @@ decq { Vreg64 s, d; VregSF sf; };
 decqm { Vptr m; VregSF sf; }; //Synthetic for memory reference
 
 -------------------------------------------------------------------------------
-Signed Divide
+
+### Signed Divide
+
 -------------------------------------------------------------------------------
 idiv { Vreg64 s; VregSF sf; };
 
@@ -525,13 +584,17 @@ Note: Non-integral results are truncated (chopped) towards 0. The remainder is
 always less than the divisor in magnitude
 
 ------------------------------------------------------------------------------
-Signed Multiplication
+
+### Signed Multiplication
+
 -------------------------------------------------------------------------------
 
 imul { Vreg64 s0, s1, d; VregSF sf; };
 
 ------------------------------------------------------------------------------
-Increment Instructions. 
+
+### Increment Instructions. 
+
 -------------------------------------------------------------------------------
 
 Increments 1 from the destination operand, while preserving the state of the 
@@ -556,10 +619,12 @@ Increments a word in a memmory. This operations is promoted to 64 bits.
 
 ------------------------------------------------------------------------------
 
-Load/Store Instructions
+## 3.4 Load/Store Instructions
 
 ------------------------------------------------------------------------------
-Load Effective Address
+
+### Load Effective Address
+
 ------------------------------------------------------------------------------
 
 Computes the effective address of the second operand (the source operand) and 
@@ -593,7 +658,9 @@ leap { RIPRelativeRef s; Vreg64 d; };
 Same as leap but uses RIP Relative 
 
 ------------------------------------------------------------------------------
-Move Instructions
+
+### Move Instructions
+
 ------------------------------------------------------------------------------
 
 Copies the second operand (source operand) to the first operand
@@ -604,14 +671,18 @@ Both operands must be the same size, which can be a byte, a word, a doubleword,
 or a quadword.
 
 movb { Vreg8 s, d; };
+
 movl { Vreg32 s, d; };
 
 // Move zero-extended s to d.
+
 movzbl { Vreg8 s; Vreg32 d; };
+
 movzbq { Vreg8 s; Vreg64 d; };
 
 // Move truncated s to d.
 movtqb { Vreg64 s; Vreg8 d; };
+
 movtql { Vreg64 s; Vreg32 d; };
 
 Synthetics:
@@ -651,7 +722,9 @@ storew { Vreg16 s; Vptr m; };
 storewi { Immed s; Vptr m; };
 
 ------------------------------------------------------------------------------
-Conditional Load
+
+### Conditional Load
+
 ------------------------------------------------------------------------------
 
 cloadq { ConditionCode cc; VregSF sf; Vreg64 f; Vptr t; Vreg64 d; };
@@ -671,14 +744,17 @@ Since cload does the load unconditionally anyway, we can just load and cmov.
 Id d is different from Vptr we can just movq f,d and cmov.
 
 ------------------------------------------------------------------------------
-Move conditionally
+
+### Move conditionally
+
 ------------------------------------------------------------------------------
 cmovq { ConditionCode cc; VregSF sf; Vreg64 f, t, d; };
 
 Implements d = condition ? t : f. Sythetic instruction
+
 ------------------------------------------------------------------------------
 
-3.4 Branch Instructions
+## 3.5 Branch Instructions
 
 Transfers program control to a different point in the instruction stream 
 without recording return information. The destination (target) operand 
@@ -728,8 +804,8 @@ If a selector points to a gate, then RIP equals
 the 64-bit displacement taken from gate; else RIP equals the zero-extended 
 offset from the far pointer referenced in the instruction.
 
-------------------------------------------------------------------------------
-Jump if Condition Is Met
+### Jump if Condition Is Met
+
 ------------------------------------------------------------------------------
 jcc { ConditionCode cc; VregSF sf; Vlabel targets[2]; };
 
@@ -752,7 +828,9 @@ Synthetics:
 jcci { ConditionCode cc; VregSF sf; Vlabel target; TCA taken; }; 
 
 ------------------------------------------------------------------------------
-Jump
+
+### Jump
+
 ------------------------------------------------------------------------------
 
 jmp { Vlabel target; };
@@ -762,19 +840,19 @@ Synthetics:
 jmpr { Vreg64 target; RegSet args; }; //Synthetic jmp
 jmpm { Vptr target; RegSet args; };   //Synthetic jmp
 jmpi { TCA target; RegSet args; };    //Synthetic jmp
-------------------------------------------------------------------------------
-
-///////////////////////////////////////////////////////////////////////////////
-
-3.5 Stack Instructions
 
 ------------------------------------------------------------------------------
-Push/Pop instructions
+
+## 3.6 Stack Instructions
+
+### Push/Pop instructions
+
 ------------------------------------------------------------------------------
 
 Increments (pop) or decrement (push) the stack pointer (VmSp)
 
 pop { Vreg64 d; };
+
 push { Vreg64 s; };
 
 Loads the value from the top of the stack to the location specified with the 
@@ -804,12 +882,12 @@ Sythetics:
 
 popm { Vptr d; };
 
-///////////////////////////////////////////////////////////////////////////////
-
-3.6 Function Calling Instructions
-
 ------------------------------------------------------------------------------
-Call instructions
+
+## 3.7 Function Calling Instructions
+
+### Call instructions
+
 ------------------------------------------------------------------------------
 
 Saves procedure linking information on the stack and branches to the called 
@@ -825,7 +903,9 @@ ARM only implements callr vasm. callr is tranlated to a blr instruction
 (branch and link register).
 
 ------------------------------------------------------------------------------
-Return from Procedure
+
+### Return from Procedure
+
 ------------------------------------------------------------------------------
 
 Transfers program control to a return address located on the top of the stack.
@@ -843,15 +923,15 @@ instruction must specify the same number of bytes as is specified in the word
 count field of the call gate.
 The RET instruction can be used to execute three different types of returns:
 
-• Near return — A return to a calling procedure within the current 
+* Near return — A return to a calling procedure within the current 
 code segment (the segment currently pointed
 to by the CS register), sometimes referred to as an intrasegment return.
 
-• Far return — A return to a calling procedure located in a different 
+* Far return — A return to a calling procedure located in a different 
 segment than the current code segment,
 sometimes referred to as an intersegment return.
 
-• Inter-privilege-level far return — A far return to a different privilege level 
+* Inter-privilege-level far return — A far return to a different privilege level 
 than that of the currently executing program or procedure.
 
 When executing a near return, the processor pops the return instruction pointer 
@@ -865,17 +945,21 @@ the new instruction pointer.
 
 ret { RegSet args; };
 
-///////////////////////////////////////////////////////////////////////////////
+------------------------------------------------------------------------------
 
-Other Instructions
+## Other Instructions
 
 -------------------------------------------------------------------------------
-Undefined Instruction
+
+### Undefined Instruction
+
 -------------------------------------------------------------------------------
 ud2 {};
 
 -------------------------------------------------------------------------------
-Instructions for 64 bit conversion.
+
+### Instructions for 64 bit conversion.
+
 -------------------------------------------------------------------------------
 Convert with Truncation Scalar Double-Precision FP Value to Signed Integer 
 (quad)
@@ -890,13 +974,17 @@ Synthetic instruction using memory reference:
 cvtsi2sdm { Vptr s; VregDbl d; }; 
 
 -------------------------------------------------------------------------------
-No-Operation Instruction
+
+### No-Operation Instruction
+
 -------------------------------------------------------------------------------
 
 nop {};
 
 -------------------------------------------------------------------------------
-Set Byte on Condition
+
+### Set Byte on Condition
+
 -------------------------------------------------------------------------------
 
 Sets the destination operand to 0 or 1 depending on the settings of the status 
@@ -906,7 +994,11 @@ setcc { ConditionCode cc; VregSF sf; Vreg8 d; };
 
 ------------------------------------------------------------------------------
 
-3.8 Float Point Instructions
+## 3.8 Float Point Instructions
+
+-----------------------------------------------------------------------------
+
+### Add Scalar Double
 
 -----------------------------------------------------------------------------
 addsd  { VregDbl s0, s1, d; }; 
@@ -918,10 +1010,12 @@ floating-point result in the destination operand. The source operand can be an
 XMM register or a 64-bit memory location. 
 The destination operand is an XMM register. The high quadword [64..127] of 
 the destination operand remains unchanged.
+
 -----------------------------------------------------------------------------
 
-Unpack and Interleave Low Packed Double-Precision Floating-Point Values
+### Unpack and Interleave Low Packed Double-Precision Floating-Point Values
 
+-----------------------------------------------------------------------------
 unpcklpd { VregDbl s0, s1; Vreg128 d; };
 
 Performs an interleaved unpack of the low double-precision floating-point 
@@ -929,11 +1023,11 @@ values from the source operand (second operand) and the destination operand
 (first operand). The source operand can be an XMM register or a 128-bit memory 
 location; the destination operand is an XMM register.
 
-
 ------------------------------------------------------------------------------
 
-Divide Scalar Double-Precision Floating-Point Values
+### Divide Scalar Double-Precision Floating-Point Values
 
+-----------------------------------------------------------------------------
 Divides the low double-precision floating-point value in the first source 
 operand by the low double-precision floating-point value in the second source 
 operand, and stores the double-precision floating-point result in the 
@@ -946,14 +1040,16 @@ divsd { VregDbl s0, s1, d; };
 
 ------------------------------------------------------------------------------
 
-Multiply Scalar Double-Precision Floating-Point Values
+### Multiply Scalar Double-Precision Floating-Point Values
 
+-----------------------------------------------------------------------------
 mulsd  { VregDbl s0, s1, d; };
 
 ------------------------------------------------------------------------------
 
-Round Scalar Double Precision Floating-Point Values
+### Round Scalar Double Precision Floating-Point Values
 
+-----------------------------------------------------------------------------
 Round the DP FP value in the lower qword of the source operand 
 (second operand) using the rounding mode specified in the immediate operand 
 (third operand) and place the result in the destination operand (first operand). 
@@ -966,14 +1062,16 @@ roundsd { RoundDirection dir; VregDbl s, d; };
 
 ------------------------------------------------------------------------------
 
-Compute Square Root of Scalar Double-Precision Floating-Point Value
+### Compute Square Root of Scalar Double-Precision Floating-Point Value
 
+-----------------------------------------------------------------------------
 sqrtsd { VregDbl s, d; };
 
 ------------------------------------------------------------------------------
 
-Unordered Compare Scalar Double-Precision Floating-Point Values and Set EFLAGS
+### Unordered Compare Scalar Double-Precision Floating-Point Values and Set EFLAGS
 
+-----------------------------------------------------------------------------
 Performs an unordered compare of the double-precision floating-point values in 
 the low quadwords of source
 operand 1 (first operand) and source operand 2 (second operand), and sets the 
@@ -986,26 +1084,31 @@ comparisons,  so that –0.0 is equal to +0.0. Source operand 1 is an XMM
 register; source operand 2 can be an XMM register or a 64 bit memory location.
 
 ucomisd { VregDbl s0, s1; VregSF sf; };
+
 ------------------------------------------------------------------------------
 
-4. ARM specific vasm instructions.
+## 4. ARM specific vasm instructions.
 
-4.1 Instrinsics
+## 4.1 Instrinsics
 
 hcsync { Fixup fix; Vpoint call; };
+
 hcnocatch { Vpoint call; };
+
 hcunwind { Vpoint call; Vlabel targets[2]; };
 
-4.2 Instructions
+## 4.2 Instructions
 
--------------------------------------------------------------------------------
-ARM Debug Breakpoint
+### ARM Debug Breakpoint
+
 -------------------------------------------------------------------------------
 
 brk { uint16_t code; };
 
 -------------------------------------------------------------------------------
-ARM HostCall
+
+### ARM HostCall
+
 -------------------------------------------------------------------------------
 hostcall { RegSet args; uint8_t argc; Vpoint syncpoint; };
 
@@ -1014,7 +1117,9 @@ The HLT instruction causes the processor to enter Debug state if Halting
 debug-mode is enabled.
 
 -------------------------------------------------------------------------------
-ARM Compare and Branch
+
+### ARM Compare and Branch
+
 -------------------------------------------------------------------------------
 cbcc { vixl::Condition cc; Vreg64 s; Vlabel targets[2]; };
 
@@ -1022,7 +1127,9 @@ Can be tranlated into cbz or cbnz.
 Compare and Branch on Zero, Compare and Branch on Non-Zero.
 
 -------------------------------------------------------------------------------
-ARM Test and Branch
+
+### ARM Test and Branch
+
 -------------------------------------------------------------------------------
 tbcc { vixl::Condition cc; unsigned bit; Vreg64 s; Vlabel targets[2]; };
 Can be translated into tbz or tbnz.
@@ -1031,21 +1138,27 @@ without affecting the condition flags, and with a hint that this is not a
 subroutine call or return.
 
 -------------------------------------------------------------------------------
-ARM Logical Shift Left Variable
+
+### ARM Logical Shift Left Variable
+
 -------------------------------------------------------------------------------
 This instruction is used by the alias LSL (register).
 
 lslv { Vreg64 sl, sr, d; };
 
 -------------------------------------------------------------------------------
-ARM Arithmetic Shift Right Variable
+
+### ARM Arithmetic Shift Right Variable
+
 -------------------------------------------------------------------------------
 This instruction is used by the alias ASR (register).
 
 asrv { Vreg64 sl, sr, d; };
 
 -------------------------------------------------------------------------------
-ARM Multiply instruction
+
+### ARM Multiply instruction
+
 -------------------------------------------------------------------------------
 Why not reuse imul?
 
