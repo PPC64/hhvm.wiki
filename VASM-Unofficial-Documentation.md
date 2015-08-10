@@ -12,9 +12,9 @@ and addresses being relegated to “virtual” registers and instructions.
 For example, Vasm code to test the result value of a previous expression, 
 and jump on a non-zero value might look like the following:
 
-`v << cmp{ inst->src(0), 0 };`
+> v << cmp{ inst->src(0), 0 };
 
-`v << jcc{ CC_E, {inst->next()} };`
+> v << jcc{ CC_E, {inst->next()} };
 
 > We don’t need to care, at this point, what register inst->src(0) refers to 
 (e.g. rax, ebx ...), only that it is the same register 
@@ -125,11 +125,11 @@ doing so.
 
 -------------------------------------------------------------------------------
 
-copy { Vreg s, d; };
+`copy { Vreg s, d; };`
 
-copy2 { Vreg64 s0, s1, d0, d1; };
+`copy2 { Vreg64 s0, s1, d0, d1; }`;
 
-copyargs { Vtuple s, d; };
+`copyargs { Vtuple s, d; };`
 
 Copies the content of s (source) to d (dest). All copies happen in parallel, 
 meaning operand order doesn't matter when a PhysReg appears as both 
@@ -141,7 +141,7 @@ a src and dst.
 
 -------------------------------------------------------------------------------
 
-debugtrap {};
+`debugtrap {};`
 
 Causes any attached debugger to trap. Process may abort if no debugger is
 attached.
@@ -152,7 +152,7 @@ attached.
 
 -------------------------------------------------------------------------------
 
-fallthru {};
+`fallthru {};`
 
 No-op, used for marking the end of a block that is intentionally going to
 fall-through.  Only for use with Vauto.
@@ -163,17 +163,17 @@ fall-through.  Only for use with Vauto.
 
 -------------------------------------------------------------------------------
 
-ldimmb { Immed s; Vreg d; };
+`ldimmb { Immed s; Vreg d; };`
 
-ldimml { Immed s; Vreg d; };
+`ldimml { Immed s; Vreg d; };`
 
-ldimmq { Immed64 s; Vreg d; };
+`ldimmq { Immed64 s; Vreg d; };`
 
-ldimmqs { Immed64 s; Vreg d; }; // smashable version of ldimmq
+`ldimmqs { Immed64 s; Vreg d; }; // smashable version of ldimmq`
 
 load an immedate value without mutating status flags.
 
-load { Vptr s; Vreg d; };
+`load { Vptr s; Vreg d; };`
 
 load a s value pointed by Vptr to d register.
 
@@ -183,42 +183,42 @@ load a s value pointed by Vptr to d register.
 
 -------------------------------------------------------------------------------
 
-mccall { CodeAddress target; RegSet args; };
+`mccall { CodeAddress target; RegSet args; };`
 
 ------------------------------------------------------------------------------
 
-mcprep { Vreg64 d; };
+`mcprep { Vreg64 d; };`
 
 ------------------------------------------------------------------------------
 
-nothrow {};
+`nothrow {};`
 
 ------------------------------------------------------------------------------
 
-phidef { Vtuple defs; };
+`phidef { Vtuple defs; };`
 
 ------------------------------------------------------------------------------
 
-phijmp { Vlabel target; Vtuple uses; };
+`phijmp { Vlabel target; Vtuple uses; };`
 
 ------------------------------------------------------------------------------
 
-phijcc { ConditionCode cc; VregSF sf; Vlabel targets[2]; Vtuple uses; };
+`phijcc { ConditionCode cc; VregSF sf; Vlabel targets[2]; Vtuple uses; };`
 
 ------------------------------------------------------------------------------
 
-store { Vreg s; Vptr d; };
+`store { Vreg s; Vptr d; };`
 
 ------------------------------------------------------------------------------
 
-syncpoint { Fixup fix; };
+`syncpoint { Fixup fix; };`
 
 ------------------------------------------------------------------------------
 
 ### Unwind
 
 ------------------------------------------------------------------------------
-unwind { Vlabel targets[2]; };
+`unwind { Vlabel targets[2]; };`
 Loop unwind/unrolling optimization (???)
 
 ------------------------------------------------------------------------------
@@ -226,8 +226,7 @@ Loop unwind/unrolling optimization (???)
 ### Virtual Call
 
 ------------------------------------------------------------------------------
-vcall { CppCall call; VcallArgsId args; Vtuple d;
-               Fixup fixup; DestType destType; bool nothrow; };
+`vcall { CppCall call; VcallArgsId args; Vtuple d; Fixup fixup; DestType destType; bool nothrow; };`
 
 Function call, without or with exception edges, respectively. Contains
 information about a C++ helper call needed for lowering to different target
@@ -239,8 +238,7 @@ architectures.
 
 -----------------------------------------------------------------------------
 
-vinvoke { CppCall call; VcallArgsId args; Vtuple d; Vlabel targets[2];
-                 Fixup fixup; DestType destType; bool smashable; };
+`vinvoke { CppCall call; VcallArgsId args; Vtuple d; Vlabel targets[2]; Fixup fixup; DestType destType; bool smashable; };`
 
 -----------------------------------------------------------------------------
 
@@ -248,19 +246,18 @@ vinvoke { CppCall call; VcallArgsId args; Vtuple d; Vlabel targets[2];
 
 -----------------------------------------------------------------------------
 
-vcallstub { TCA target; RegSet args; Vtuple extraArgs;
-                   Vlabel targets[2]; };
+`vcallstub { TCA target; RegSet args; Vtuple extraArgs; Vlabel targets[2]; };`
 
 Non-smashable PHP function call with exception edges and additional
 integer arguments. INCOMPLETE
 
 -----------------------------------------------------------------------------
 
-landingpad { bool fromPHPCall; };
+`landingpad { bool fromPHPCall; };`
 
 -----------------------------------------------------------------------------
 
-countbytecode { Vreg base; VregSF sf; };
+`countbytecode { Vreg base; VregSF sf; };`
 
 -----------------------------------------------------------------------------
 
@@ -268,7 +265,7 @@ countbytecode { Vreg base; VregSF sf; };
 
 -----------------------------------------------------------------------------
 
-defvmsp { Vreg d; };
+`defvmsp { Vreg d; };`
 
 Used when reentering translated code after an ABI boundary, such as the
 beginning of a tracelet or right after a bindcall.
@@ -282,25 +279,25 @@ beginning of a tracelet or right after a bindcall.
 ### Sync Virtual Stack
 
 -----------------------------------------------------------------------------
-syncvmsp { Vreg s; };
+`syncvmsp { Vreg s; };`
 
 Used right before leaving translated code for an ABI boundary, such as
 bindjmp or fallbackcc.
 
 -----------------------------------------------------------------------------
 
-srem { Vreg s0, s1, d; };
+`srem { Vreg s0, s1, d; };`
 
 -----------------------------------------------------------------------------
 
-sar { Vreg s0, s1, d; VregSF sf; };
+`sar { Vreg s0, s1, d; VregSF sf; };`
 
 -----------------------------------------------------------------------------
 
-shl { Vreg s0, s1, d; VregSF sf; };
+`shl { Vreg s0, s1, d; VregSF sf; };`
 
 -----------------------------------------------------------------------------
-absdbl { Vreg s, d; };
+`absdbl { Vreg s, d; };`
 
 -----------------------------------------------------------------------------
 
@@ -308,9 +305,9 @@ absdbl { Vreg s, d; };
 
 -----------------------------------------------------------------------------
 
-vretm { Vptr retAddr; Vptr prevFp; Vreg d; RegSet args; };
+`vretm { Vptr retAddr; Vptr prevFp; Vreg d; RegSet args; };`
 
-vret { Vreg retAddr; RegSet args; };
+`vret { Vreg retAddr; RegSet args; };`
 
 vretm: Pushes retAddr, loads prevFp into d, and executes a ret instruction.
 
@@ -321,7 +318,7 @@ vret: Pushes retAddr and executes a ret instruction.
 ### Leave TC
 
 ----------------------------------------------------------------------------
-leavetc { RegSet args; };
+`leavetc { RegSet args; };`
 
 Execute a ret instruction directly, returning to enterTCHelper.
 
@@ -360,33 +357,33 @@ Where op is the operation.
 
 Compares s1 to s0 with result in sf (Flag register)
 
-cmpb  { Vreg8  s0; Vreg8  s1; VregSF sf; };
+`cmpb  { Vreg8  s0; Vreg8  s1; VregSF sf; };`
 
-cmpbi { Immed  s0; Vreg8  s1; VregSF sf; };
+`cmpbi { Immed  s0; Vreg8  s1; VregSF sf; };`
 
-cmpbim { Immed s0; Vptr s1; VregSF sf; };
+`cmpbim { Immed s0; Vptr s1; VregSF sf; };`
 
-cmpl  { Vreg32 s0; Vreg32 s1; VregSF sf; };
+`cmpl  { Vreg32 s0; Vreg32 s1; VregSF sf; };`
 
-cmpli { Immed  s0; Vreg32 s1; VregSF sf; };
+`cmpli { Immed  s0; Vreg32 s1; VregSF sf; };`
 
-cmplim { Immed s0; Vptr s1; VregSF sf; };
+`cmplim { Immed s0; Vptr s1; VregSF sf; };`
 
-cmplm { Vreg32 s0; Vptr s1; VregSF sf; };
+`cmplm { Vreg32 s0; Vptr s1; VregSF sf; };`
 
-cmpq  { Vreg64 s0; Vreg64 s1; VregSF sf; };
+`cmpq  { Vreg64 s0; Vreg64 s1; VregSF sf; };`
 
-cmpqi { Immed  s0; Vreg64 s1; VregSF sf; };
+`cmpqi { Immed  s0; Vreg64 s1; VregSF sf; };`
 
-cmpqim { Immed s0; Vptr s1; VregSF sf; };
+`cmpqim { Immed s0; Vptr s1; VregSF sf; };`
 
-cmpqims { Immed s0; Vptr s1; VregSF sf; };
+`cmpqims { Immed s0; Vptr s1; VregSF sf; };`
 
-cmpqm { Vreg64 s0; Vptr s1; VregSF sf; };
+`cmpqm { Vreg64 s0; Vptr s1; VregSF sf; };`
 
-cmpsd { ComparisonPred pred; VregDbl s0, s1, d; };
+`cmpsd { ComparisonPred pred; VregDbl s0, s1, d; };`
 
-cqo {};
+`cqo {};`
 
 ------------------------------------------------------------------------------
 
@@ -398,81 +395,81 @@ Computes the bit-wise logical AND of first operand (source 1 operand)
 and the second operand (source 2 operand) and sets the SF, ZF, and PF status 
 flags according to the result. The result is then discarded.
 
-testb { Vreg8 s0, s1; VregSF sf; };
+`testb { Vreg8 s0, s1; VregSF sf; };`
 
-testbi { Immed s0; Vreg8 s1; VregSF sf; };
+`testbi { Immed s0; Vreg8 s1; VregSF sf; };`
 
-testbim { Immed s0; Vptr s1; VregSF sf; };
+`testbim { Immed s0; Vptr s1; VregSF sf; };`
 
-testwim { Immed s0; Vptr s1; VregSF sf; };
+`testwim { Immed s0; Vptr s1; VregSF sf; };`
 
-testl { Vreg32 s0, s1; VregSF sf; };
+`testl { Vreg32 s0, s1; VregSF sf; };`
 
-testli { Immed s0; Vreg32 s1; VregSF sf; };
+`testli { Immed s0; Vreg32 s1; VregSF sf; };`
 
-testlim { Immed s0; Vptr s1; VregSF sf; };
+`testlim { Immed s0; Vptr s1; VregSF sf; };`
 
-testq { Vreg64 s0, s1; VregSF sf; };
+`testq { Vreg64 s0, s1; VregSF sf; };`
 
-testqm { Vreg64 s0; Vptr s1; VregSF sf; };
+`testqm { Vreg64 s0; Vptr s1; VregSF sf; };`
 
-testqim { Immed s0; Vptr s1; VregSF sf; };
+`testqim { Immed s0; Vptr s1; VregSF sf; };`
 
 ------------------------------------------------------------------------------
 
 ### XOR Instructions
 
 ------------------------------------------------------------------------------
-xorb { Vreg8 s0, s1, d; VregSF sf; };
+`xorb { Vreg8 s0, s1, d; VregSF sf; };`
 
-xorbi { Immed s0; Vreg8 s1, d; VregSF sf; };
+`xorbi { Immed s0; Vreg8 s1, d; VregSF sf; };`
 
-xorl { Vreg32 s0, s1, d; VregSF sf; };
+`xorl { Vreg32 s0, s1, d; VregSF sf; };`
 
-xorq { Vreg64 s0, s1, d; VregSF sf; };
+`xorq { Vreg64 s0, s1, d; VregSF sf; };`
 
-xorqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`xorqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
 ------------------------------------------------------------------------------
 
 ### And Instructions
 
 ------------------------------------------------------------------------------
-andb  { Vreg8 s0, s1, d; VregSF sf; };
+`andb  { Vreg8 s0, s1, d; VregSF sf; };`
 
-andbi { Immed s0; Vreg8 s1, d; VregSF sf; };
+`andbi { Immed s0; Vreg8 s1, d; VregSF sf; };`
 
-andbim { Immed s; Vptr m; VregSF sf; }; 
+`andbim { Immed s; Vptr m; VregSF sf; }; `
 
-andl  { Vreg32 s0, s1, d; VregSF sf; };
+`andl  { Vreg32 s0, s1, d; VregSF sf; };`
 
-andli { Immed s0; Vreg32 s1, d; VregSF sf; };
+`andli { Immed s0; Vreg32 s1, d; VregSF sf; };`
 
-andq  { Vreg64 s0, s1, d; VregSF sf; };
+`andq  { Vreg64 s0, s1, d; VregSF sf; };`
 
-andqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`andqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
 ------------------------------------------------------------------------------
 
 ### Not Instructions
 
 ------------------------------------------------------------------------------
-not { Vreg64 s, d; };
+`not { Vreg64 s, d; };`
 
-notb { Vreg8 s, d; };
+`notb { Vreg8 s, d; };`
 
 ------------------------------------------------------------------------------
 
 ### Or Instructions
 
 ------------------------------------------------------------------------------
-orwim { Immed s0; Vptr m; VregSF sf; };
+`orwim { Immed s0; Vptr m; VregSF sf; };`
 
-orq { Vreg64 s0, s1, d; VregSF sf; };
+`orq { Vreg64 s0, s1, d; VregSF sf; };`
 
-orqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`orqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
-orqim { Immed s0; Vptr m; VregSF sf; };
+`orqim { Immed s0; Vptr m; VregSF sf; };`
 
 -------------------------------------------------------------------------------
 
@@ -480,7 +477,7 @@ orqim { Immed s0; Vptr m; VregSF sf; };
 
 ------------------------------------------------------------------------------
 
-neg { Vreg64 s, d; VregSF sf; };
+`neg { Vreg64 s, d; VregSF sf; };`
 
 ------------------------------------------------------------------------------
 
@@ -489,23 +486,23 @@ neg { Vreg64 s, d; VregSF sf; };
 ------------------------------------------------------------------------------
 shifts are att-style: s1<<{s0|ecx} => d,sf
 
-psllq { Immed s0; VregDbl s1, d; };
+`psllq { Immed s0; VregDbl s1, d; };`
 
-psrlq { Immed s0; VregDbl s1, d; };
+`psrlq { Immed s0; VregDbl s1, d; };`
 
-sarq { Vreg64 s, d; VregSF sf; }; // uses rcx
+`sarq { Vreg64 s, d; VregSF sf; }; // uses rcx`
 
-sarqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`sarqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
-shlli { Immed s0; Vreg32 s1, d; VregSF sf; };
+`shlli { Immed s0; Vreg32 s1, d; VregSF sf; };`
 
-shlq { Vreg64 s, d; VregSF sf; }; // uses rcx
+`shlq { Vreg64 s, d; VregSF sf; }; // uses rcx`
 
-shlqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`shlqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
-shrli { Immed s0; Vreg32 s1, d; VregSF sf; };
+`shrli { Immed s0; Vreg32 s1, d; VregSF sf; };`
 
-shrqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`shrqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
 ------------------------------------------------------------------------------
 
@@ -520,15 +517,15 @@ shrqi { Immed s0; Vreg64 s1, d; VregSF sf; };
 Add computes the sum of two signed (s0 and s1) values 
 and put the result in d. VregSF is the signal flag. 
 
-addli { Immed s0; Vreg32 s1, d; VregSF sf; };
+`addli { Immed s0; Vreg32 s1, d; VregSF sf; };`
 
-addlm { Vreg32 s0; Vptr m; VregSF sf; };
+`addlm { Vreg32 s0; Vptr m; VregSF sf; };`
 
-addq  { Vreg64 s0, s1, d; VregSF sf; };
+`addq  { Vreg64 s0, s1, d; VregSF sf; };`
 
-addqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`addqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
-addqim { Immed s0; Vptr m; VregSF sf; };
+`addqim { Immed s0; Vptr m; VregSF sf; };`
 
 Note: The instruction addqim uses a segment register: 
 
@@ -543,17 +540,17 @@ Where fs() function return the prefix for segment register.
 
 -------------------------------------------------------------------------------
 
-subbi { Immed s0; Vreg8 s1, d; VregSF sf; };
+`subbi { Immed s0; Vreg8 s1, d; VregSF sf; };`
 
-subl { Vreg32 s0, s1, d; VregSF sf; };
+`subl { Vreg32 s0, s1, d; VregSF sf; };`
 
-subli { Immed s0; Vreg32 s1, d; VregSF sf; };
+`subli { Immed s0; Vreg32 s1, d; VregSF sf; };`
 
-subq { Vreg64 s0, s1, d; VregSF sf; };
+`subq { Vreg64 s0, s1, d; VregSF sf; };`
 
-subqi { Immed s0; Vreg64 s1, d; VregSF sf; };
+`subqi { Immed s0; Vreg64 s1, d; VregSF sf; };`
 
-subsd { VregDbl s0, s1, d; };
+`subsd { VregDbl s0, s1, d; };`
 
 ------------------------------------------------------------------------------
 
@@ -565,20 +562,20 @@ Subtracts 1 from the destination operand, while preserving the state of the
 CF flag. The destination operand can be a register or a memory location.
 The instruction’s 64-bit mode default operation size is 32 bits.
 
-decl { Vreg32 s, d; VregSF sf; };
+`decl { Vreg32 s, d; VregSF sf; };`
 
-declm { Vptr m; VregSF sf; };  //Synthetic for memory reference
+`declm { Vptr m; VregSF sf; };  //Synthetic for memory reference`
 
-decq { Vreg64 s, d; VregSF sf; };
+`decq { Vreg64 s, d; VregSF sf; };`
 
-decqm { Vptr m; VregSF sf; }; //Synthetic for memory reference
+`decqm { Vptr m; VregSF sf; }; //Synthetic for memory reference`
 
 -------------------------------------------------------------------------------
 
 ### Signed Divide
 
 -------------------------------------------------------------------------------
-idiv { Vreg64 s; VregSF sf; };
+`idiv { Vreg64 s; VregSF sf; };`
 
 Note: Non-integral results are truncated (chopped) towards 0. The remainder is 
 always less than the divisor in magnitude
@@ -589,7 +586,7 @@ always less than the divisor in magnitude
 
 -------------------------------------------------------------------------------
 
-imul { Vreg64 s0, s1, d; VregSF sf; };
+`imul { Vreg64 s0, s1, d; VregSF sf; };`
 
 ------------------------------------------------------------------------------
 
@@ -601,19 +598,19 @@ Increments 1 from the destination operand, while preserving the state of the
 CF flag. The destination operand can be a register or a memory location.
 The instruction’s 64-bit mode default operation size is 32 bits.
 
-incl { Vreg32 s, d; VregSF sf; };
+`incl { Vreg32 s, d; VregSF sf; };`
 
-inclm { Vptr m; VregSF sf; }; //Synthetic for memory reference
+`inclm { Vptr m; VregSF sf; }; //Synthetic for memory reference`
 
-incq { Vreg64 s, d; VregSF sf; };
+`incq { Vreg64 s, d; VregSF sf; };`
 
-incqm { Vptr m; VregSF sf; };  //Synthetic for memory reference
+`incqm { Vptr m; VregSF sf; };  //Synthetic for memory reference`
 
-incqmlock { Vptr m; VregSF sf; }; 
+`incqmlock { Vptr m; VregSF sf; }; `
 
 Uses LOCK prefix to allow the instruction to be executed atomically.
 
-incwm { Vptr m; VregSF sf; }; 
+`incwm { Vptr m; VregSF sf; }; `
 
 Increments a word in a memmory. This operations is promoted to 64 bits.
 
@@ -636,7 +633,7 @@ as shown in the following table. The operand-size attribute of the instruction
 is determined by the chosen register; the address-size attribute is determined 
 by the attribute of the code segment.
 
-lea { Vptr s; Vreg64 d; };
+`lea { Vptr s; Vreg64 d; };`
 
 OPERAND     SIZE    PREFIX      DEST.
 
@@ -653,7 +650,7 @@ OPERAND     SIZE    PREFIX      DEST.
   64         64     DEFAULT    64-bits
 
 
-leap { RIPRelativeRef s; Vreg64 d; };
+`leap { RIPRelativeRef s; Vreg64 d; };`
 
 Same as leap but uses RIP Relative 
 
@@ -670,56 +667,56 @@ register can be a general-purpose register, segment register, or memory location
 Both operands must be the same size, which can be a byte, a word, a doubleword, 
 or a quadword.
 
-movb { Vreg8 s, d; };
+`movb { Vreg8 s, d; };`
 
-movl { Vreg32 s, d; };
+`movl { Vreg32 s, d; };`
 
 // Move zero-extended s to d.
 
-movzbl { Vreg8 s; Vreg32 d; };
+`movzbl { Vreg8 s; Vreg32 d; };`
 
-movzbq { Vreg8 s; Vreg64 d; };
+`movzbq { Vreg8 s; Vreg64 d; };`
 
 // Move truncated s to d.
-movtqb { Vreg64 s; Vreg8 d; };
+`movtqb { Vreg64 s; Vreg8 d; };`
 
-movtql { Vreg64 s; Vreg32 d; };
+`movtql { Vreg64 s; Vreg32 d; };`
 
 Synthetics:
 
-loadups { Vptr s; Vreg128 d; };
+`loadups { Vptr s; Vreg128 d; };`
 
-loadtqb { Vptr s; Vreg8 d; };
+`loadtqb { Vptr s; Vreg8 d; };`
 
-loadl { Vptr s; Vreg32 d; };
+`loadl { Vptr s; Vreg32 d; };`
 
-loadqp { RIPRelativeRef s; Vreg64 d; };
+`loadqp { RIPRelativeRef s; Vreg64 d; };`
 
-loadsd { Vptr s; VregDbl d; };
+`loadsd { Vptr s; VregDbl d; };`
 
-loadzbl { Vptr s; Vreg32 d; }; //Float-point
+`loadzbl { Vptr s; Vreg32 d; };`
 
-loadzbq { Vptr s; Vreg64 d; };
+`loadzbq { Vptr s; Vreg64 d; };`
 
-loadzlq { Vptr s; Vreg64 d; };
+`loadzlq { Vptr s; Vreg64 d; };`
 
-storeb { Vreg8 s; Vptr m; };
+`storeb { Vreg8 s; Vptr m; };`
 
-storebi { Immed s; Vptr m; };
+`storebi { Immed s; Vptr m; };`
 
-storeups { Vreg128 s; Vptr m; };
+`storeups { Vreg128 s; Vptr m; };`
 
-storel { Vreg32 s; Vptr m; };
+`storel { Vreg32 s; Vptr m; };`
 
-storeli { Immed s; Vptr m; };
+`storeli { Immed s; Vptr m; };`
 
-storeqi { Immed s; Vptr m; };
+`storeqi { Immed s; Vptr m; };`
 
-storesd { VregDbl s; Vptr m; }; //Float-point
+`storesd { VregDbl s; Vptr m; }; //Float-point`
 
-storew { Vreg16 s; Vptr m; };
+`storew { Vreg16 s; Vptr m; };`
 
-storewi { Immed s; Vptr m; };
+`storewi { Immed s; Vptr m; };`
 
 ------------------------------------------------------------------------------
 
@@ -727,7 +724,7 @@ storewi { Immed s; Vptr m; };
 
 ------------------------------------------------------------------------------
 
-cloadq { ConditionCode cc; VregSF sf; Vreg64 f; Vptr t; Vreg64 d; };
+`cloadq { ConditionCode cc; VregSF sf; Vreg64 f; Vptr t; Vreg64 d; };`
 
 Implements the equivalent of:
 t1 = load t
@@ -748,7 +745,7 @@ Id d is different from Vptr we can just movq f,d and cmov.
 ### Move conditionally
 
 ------------------------------------------------------------------------------
-cmovq { ConditionCode cc; VregSF sf; Vreg64 f, t, d; };
+`cmovq { ConditionCode cc; VregSF sf; Vreg64 f, t, d; };`
 
 Implements d = condition ? t : f. Sythetic instruction
 
@@ -807,7 +804,7 @@ offset from the far pointer referenced in the instruction.
 ### Jump if Condition Is Met
 
 ------------------------------------------------------------------------------
-jcc { ConditionCode cc; VregSF sf; Vlabel targets[2]; };
+`jcc { ConditionCode cc; VregSF sf; Vlabel targets[2]; };`
 
 Note: The Jcc instruction does not support far jumps (jumps to other 
 code segments). When the target for the conditional jump is in a different 
@@ -825,7 +822,7 @@ JMP FARLABEL;
 BEYOND:
 
 Synthetics:
-jcci { ConditionCode cc; VregSF sf; Vlabel target; TCA taken; }; 
+`jcci { ConditionCode cc; VregSF sf; Vlabel target; TCA taken; }; `
 
 ------------------------------------------------------------------------------
 
@@ -833,13 +830,13 @@ jcci { ConditionCode cc; VregSF sf; Vlabel target; TCA taken; };
 
 ------------------------------------------------------------------------------
 
-jmp { Vlabel target; };
+`jmp { Vlabel target; };`
 
 Synthetics:
 
-jmpr { Vreg64 target; RegSet args; }; //Synthetic jmp
-jmpm { Vptr target; RegSet args; };   //Synthetic jmp
-jmpi { TCA target; RegSet args; };    //Synthetic jmp
+`jmpr { Vreg64 target; RegSet args; }; //Synthetic jmp`
+`jmpm { Vptr target; RegSet args; };   //Synthetic jmp`
+`jmpi { TCA target; RegSet args; };    //Synthetic jmp`
 
 ------------------------------------------------------------------------------
 
@@ -851,9 +848,9 @@ jmpi { TCA target; RegSet args; };    //Synthetic jmp
 
 Increments (pop) or decrement (push) the stack pointer (VmSp)
 
-pop { Vreg64 d; };
+`pop { Vreg64 d; };`
 
-push { Vreg64 s; };
+`push { Vreg64 s; };`
 
 Loads the value from the top of the stack to the location specified with the 
 destination operand (or explicit opcode) and then increments the stack pointer. 
@@ -880,7 +877,7 @@ incremented/decremented is determined by the operand size.)
 
 Sythetics:
 
-popm { Vptr d; };
+`popm { Vptr d; };`
 
 ------------------------------------------------------------------------------
 
@@ -895,9 +892,11 @@ procedure specified using the target operand. The target operand specifies the
 address of the first instruction in the called procedure. The operand can
 be an immediate value, a general-purpose register, or a memory location.
 
-call { CodeAddress target; RegSet args; };
-callm { Vptr target; RegSet args; };      //synthetic for call instruction
-callr { Vreg64 target; RegSet args; };    //synthetic for call instruction
+`call { CodeAddress target; RegSet args; };`
+
+`callm { Vptr target; RegSet args; };      //synthetic for call instruction`
+
+`callr { Vreg64 target; RegSet args; };    //synthetic for call instruction`
 
 ARM only implements callr vasm. callr is tranlated to a blr instruction 
 (branch and link register).
@@ -943,7 +942,7 @@ selector from the top of the stack into the CS register. The processor
 then begins program execution in the new code segment at 
 the new instruction pointer.
 
-ret { RegSet args; };
+`ret { RegSet args; };`
 
 ------------------------------------------------------------------------------
 
@@ -954,7 +953,7 @@ ret { RegSet args; };
 ### Undefined Instruction
 
 -------------------------------------------------------------------------------
-ud2 {};
+`ud2 {};`
 
 -------------------------------------------------------------------------------
 
@@ -964,14 +963,14 @@ ud2 {};
 Convert with Truncation Scalar Double-Precision FP Value to Signed Integer 
 (quad)
 
-cvttsd2siq { VregDbl s; Vreg64 d; };
+`cvttsd2siq { VregDbl s; Vreg64 d; };`
 
 Convert Dword Integer to Scalar Double-Precision FP Value
 
-cvtsi2sd { Vreg64 s; VregDbl d; };
+`cvtsi2sd { Vreg64 s; VregDbl d; };`
 
 Synthetic instruction using memory reference:
-cvtsi2sdm { Vptr s; VregDbl d; }; 
+`cvtsi2sdm { Vptr s; VregDbl d; }; `
 
 -------------------------------------------------------------------------------
 
@@ -979,7 +978,7 @@ cvtsi2sdm { Vptr s; VregDbl d; };
 
 -------------------------------------------------------------------------------
 
-nop {};
+`nop {};`
 
 -------------------------------------------------------------------------------
 
@@ -990,7 +989,7 @@ nop {};
 Sets the destination operand to 0 or 1 depending on the settings of the status 
 flags (CF, SF, OF, ZF, and PF) in the EFLAGS register.
 
-setcc { ConditionCode cc; VregSF sf; Vreg8 d; };
+`setcc { ConditionCode cc; VregSF sf; Vreg8 d; }`;
 
 ------------------------------------------------------------------------------
 
@@ -1001,7 +1000,7 @@ setcc { ConditionCode cc; VregSF sf; Vreg8 d; };
 ### Add Scalar Double
 
 -----------------------------------------------------------------------------
-addsd  { VregDbl s0, s1, d; }; 
+`addsd  { VregDbl s0, s1, d; }; `
 
 The instruction addsd adds the low double-precision floating-point values 
 from the source operand (second operand) 
@@ -1016,7 +1015,7 @@ the destination operand remains unchanged.
 ### Unpack and Interleave Low Packed Double-Precision Floating-Point Values
 
 -----------------------------------------------------------------------------
-unpcklpd { VregDbl s0, s1; Vreg128 d; };
+`unpcklpd { VregDbl s0, s1; Vreg128 d; };`
 
 Performs an interleaved unpack of the low double-precision floating-point 
 values from the source operand (second operand) and the destination operand 
@@ -1036,14 +1035,14 @@ destination operand. The second source operand can be an XMM register or a
 XMM registers. The high quadword of the destination operand is copied from 
 the high quadword of the first source operand.
 
-divsd { VregDbl s0, s1, d; };
+`divsd { VregDbl s0, s1, d; };`
 
 ------------------------------------------------------------------------------
 
 ### Multiply Scalar Double-Precision Floating-Point Values
 
 -----------------------------------------------------------------------------
-mulsd  { VregDbl s0, s1, d; };
+`mulsd  { VregDbl s0, s1, d; };`
 
 ------------------------------------------------------------------------------
 
@@ -1058,14 +1057,14 @@ integer value and returns the integer result as a double precision
 floating-point value in the lowest position. The upper double precision 
 floating-point value in the destination is retained.
 
-roundsd { RoundDirection dir; VregDbl s, d; };
+`roundsd { RoundDirection dir; VregDbl s, d; };`
 
 ------------------------------------------------------------------------------
 
 ### Compute Square Root of Scalar Double-Precision Floating-Point Value
 
 -----------------------------------------------------------------------------
-sqrtsd { VregDbl s, d; };
+`sqrtsd { VregDbl s, d; };`
 
 ------------------------------------------------------------------------------
 
@@ -1083,7 +1082,7 @@ source operand is a NaN (QNaN or SNaN). The sign of zero is ignored for
 comparisons,  so that –0.0 is equal to +0.0. Source operand 1 is an XMM 
 register; source operand 2 can be an XMM register or a 64 bit memory location.
 
-ucomisd { VregDbl s0, s1; VregSF sf; };
+`ucomisd { VregDbl s0, s1; VregSF sf; };`
 
 ------------------------------------------------------------------------------
 
@@ -1091,11 +1090,11 @@ ucomisd { VregDbl s0, s1; VregSF sf; };
 
 ## 4.1 Instrinsics
 
-hcsync { Fixup fix; Vpoint call; };
+`hcsync { Fixup fix; Vpoint call; };`
 
-hcnocatch { Vpoint call; };
+`hcnocatch { Vpoint call; };`
 
-hcunwind { Vpoint call; Vlabel targets[2]; };
+`hcunwind { Vpoint call; Vlabel targets[2]; };`
 
 ## 4.2 Instructions
 
@@ -1103,14 +1102,14 @@ hcunwind { Vpoint call; Vlabel targets[2]; };
 
 -------------------------------------------------------------------------------
 
-brk { uint16_t code; };
+`brk { uint16_t code; };`
 
 -------------------------------------------------------------------------------
 
 ### ARM HostCall
 
 -------------------------------------------------------------------------------
-hostcall { RegSet args; uint8_t argc; Vpoint syncpoint; };
+`hostcall { RegSet args; uint8_t argc; Vpoint syncpoint; };`
 
 This instruction is translate as a hlt instruction. 
 The HLT instruction causes the processor to enter Debug state if Halting 
@@ -1121,7 +1120,7 @@ debug-mode is enabled.
 ### ARM Compare and Branch
 
 -------------------------------------------------------------------------------
-cbcc { vixl::Condition cc; Vreg64 s; Vlabel targets[2]; };
+`cbcc { vixl::Condition cc; Vreg64 s; Vlabel targets[2]; };`
 
 Can be tranlated into cbz or cbnz.
 Compare and Branch on Zero, Compare and Branch on Non-Zero.
@@ -1131,7 +1130,7 @@ Compare and Branch on Zero, Compare and Branch on Non-Zero.
 ### ARM Test and Branch
 
 -------------------------------------------------------------------------------
-tbcc { vixl::Condition cc; unsigned bit; Vreg64 s; Vlabel targets[2]; };
+`tbcc { vixl::Condition cc; unsigned bit; Vreg64 s; Vlabel targets[2]; };`
 Can be translated into tbz or tbnz.
 Test bit and branch if zero(or non zero) to a label at a PC-relative offset,
 without affecting the condition flags, and with a hint that this is not a 
@@ -1144,7 +1143,7 @@ subroutine call or return.
 -------------------------------------------------------------------------------
 This instruction is used by the alias LSL (register).
 
-lslv { Vreg64 sl, sr, d; };
+`lslv { Vreg64 sl, sr, d; };`
 
 -------------------------------------------------------------------------------
 
@@ -1153,7 +1152,7 @@ lslv { Vreg64 sl, sr, d; };
 -------------------------------------------------------------------------------
 This instruction is used by the alias ASR (register).
 
-asrv { Vreg64 sl, sr, d; };
+`asrv { Vreg64 sl, sr, d; };`
 
 -------------------------------------------------------------------------------
 
@@ -1162,4 +1161,4 @@ asrv { Vreg64 sl, sr, d; };
 -------------------------------------------------------------------------------
 Why not reuse imul?
 
-mul { Vreg64 s0, s1, d; };
+`mul { Vreg64 s0, s1, d; };`
