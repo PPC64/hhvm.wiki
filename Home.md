@@ -23,5 +23,5 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libcloog-ppl0 libelf-dev libdwarf-dev subversion python-software-properties \
   libmagickwand-dev libxslt1-dev libevent-dev gawk \
-  libyaml-dev gperf
+  libyaml-dev gperf libevent-dev
 ```
