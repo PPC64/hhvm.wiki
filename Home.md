@@ -25,3 +25,8 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   libmagickwand-dev libxslt1-dev libevent-dev gawk \
   libyaml-dev gperf libevent-dev
 ```
+
+## Hacks to get it compiled
+```
+sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
+```
