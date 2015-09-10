@@ -30,3 +30,10 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
 ```
 sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
 ```
+
+## reverting the JIT mode
+This is the way to run HHVM in the interpreted mode
+
+``` 
+$ git revert 5333b8b815b76c2e878bb959a70509d9cb6de890
+```
