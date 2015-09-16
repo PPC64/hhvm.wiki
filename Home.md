@@ -21,7 +21,7 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   autoconf automake libtool libcurl4-openssl-dev \
   wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
-  libcloog-ppl0 libelf-dev libdwarf-dev subversion python-software-properties \
+  libgoogle-glog-dev libelf-dev libdwarf-dev subversion python-software-properties \
   libmagickwand-dev libxslt1-dev libevent-dev gawk \
   libyaml-dev gperf libevent-dev
 ```
