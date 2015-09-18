@@ -23,7 +23,7 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   libc-client2007e-dev php5-mcrypt php5-imagick libgoogle-perftools-dev \
   libgoogle-glog-dev libelf-dev libdwarf-dev subversion python-software-properties \
   libmagickwand-dev libxslt1-dev libevent-dev gawk \
-  libyaml-dev gperf libevent-dev libboost1.58-all-dev
+  libyaml-dev gperf libevent-dev libboost1.58-all-dev \ libiberty-dev libxslt1-dev libsqlite3-dev libyaml-dev libgmp3-dev gperf libkrb5-dev libnotify-dev libevent-dev libmagickwand-dev libinotifytools0-dev libiconv-hook-dev libedit-dev   libjemalloc-dev libmcrypt-dev libmemcached-dev libmysqlclient-dev libncurses-dev   libboost-system-dev libboost-thread-dev libboost-context-dev libbz2-dev libc-client-dev libldap2-dev 
 ```
 
 ## Hacks to get it compiled
