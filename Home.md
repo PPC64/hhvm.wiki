@@ -7,6 +7,18 @@ HHVM is an open-source virtual machine designed for executing programs written i
 * [Task list] (https://github.com/PPC64/hhvm/labels/task)
 * [Creating a new task] (https://github.com/PPC64/hhvm/wiki/Creating-a-new-task)
 
+## Issues/Pull Requests to upstream or related libraries
+
+#### Open
+
+* [Bug - Hash tiger is based on x64 undefined behavior] (https://github.com/facebook/hhvm/issues/6284)
+* [Enable interpreter mode of HHVM to PPC64 architecture] (https://github.com/facebook/hhvm/pull/5913)
+* libicu - [Different behavior between x86_64 and ppc64le in overflow in locale_get_display_name] (http://bugs.icu-project.org/trac/ticket/11936)
+
+#### Merged
+
+* [Bug on casting double to uint64_t] (https://github.com/facebook/hhvm/issues/5932)
+
 ## Project Wiki
 
 To further information about our project, access our [Wiki](https://github.com/PPC64/hhvm/wiki/HHVM-on-POWER-64-LE)
