@@ -39,6 +39,12 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   libboost-dev libboost-filesystem-dev libboost-program-options-dev libboost-regex-dev \
 ```
 
+Use GCC version 4.8
+```
+$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
+$ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
+```
+
 ## Hacks to get it compiled
 ```
 sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
