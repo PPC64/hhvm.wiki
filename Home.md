@@ -23,8 +23,9 @@ HHVM is an open-source virtual machine designed for executing programs written i
 
 To further information about our project, access our [Wiki](https://github.com/PPC64/hhvm/wiki/HHVM-on-POWER-64-LE)
 
+## Ubuntu 14.04
 
-## Dependencies
+### Dependencies
 
 ```
 sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
@@ -39,12 +40,15 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   libboost-dev libboost-filesystem-dev libboost-program-options-dev libboost-regex-dev \
 ```
 
+### Tips
+
 Use GCC version 4.8
 ```
 $ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
 $ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
 ```
-
+Also, use libbost version 1.55 other than 1.54 because libbost-context 1.54 contains no files inside it, and cause ```configure``` to fail.
+ 
 ## Hacks to get it compiled
 ```
 sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
