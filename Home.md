@@ -14,6 +14,7 @@ HHVM is an open-source virtual machine designed for executing programs written i
 * [Bug - Hash tiger is based on x64 undefined behavior] (https://github.com/facebook/hhvm/issues/6284)
 * [Enable interpreter mode of HHVM to PPC64 architecture] (https://github.com/facebook/hhvm/pull/5913)
 * libicu - [Different behavior between x86_64 and ppc64le in overflow in locale_get_display_name] (http://bugs.icu-project.org/trac/ticket/11936)
+* [Create initial asm for PPC64] (https://github.com/facebook/hhvm/pull/6317)
 
 #### Merged
 
