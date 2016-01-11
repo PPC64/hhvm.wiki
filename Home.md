@@ -114,35 +114,43 @@ In order to use hack you need to install ocaml. Ubuntu 15.04 doesn't have a .deb
 Clone the repository and enter the directory.
 
 ```
-   # git clone https://github.com/ocaml/ocaml.git
-   # cd ocaml
+# git clone https://github.com/ocaml/ocaml.git
+# cd ocaml
 ```
 Run configure script. By default it will install be installed on /usr/local but you can install it at another 
 location using prefix option:
 
-     ```# ./configure --prefix /usr```
+```
+# ./configure --prefix /usr
+```
 
 Run make:
 
-     ```# make world.opt```
+```
+# make world.opt
+```
 
 There is a test suite. And yes, it is 'make tests', not 'test' or 'check'. 
 Does not work with parallel jobs.
 
-     ```# make tests```
+```
+# make tests
+```
 
 Now you can finally install.
 
-     ```# make install```
+```
+# make install
+```
 
 With ocaml installed you can compile hack. You can go to folder ```hphp/hack``` and do:
-  ```
-     # ./configure
-     # make all
-     # make install
-  ``` 
+```
+# ./configure
+# make all
+# make install
+``` 
 Additionally you can run make hack_tests to run tests.
  
 Troubleshooting
 
-Depending on ocaml version you may get a warning like ```Please disambiguate if this is wrong``` this is happens with ocaml < 4.02 versions because it doesn't support type ambiguities and the compilation will fail because if the option warn-error is enabled. So you can edit ```hack/src/_tags``` and remove the ```, warn_error_A``` from the first line.
+Depending on ocaml version you may get a warning like `Please disambiguate if this is wrong` this is happens with ocaml < 4.02 versions because it doesn't support type ambiguities and the compilation will fail because if the option warn-error is enabled. So you can edit ```hack/src/_tags``` and remove the ```, warn_error_A``` from the first line.
