@@ -145,7 +145,7 @@ Now you can finally install.
 
 With ocaml installed you can compile hack. You can go to folder ```hphp/hack``` and do:
 ```
-# ./configure
+# bash ./configure
 # make all
 # make install
 ``` 
