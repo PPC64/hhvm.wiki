@@ -111,38 +111,38 @@ hhvm.jit_relocation_size = 0
 
 In order to use hack you need to install ocaml. Ubuntu 15.04 doesn't have a .deb package so you need to install it from the repository:
 
-1. Clone the repository and enter the directory.
+Clone the repository and enter the directory.
 
 ```
    # git clone https://github.com/ocaml/ocaml.git
    # cd ocaml
 ```
-2. Run configure script. By default it will install be installed on /usr/local but you can install it at another 
+Run configure script. By default it will install be installed on /usr/local but you can install it at another 
 location using prefix option:
 
      ```# ./configure --prefix /usr```
 
-3. Run make:
+Run make:
 
      ```# make world.opt```
 
-4. There is a test suite. And yes, it is 'make tests', not 'test' or 'check'. 
+There is a test suite. And yes, it is 'make tests', not 'test' or 'check'. 
 Does not work with parallel jobs.
 
      ```# make tests```
 
-5. Now you can finally install.
+Now you can finally install.
 
      ```# make install```
 
-6. With ocaml installed you can compile hack. You can go to folder hphp/hack and do:
+With ocaml installed you can compile hack. You can go to folder ```hphp/hack``` and do:
   ```
      # ./configure
      # make all
      # make install
   ``` 
-  Additionally you can run make hack_tests to run tests.
+Additionally you can run make hack_tests to run tests.
  
-7. Troubleshooting
+Troubleshooting
 
-7.1 Depending on ocaml version you may get a warning like ```Please disambiguate if this is wrong``` this is happens with ocaml < 4.02 versions because it doesn't support type ambiguities and the compilation will fail because if the option warn-error is enabled. So you can edit hack/src/_tags and remove the , warn_error_A from the first line.
+Depending on ocaml version you may get a warning like ```Please disambiguate if this is wrong``` this is happens with ocaml < 4.02 versions because it doesn't support type ambiguities and the compilation will fail because if the option warn-error is enabled. So you can edit ```hack/src/_tags``` and remove the ```, warn_error_A``` from the first line.
