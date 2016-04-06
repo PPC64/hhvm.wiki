@@ -50,6 +50,12 @@ $ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
 $ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
 ```
 Also, use libbost version 1.55 other than 1.54 because libbost-context 1.54 contains no files inside it, and cause ```configure``` to fail.
+
+And disable use of ld.gold:
+
+```
+$ cmake -DENABLE_LD_GOLD=OFF
+```
  
 ## Hacks to get it compiled
 ```
