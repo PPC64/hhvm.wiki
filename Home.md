@@ -118,6 +118,13 @@ Clone the repository and enter the directory.
 # git clone https://github.com/ocaml/ocaml.git
 # cd ocaml
 ```
+
+Checkout the following commit: 
+
+```
+# git checkout b626516a327688487054913d9d61cef3473c29b9
+```
+
 Run configure script. By default it will install be installed on /usr/local but you can install it at another 
 location using prefix option:
 
