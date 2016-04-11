@@ -1,4 +1,4 @@
-HHVM is an open-source virtual machine designed for executing programs written in Hack and PHP. This is the home page for the HHVM port to Power (ppc64el).
+HHVM is an open-source virtual machine designed for executing programs written in Hack and PHP. This is the home page for the HHVM port to POWER (ppc64el).
 
 ## Task List
 
@@ -7,24 +7,17 @@ HHVM is an open-source virtual machine designed for executing programs written i
 * [Task list] (https://github.com/PPC64/hhvm/labels/task)
 * [Creating a new task] (https://github.com/PPC64/hhvm/wiki/Creating-a-new-task)
 
-## Issues/Pull Requests to upstream or related libraries
+## Related Issues
 
 #### Open
 
-* [Enable interpreter mode of HHVM to PPC64 architecture] (https://github.com/facebook/hhvm/pull/5913)
 * libicu - [Different behavior between x86_64 and ppc64le in overflow in locale_get_display_name] (http://bugs.icu-project.org/trac/ticket/11936)
-* [Create initial asm for PPC64] (https://github.com/facebook/hhvm/pull/6317)
-
-#### Closed/Merged
-
-* [Bug on casting double to uint64_t] (https://github.com/facebook/hhvm/issues/5932)
-* [Bug - Hash tiger is based on x64 undefined behavior] (https://github.com/facebook/hhvm/issues/6284)
 
 ## Project Wiki
 
 To further information about our project, access our [Wiki](https://github.com/PPC64/hhvm/wiki/HHVM-on-POWER-64-LE)
 
-## Ubuntu 14.04
+## Ubuntu 14.04/15.04 Install
 
 ### Dependencies
 
@@ -83,6 +76,8 @@ On my current system with Ubuntu 15.04, it is failing to build due to libevent. 
 ```
 
 ## Relocation issue
+**Deprecated:** relocation is disabled by default for non x86-64 architectures. See 74571a78b252e3a072bd2f00f6bc044dc19e3486
+
 As relocation code for HHVM has ```x64``` specific code, for now, it must to be disable to run it in ```PPC64``` architecture.
 In order to disable relocation, set the variable ```hhvm.jit_relocation_size``` to ```0```.
 This variable is located in the php.ini that must be located in ```/etc/hhvm/php.ini```.
@@ -125,11 +120,14 @@ Clone the repository and enter the directory.
 # cd ocaml
 ```
 
-Checkout the following commit: 
+Checkout the following commit*: 
 
 ```
 # git checkout b626516a327688487054913d9d61cef3473c29b9
 ```
+***Note:** Checkout this commit will revert OCAML to ver. 4.03.0+dev12-2015-11-20. New versions of OCAML causes 
+a compilation error. See: https://github.com/PPC64/hhvm/issues/128
+
 
 Run configure script. By default it will install be installed on /usr/local but you can install it at another 
 location using prefix option:
