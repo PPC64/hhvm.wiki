@@ -21,6 +21,8 @@ To further information about our project, access our [Wiki](https://github.com/P
 
 ### Packages Installation
 
+Using sudo or as root user: (it is recommended that you run sudo apt-get update and sudo apt-get upgrade first, or you may receive errors)
+
 ```
 sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev \
@@ -176,3 +178,21 @@ hhvm.jit_relocation_size = 0
 ```
 # Install and run OSS Performance
 
+OSS Performance is a benchmark suite. This suite includes a framework collection configured with a sample dataset designed to approximate an average installation to benchmark something near to real-world situations. This suite also includes some unrealistic microbenchmarks - comparing the results of these is fairly pointless, however they can still be useful to profile, to find optimization opportunities that may carry over to a real site.
+
+This script configures and runs nginx, siege, and PHP5/PHP7/HHVM over FastCGI, over a TCP socket. Configuration is as close to identical as possible.
+
+The script will run 300 warmup requests, then as many requests as possible in 1 minute. Statistics are only collected for the second set of data.
+
+### Packages installation
+
+Using sudo or as root user: (it is recommended that you run sudo apt-get update and sudo apt-get upgrade first, or you may receive errors)
+
+```
+sudo apt-get install nginx php5 php5-cgi mysql-server mysql-client
+```
+
+###  Getting OSS Performance source-code
+```
+git clone https://github.com/hhvm/oss-performance
+```
