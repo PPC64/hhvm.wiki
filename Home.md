@@ -35,6 +35,13 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   liblz4-dev
 ```
 
+**Important:** Use GCC version 4.8 or 4.9. Do not use gcc 5.0 or higher, HHVM doesn't support.
+```
+$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
+$ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
+```
+Also, use libbost version 1.55 other than 1.54 because libbost-context 1.54 contains no files inside it, and cause ```configure``` to fail.
+
 ### Install OCAML
 
 In order to use hack you need to install ocaml. Ubuntu 15.04 doesn't have a .deb package so you need to install it from the repository:
@@ -102,19 +109,12 @@ make
 
 **Note[2]:** You can specify the build type using `-DCMAKE_BUILD_TYPE=`. The supported options are: `Debug, Release, RelWithDebInfo`. Default is `Release`
  
-### Errors
+### Troubleshoting
 
 If any errors occur you can do a make clean and remove the CMakeCache.txt and, CMakeFiles folder from checkout directory.
 
 ## Tips
 
-Use GCC version 4.8
-```
-$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
-$ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
-```
-Also, use libbost version 1.55 other than 1.54 because libbost-context 1.54 contains no files inside it, and cause ```configure``` to fail.
- 
 ### Hacks to get it compiled
 ```
 sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
@@ -175,3 +175,4 @@ hhvm.hack.lang.auto_typecheck = 0
 hhvm.jit_relocation_size = 0
 ```
 # Install and run OSS Performance
+
