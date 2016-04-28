@@ -19,7 +19,7 @@ To further information about our project, access our [Wiki](https://github.com/P
 
 ## Ubuntu 14.04/15.04 Install
 
-### Dependencies
+### Packages Installation
 
 ```
 sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
@@ -35,81 +35,7 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
   liblz4-dev
 ```
 
-### Tips
-
-Use GCC version 4.8
-```
-$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
-$ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
-```
-Also, use libbost version 1.55 other than 1.54 because libbost-context 1.54 contains no files inside it, and cause ```configure``` to fail.
-
-And disable use of ld.gold:
-
-```
-$ cmake -DENABLE_LD_GOLD=OFF
-```
- 
-## Hacks to get it compiled
-```
-sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
-```
-
-## reverting the JIT mode
-This is the way to run HHVM in the interpreted mode
-
-``` 
-$ git revert 5333b8b815b76c2e878bb959a70509d9cb6de890
-```
-
-## libevent issue
-On my current system with Ubuntu 15.04, it is failing to build due to libevent. So, I need to apply this patch
-```
-@@ -68,7 +68,7 @@ IF(LibEvent_FOUND)
-       SET(CMAKE_REQUIRED_DEFINITIONS -DEVENT_VERSION_WANTED=0x1040300)
-       CHECK_C_SOURCE_COMPILES("${VERSION_CHECK_SOURCE}" HAVE_LIBEVENT_143)
-       IF(NOT LIBEVENT_VERSION_143)
--        message(FATAL_ERROR "Couldn't find at least libevent 1.4.3+")
-+        message("Couldn't find at least libevent 1.4.3+")
-       ENDIF()
-     ELSE()
-```
-
-## Relocation issue
-**Deprecated:** relocation is disabled by default for non x86-64 architectures. See 74571a78b252e3a072bd2f00f6bc044dc19e3486
-
-As relocation code for HHVM has ```x64``` specific code, for now, it must to be disable to run it in ```PPC64``` architecture.
-In order to disable relocation, set the variable ```hhvm.jit_relocation_size``` to ```0```.
-This variable is located in the php.ini that must be located in ```/etc/hhvm/php.ini```.
-
-```php.ini``` Example:
-
-```.ini
-[date]
-date.timezone = America/Los_Angeles
-
-[php]
-error_reporting = E_ALL & ~E_NOTICE
-
-[hhvm]
-hhvm.jit = true
-hhvm.jit_a_size = 10485760
-hhvm.jit_a_cold_size = 4194304
-hhvm.jit_a_frozen_size = 6291456
-hhvm.jit_global_data_size = 2097152
-hhvm.enable_zend_compat = true
-hhvm.mysql.read_timeout = 5000
-hhvm.error_handling.notice_frequency = 1
-hhvm.error_handling.warning_frequency = 1
-hhvm.http.slow_query_threshold = 0
-hhvm.resource_limit.serialization_size_limit = 134217728
-hhvm.libxml.ext_entity_whitelist = "file"
-; We run the typechecker in our CI systems anyway; running it usually isn't
-; a good idea if you have a full framework_downloads/ directory.
-hhvm.hack.lang.auto_typecheck = 0
-hhvm.jit_relocation_size = 0
-```
-## Enable Hack
+### Install OCAML
 
 In order to use hack you need to install ocaml. Ubuntu 15.04 doesn't have a .deb package so you need to install it from the repository:
 
@@ -155,14 +81,96 @@ Now you can finally install.
 # make install
 ```
 
-With ocaml installed you can compile hack. You can go to folder ```hphp/hack``` and do:
-```
-# bash ./configure
-# make all
-# make install
-``` 
-Additionally you can run make hack_tests to run tests.
- 
-Troubleshooting
+**Note:** Depending on ocaml version you may get a warning like `Please disambiguate if this is wrong` this is happens with ocaml < 4.02 versions because it doesn't support type ambiguities and the compilation will fail because if the option warn-error is enabled. So you can edit ```hack/src/_tags``` and remove the ```, warn_error_A``` from the first line.
 
-Depending on ocaml version you may get a warning like `Please disambiguate if this is wrong` this is happens with ocaml < 4.02 versions because it doesn't support type ambiguities and the compilation will fail because if the option warn-error is enabled. So you can edit ```hack/src/_tags``` and remove the ```, warn_error_A``` from the first line.
+### Getting HHVM source-code
+```
+mkdir dev
+cd dev
+git clone git://github.com/PPC64/hhvm.git --depth=1
+export CMAKE_PREFIX_PATH=`pwd`
+```
+### Building HHVM
+
+``` 
+cd hhvm
+git submodule update --init --recursive
+cmake .
+make
+```
+**Note[1]:** It's highly recommend to run cmake with `-DENABLE_LD_GOLD=OFF` option. Otherwise the compilation time will increase due a reordering section optimization used by `ld_gold`.
+
+**Note[2]:** You can specify the build type using `-DCMAKE_BUILD_TYPE=`. The supported options are: `Debug, Release, RelWithDebInfo`. Default is `Release`
+ 
+### Errors
+
+If any errors occur you can do a make clean and remove the CMakeCache.txt and, CMakeFiles folder from checkout directory.
+
+## Tips
+
+Use GCC version 4.8
+```
+$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
+$ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
+```
+Also, use libbost version 1.55 other than 1.54 because libbost-context 1.54 contains no files inside it, and cause ```configure``` to fail.
+ 
+### Hacks to get it compiled
+```
+sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
+```
+
+### Reverting the JIT mode
+This is the way to run HHVM in the interpreted mode
+
+``` 
+$ git revert 5333b8b815b76c2e878bb959a70509d9cb6de890
+```
+
+### libevent issue
+On my current system with Ubuntu 15.04, it is failing to build due to libevent. So, I need to apply this patch
+```
+@@ -68,7 +68,7 @@ IF(LibEvent_FOUND)
+       SET(CMAKE_REQUIRED_DEFINITIONS -DEVENT_VERSION_WANTED=0x1040300)
+       CHECK_C_SOURCE_COMPILES("${VERSION_CHECK_SOURCE}" HAVE_LIBEVENT_143)
+       IF(NOT LIBEVENT_VERSION_143)
+-        message(FATAL_ERROR "Couldn't find at least libevent 1.4.3+")
++        message("Couldn't find at least libevent 1.4.3+")
+       ENDIF()
+     ELSE()
+```
+
+### Relocation issue
+**Deprecated:** relocation is disabled by default for non x86-64 architectures. See 74571a78b252e3a072bd2f00f6bc044dc19e3486
+
+As relocation code for HHVM has ```x64``` specific code, for now, it must to be disable to run it in ```PPC64``` architecture.
+In order to disable relocation, set the variable ```hhvm.jit_relocation_size``` to ```0```.
+This variable is located in the php.ini that must be located in ```/etc/hhvm/php.ini```.
+
+```php.ini``` Example:
+
+```.ini
+[date]
+date.timezone = America/Los_Angeles
+
+[php]
+error_reporting = E_ALL & ~E_NOTICE
+
+[hhvm]
+hhvm.jit = true
+hhvm.jit_a_size = 10485760
+hhvm.jit_a_cold_size = 4194304
+hhvm.jit_a_frozen_size = 6291456
+hhvm.jit_global_data_size = 2097152
+hhvm.enable_zend_compat = true
+hhvm.mysql.read_timeout = 5000
+hhvm.error_handling.notice_frequency = 1
+hhvm.error_handling.warning_frequency = 1
+hhvm.http.slow_query_threshold = 0
+hhvm.resource_limit.serialization_size_limit = 134217728
+hhvm.libxml.ext_entity_whitelist = "file"
+; We run the typechecker in our CI systems anyway; running it usually isn't
+; a good idea if you have a full framework_downloads/ directory.
+hhvm.hack.lang.auto_typecheck = 0
+hhvm.jit_relocation_size = 0
+```
