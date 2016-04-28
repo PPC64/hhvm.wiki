@@ -96,7 +96,7 @@ Now you can finally install.
 ```
 mkdir dev
 cd dev
-git clone git://github.com/PPC64/hhvm.git --depth=1
+git clone -b next git://github.com/PPC64/hhvm.git --depth=1
 export CMAKE_PREFIX_PATH=`pwd`
 ```
 ### Building HHVM
