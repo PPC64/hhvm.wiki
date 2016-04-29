@@ -501,17 +501,20 @@ to
 ```
 ## Running OSS Performance
 
+You can run oss-performance by enter in checkout folder and do the following command:
+
 `hhvm perf.php --toys-fibonacci --hhvm=/usr/local/bin/hhvm`
 
 or alternatively you can run oss-performance with PHP:
 
 `hhvm perf.php --toys-fibonacci --php5=/usr/local/bin/php-cgi` 
 
-If you have some troubles to run oss-performance or other options please check the documentation at: https://github.com/hhvm/oss-performance/
+This command will run fibonnaci benchmark. For others command line options please check the documentation at: https://github.com/hhvm/oss-performance/
 
-Some common troubles are described at `time_wait.md` and `cpu-freq.md` files.
+Important: You may see some oss-performance error messages due TCP reuse or CPU frequency. Those are common troubles and the fixes are described at `time_wait.md` and `cpu-freq.md` files.
 
 Only the following frameworks are supported on POWER:
+
 ```
 --toys-fibonacci
 --toys-hello-world
