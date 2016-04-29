@@ -499,6 +499,8 @@ to
 'HHVM build type' =>
       feature(ini_get('hhvm.build_type'), 'Debug')
 ```
+**Note:** you can run in **Debug** mode passing the option: `--im-not-benchmarking`.
+
 ## Running OSS Performance
 
 You can run oss-performance by enter in checkout folder and do the following command:
