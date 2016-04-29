@@ -489,7 +489,7 @@ If you compile from source you need to install hhvm on path. Just enter in check
 
 After that you can restart hhvm: `sudo service hhvm restart`.
 
-**Important**: OSS-Performance will only run on hhvm in release mode. If you need to run HHVM on Debug mode for some reason you must edit the file `base/hhvm_config_check.php` on oss-performance checkout folder change:
+**Important**: OSS-Performance will only run on hhvm in **Release** mode. If you need to run HHVM on Debug mode for some reason you must edit the file `base/hhvm_config_check.php` on oss-performance checkout folder change:
 ```
 'HHVM build type' =>
       feature(ini_get('hhvm.build_type'), 'Release')
