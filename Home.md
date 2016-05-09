@@ -71,7 +71,7 @@ location using prefix option:
 # ./configure --prefix /usr
 ```
 
-Run make:
+Run make (**Important:** do not run parallel instances (**-j** parameter) as the build may fail):
 
 ```
 # make world.opt
