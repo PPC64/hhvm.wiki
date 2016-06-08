@@ -19,6 +19,6 @@ HHVM is an open-source virtual machine designed for executing programs written i
         * The hardcoded way, [revert this commit](https://github.com/PPC64/hhvm/commit/5333b8b815b76c2e878bb959a70509d9cb6de890)
 
 
-* [[Install on Ubuntu system 14.04/15.04|Ubuntu-install]]
+* [[Install on Ubuntu system 14.04/15.04|Install-on-Ubuntu-system-14.04-15.04]]
 
-* [[Install and run OSS Performance|Oss-performance]]
+* [[Install and run OSS Performance|Install-and-run-OSS-Performance]]
