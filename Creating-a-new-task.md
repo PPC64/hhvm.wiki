@@ -1,6 +1,6 @@
 To create a new task, follow these instructions:
 
-1. Open an [issue](https://github.com/PPC64/hhvm/issues/new).
+1. Create a [new issue](https://github.com/PPC64/hhvm/issues/new).
 
 1. Apply the label `task` to the issue.
 
