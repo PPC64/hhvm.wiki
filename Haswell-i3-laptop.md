@@ -1,5 +1,6 @@
-`HHVM Benchmarks
+## HHVM Benchmarks
 
+```
 Machine: Notebook HP-14r051
          Intel® Core™ i3-4005U CPU @ 1.70GHz × 4 : Ram 3,8G : Video Intel® Haswell Mobile 
          OS: Ubuntu 14.04 LTS 64-bits
@@ -1261,5 +1262,4 @@ Stack trace:
 #4 /home/rogerio/Projetos/oss-performance-master/perf.php(15): PerfRunner::RunWithArgv()
 #5 /home/rogerio/Projetos/oss-performance-master/perf.php(19): perf_main()
 #6 {main}
-rogerio@rogerio-HP-14-Notebook-PC:~/Projetos/oss-performance-master$ 
-`
+```
