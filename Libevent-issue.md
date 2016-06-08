@@ -1,3 +1,10 @@
+### Hacks to get it compiled
+```
+sudo cp /usr/lib/powerpc64le-linux-gnu/libevent.a /usr/lib/
+```
+
+### Build fails
+
 On my current system with Ubuntu 15.04, it is failing to build due to libevent. So, I need to apply this patch
 ```
 @@ -68,7 +68,7 @@ IF(LibEvent_FOUND)
