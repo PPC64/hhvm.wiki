@@ -1,5 +1,7 @@
 HHVM is an open-source virtual machine designed for executing programs written in Hack and PHP. This is the home page for the HHVM port to POWER (ppc64el).
 
+For official HHVM's wiki, access [this page](https://github.com/facebook/hhvm/wiki)
+
 * Tasks
     * [Creating a new task] (https://github.com/PPC64/hhvm/wiki/Creating-a-new-task)
     * [Task list] (https://github.com/PPC64/hhvm/labels/task)
