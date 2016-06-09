@@ -1,6 +1,6 @@
 Currently f440e82d704681aa076af0f52f8456fda8c2a238, a JIT branch code can be as big as the following in PPC64:
 
-* e.g: branching to 0x16c70820 (HPHP::jit::traceCallback)
+* e.g: branching to `0x16c70820` (HPHP::jit::traceCallback)
 ```
 0x202021bc:  lis     r12,5831        # loading 0x16c7 on r12 (high)
 0x202021c0:  ori     r12,r12,2080    # loading 0x0820 on r12 (low)
@@ -20,7 +20,7 @@ There are too many instructions for something that simple. Some issues:
 
 The "nop"s used are due to virtual addressing that is needed on HHVM as an internal branch can have an unknown target when being emitted (the target is still not emitted, so you don't know how far it's). For that reason "nop"s are emitted in order to be replaced afterwards (in a process called patch), in case more instructions were needed in order to have the correct target address.
 
-The distance between branch and target can be reduced by using relocation, which moves blocks of codes around to be nearer to its caller. This reduces the offset size of a branch and makes it possible for other instructions to be used (only a "b" instead of the 7 instructions emitted by the usage of a CTR register)
+The distance between branch and target can be reduced by using relocation, which moves blocks of codes around to be nearer to its caller. This reduces the offset size of a branch and makes it possible for other instructions to be used (only a "b" instead of the 7 instructions emitted by the usage of a CTR register). See https://github.com/PPC64/hhvm/issues/53 for development info.
 
 Another possible solution is to use the TOC pointer to store targets of a branch and then use it like PLT calls:
 ```
@@ -29,7 +29,4 @@ Another possible solution is to use the TOC pointer to store targets of a branch
 0x100003ec <00000017.plt_call.puts@@GLIBC_2.17+12>:  bctr
 ```
 
-```
-(gdb) x /gx $r2 -32696
-0x10020058:     0x0000000010000784
-```
+See https://github.com/PPC64/hhvm/issues/134 for more development info.
