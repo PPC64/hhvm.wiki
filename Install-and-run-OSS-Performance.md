@@ -12,6 +12,8 @@ Using sudo or as root user: (it is recommended that you run sudo apt-get update 
 sudo apt-get install nginx php5 php5-cgi mysql-server mysql-client
 ```
 
+Important note: when installing nginx make sure you don't have something like an apache server running, since it uses the same port as nginx and causes the installation to fail.
+
 ##  Getting OSS Performance source-code
 ```
 git clone https://github.com/hhvm/oss-performance
@@ -21,7 +23,8 @@ git clone https://github.com/hhvm/oss-performance
 To run oss-performance you need to download siege 2.x. **Note:** do not install siege 3.x it wont work with oss-performance:
 ```
 wget http://download.joedog.org/siege/siege-2.78.tar.gz
-tar -xcvf siege-2.78.tar.gz
+tar -xzvf siege-2.78.tar.gz
+cd siege-2.78
 ./configure
 make
 sudo make install
