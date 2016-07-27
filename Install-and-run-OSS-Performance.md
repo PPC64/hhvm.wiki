@@ -25,7 +25,7 @@ To run oss-performance you need to download siege 2.x. **Note:** do not install 
 wget http://download.joedog.org/siege/siege-2.78.tar.gz
 tar -xzvf siege-2.78.tar.gz
 cd siege-2.78
-./configure
+./configure --build=powerpc64le
 make
 sudo make install
 ```
