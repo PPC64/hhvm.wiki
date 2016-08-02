@@ -25,4 +25,6 @@ For official HHVM's wiki, access [this page](https://github.com/facebook/hhvm/wi
 
 * [[Install on Ubuntu system 14.04/15.04]]
 
+* [[Install on Ubuntu system 16.04]]
+
 * [[Install and run OSS Performance]]
