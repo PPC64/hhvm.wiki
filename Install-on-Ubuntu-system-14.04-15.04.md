@@ -18,6 +18,7 @@ sudo apt-get install git-core gawk cmake g++ libmysqlclient-dev \
 ```
 
 **Important:** Use GCC version 4.8 or 4.9. Do not use gcc 5.0 or higher, HHVM doesn't support.
+**Update**: the issue https://github.com/facebook/hhvm/issues/5184 is closed.
 ```
 $ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 50
 $ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 50
