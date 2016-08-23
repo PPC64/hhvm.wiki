@@ -31,6 +31,11 @@ sudo make install
 ```
 Next thing will need to install composer. To install composer go to https://getcomposer.org/download/ and follow the install instructions.
 
+After download and install, run the following command:
+```
+php composer-setup.php
+```
+
 ## Configure Nginx
 
 ### Enable fast-cgi
