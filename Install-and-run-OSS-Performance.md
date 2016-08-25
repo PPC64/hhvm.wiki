@@ -33,7 +33,7 @@ Next thing will need to install composer. To install composer go to https://getc
 
 After download and install, run the following command:
 ```
-php composer-setup.php
+php composer.phar install
 ```
 
 ## Configure Nginx
