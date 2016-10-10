@@ -1,5 +1,3 @@
-### ***This Ubuntu release is not officially supported by Facebook yet
-
 ### Packages Installation
 
 Using sudo or as root user: (it is recommended that you run sudo apt-get update and sudo apt-get upgrade first, or you may receive errors)
