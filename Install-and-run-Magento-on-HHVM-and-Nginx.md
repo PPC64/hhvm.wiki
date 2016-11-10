@@ -51,7 +51,7 @@ mysqladmin -u root password mypassword
 
 Enter the password when prompted:
 
-[INSERT PICTURE]
+[![Mysql password prompt](https://s11.postimg.org/gitkol42b/image.png)](https://postimg.org/image/tmz519w3z/)
 
 Then connect to the MariaDB shell (with command mysql) with your root password, create a database with the name `magentodb` and a user `magentouser` with the password `magentouser@`.
 
@@ -70,6 +70,9 @@ GRANT ALL PRIVILEGES ON magentodb.* TO magentouser@localhost IDENTIFIED BY 'mage
 FLUSH PRIVILEGES;
 \q
 ```
+
+[![MariaDB magento2 database and user configuration](https://s14.postimg.org/3juak4esh/image.png)](https://postimg.org/image/kx4kyza3h/)
+
 Database was created and configured.
 
 
@@ -125,11 +128,11 @@ Go to the web directory _/var/www/_ and download Magento from Github, then unpac
 
 Now you have to configure a Magento Key. This account is required to use Magento and the Magento composer store. First you need to create the account at [Magento site](https://www.magentocommerce.com/magento-connect/customer/account/login/) by click in Register button:
 
-[INSERT FIGURE]
+[![Figure 3 - Creating a login at Magento](https://s16.postimg.org/g6jb7mnbp/image.png)](https://postimg.org/image/whjf3xztd/)
 
 After fill the fields and agree with terms you have to access the account and set a pair of Secure Keys. Just type your user name and generate the pair of keys it will be required when installing Magento:
 
-[INSERT FIGURE]
+[![Figure 4 - Create a pair of Secure Keys](https://s15.postimg.org/ophpiuwcr/image.png)](https://postimg.org/image/avtctt3rb/)
 
 Now you can install Magento. Go to directory _/var/www/magento2_ and run:
 
@@ -140,7 +143,7 @@ composer install -v
 
 You will be asked for the Magento authentication, use the public key as username and the private key for the password:
 
-[INSERT FIGURE]
+[![Figure 5 - Magento authentication](https://s14.postimg.org/xajrosbgh/input_username_password.png)](https://postimg.org/image/cqexqavp9/)
 
 ### Step 4 - Install HHVM
 
@@ -273,5 +276,3 @@ And then restart nginx and hhvm again:
 ```
 
 Now Magento2 is installed and running on HHVM. You can access Magento by access _localhost_ using a browser.
-
-[INSERT FIGURE]
