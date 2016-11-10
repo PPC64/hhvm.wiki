@@ -28,3 +28,5 @@ For official HHVM's wiki, access [this page](https://github.com/facebook/hhvm/wi
 * [[Install on Ubuntu system 16.04]]
 
 * [[Install and run OSS Performance]]
+
+* [[Install and run Magento on HHVM and Nginx]]
