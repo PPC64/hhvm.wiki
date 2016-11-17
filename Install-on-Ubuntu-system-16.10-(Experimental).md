@@ -1,4 +1,4 @@
-# Warning: This is experimental and HHVM do not officially support's Ubuntu 16.10. Try it for your own risk.
+# Warning: This is experimental and HHVM do not officially support's Ubuntu 16.10. Try it at your own risk.
 
 ## Packages Installation
 
