@@ -77,6 +77,9 @@ export CMAKE_PREFIX_PATH=`pwd`
 ```
 ### Building HHVM
 
+
+**Note** If you want to build HHVM 3.15.1 tag (LTS release) on POWER you have to apply some patches otherwise it wont build. This patches are available at https://github.com/racardoso/hhvm-patches
+
 ``` 
 cd hhvm
 git submodule update --init --recursive
