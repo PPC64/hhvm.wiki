@@ -1,3 +1,17 @@
+## Installation via apt-get
+
+There is a binary package for Ubuntu 16.04 available. To install it you must add our ppa:
+```
+ sudo add-apt-repository ppa:ibmpackages/hhvm
+ sudo apt-get update
+```
+and then do:
+```
+sudo apt-get install hhvm
+```
+
+## Build from source
+
 ### Packages Installation
 
 Using sudo or as root user: (it is recommended that you run sudo apt-get update and sudo apt-get upgrade first, or you may receive errors)
