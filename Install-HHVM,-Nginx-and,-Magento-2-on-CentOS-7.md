@@ -152,7 +152,7 @@ And then install:
 
 Finally export the path:
 
-export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+`export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH`
 
 **Automake issue**
 
