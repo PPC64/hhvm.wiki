@@ -33,15 +33,6 @@ Clone the repository and enter the directory.
 # cd ocaml
 ```
 
-Checkout the following commit*: 
-
-```
-# git checkout b626516a327688487054913d9d61cef3473c29b9
-```
-***Note:** Checkout this commit will revert OCAML to ver. 4.03.0+dev12-2015-11-20. New versions of OCAML causes 
-a compilation error. See: https://github.com/PPC64/hhvm/issues/128
-
-
 Run configure script. By default it will install be installed on /usr/local but you can install it at another 
 location using prefix option:
 
@@ -62,13 +53,28 @@ Does not work with parallel jobs.
 # make tests
 ```
 
-Now you can finally install.
+Now you can install.
 
 ```
 # make install
 ```
 
-**Note:** Depending on ocaml version you may get a warning like `Please disambiguate if this is wrong` this is happens with ocaml < 4.02 versions because it doesn't support type ambiguities and the compilation will fail because if the option warn-error is enabled. So you can edit ```hack/src/_tags``` and remove the ```, warn_error_A``` from the first line.
+In order to compile hack typechecker you need to compile and install `ocamlbuild` and the native compiler. OCamlbuild was distributed as part of the OCaml distribution for OCaml versions between 3.10.0 and 4.02.3. Starting from OCaml 4.03, it is now released separately. 
+
+First clone the repository:
+
+```
+git clone https://github.com/ocaml/ocamlbuild
+```
+
+and then configure: 
+
+```
+make configure OCAML_NATIVE=true
+```
+and finally install:
+
+`make && make install`
 
 ## Getting HHVM source-code
 ```
