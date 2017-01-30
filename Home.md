@@ -30,3 +30,5 @@ For official HHVM's wiki, access [this page](https://github.com/facebook/hhvm/wi
 * [[Install and run OSS Performance]]
 
 * [[Install and run Magento on HHVM and Nginx]]
+
+* [[Install HHVM, Nginx and, Magento 2 on CentOS 7]]
