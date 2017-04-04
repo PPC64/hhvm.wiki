@@ -20,7 +20,7 @@ yum update -y
 Install build tools:
 
 ```
-yum autoconf automake binutils bison flex gcc gcc-c++ gettext libtool make - y
+yum install autoconf automake binutils bison flex gcc gcc-c++ gettext libtool make - y
 ```
 
 Alternatively you can install 'Development Tools' which have all those packages: 
