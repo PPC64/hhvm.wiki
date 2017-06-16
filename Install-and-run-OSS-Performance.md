@@ -1,6 +1,6 @@
 OSS Performance is a benchmark suite. This suite includes a framework collection configured with a sample dataset designed to approximate an average installation to benchmark something near to real-world situations. This suite also includes some unrealistic microbenchmarks - comparing the results of these is fairly pointless, however they can still be useful to profile, to find optimization opportunities that may carry over to a real site.
 
-This script configures and runs nginx, siege, and PHP5/PHP7/HHVM over FastCGI, over a TCP socket. Configuration is as close to identical as possible.
+This script configures and runs nginx, siege, and PHP7/HHVM over FastCGI, over a TCP socket. Configuration is as close to identical as possible.
 
 The script will run 300 warmup requests, then as many requests as possible in 1 minute. Statistics are only collected for the second set of data.
 
@@ -9,7 +9,7 @@ The script will run 300 warmup requests, then as many requests as possible in 1 
 Using sudo or as root user: (it is recommended that you run sudo apt-get update and sudo apt-get upgrade first, or you may receive errors)
 
 ```
-sudo apt-get install nginx php5 php5-cgi mysql-server mysql-client php5-gd php5-mysql
+sudo apt-get install nginx php php-cgi mysql-server mysql-client php-gd php-mysql siege
 ```
 
 Important note: when installing nginx make sure you don't have something like an apache server running, since it uses the same port as nginx and causes the installation to fail.
@@ -19,16 +19,6 @@ Important note: when installing nginx make sure you don't have something like an
 git clone https://github.com/hhvm/oss-performance
 ```
 
-## Install siege 2.x
-To run oss-performance you need to download siege 2.x. **Note:** do not install siege 3.x it wont work with oss-performance:
-```
-wget http://download.joedog.org/siege/siege-2.78.tar.gz
-tar -xzvf siege-2.78.tar.gz
-cd siege-2.78
-./configure --build=powerpc64le
-make
-sudo make install
-```
 Next thing will need to install composer. To install composer go to https://getcomposer.org/download/ and follow the install instructions.
 
 After download and install, run the following command:
