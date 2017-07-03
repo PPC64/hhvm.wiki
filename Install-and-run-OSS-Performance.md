@@ -9,7 +9,7 @@ The script will run 300 warmup requests, then as many requests as possible in 1 
 Using sudo or as root user: (it is recommended that you run sudo apt-get update and sudo apt-get upgrade first, or you may receive errors)
 
 ```
-sudo apt-get install nginx php php-cgi mysql-server mysql-client php-gd php-mysql siege
+sudo apt-get install nginx php php-cgi mysql-server mysql-client php-gd php-mysql php-mbstring siege
 ```
 
 Important note: when installing nginx make sure you don't have something like an apache server running, since it uses the same port as nginx and causes the installation to fail.
