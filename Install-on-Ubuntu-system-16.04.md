@@ -17,8 +17,10 @@ sudo apt-get install hhvm
 Using sudo or as root user: (it is recommended that you run sudo apt-get update and sudo apt-get upgrade first, or you may receive errors)
 
 <pre>
-sudo apt install git-core gawk cmake gcc g++ libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf automake libtool libcurl4-openssl-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev libc-client2007e-dev php php-imagick libgoogle-perftools-dev libgoogle-glog-dev libelf-dev libdwarf-dev subversion python-software-properties libxslt1-dev libevent-dev gawk libyaml-dev gperf libevent-dev libboost1.58-all-dev  libiberty-dev libxslt1-dev libsqlite3-dev libyaml-dev libgmp3-dev gperf libkrb5-dev libnotify-dev libevent-dev libmagickwand-dev libinotifytools0-dev libiconv-hook-dev libedit-dev libjemalloc-dev libmcrypt-dev libmemcached-dev libmysqlclient-dev libncurses-dev libboost-system-dev libboost-thread-dev libboost-context-dev libbz2-dev libc-client-dev libldap2-dev libboost-dev libboost-filesystem-dev libboost-program-options-dev libboost-regex-dev liblz4-dev
+sudo apt install git-core gawk cmake gcc g++ libmysqlclient-dev libxml2-dev libmcrypt-dev libicu-dev openssl build-essential binutils-dev libcap-dev libgd2-xpm-dev zlib1g-dev libtbb-dev libonig-dev libpcre3-dev autoconf automake libtool libcurl4-openssl-dev wget memcached libreadline-dev libncurses-dev libmemcached-dev libbz2-dev libc-client2007e-dev php php-imagick libgoogle-perftools-dev libgoogle-glog-dev libelf-dev libdwarf-dev subversion python-software-properties libxslt1-dev libevent-dev gawk libyaml-dev gperf libevent-dev libboost1.58-all-dev  libiberty-dev libxslt1-dev libsqlite3-dev libyaml-dev libgmp3-dev gperf libkrb5-dev libnotify-dev libevent-dev libmagickwand-dev libinotifytools0-dev libiconv-hook-dev libedit-dev libjemalloc-dev libmcrypt-dev libmemcached-dev libmysqlclient-dev libncurses-dev libboost-system-dev libboost-thread-dev libboost-context-dev libbz2-dev libc-client-dev libldap2-dev libboost-dev libboost-filesystem-dev libboost-program-options-dev libboost-regex-dev liblz4-dev php-intl
 </pre>
+
+Note `php-intl` is need by some tests of the `all` suite.
 
 ### Install OCAML
 
